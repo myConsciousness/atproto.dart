@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ReportGetHistoricalStatsOutputCopyWith<ReportGetHistoricalStatsOutput> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportGetHistoricalStatsOutput&&const DeepCollectionEquality().equals(other.stats, stats)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportGetHistoricalStatsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportGetHistoricalStatsOutput&&const DeepCollectionEquality().equals(other.stats, _this.stats)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(stats),cursor,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportGetHistoricalStatsOutput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.stats),_this.cursor,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportGetHistoricalStatsOutput(stats: $stats, cursor: $cursor, \$unknown: ${$unknown})';
+  final _this = this as ReportGetHistoricalStatsOutput;
+  return 'ReportGetHistoricalStatsOutput(stats: ${_this.stats}, cursor: ${_this.cursor}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ReportGetHistoricalStatsOutputCopyWithImpl<$Res>
 /// Create a copy of ReportGetHistoricalStatsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? stats = null,Object? cursor = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportGetHistoricalStatsOutput(
 stats: null == stats ? _self.stats : stats // ignore: cast_nullable_to_non_nullable
 as List<HistoricalStats>,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.stats,_that.cursor,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ReportGetHistoricalStatsOutput implements ReportGetHistoricalStatsOutput {
-  const _ReportGetHistoricalStatsOutput({@HistoricalStatsConverter() required final  List<HistoricalStats> stats, this.cursor, final  Map<String, dynamic>? $unknown}): _stats = stats,_$unknown = $unknown;
+  const _ReportGetHistoricalStatsOutput({@HistoricalStatsConverter() required  List<HistoricalStats> stats, this.cursor,  Map<String, dynamic>? $unknown}): _stats = stats,_$unknown = $unknown;
   factory _ReportGetHistoricalStatsOutput.fromJson(Map<String, dynamic> json) => _$ReportGetHistoricalStatsOutputFromJson(json);
 
  final  List<HistoricalStats> _stats;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportGetHistoricalStatsOutput&&const DeepCollectionEquality().equals(other._stats, _stats)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportGetHistoricalStatsOutput&&const DeepCollectionEquality().equals(other.stats, _stats)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_stats),cursor,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_stats),cursor,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportGetHistoricalStatsOutput(stats: $stats, cursor: $cursor, \$unknown: ${$unknown})';
+    return 'ReportGetHistoricalStatsOutput(stats: $stats, cursor: $cursor, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_main_media.dart';
@@ -9,6 +9,7 @@ part of 'union_main_media.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UEmbedRecordWithMediaMedia {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordWithMediaMedia&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UEmbedRecordWithMediaMedia;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordWithMediaMedia&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UEmbedRecordWithMediaMedia;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordWithMediaMedia(data: $data)';
+  final _this = this as UEmbedRecordWithMediaMedia;
+  return 'UEmbedRecordWithMediaMedia(data: ${_this.data})';
 }
 
 
@@ -208,16 +214,18 @@ $UEmbedRecordWithMediaMediaEmbedImagesCopyWith<UEmbedRecordWithMediaMediaEmbedIm
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordWithMediaMediaEmbedImages&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordWithMediaMediaEmbedImages&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordWithMediaMedia.embedImages(data: $data)';
+    return 'UEmbedRecordWithMediaMedia.embedImages(data: $data)';
 }
 
 
@@ -283,16 +291,18 @@ $UEmbedRecordWithMediaMediaEmbedVideoCopyWith<UEmbedRecordWithMediaMediaEmbedVid
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordWithMediaMediaEmbedVideo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordWithMediaMediaEmbedVideo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordWithMediaMedia.embedVideo(data: $data)';
+    return 'UEmbedRecordWithMediaMedia.embedVideo(data: $data)';
 }
 
 
@@ -358,16 +368,18 @@ $UEmbedRecordWithMediaMediaEmbedGalleryCopyWith<UEmbedRecordWithMediaMediaEmbedG
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordWithMediaMediaEmbedGallery&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordWithMediaMediaEmbedGallery&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordWithMediaMedia.embedGallery(data: $data)';
+    return 'UEmbedRecordWithMediaMedia.embedGallery(data: $data)';
 }
 
 
@@ -433,16 +445,18 @@ $UEmbedRecordWithMediaMediaEmbedExternalCopyWith<UEmbedRecordWithMediaMediaEmbed
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordWithMediaMediaEmbedExternal&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordWithMediaMediaEmbedExternal&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordWithMediaMedia.embedExternal(data: $data)';
+    return 'UEmbedRecordWithMediaMedia.embedExternal(data: $data)';
 }
 
 
@@ -493,7 +507,7 @@ $EmbedExternalCopyWith<$Res> get data {
 
 
 class UEmbedRecordWithMediaMediaUnknown extends UEmbedRecordWithMediaMedia {
-  const UEmbedRecordWithMediaMediaUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UEmbedRecordWithMediaMediaUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -514,16 +528,18 @@ $UEmbedRecordWithMediaMediaUnknownCopyWith<UEmbedRecordWithMediaMediaUnknown> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordWithMediaMediaUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordWithMediaMediaUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordWithMediaMedia.unknown(data: $data)';
+    return 'UEmbedRecordWithMediaMedia.unknown(data: $data)';
 }
 
 

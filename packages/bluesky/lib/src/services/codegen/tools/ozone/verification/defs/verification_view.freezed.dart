@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'verification_view.dart';
@@ -9,6 +9,7 @@ part of 'verification_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -37,16 +38,21 @@ $VerificationViewCopyWith<VerificationView> get copyWith => _$VerificationViewCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerificationView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.issuer, issuer) || other.issuer == issuer)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.revokeReason, revokeReason) || other.revokeReason == revokeReason)&&(identical(other.revokedAt, revokedAt) || other.revokedAt == revokedAt)&&(identical(other.revokedBy, revokedBy) || other.revokedBy == revokedBy)&&(identical(other.subjectProfile, subjectProfile) || other.subjectProfile == subjectProfile)&&(identical(other.issuerProfile, issuerProfile) || other.issuerProfile == issuerProfile)&&(identical(other.subjectRepo, subjectRepo) || other.subjectRepo == subjectRepo)&&(identical(other.issuerRepo, issuerRepo) || other.issuerRepo == issuerRepo)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as VerificationView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerificationView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.issuer, _this.issuer) || other.issuer == _this.issuer)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.handle, _this.handle) || other.handle == _this.handle)&&(identical(other.displayName, _this.displayName) || other.displayName == _this.displayName)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.revokeReason, _this.revokeReason) || other.revokeReason == _this.revokeReason)&&(identical(other.revokedAt, _this.revokedAt) || other.revokedAt == _this.revokedAt)&&(identical(other.revokedBy, _this.revokedBy) || other.revokedBy == _this.revokedBy)&&(identical(other.subjectProfile, _this.subjectProfile) || other.subjectProfile == _this.subjectProfile)&&(identical(other.issuerProfile, _this.issuerProfile) || other.issuerProfile == _this.issuerProfile)&&(identical(other.subjectRepo, _this.subjectRepo) || other.subjectRepo == _this.subjectRepo)&&(identical(other.issuerRepo, _this.issuerRepo) || other.issuerRepo == _this.issuerRepo)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,issuer,uri,subject,handle,displayName,createdAt,revokeReason,revokedAt,revokedBy,subjectProfile,issuerProfile,subjectRepo,issuerRepo,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as VerificationView;
+  return Object.hash(runtimeType,_this.$type,_this.issuer,_this.uri,_this.subject,_this.handle,_this.displayName,_this.createdAt,_this.revokeReason,_this.revokedAt,_this.revokedBy,_this.subjectProfile,_this.issuerProfile,_this.subjectRepo,_this.issuerRepo,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'VerificationView(\$type: ${$type}, issuer: $issuer, uri: $uri, subject: $subject, handle: $handle, displayName: $displayName, createdAt: $createdAt, revokeReason: $revokeReason, revokedAt: $revokedAt, revokedBy: $revokedBy, subjectProfile: $subjectProfile, issuerProfile: $issuerProfile, subjectRepo: $subjectRepo, issuerRepo: $issuerRepo, \$unknown: ${$unknown})';
+  final _this = this as VerificationView;
+  return 'VerificationView(\$type: ${_this.$type}, issuer: ${_this.issuer}, uri: ${_this.uri}, subject: ${_this.subject}, handle: ${_this.handle}, displayName: ${_this.displayName}, createdAt: ${_this.createdAt}, revokeReason: ${_this.revokeReason}, revokedAt: ${_this.revokedAt}, revokedBy: ${_this.revokedBy}, subjectProfile: ${_this.subjectProfile}, issuerProfile: ${_this.issuerProfile}, subjectRepo: ${_this.subjectRepo}, issuerRepo: ${_this.issuerRepo}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -61,7 +67,7 @@ $Res call({
 });
 
 
-$UVerificationViewSubjectProfileCopyWith<$Res>? get subjectProfile;$UVerificationViewIssuerProfileCopyWith<$Res>? get issuerProfile;$UVerificationViewSubjectRepoCopyWith<$Res>? get subjectRepo;$UVerificationViewIssuerRepoCopyWith<$Res>? get issuerRepo;
+$UVerificationViewSubjectRepoCopyWith<$Res>? get subjectRepo;$UVerificationViewIssuerRepoCopyWith<$Res>? get issuerRepo;
 
 }
 /// @nodoc
@@ -75,7 +81,7 @@ class _$VerificationViewCopyWithImpl<$Res>
 /// Create a copy of VerificationView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? issuer = null,Object? uri = null,Object? subject = null,Object? handle = null,Object? displayName = null,Object? createdAt = null,Object? revokeReason = freezed,Object? revokedAt = freezed,Object? revokedBy = freezed,Object? subjectProfile = freezed,Object? issuerProfile = freezed,Object? subjectRepo = freezed,Object? issuerRepo = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(VerificationView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,issuer: null == issuer ? _self.issuer : issuer // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
@@ -95,30 +101,6 @@ as Map<String, dynamic>?,
   ));
 }
 /// Create a copy of VerificationView
-/// with the given fields replaced by the non-null parameter values.
-@override
-@pragma('vm:prefer-inline')
-$UVerificationViewSubjectProfileCopyWith<$Res>? get subjectProfile {
-    if (_self.subjectProfile == null) {
-    return null;
-  }
-
-  return $UVerificationViewSubjectProfileCopyWith<$Res>(_self.subjectProfile!, (value) {
-    return _then(_self.copyWith(subjectProfile: value));
-  });
-}/// Create a copy of VerificationView
-/// with the given fields replaced by the non-null parameter values.
-@override
-@pragma('vm:prefer-inline')
-$UVerificationViewIssuerProfileCopyWith<$Res>? get issuerProfile {
-    if (_self.issuerProfile == null) {
-    return null;
-  }
-
-  return $UVerificationViewIssuerProfileCopyWith<$Res>(_self.issuerProfile!, (value) {
-    return _then(_self.copyWith(issuerProfile: value));
-  });
-}/// Create a copy of VerificationView
 /// with the given fields replaced by the non-null parameter values.
 @override
 @pragma('vm:prefer-inline')
@@ -280,7 +262,7 @@ return $default(_that.$type,_that.issuer,_that.uri,_that.subject,_that.handle,_t
 
 @JsonSerializable(includeIfNull: false)
 class _VerificationView implements VerificationView {
-  const _VerificationView({this.$type = 'tools.ozone.verification.defs#verificationView', required this.issuer, @AtUriConverter() required this.uri, required this.subject, required this.handle, required this.displayName, @JsonKey(toJson: iso8601) required this.createdAt, this.revokeReason, @JsonKey(toJson: iso8601) this.revokedAt, this.revokedBy, @UVerificationViewSubjectProfileConverter() this.subjectProfile, @UVerificationViewIssuerProfileConverter() this.issuerProfile, @UVerificationViewSubjectRepoConverter() this.subjectRepo, @UVerificationViewIssuerRepoConverter() this.issuerRepo, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _VerificationView({this.$type = 'tools.ozone.verification.defs#verificationView', required this.issuer, @AtUriConverter() required this.uri, required this.subject, required this.handle, required this.displayName, @JsonKey(toJson: iso8601) required this.createdAt, this.revokeReason, @JsonKey(toJson: iso8601) this.revokedAt, this.revokedBy, @UVerificationViewSubjectProfileConverter() this.subjectProfile, @UVerificationViewIssuerProfileConverter() this.issuerProfile, @UVerificationViewSubjectRepoConverter() this.subjectRepo, @UVerificationViewIssuerRepoConverter() this.issuerRepo,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _VerificationView.fromJson(Map<String, dynamic> json) => _$VerificationViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -329,16 +311,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerificationView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.issuer, issuer) || other.issuer == issuer)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.revokeReason, revokeReason) || other.revokeReason == revokeReason)&&(identical(other.revokedAt, revokedAt) || other.revokedAt == revokedAt)&&(identical(other.revokedBy, revokedBy) || other.revokedBy == revokedBy)&&(identical(other.subjectProfile, subjectProfile) || other.subjectProfile == subjectProfile)&&(identical(other.issuerProfile, issuerProfile) || other.issuerProfile == issuerProfile)&&(identical(other.subjectRepo, subjectRepo) || other.subjectRepo == subjectRepo)&&(identical(other.issuerRepo, issuerRepo) || other.issuerRepo == issuerRepo)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerificationView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.issuer, issuer) || other.issuer == issuer)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.revokeReason, revokeReason) || other.revokeReason == revokeReason)&&(identical(other.revokedAt, revokedAt) || other.revokedAt == revokedAt)&&(identical(other.revokedBy, revokedBy) || other.revokedBy == revokedBy)&&(identical(other.subjectProfile, subjectProfile) || other.subjectProfile == subjectProfile)&&(identical(other.issuerProfile, issuerProfile) || other.issuerProfile == issuerProfile)&&(identical(other.subjectRepo, subjectRepo) || other.subjectRepo == subjectRepo)&&(identical(other.issuerRepo, issuerRepo) || other.issuerRepo == issuerRepo)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,issuer,uri,subject,handle,displayName,createdAt,revokeReason,revokedAt,revokedBy,subjectProfile,issuerProfile,subjectRepo,issuerRepo,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,issuer,uri,subject,handle,displayName,createdAt,revokeReason,revokedAt,revokedBy,subjectProfile,issuerProfile,subjectRepo,issuerRepo,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'VerificationView(\$type: ${$type}, issuer: $issuer, uri: $uri, subject: $subject, handle: $handle, displayName: $displayName, createdAt: $createdAt, revokeReason: $revokeReason, revokedAt: $revokedAt, revokedBy: $revokedBy, subjectProfile: $subjectProfile, issuerProfile: $issuerProfile, subjectRepo: $subjectRepo, issuerRepo: $issuerRepo, \$unknown: ${$unknown})';
+    return 'VerificationView(\$type: ${$type}, issuer: $issuer, uri: $uri, subject: $subject, handle: $handle, displayName: $displayName, createdAt: $createdAt, revokeReason: $revokeReason, revokedAt: $revokedAt, revokedBy: $revokedBy, subjectProfile: $subjectProfile, issuerProfile: $issuerProfile, subjectRepo: $subjectRepo, issuerRepo: $issuerRepo, \$unknown: ${$unknown})';
 }
 
 
@@ -353,7 +337,7 @@ $Res call({
 });
 
 
-@override $UVerificationViewSubjectProfileCopyWith<$Res>? get subjectProfile;@override $UVerificationViewIssuerProfileCopyWith<$Res>? get issuerProfile;@override $UVerificationViewSubjectRepoCopyWith<$Res>? get subjectRepo;@override $UVerificationViewIssuerRepoCopyWith<$Res>? get issuerRepo;
+@override $UVerificationViewSubjectRepoCopyWith<$Res>? get subjectRepo;@override $UVerificationViewIssuerRepoCopyWith<$Res>? get issuerRepo;
 
 }
 /// @nodoc
@@ -388,30 +372,6 @@ as Map<String, dynamic>?,
 }
 
 /// Create a copy of VerificationView
-/// with the given fields replaced by the non-null parameter values.
-@override
-@pragma('vm:prefer-inline')
-$UVerificationViewSubjectProfileCopyWith<$Res>? get subjectProfile {
-    if (_self.subjectProfile == null) {
-    return null;
-  }
-
-  return $UVerificationViewSubjectProfileCopyWith<$Res>(_self.subjectProfile!, (value) {
-    return _then(_self.copyWith(subjectProfile: value));
-  });
-}/// Create a copy of VerificationView
-/// with the given fields replaced by the non-null parameter values.
-@override
-@pragma('vm:prefer-inline')
-$UVerificationViewIssuerProfileCopyWith<$Res>? get issuerProfile {
-    if (_self.issuerProfile == null) {
-    return null;
-  }
-
-  return $UVerificationViewIssuerProfileCopyWith<$Res>(_self.issuerProfile!, (value) {
-    return _then(_self.copyWith(issuerProfile: value));
-  });
-}/// Create a copy of VerificationView
 /// with the given fields replaced by the non-null parameter values.
 @override
 @pragma('vm:prefer-inline')

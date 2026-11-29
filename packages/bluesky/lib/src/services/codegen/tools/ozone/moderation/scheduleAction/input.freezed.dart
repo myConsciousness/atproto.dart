@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ModerationScheduleActionInputCopyWith<ModerationScheduleActionInput> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationScheduleActionInput&&(identical(other.action, action) || other.action == action)&&const DeepCollectionEquality().equals(other.subjects, subjects)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.scheduling, scheduling) || other.scheduling == scheduling)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModerationScheduleActionInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationScheduleActionInput&&(identical(other.action, _this.action) || other.action == _this.action)&&const DeepCollectionEquality().equals(other.subjects, _this.subjects)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.scheduling, _this.scheduling) || other.scheduling == _this.scheduling)&&(identical(other.modTool, _this.modTool) || other.modTool == _this.modTool)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,action,const DeepCollectionEquality().hash(subjects),createdBy,scheduling,modTool,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModerationScheduleActionInput;
+  return Object.hash(runtimeType,_this.action,const DeepCollectionEquality().hash(_this.subjects),_this.createdBy,_this.scheduling,_this.modTool,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModerationScheduleActionInput(action: $action, subjects: $subjects, createdBy: $createdBy, scheduling: $scheduling, modTool: $modTool, \$unknown: ${$unknown})';
+  final _this = this as ModerationScheduleActionInput;
+  return 'ModerationScheduleActionInput(action: ${_this.action}, subjects: ${_this.subjects}, createdBy: ${_this.createdBy}, scheduling: ${_this.scheduling}, modTool: ${_this.modTool}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ModerationScheduleActionInputCopyWithImpl<$Res>
 /// Create a copy of ModerationScheduleActionInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? action = null,Object? subjects = null,Object? createdBy = null,Object? scheduling = null,Object? modTool = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModerationScheduleActionInput(
 action: null == action ? _self.action : action // ignore: cast_nullable_to_non_nullable
 as UModerationScheduleActionAction,subjects: null == subjects ? _self.subjects : subjects // ignore: cast_nullable_to_non_nullable
 as List<String>,createdBy: null == createdBy ? _self.createdBy : createdBy // ignore: cast_nullable_to_non_nullable
@@ -245,7 +251,7 @@ return $default(_that.action,_that.subjects,_that.createdBy,_that.scheduling,_th
 
 @JsonSerializable(includeIfNull: false)
 class _ModerationScheduleActionInput implements ModerationScheduleActionInput {
-  const _ModerationScheduleActionInput({@UModerationScheduleActionActionConverter() required this.action, required final  List<String> subjects, required this.createdBy, @SchedulingConfigConverter() required this.scheduling, @ModToolConverter() this.modTool, final  Map<String, dynamic>? $unknown}): _subjects = subjects,_$unknown = $unknown;
+  const _ModerationScheduleActionInput({@UModerationScheduleActionActionConverter() required this.action, required  List<String> subjects, required this.createdBy, @SchedulingConfigConverter() required this.scheduling, @ModToolConverter() this.modTool,  Map<String, dynamic>? $unknown}): _subjects = subjects,_$unknown = $unknown;
   factory _ModerationScheduleActionInput.fromJson(Map<String, dynamic> json) => _$ModerationScheduleActionInputFromJson(json);
 
 @override@UModerationScheduleActionActionConverter() final  UModerationScheduleActionAction action;
@@ -283,16 +289,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationScheduleActionInput&&(identical(other.action, action) || other.action == action)&&const DeepCollectionEquality().equals(other._subjects, _subjects)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.scheduling, scheduling) || other.scheduling == scheduling)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationScheduleActionInput&&(identical(other.action, action) || other.action == action)&&const DeepCollectionEquality().equals(other.subjects, _subjects)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.scheduling, scheduling) || other.scheduling == scheduling)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,action,const DeepCollectionEquality().hash(_subjects),createdBy,scheduling,modTool,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,action,const DeepCollectionEquality().hash(_subjects),createdBy,scheduling,modTool,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModerationScheduleActionInput(action: $action, subjects: $subjects, createdBy: $createdBy, scheduling: $scheduling, modTool: $modTool, \$unknown: ${$unknown})';
+    return 'ModerationScheduleActionInput(action: $action, subjects: $subjects, createdBy: $createdBy, scheduling: $scheduling, modTool: $modTool, \$unknown: ${$unknown})';
 }
 
 

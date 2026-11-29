@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'deleted_message_view.dart';
@@ -9,6 +9,7 @@ part of 'deleted_message_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $DeletedMessageViewCopyWith<DeletedMessageView> get copyWith => _$DeletedMessage
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DeletedMessageView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.sender, sender) || other.sender == sender)&&(identical(other.sentAt, sentAt) || other.sentAt == sentAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as DeletedMessageView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DeletedMessageView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.rev, _this.rev) || other.rev == _this.rev)&&(identical(other.sender, _this.sender) || other.sender == _this.sender)&&(identical(other.sentAt, _this.sentAt) || other.sentAt == _this.sentAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,rev,sender,sentAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as DeletedMessageView;
+  return Object.hash(runtimeType,_this.$type,_this.id,_this.rev,_this.sender,_this.sentAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'DeletedMessageView(\$type: ${$type}, id: $id, rev: $rev, sender: $sender, sentAt: $sentAt, \$unknown: ${$unknown})';
+  final _this = this as DeletedMessageView;
+  return 'DeletedMessageView(\$type: ${_this.$type}, id: ${_this.id}, rev: ${_this.rev}, sender: ${_this.sender}, sentAt: ${_this.sentAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$DeletedMessageViewCopyWithImpl<$Res>
 /// Create a copy of DeletedMessageView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = null,Object? rev = null,Object? sender = null,Object? sentAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(DeletedMessageView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,rev: null == rev ? _self.rev : rev // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.$type,_that.id,_that.rev,_that.sender,_that.sentAt,_that.$
 
 @JsonSerializable(includeIfNull: false)
 class _DeletedMessageView implements DeletedMessageView {
-  const _DeletedMessageView({this.$type = 'chat.bsky.convo.defs#deletedMessageView', required this.id, required this.rev, @MessageViewSenderConverter() required this.sender, @JsonKey(toJson: iso8601) required this.sentAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _DeletedMessageView({this.$type = 'chat.bsky.convo.defs#deletedMessageView', required this.id, required this.rev, @MessageViewSenderConverter() required this.sender, @JsonKey(toJson: iso8601) required this.sentAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _DeletedMessageView.fromJson(Map<String, dynamic> json) => _$DeletedMessageViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -254,16 +260,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DeletedMessageView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.sender, sender) || other.sender == sender)&&(identical(other.sentAt, sentAt) || other.sentAt == sentAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _DeletedMessageView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.sender, sender) || other.sender == sender)&&(identical(other.sentAt, sentAt) || other.sentAt == sentAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,rev,sender,sentAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,id,rev,sender,sentAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'DeletedMessageView(\$type: ${$type}, id: $id, rev: $rev, sender: $sender, sentAt: $sentAt, \$unknown: ${$unknown})';
+    return 'DeletedMessageView(\$type: ${$type}, id: $id, rev: $rev, sender: $sender, sentAt: $sentAt, \$unknown: ${$unknown})';
 }
 
 

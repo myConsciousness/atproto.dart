@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $RepoApplyWritesOutputCopyWith<RepoApplyWritesOutput> get copyWith => _$RepoAppl
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepoApplyWritesOutput&&(identical(other.commit, commit) || other.commit == commit)&&const DeepCollectionEquality().equals(other.results, results)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as RepoApplyWritesOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepoApplyWritesOutput&&(identical(other.commit, _this.commit) || other.commit == _this.commit)&&const DeepCollectionEquality().equals(other.results, _this.results)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,commit,const DeepCollectionEquality().hash(results),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as RepoApplyWritesOutput;
+  return Object.hash(runtimeType,_this.commit,const DeepCollectionEquality().hash(_this.results),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'RepoApplyWritesOutput(commit: $commit, results: $results, \$unknown: ${$unknown})';
+  final _this = this as RepoApplyWritesOutput;
+  return 'RepoApplyWritesOutput(commit: ${_this.commit}, results: ${_this.results}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$RepoApplyWritesOutputCopyWithImpl<$Res>
 /// Create a copy of RepoApplyWritesOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? commit = freezed,Object? results = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(RepoApplyWritesOutput(
 commit: freezed == commit ? _self.commit : commit // ignore: cast_nullable_to_non_nullable
 as CommitMeta?,results: freezed == results ? _self.results : results // ignore: cast_nullable_to_non_nullable
 as List<URepoApplyWritesResults>?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.commit,_that.results,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _RepoApplyWritesOutput implements RepoApplyWritesOutput {
-  const _RepoApplyWritesOutput({@CommitMetaConverter() this.commit, @URepoApplyWritesResultsConverter() final  List<URepoApplyWritesResults>? results, final  Map<String, dynamic>? $unknown}): _results = results,_$unknown = $unknown;
+  const _RepoApplyWritesOutput({@CommitMetaConverter() this.commit, @URepoApplyWritesResultsConverter()  List<URepoApplyWritesResults>? results,  Map<String, dynamic>? $unknown}): _results = results,_$unknown = $unknown;
   factory _RepoApplyWritesOutput.fromJson(Map<String, dynamic> json) => _$RepoApplyWritesOutputFromJson(json);
 
 @override@CommitMetaConverter() final  CommitMeta? commit;
@@ -259,16 +265,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepoApplyWritesOutput&&(identical(other.commit, commit) || other.commit == commit)&&const DeepCollectionEquality().equals(other._results, _results)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepoApplyWritesOutput&&(identical(other.commit, commit) || other.commit == commit)&&const DeepCollectionEquality().equals(other.results, _results)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,commit,const DeepCollectionEquality().hash(_results),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,commit,const DeepCollectionEquality().hash(_results),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'RepoApplyWritesOutput(commit: $commit, results: $results, \$unknown: ${$unknown})';
+    return 'RepoApplyWritesOutput(commit: $commit, results: $results, \$unknown: ${$unknown})';
 }
 
 

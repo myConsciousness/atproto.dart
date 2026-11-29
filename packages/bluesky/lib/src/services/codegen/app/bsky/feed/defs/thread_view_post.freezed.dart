@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'thread_view_post.dart';
@@ -9,6 +9,7 @@ part of 'thread_view_post.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ThreadViewPostCopyWith<ThreadViewPost> get copyWith => _$ThreadViewPostCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ThreadViewPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.parent, parent) || other.parent == parent)&&const DeepCollectionEquality().equals(other.replies, replies)&&(identical(other.threadContext, threadContext) || other.threadContext == threadContext)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ThreadViewPost;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ThreadViewPost&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.post, _this.post) || other.post == _this.post)&&(identical(other.parent, _this.parent) || other.parent == _this.parent)&&const DeepCollectionEquality().equals(other.replies, _this.replies)&&(identical(other.threadContext, _this.threadContext) || other.threadContext == _this.threadContext)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,post,parent,const DeepCollectionEquality().hash(replies),threadContext,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ThreadViewPost;
+  return Object.hash(runtimeType,_this.$type,_this.post,_this.parent,const DeepCollectionEquality().hash(_this.replies),_this.threadContext,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ThreadViewPost(\$type: ${$type}, post: $post, parent: $parent, replies: $replies, threadContext: $threadContext, \$unknown: ${$unknown})';
+  final _this = this as ThreadViewPost;
+  return 'ThreadViewPost(\$type: ${_this.$type}, post: ${_this.post}, parent: ${_this.parent}, replies: ${_this.replies}, threadContext: ${_this.threadContext}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ThreadViewPostCopyWithImpl<$Res>
 /// Create a copy of ThreadViewPost
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? post = null,Object? parent = freezed,Object? replies = freezed,Object? threadContext = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ThreadViewPost(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,post: null == post ? _self.post : post // ignore: cast_nullable_to_non_nullable
 as PostView,parent: freezed == parent ? _self.parent : parent // ignore: cast_nullable_to_non_nullable
@@ -247,7 +253,7 @@ return $default(_that.$type,_that.post,_that.parent,_that.replies,_that.threadCo
 
 @JsonSerializable(includeIfNull: false)
 class _ThreadViewPost implements ThreadViewPost {
-  const _ThreadViewPost({this.$type = 'app.bsky.feed.defs#threadViewPost', @PostViewConverter() required this.post, @UThreadViewPostParentConverter() this.parent, @UThreadViewPostRepliesConverter() final  List<UThreadViewPostReplies>? replies, @ThreadContextConverter() this.threadContext, final  Map<String, dynamic>? $unknown}): _replies = replies,_$unknown = $unknown;
+  const _ThreadViewPost({this.$type = 'app.bsky.feed.defs#threadViewPost', @PostViewConverter() required this.post, @UThreadViewPostParentConverter() this.parent, @UThreadViewPostRepliesConverter()  List<UThreadViewPostReplies>? replies, @ThreadContextConverter() this.threadContext,  Map<String, dynamic>? $unknown}): _replies = replies,_$unknown = $unknown;
   factory _ThreadViewPost.fromJson(Map<String, dynamic> json) => _$ThreadViewPostFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -286,16 +292,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ThreadViewPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.parent, parent) || other.parent == parent)&&const DeepCollectionEquality().equals(other._replies, _replies)&&(identical(other.threadContext, threadContext) || other.threadContext == threadContext)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ThreadViewPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.parent, parent) || other.parent == parent)&&const DeepCollectionEquality().equals(other.replies, _replies)&&(identical(other.threadContext, threadContext) || other.threadContext == threadContext)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,post,parent,const DeepCollectionEquality().hash(_replies),threadContext,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,post,parent,const DeepCollectionEquality().hash(_replies),threadContext,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ThreadViewPost(\$type: ${$type}, post: $post, parent: $parent, replies: $replies, threadContext: $threadContext, \$unknown: ${$unknown})';
+    return 'ThreadViewPost(\$type: ${$type}, post: $post, parent: $parent, replies: $replies, threadContext: $threadContext, \$unknown: ${$unknown})';
 }
 
 

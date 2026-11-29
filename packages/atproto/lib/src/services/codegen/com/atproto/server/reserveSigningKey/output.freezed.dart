@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ServerReserveSigningKeyOutputCopyWith<ServerReserveSigningKeyOutput> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerReserveSigningKeyOutput&&(identical(other.signingKey, signingKey) || other.signingKey == signingKey)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ServerReserveSigningKeyOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerReserveSigningKeyOutput&&(identical(other.signingKey, _this.signingKey) || other.signingKey == _this.signingKey)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,signingKey,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ServerReserveSigningKeyOutput;
+  return Object.hash(runtimeType,_this.signingKey,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerReserveSigningKeyOutput(signingKey: $signingKey, \$unknown: ${$unknown})';
+  final _this = this as ServerReserveSigningKeyOutput;
+  return 'ServerReserveSigningKeyOutput(signingKey: ${_this.signingKey}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ServerReserveSigningKeyOutputCopyWithImpl<$Res>
 /// Create a copy of ServerReserveSigningKeyOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? signingKey = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ServerReserveSigningKeyOutput(
 signingKey: null == signingKey ? _self.signingKey : signingKey // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -211,7 +217,7 @@ return $default(_that.signingKey,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ServerReserveSigningKeyOutput implements ServerReserveSigningKeyOutput {
-  const _ServerReserveSigningKeyOutput({required this.signingKey, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ServerReserveSigningKeyOutput({required this.signingKey,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ServerReserveSigningKeyOutput.fromJson(Map<String, dynamic> json) => _$ServerReserveSigningKeyOutputFromJson(json);
 
 /// The public key for the reserved signing key, in did:key serialization.
@@ -239,16 +245,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerReserveSigningKeyOutput&&(identical(other.signingKey, signingKey) || other.signingKey == signingKey)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerReserveSigningKeyOutput&&(identical(other.signingKey, signingKey) || other.signingKey == signingKey)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,signingKey,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,signingKey,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerReserveSigningKeyOutput(signingKey: $signingKey, \$unknown: ${$unknown})';
+    return 'ServerReserveSigningKeyOutput(signingKey: $signingKey, \$unknown: ${$unknown})';
 }
 
 

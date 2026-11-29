@@ -17,7 +17,7 @@ part 'union_subject_view_profile.freezed.dart';
 // LexGenerator
 // **************************************************************************
 
-@freezed
+@Freezed(copyWith: false)
 sealed class USubjectViewProfile with _$USubjectViewProfile {
   const USubjectViewProfile._();
 

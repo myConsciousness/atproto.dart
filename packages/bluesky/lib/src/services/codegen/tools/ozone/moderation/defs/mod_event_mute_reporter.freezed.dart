@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'mod_event_mute_reporter.dart';
@@ -9,6 +9,7 @@ part of 'mod_event_mute_reporter.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ModEventMuteReporterCopyWith<ModEventMuteReporter> get copyWith => _$ModEventMu
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventMuteReporter&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.durationInHours, durationInHours) || other.durationInHours == durationInHours)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModEventMuteReporter;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventMuteReporter&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&(identical(other.durationInHours, _this.durationInHours) || other.durationInHours == _this.durationInHours)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,durationInHours,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModEventMuteReporter;
+  return Object.hash(runtimeType,_this.$type,_this.comment,_this.durationInHours,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventMuteReporter(\$type: ${$type}, comment: $comment, durationInHours: $durationInHours, \$unknown: ${$unknown})';
+  final _this = this as ModEventMuteReporter;
+  return 'ModEventMuteReporter(\$type: ${_this.$type}, comment: ${_this.comment}, durationInHours: ${_this.durationInHours}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ModEventMuteReporterCopyWithImpl<$Res>
 /// Create a copy of ModEventMuteReporter
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? comment = freezed,Object? durationInHours = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModEventMuteReporter(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,comment: freezed == comment ? _self.comment : comment // ignore: cast_nullable_to_non_nullable
 as String?,durationInHours: freezed == durationInHours ? _self.durationInHours : durationInHours // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.$type,_that.comment,_that.durationInHours,_that.$unknown);
 
 @JsonSerializable(includeIfNull: false)
 class _ModEventMuteReporter implements ModEventMuteReporter {
-  const _ModEventMuteReporter({this.$type = 'tools.ozone.moderation.defs#modEventMuteReporter', this.comment, this.durationInHours, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ModEventMuteReporter({this.$type = 'tools.ozone.moderation.defs#modEventMuteReporter', this.comment, this.durationInHours,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ModEventMuteReporter.fromJson(Map<String, dynamic> json) => _$ModEventMuteReporterFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventMuteReporter&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.durationInHours, durationInHours) || other.durationInHours == durationInHours)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventMuteReporter&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.durationInHours, durationInHours) || other.durationInHours == durationInHours)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,durationInHours,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,comment,durationInHours,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventMuteReporter(\$type: ${$type}, comment: $comment, durationInHours: $durationInHours, \$unknown: ${$unknown})';
+    return 'ModEventMuteReporter(\$type: ${$type}, comment: $comment, durationInHours: $durationInHours, \$unknown: ${$unknown})';
 }
 
 

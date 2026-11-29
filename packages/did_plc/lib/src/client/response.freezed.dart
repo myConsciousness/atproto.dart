@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'response.dart';
@@ -9,6 +9,7 @@ part of 'response.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $HttpResponseCopyWith<T, HttpResponse<T>> get copyWith => _$HttpResponseCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HttpResponse<T>&&(identical(other.statusCode, statusCode) || other.statusCode == statusCode)&&const DeepCollectionEquality().equals(other.headers, headers));
+  final _this = this as HttpResponse<T>;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is HttpResponse<T>&&(identical(other.statusCode, _this.statusCode) || other.statusCode == _this.statusCode)&&const DeepCollectionEquality().equals(other.headers, _this.headers));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,statusCode,const DeepCollectionEquality().hash(headers));
+int get hashCode {
+  final _this = this as HttpResponse<T>;
+  return Object.hash(runtimeType,_this.statusCode,const DeepCollectionEquality().hash(_this.headers));
+}
 
 @override
 String toString() {
-  return 'HttpResponse<$T>(statusCode: $statusCode, headers: $headers)';
+  final _this = this as HttpResponse<T>;
+  return 'HttpResponse<$T>(statusCode: ${_this.statusCode}, headers: ${_this.headers})';
 }
 
 
@@ -207,7 +213,7 @@ return error(_that.statusCode,_that.headers,_that.message,_that.details);case _:
 
 
 class HttpResponseSuccess<T> implements HttpResponse<T> {
-  const HttpResponseSuccess({required this.statusCode, required final  Map<String, String> headers, required this.data}): _headers = headers;
+  const HttpResponseSuccess({required this.statusCode, required  Map<String, String> headers, required this.data}): _headers = headers;
   
 
 @override final  int statusCode;
@@ -230,16 +236,18 @@ $HttpResponseSuccessCopyWith<T, HttpResponseSuccess<T>> get copyWith => _$HttpRe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HttpResponseSuccess<T>&&(identical(other.statusCode, statusCode) || other.statusCode == statusCode)&&const DeepCollectionEquality().equals(other._headers, _headers)&&const DeepCollectionEquality().equals(other.data, data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is HttpResponseSuccess<T>&&(identical(other.statusCode, statusCode) || other.statusCode == statusCode)&&const DeepCollectionEquality().equals(other.headers, _headers)&&const DeepCollectionEquality().equals(other.data, data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,statusCode,const DeepCollectionEquality().hash(_headers),const DeepCollectionEquality().hash(data));
+int get hashCode {
+    return Object.hash(runtimeType,statusCode,const DeepCollectionEquality().hash(_headers),const DeepCollectionEquality().hash(data));
+}
 
 @override
 String toString() {
-  return 'HttpResponse<$T>.success(statusCode: $statusCode, headers: $headers, data: $data)';
+    return 'HttpResponse<$T>.success(statusCode: $statusCode, headers: $headers, data: $data)';
 }
 
 
@@ -283,7 +291,7 @@ as T,
 
 
 class HttpResponseError<T> implements HttpResponse<T> {
-  const HttpResponseError({required this.statusCode, required final  Map<String, String> headers, required this.message, final  Map<String, dynamic>? details}): _headers = headers,_details = details;
+  const HttpResponseError({required this.statusCode, required  Map<String, String> headers, required this.message,  Map<String, dynamic>? details}): _headers = headers,_details = details;
   
 
 @override final  int statusCode;
@@ -315,16 +323,18 @@ $HttpResponseErrorCopyWith<T, HttpResponseError<T>> get copyWith => _$HttpRespon
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HttpResponseError<T>&&(identical(other.statusCode, statusCode) || other.statusCode == statusCode)&&const DeepCollectionEquality().equals(other._headers, _headers)&&(identical(other.message, message) || other.message == message)&&const DeepCollectionEquality().equals(other._details, _details));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is HttpResponseError<T>&&(identical(other.statusCode, statusCode) || other.statusCode == statusCode)&&const DeepCollectionEquality().equals(other.headers, _headers)&&(identical(other.message, message) || other.message == message)&&const DeepCollectionEquality().equals(other.details, _details));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,statusCode,const DeepCollectionEquality().hash(_headers),message,const DeepCollectionEquality().hash(_details));
+int get hashCode {
+    return Object.hash(runtimeType,statusCode,const DeepCollectionEquality().hash(_headers),message,const DeepCollectionEquality().hash(_details));
+}
 
 @override
 String toString() {
-  return 'HttpResponse<$T>.error(statusCode: $statusCode, headers: $headers, message: $message, details: $details)';
+    return 'HttpResponse<$T>.error(statusCode: $statusCode, headers: $headers, message: $message, details: $details)';
 }
 
 

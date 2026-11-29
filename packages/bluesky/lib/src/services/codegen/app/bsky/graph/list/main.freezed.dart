@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $GraphListRecordCopyWith<GraphListRecord> get copyWith => _$GraphListRecordCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphListRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.purpose, purpose) || other.purpose == purpose)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.descriptionFacets, descriptionFacets)&&(identical(other.avatar, avatar) || other.avatar == avatar)&&(identical(other.labels, labels) || other.labels == labels)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GraphListRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphListRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.purpose, _this.purpose) || other.purpose == _this.purpose)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.description, _this.description) || other.description == _this.description)&&const DeepCollectionEquality().equals(other.descriptionFacets, _this.descriptionFacets)&&(identical(other.avatar, _this.avatar) || other.avatar == _this.avatar)&&(identical(other.labels, _this.labels) || other.labels == _this.labels)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,purpose,name,description,const DeepCollectionEquality().hash(descriptionFacets),avatar,labels,createdAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GraphListRecord;
+  return Object.hash(runtimeType,_this.$type,_this.purpose,_this.name,_this.description,const DeepCollectionEquality().hash(_this.descriptionFacets),_this.avatar,_this.labels,_this.createdAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphListRecord(\$type: ${$type}, purpose: $purpose, name: $name, description: $description, descriptionFacets: $descriptionFacets, avatar: $avatar, labels: $labels, createdAt: $createdAt, \$unknown: ${$unknown})';
+  final _this = this as GraphListRecord;
+  return 'GraphListRecord(\$type: ${_this.$type}, purpose: ${_this.purpose}, name: ${_this.name}, description: ${_this.description}, descriptionFacets: ${_this.descriptionFacets}, avatar: ${_this.avatar}, labels: ${_this.labels}, createdAt: ${_this.createdAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$GraphListRecordCopyWithImpl<$Res>
 /// Create a copy of GraphListRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? purpose = null,Object? name = null,Object? description = freezed,Object? descriptionFacets = freezed,Object? avatar = freezed,Object? labels = freezed,Object? createdAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GraphListRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,purpose: null == purpose ? _self.purpose : purpose // ignore: cast_nullable_to_non_nullable
 as ListPurpose,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
@@ -252,7 +258,7 @@ return $default(_that.$type,_that.purpose,_that.name,_that.description,_that.des
 
 @JsonSerializable(includeIfNull: false)
 class _GraphListRecord implements GraphListRecord {
-  const _GraphListRecord({this.$type = 'app.bsky.graph.list', @ListPurposeConverter() required this.purpose, required this.name, this.description, @RichtextFacetConverter() final  List<RichtextFacet>? descriptionFacets, @BlobConverter() this.avatar, @UGraphListLabelsConverter() this.labels, @JsonKey(toJson: iso8601) required this.createdAt, final  Map<String, dynamic>? $unknown}): _descriptionFacets = descriptionFacets,_$unknown = $unknown;
+  const _GraphListRecord({this.$type = 'app.bsky.graph.list', @ListPurposeConverter() required this.purpose, required this.name, this.description, @RichtextFacetConverter()  List<RichtextFacet>? descriptionFacets, @BlobConverter() this.avatar, @UGraphListLabelsConverter() this.labels, @JsonKey(toJson: iso8601) required this.createdAt,  Map<String, dynamic>? $unknown}): _descriptionFacets = descriptionFacets,_$unknown = $unknown;
   factory _GraphListRecord.fromJson(Map<String, dynamic> json) => _$GraphListRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -296,16 +302,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphListRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.purpose, purpose) || other.purpose == purpose)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other._descriptionFacets, _descriptionFacets)&&(identical(other.avatar, avatar) || other.avatar == avatar)&&(identical(other.labels, labels) || other.labels == labels)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphListRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.purpose, purpose) || other.purpose == purpose)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.descriptionFacets, _descriptionFacets)&&(identical(other.avatar, avatar) || other.avatar == avatar)&&(identical(other.labels, labels) || other.labels == labels)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,purpose,name,description,const DeepCollectionEquality().hash(_descriptionFacets),avatar,labels,createdAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,purpose,name,description,const DeepCollectionEquality().hash(_descriptionFacets),avatar,labels,createdAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphListRecord(\$type: ${$type}, purpose: $purpose, name: $name, description: $description, descriptionFacets: $descriptionFacets, avatar: $avatar, labels: $labels, createdAt: $createdAt, \$unknown: ${$unknown})';
+    return 'GraphListRecord(\$type: ${$type}, purpose: $purpose, name: $name, description: $description, descriptionFacets: $descriptionFacets, avatar: $avatar, labels: $labels, createdAt: $createdAt, \$unknown: ${$unknown})';
 }
 
 

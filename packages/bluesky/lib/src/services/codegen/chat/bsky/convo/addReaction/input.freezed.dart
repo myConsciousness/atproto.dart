@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ConvoAddReactionInputCopyWith<ConvoAddReactionInput> get copyWith => _$ConvoAdd
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConvoAddReactionInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.messageId, messageId) || other.messageId == messageId)&&(identical(other.value, value) || other.value == value)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ConvoAddReactionInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConvoAddReactionInput&&(identical(other.convoId, _this.convoId) || other.convoId == _this.convoId)&&(identical(other.messageId, _this.messageId) || other.messageId == _this.messageId)&&(identical(other.value, _this.value) || other.value == _this.value)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,convoId,messageId,value,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ConvoAddReactionInput;
+  return Object.hash(runtimeType,_this.convoId,_this.messageId,_this.value,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ConvoAddReactionInput(convoId: $convoId, messageId: $messageId, value: $value, \$unknown: ${$unknown})';
+  final _this = this as ConvoAddReactionInput;
+  return 'ConvoAddReactionInput(convoId: ${_this.convoId}, messageId: ${_this.messageId}, value: ${_this.value}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ConvoAddReactionInputCopyWithImpl<$Res>
 /// Create a copy of ConvoAddReactionInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? convoId = null,Object? messageId = null,Object? value = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ConvoAddReactionInput(
 convoId: null == convoId ? _self.convoId : convoId // ignore: cast_nullable_to_non_nullable
 as String,messageId: null == messageId ? _self.messageId : messageId // ignore: cast_nullable_to_non_nullable
 as String,value: null == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.convoId,_that.messageId,_that.value,_that.$unknown);case _
 
 @JsonSerializable(includeIfNull: false)
 class _ConvoAddReactionInput implements ConvoAddReactionInput {
-  const _ConvoAddReactionInput({required this.convoId, required this.messageId, required this.value, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ConvoAddReactionInput({required this.convoId, required this.messageId, required this.value,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ConvoAddReactionInput.fromJson(Map<String, dynamic> json) => _$ConvoAddReactionInputFromJson(json);
 
 @override final  String convoId;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConvoAddReactionInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.messageId, messageId) || other.messageId == messageId)&&(identical(other.value, value) || other.value == value)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConvoAddReactionInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.messageId, messageId) || other.messageId == messageId)&&(identical(other.value, value) || other.value == value)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,convoId,messageId,value,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,convoId,messageId,value,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ConvoAddReactionInput(convoId: $convoId, messageId: $messageId, value: $value, \$unknown: ${$unknown})';
+    return 'ConvoAddReactionInput(convoId: $convoId, messageId: $messageId, value: $value, \$unknown: ${$unknown})';
 }
 
 

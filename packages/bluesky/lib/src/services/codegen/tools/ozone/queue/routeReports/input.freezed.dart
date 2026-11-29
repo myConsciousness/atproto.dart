@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $QueueRouteReportsInputCopyWith<QueueRouteReportsInput> get copyWith => _$QueueR
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is QueueRouteReportsInput&&(identical(other.startReportId, startReportId) || other.startReportId == startReportId)&&(identical(other.endReportId, endReportId) || other.endReportId == endReportId)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as QueueRouteReportsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is QueueRouteReportsInput&&(identical(other.startReportId, _this.startReportId) || other.startReportId == _this.startReportId)&&(identical(other.endReportId, _this.endReportId) || other.endReportId == _this.endReportId)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,startReportId,endReportId,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as QueueRouteReportsInput;
+  return Object.hash(runtimeType,_this.startReportId,_this.endReportId,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'QueueRouteReportsInput(startReportId: $startReportId, endReportId: $endReportId, \$unknown: ${$unknown})';
+  final _this = this as QueueRouteReportsInput;
+  return 'QueueRouteReportsInput(startReportId: ${_this.startReportId}, endReportId: ${_this.endReportId}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$QueueRouteReportsInputCopyWithImpl<$Res>
 /// Create a copy of QueueRouteReportsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? startReportId = null,Object? endReportId = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(QueueRouteReportsInput(
 startReportId: null == startReportId ? _self.startReportId : startReportId // ignore: cast_nullable_to_non_nullable
 as int,endReportId: null == endReportId ? _self.endReportId : endReportId // ignore: cast_nullable_to_non_nullable
 as int,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.startReportId,_that.endReportId,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _QueueRouteReportsInput implements QueueRouteReportsInput {
-  const _QueueRouteReportsInput({required this.startReportId, required this.endReportId, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _QueueRouteReportsInput({required this.startReportId, required this.endReportId,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _QueueRouteReportsInput.fromJson(Map<String, dynamic> json) => _$QueueRouteReportsInputFromJson(json);
 
 /// Start of report ID range (inclusive).
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _QueueRouteReportsInput&&(identical(other.startReportId, startReportId) || other.startReportId == startReportId)&&(identical(other.endReportId, endReportId) || other.endReportId == endReportId)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _QueueRouteReportsInput&&(identical(other.startReportId, startReportId) || other.startReportId == startReportId)&&(identical(other.endReportId, endReportId) || other.endReportId == endReportId)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,startReportId,endReportId,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,startReportId,endReportId,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'QueueRouteReportsInput(startReportId: $startReportId, endReportId: $endReportId, \$unknown: ${$unknown})';
+    return 'QueueRouteReportsInput(startReportId: $startReportId, endReportId: $endReportId, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -33,16 +34,21 @@ $ServerDescribeServerOutputCopyWith<ServerDescribeServerOutput> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerDescribeServerOutput&&(identical(other.inviteCodeRequired, inviteCodeRequired) || other.inviteCodeRequired == inviteCodeRequired)&&(identical(other.phoneVerificationRequired, phoneVerificationRequired) || other.phoneVerificationRequired == phoneVerificationRequired)&&(identical(other.blobUploadLimit, blobUploadLimit) || other.blobUploadLimit == blobUploadLimit)&&const DeepCollectionEquality().equals(other.availableUserDomains, availableUserDomains)&&(identical(other.links, links) || other.links == links)&&(identical(other.contact, contact) || other.contact == contact)&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ServerDescribeServerOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerDescribeServerOutput&&(identical(other.inviteCodeRequired, _this.inviteCodeRequired) || other.inviteCodeRequired == _this.inviteCodeRequired)&&(identical(other.phoneVerificationRequired, _this.phoneVerificationRequired) || other.phoneVerificationRequired == _this.phoneVerificationRequired)&&(identical(other.blobUploadLimit, _this.blobUploadLimit) || other.blobUploadLimit == _this.blobUploadLimit)&&const DeepCollectionEquality().equals(other.availableUserDomains, _this.availableUserDomains)&&(identical(other.links, _this.links) || other.links == _this.links)&&(identical(other.contact, _this.contact) || other.contact == _this.contact)&&(identical(other.did, _this.did) || other.did == _this.did)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,inviteCodeRequired,phoneVerificationRequired,blobUploadLimit,const DeepCollectionEquality().hash(availableUserDomains),links,contact,did,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ServerDescribeServerOutput;
+  return Object.hash(runtimeType,_this.inviteCodeRequired,_this.phoneVerificationRequired,_this.blobUploadLimit,const DeepCollectionEquality().hash(_this.availableUserDomains),_this.links,_this.contact,_this.did,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerDescribeServerOutput(inviteCodeRequired: $inviteCodeRequired, phoneVerificationRequired: $phoneVerificationRequired, blobUploadLimit: $blobUploadLimit, availableUserDomains: $availableUserDomains, links: $links, contact: $contact, did: $did, \$unknown: ${$unknown})';
+  final _this = this as ServerDescribeServerOutput;
+  return 'ServerDescribeServerOutput(inviteCodeRequired: ${_this.inviteCodeRequired}, phoneVerificationRequired: ${_this.phoneVerificationRequired}, blobUploadLimit: ${_this.blobUploadLimit}, availableUserDomains: ${_this.availableUserDomains}, links: ${_this.links}, contact: ${_this.contact}, did: ${_this.did}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -71,7 +77,7 @@ class _$ServerDescribeServerOutputCopyWithImpl<$Res>
 /// Create a copy of ServerDescribeServerOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? inviteCodeRequired = freezed,Object? phoneVerificationRequired = freezed,Object? blobUploadLimit = freezed,Object? availableUserDomains = null,Object? links = freezed,Object? contact = freezed,Object? did = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ServerDescribeServerOutput(
 inviteCodeRequired: freezed == inviteCodeRequired ? _self.inviteCodeRequired : inviteCodeRequired // ignore: cast_nullable_to_non_nullable
 as bool?,phoneVerificationRequired: freezed == phoneVerificationRequired ? _self.phoneVerificationRequired : phoneVerificationRequired // ignore: cast_nullable_to_non_nullable
 as bool?,blobUploadLimit: freezed == blobUploadLimit ? _self.blobUploadLimit : blobUploadLimit // ignore: cast_nullable_to_non_nullable
@@ -245,7 +251,7 @@ return $default(_that.inviteCodeRequired,_that.phoneVerificationRequired,_that.b
 
 @JsonSerializable(includeIfNull: false)
 class _ServerDescribeServerOutput implements ServerDescribeServerOutput {
-  const _ServerDescribeServerOutput({this.inviteCodeRequired, this.phoneVerificationRequired, this.blobUploadLimit, required final  List<String> availableUserDomains, @LinksConverter() this.links, @ContactConverter() this.contact, required this.did, final  Map<String, dynamic>? $unknown}): _availableUserDomains = availableUserDomains,_$unknown = $unknown;
+  const _ServerDescribeServerOutput({this.inviteCodeRequired, this.phoneVerificationRequired, this.blobUploadLimit, required  List<String> availableUserDomains, @LinksConverter() this.links, @ContactConverter() this.contact, required this.did,  Map<String, dynamic>? $unknown}): _availableUserDomains = availableUserDomains,_$unknown = $unknown;
   factory _ServerDescribeServerOutput.fromJson(Map<String, dynamic> json) => _$ServerDescribeServerOutputFromJson(json);
 
 /// If true, an invite code must be supplied to create an account on this instance.
@@ -289,16 +295,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerDescribeServerOutput&&(identical(other.inviteCodeRequired, inviteCodeRequired) || other.inviteCodeRequired == inviteCodeRequired)&&(identical(other.phoneVerificationRequired, phoneVerificationRequired) || other.phoneVerificationRequired == phoneVerificationRequired)&&(identical(other.blobUploadLimit, blobUploadLimit) || other.blobUploadLimit == blobUploadLimit)&&const DeepCollectionEquality().equals(other._availableUserDomains, _availableUserDomains)&&(identical(other.links, links) || other.links == links)&&(identical(other.contact, contact) || other.contact == contact)&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerDescribeServerOutput&&(identical(other.inviteCodeRequired, inviteCodeRequired) || other.inviteCodeRequired == inviteCodeRequired)&&(identical(other.phoneVerificationRequired, phoneVerificationRequired) || other.phoneVerificationRequired == phoneVerificationRequired)&&(identical(other.blobUploadLimit, blobUploadLimit) || other.blobUploadLimit == blobUploadLimit)&&const DeepCollectionEquality().equals(other.availableUserDomains, _availableUserDomains)&&(identical(other.links, links) || other.links == links)&&(identical(other.contact, contact) || other.contact == contact)&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,inviteCodeRequired,phoneVerificationRequired,blobUploadLimit,const DeepCollectionEquality().hash(_availableUserDomains),links,contact,did,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,inviteCodeRequired,phoneVerificationRequired,blobUploadLimit,const DeepCollectionEquality().hash(_availableUserDomains),links,contact,did,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerDescribeServerOutput(inviteCodeRequired: $inviteCodeRequired, phoneVerificationRequired: $phoneVerificationRequired, blobUploadLimit: $blobUploadLimit, availableUserDomains: $availableUserDomains, links: $links, contact: $contact, did: $did, \$unknown: ${$unknown})';
+    return 'ServerDescribeServerOutput(inviteCodeRequired: $inviteCodeRequired, phoneVerificationRequired: $phoneVerificationRequired, blobUploadLimit: $blobUploadLimit, availableUserDomains: $availableUserDomains, links: $links, contact: $contact, did: $did, \$unknown: ${$unknown})';
 }
 
 

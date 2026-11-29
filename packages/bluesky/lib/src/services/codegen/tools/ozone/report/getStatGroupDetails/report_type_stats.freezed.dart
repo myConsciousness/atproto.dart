@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'report_type_stats.dart';
@@ -9,6 +9,7 @@ part of 'report_type_stats.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $ReportTypeStatsCopyWith<ReportTypeStats> get copyWith => _$ReportTypeStatsCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportTypeStats&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.reportType, reportType) || other.reportType == reportType)&&(identical(other.inboundCount, inboundCount) || other.inboundCount == inboundCount)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportTypeStats;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportTypeStats&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.reportType, _this.reportType) || other.reportType == _this.reportType)&&(identical(other.inboundCount, _this.inboundCount) || other.inboundCount == _this.inboundCount)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,reportType,inboundCount,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportTypeStats;
+  return Object.hash(runtimeType,_this.$type,_this.reportType,_this.inboundCount,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportTypeStats(\$type: ${$type}, reportType: $reportType, inboundCount: $inboundCount, \$unknown: ${$unknown})';
+  final _this = this as ReportTypeStats;
+  return 'ReportTypeStats(\$type: ${_this.$type}, reportType: ${_this.reportType}, inboundCount: ${_this.inboundCount}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$ReportTypeStatsCopyWithImpl<$Res>
 /// Create a copy of ReportTypeStats
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? reportType = null,Object? inboundCount = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportTypeStats(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,reportType: null == reportType ? _self.reportType : reportType // ignore: cast_nullable_to_non_nullable
 as String,inboundCount: null == inboundCount ? _self.inboundCount : inboundCount // ignore: cast_nullable_to_non_nullable
@@ -214,7 +220,7 @@ return $default(_that.$type,_that.reportType,_that.inboundCount,_that.$unknown);
 
 @JsonSerializable(includeIfNull: false)
 class _ReportTypeStats implements ReportTypeStats {
-  const _ReportTypeStats({this.$type = 'tools.ozone.report.getStatGroupDetails#reportTypeStats', required this.reportType, required this.inboundCount, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ReportTypeStats({this.$type = 'tools.ozone.report.getStatGroupDetails#reportTypeStats', required this.reportType, required this.inboundCount,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ReportTypeStats.fromJson(Map<String, dynamic> json) => _$ReportTypeStatsFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportTypeStats&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.reportType, reportType) || other.reportType == reportType)&&(identical(other.inboundCount, inboundCount) || other.inboundCount == inboundCount)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportTypeStats&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.reportType, reportType) || other.reportType == reportType)&&(identical(other.inboundCount, inboundCount) || other.inboundCount == inboundCount)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,reportType,inboundCount,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,reportType,inboundCount,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportTypeStats(\$type: ${$type}, reportType: $reportType, inboundCount: $inboundCount, \$unknown: ${$unknown})';
+    return 'ReportTypeStats(\$type: ${$type}, reportType: $reportType, inboundCount: $inboundCount, \$unknown: ${$unknown})';
 }
 
 

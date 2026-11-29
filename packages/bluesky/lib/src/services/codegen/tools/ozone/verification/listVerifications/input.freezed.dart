@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -34,16 +35,21 @@ $VerificationListVerificationsInputCopyWith<VerificationListVerificationsInput> 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerificationListVerificationsInput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.createdAfter, createdAfter) || other.createdAfter == createdAfter)&&(identical(other.createdBefore, createdBefore) || other.createdBefore == createdBefore)&&const DeepCollectionEquality().equals(other.issuers, issuers)&&const DeepCollectionEquality().equals(other.subjects, subjects)&&(identical(other.sortDirection, sortDirection) || other.sortDirection == sortDirection)&&(identical(other.isRevoked, isRevoked) || other.isRevoked == isRevoked)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as VerificationListVerificationsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerificationListVerificationsInput&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.createdAfter, _this.createdAfter) || other.createdAfter == _this.createdAfter)&&(identical(other.createdBefore, _this.createdBefore) || other.createdBefore == _this.createdBefore)&&const DeepCollectionEquality().equals(other.issuers, _this.issuers)&&const DeepCollectionEquality().equals(other.subjects, _this.subjects)&&(identical(other.sortDirection, _this.sortDirection) || other.sortDirection == _this.sortDirection)&&(identical(other.isRevoked, _this.isRevoked) || other.isRevoked == _this.isRevoked)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,limit,createdAfter,createdBefore,const DeepCollectionEquality().hash(issuers),const DeepCollectionEquality().hash(subjects),sortDirection,isRevoked,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as VerificationListVerificationsInput;
+  return Object.hash(runtimeType,_this.cursor,_this.limit,_this.createdAfter,_this.createdBefore,const DeepCollectionEquality().hash(_this.issuers),const DeepCollectionEquality().hash(_this.subjects),_this.sortDirection,_this.isRevoked,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'VerificationListVerificationsInput(cursor: $cursor, limit: $limit, createdAfter: $createdAfter, createdBefore: $createdBefore, issuers: $issuers, subjects: $subjects, sortDirection: $sortDirection, isRevoked: $isRevoked, \$unknown: ${$unknown})';
+  final _this = this as VerificationListVerificationsInput;
+  return 'VerificationListVerificationsInput(cursor: ${_this.cursor}, limit: ${_this.limit}, createdAfter: ${_this.createdAfter}, createdBefore: ${_this.createdBefore}, issuers: ${_this.issuers}, subjects: ${_this.subjects}, sortDirection: ${_this.sortDirection}, isRevoked: ${_this.isRevoked}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -72,7 +78,7 @@ class _$VerificationListVerificationsInputCopyWithImpl<$Res>
 /// Create a copy of VerificationListVerificationsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? cursor = freezed,Object? limit = null,Object? createdAfter = freezed,Object? createdBefore = freezed,Object? issuers = freezed,Object? subjects = freezed,Object? sortDirection = null,Object? isRevoked = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(VerificationListVerificationsInput(
 cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
 as int,createdAfter: freezed == createdAfter ? _self.createdAfter : createdAfter // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.cursor,_that.limit,_that.createdAfter,_that.createdBefore,
 
 @JsonSerializable(includeIfNull: false)
 class _VerificationListVerificationsInput implements VerificationListVerificationsInput {
-  const _VerificationListVerificationsInput({this.cursor, this.limit = 50, @JsonKey(toJson: iso8601) this.createdAfter, @JsonKey(toJson: iso8601) this.createdBefore, final  List<String>? issuers, final  List<String>? subjects, this.sortDirection = 'desc', this.isRevoked, final  Map<String, dynamic>? $unknown}): _issuers = issuers,_subjects = subjects,_$unknown = $unknown;
+  const _VerificationListVerificationsInput({this.cursor, this.limit = 50, @JsonKey(toJson: iso8601) this.createdAfter, @JsonKey(toJson: iso8601) this.createdBefore,  List<String>? issuers,  List<String>? subjects, this.sortDirection = 'desc', this.isRevoked,  Map<String, dynamic>? $unknown}): _issuers = issuers,_subjects = subjects,_$unknown = $unknown;
   factory _VerificationListVerificationsInput.fromJson(Map<String, dynamic> json) => _$VerificationListVerificationsInputFromJson(json);
 
 /// Pagination cursor
@@ -279,16 +285,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerificationListVerificationsInput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.createdAfter, createdAfter) || other.createdAfter == createdAfter)&&(identical(other.createdBefore, createdBefore) || other.createdBefore == createdBefore)&&const DeepCollectionEquality().equals(other._issuers, _issuers)&&const DeepCollectionEquality().equals(other._subjects, _subjects)&&(identical(other.sortDirection, sortDirection) || other.sortDirection == sortDirection)&&(identical(other.isRevoked, isRevoked) || other.isRevoked == isRevoked)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerificationListVerificationsInput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.createdAfter, createdAfter) || other.createdAfter == createdAfter)&&(identical(other.createdBefore, createdBefore) || other.createdBefore == createdBefore)&&const DeepCollectionEquality().equals(other.issuers, _issuers)&&const DeepCollectionEquality().equals(other.subjects, _subjects)&&(identical(other.sortDirection, sortDirection) || other.sortDirection == sortDirection)&&(identical(other.isRevoked, isRevoked) || other.isRevoked == isRevoked)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,limit,createdAfter,createdBefore,const DeepCollectionEquality().hash(_issuers),const DeepCollectionEquality().hash(_subjects),sortDirection,isRevoked,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,cursor,limit,createdAfter,createdBefore,const DeepCollectionEquality().hash(_issuers),const DeepCollectionEquality().hash(_subjects),sortDirection,isRevoked,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'VerificationListVerificationsInput(cursor: $cursor, limit: $limit, createdAfter: $createdAfter, createdBefore: $createdBefore, issuers: $issuers, subjects: $subjects, sortDirection: $sortDirection, isRevoked: $isRevoked, \$unknown: ${$unknown})';
+    return 'VerificationListVerificationsInput(cursor: $cursor, limit: $limit, createdAfter: $createdAfter, createdBefore: $createdBefore, issuers: $issuers, subjects: $subjects, sortDirection: $sortDirection, isRevoked: $isRevoked, \$unknown: ${$unknown})';
 }
 
 

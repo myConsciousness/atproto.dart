@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $ReportAssignModeratorInputCopyWith<ReportAssignModeratorInput> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportAssignModeratorInput&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.did, did) || other.did == did)&&(identical(other.isPermanent, isPermanent) || other.isPermanent == isPermanent)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportAssignModeratorInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportAssignModeratorInput&&(identical(other.reportId, _this.reportId) || other.reportId == _this.reportId)&&(identical(other.queueId, _this.queueId) || other.queueId == _this.queueId)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.isPermanent, _this.isPermanent) || other.isPermanent == _this.isPermanent)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,reportId,queueId,did,isPermanent,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportAssignModeratorInput;
+  return Object.hash(runtimeType,_this.reportId,_this.queueId,_this.did,_this.isPermanent,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportAssignModeratorInput(reportId: $reportId, queueId: $queueId, did: $did, isPermanent: $isPermanent, \$unknown: ${$unknown})';
+  final _this = this as ReportAssignModeratorInput;
+  return 'ReportAssignModeratorInput(reportId: ${_this.reportId}, queueId: ${_this.queueId}, did: ${_this.did}, isPermanent: ${_this.isPermanent}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$ReportAssignModeratorInputCopyWithImpl<$Res>
 /// Create a copy of ReportAssignModeratorInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? reportId = null,Object? queueId = freezed,Object? did = freezed,Object? isPermanent = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportAssignModeratorInput(
 reportId: null == reportId ? _self.reportId : reportId // ignore: cast_nullable_to_non_nullable
 as int,queueId: freezed == queueId ? _self.queueId : queueId // ignore: cast_nullable_to_non_nullable
 as int?,did: freezed == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
@@ -217,7 +223,7 @@ return $default(_that.reportId,_that.queueId,_that.did,_that.isPermanent,_that.$
 
 @JsonSerializable(includeIfNull: false)
 class _ReportAssignModeratorInput implements ReportAssignModeratorInput {
-  const _ReportAssignModeratorInput({required this.reportId, this.queueId, this.did, this.isPermanent, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ReportAssignModeratorInput({required this.reportId, this.queueId, this.did, this.isPermanent,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ReportAssignModeratorInput.fromJson(Map<String, dynamic> json) => _$ReportAssignModeratorInputFromJson(json);
 
 /// The ID of the report to assign.
@@ -251,16 +257,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportAssignModeratorInput&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.did, did) || other.did == did)&&(identical(other.isPermanent, isPermanent) || other.isPermanent == isPermanent)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportAssignModeratorInput&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.did, did) || other.did == did)&&(identical(other.isPermanent, isPermanent) || other.isPermanent == isPermanent)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,reportId,queueId,did,isPermanent,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,reportId,queueId,did,isPermanent,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportAssignModeratorInput(reportId: $reportId, queueId: $queueId, did: $did, isPermanent: $isPermanent, \$unknown: ${$unknown})';
+    return 'ReportAssignModeratorInput(reportId: $reportId, queueId: $queueId, did: $did, isPermanent: $isPermanent, \$unknown: ${$unknown})';
 }
 
 

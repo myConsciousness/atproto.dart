@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'status_attr.dart';
@@ -9,6 +9,7 @@ part of 'status_attr.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $StatusAttrCopyWith<StatusAttr> get copyWith => _$StatusAttrCopyWithImpl<StatusA
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is StatusAttr&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.applied, applied) || other.applied == applied)&&(identical(other.ref, ref) || other.ref == ref)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as StatusAttr;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is StatusAttr&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.applied, _this.applied) || other.applied == _this.applied)&&(identical(other.ref, _this.ref) || other.ref == _this.ref)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,applied,ref,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as StatusAttr;
+  return Object.hash(runtimeType,_this.$type,_this.applied,_this.ref,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'StatusAttr(\$type: ${$type}, applied: $applied, ref: $ref, \$unknown: ${$unknown})';
+  final _this = this as StatusAttr;
+  return 'StatusAttr(\$type: ${_this.$type}, applied: ${_this.applied}, ref: ${_this.ref}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$StatusAttrCopyWithImpl<$Res>
 /// Create a copy of StatusAttr
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? applied = null,Object? ref = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(StatusAttr(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,applied: null == applied ? _self.applied : applied // ignore: cast_nullable_to_non_nullable
 as bool,ref: freezed == ref ? _self.ref : ref // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.applied,_that.ref,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _StatusAttr implements StatusAttr {
-  const _StatusAttr({this.$type = 'com.atproto.admin.defs#statusAttr', required this.applied, this.ref, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _StatusAttr({this.$type = 'com.atproto.admin.defs#statusAttr', required this.applied, this.ref,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _StatusAttr.fromJson(Map<String, dynamic> json) => _$StatusAttrFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _StatusAttr&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.applied, applied) || other.applied == applied)&&(identical(other.ref, ref) || other.ref == ref)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _StatusAttr&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.applied, applied) || other.applied == applied)&&(identical(other.ref, ref) || other.ref == ref)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,applied,ref,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,applied,ref,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'StatusAttr(\$type: ${$type}, applied: $applied, ref: $ref, \$unknown: ${$unknown})';
+    return 'StatusAttr(\$type: ${$type}, applied: $applied, ref: $ref, \$unknown: ${$unknown})';
 }
 
 

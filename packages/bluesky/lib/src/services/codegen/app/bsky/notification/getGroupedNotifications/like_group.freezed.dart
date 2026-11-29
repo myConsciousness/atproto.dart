@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'like_group.dart';
@@ -9,6 +9,7 @@ part of 'like_group.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LikeGroupCopyWith<LikeGroup> get copyWith => _$LikeGroupCopyWithImpl<LikeGroup>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LikeGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&const DeepCollectionEquality().equals(other.items, items)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as LikeGroup;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LikeGroup&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.post, _this.post) || other.post == _this.post)&&const DeepCollectionEquality().equals(other.items, _this.items)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,post,const DeepCollectionEquality().hash(items),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as LikeGroup;
+  return Object.hash(runtimeType,_this.$type,_this.post,const DeepCollectionEquality().hash(_this.items),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'LikeGroup(\$type: ${$type}, post: $post, items: $items, \$unknown: ${$unknown})';
+  final _this = this as LikeGroup;
+  return 'LikeGroup(\$type: ${_this.$type}, post: ${_this.post}, items: ${_this.items}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LikeGroupCopyWithImpl<$Res>
 /// Create a copy of LikeGroup
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? post = null,Object? items = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LikeGroup(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,post: null == post ? _self.post : post // ignore: cast_nullable_to_non_nullable
 as AtUri,items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.post,_that.items,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _LikeGroup implements LikeGroup {
-  const _LikeGroup({this.$type = 'app.bsky.notification.getGroupedNotifications#likeGroup', @AtUriConverter() required this.post, @LikeItemConverter() required final  List<LikeItem> items, final  Map<String, dynamic>? $unknown}): _items = items,_$unknown = $unknown;
+  const _LikeGroup({this.$type = 'app.bsky.notification.getGroupedNotifications#likeGroup', @AtUriConverter() required this.post, @LikeItemConverter() required  List<LikeItem> items,  Map<String, dynamic>? $unknown}): _items = items,_$unknown = $unknown;
   factory _LikeGroup.fromJson(Map<String, dynamic> json) => _$LikeGroupFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LikeGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&const DeepCollectionEquality().equals(other._items, _items)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LikeGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&const DeepCollectionEquality().equals(other.items, _items)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,post,const DeepCollectionEquality().hash(_items),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,post,const DeepCollectionEquality().hash(_items),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'LikeGroup(\$type: ${$type}, post: $post, items: $items, \$unknown: ${$unknown})';
+    return 'LikeGroup(\$type: ${$type}, post: $post, items: $items, \$unknown: ${$unknown})';
 }
 
 

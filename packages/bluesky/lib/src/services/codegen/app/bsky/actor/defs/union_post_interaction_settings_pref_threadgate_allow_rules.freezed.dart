@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_post_interaction_settings_pref_threadgate_allow_rules.dart';
@@ -9,6 +9,7 @@ part of 'union_post_interaction_settings_pref_threadgate_allow_rules.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UPostInteractionSettingsPrefThreadgateAllowRules {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefThreadgateAllowRules&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UPostInteractionSettingsPrefThreadgateAllowRules;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefThreadgateAllowRules&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UPostInteractionSettingsPrefThreadgateAllowRules;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UPostInteractionSettingsPrefThreadgateAllowRules(data: $data)';
+  final _this = this as UPostInteractionSettingsPrefThreadgateAllowRules;
+  return 'UPostInteractionSettingsPrefThreadgateAllowRules(data: ${_this.data})';
 }
 
 
@@ -208,16 +214,18 @@ $UPostInteractionSettingsPrefThreadgateAllowRulesMentionRuleCopyWith<UPostIntera
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefThreadgateAllowRulesMentionRule&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefThreadgateAllowRulesMentionRule&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPostInteractionSettingsPrefThreadgateAllowRules.mentionRule(data: $data)';
+    return 'UPostInteractionSettingsPrefThreadgateAllowRules.mentionRule(data: $data)';
 }
 
 
@@ -283,16 +291,18 @@ $UPostInteractionSettingsPrefThreadgateAllowRulesFollowerRuleCopyWith<UPostInter
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefThreadgateAllowRulesFollowerRule&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefThreadgateAllowRulesFollowerRule&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPostInteractionSettingsPrefThreadgateAllowRules.followerRule(data: $data)';
+    return 'UPostInteractionSettingsPrefThreadgateAllowRules.followerRule(data: $data)';
 }
 
 
@@ -358,16 +368,18 @@ $UPostInteractionSettingsPrefThreadgateAllowRulesFollowingRuleCopyWith<UPostInte
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefThreadgateAllowRulesFollowingRule&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefThreadgateAllowRulesFollowingRule&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPostInteractionSettingsPrefThreadgateAllowRules.followingRule(data: $data)';
+    return 'UPostInteractionSettingsPrefThreadgateAllowRules.followingRule(data: $data)';
 }
 
 
@@ -433,16 +445,18 @@ $UPostInteractionSettingsPrefThreadgateAllowRulesListRuleCopyWith<UPostInteracti
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefThreadgateAllowRulesListRule&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefThreadgateAllowRulesListRule&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPostInteractionSettingsPrefThreadgateAllowRules.listRule(data: $data)';
+    return 'UPostInteractionSettingsPrefThreadgateAllowRules.listRule(data: $data)';
 }
 
 
@@ -493,7 +507,7 @@ $ListRuleCopyWith<$Res> get data {
 
 
 class UPostInteractionSettingsPrefThreadgateAllowRulesUnknown extends UPostInteractionSettingsPrefThreadgateAllowRules {
-  const UPostInteractionSettingsPrefThreadgateAllowRulesUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UPostInteractionSettingsPrefThreadgateAllowRulesUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -514,16 +528,18 @@ $UPostInteractionSettingsPrefThreadgateAllowRulesUnknownCopyWith<UPostInteractio
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefThreadgateAllowRulesUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefThreadgateAllowRulesUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UPostInteractionSettingsPrefThreadgateAllowRules.unknown(data: $data)';
+    return 'UPostInteractionSettingsPrefThreadgateAllowRules.unknown(data: $data)';
 }
 
 

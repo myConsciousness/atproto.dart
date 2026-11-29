@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'notification_config.dart';
@@ -9,6 +9,7 @@ part of 'notification_config.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $NotificationConfigCopyWith<NotificationConfig> get copyWith => _$NotificationCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationConfig&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.channels, channels)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as NotificationConfig;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationConfig&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&const DeepCollectionEquality().equals(other.channels, _this.channels)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(channels),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as NotificationConfig;
+  return Object.hash(runtimeType,_this.$type,const DeepCollectionEquality().hash(_this.channels),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'NotificationConfig(\$type: ${$type}, channels: $channels, \$unknown: ${$unknown})';
+  final _this = this as NotificationConfig;
+  return 'NotificationConfig(\$type: ${_this.$type}, channels: ${_this.channels}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$NotificationConfigCopyWithImpl<$Res>
 /// Create a copy of NotificationConfig
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? channels = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(NotificationConfig(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,channels: null == channels ? _self.channels : channels // ignore: cast_nullable_to_non_nullable
 as List<NotificationConfigChannels>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.$type,_that.channels,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _NotificationConfig implements NotificationConfig {
-  const _NotificationConfig({this.$type = 'tools.ozone.server.getCapabilities#notificationConfig', @NotificationConfigChannelsConverter() required final  List<NotificationConfigChannels> channels, final  Map<String, dynamic>? $unknown}): _channels = channels,_$unknown = $unknown;
+  const _NotificationConfig({this.$type = 'tools.ozone.server.getCapabilities#notificationConfig', @NotificationConfigChannelsConverter() required  List<NotificationConfigChannels> channels,  Map<String, dynamic>? $unknown}): _channels = channels,_$unknown = $unknown;
   factory _NotificationConfig.fromJson(Map<String, dynamic> json) => _$NotificationConfigFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotificationConfig&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other._channels, _channels)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotificationConfig&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.channels, _channels)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_channels),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_channels),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'NotificationConfig(\$type: ${$type}, channels: $channels, \$unknown: ${$unknown})';
+    return 'NotificationConfig(\$type: ${$type}, channels: $channels, \$unknown: ${$unknown})';
 }
 
 

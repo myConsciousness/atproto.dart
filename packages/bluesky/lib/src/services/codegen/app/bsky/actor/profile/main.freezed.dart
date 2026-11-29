@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $ActorProfileRecordCopyWith<ActorProfileRecord> get copyWith => _$ActorProfileRe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActorProfileRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.description, description) || other.description == description)&&(identical(other.pronouns, pronouns) || other.pronouns == pronouns)&&(identical(other.avatar, avatar) || other.avatar == avatar)&&(identical(other.banner, banner) || other.banner == banner)&&(identical(other.labels, labels) || other.labels == labels)&&(identical(other.joinedViaStarterPack, joinedViaStarterPack) || other.joinedViaStarterPack == joinedViaStarterPack)&&(identical(other.pinnedPost, pinnedPost) || other.pinnedPost == pinnedPost)&&const DeepCollectionEquality().equals(other.links, links)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ActorProfileRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActorProfileRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.displayName, _this.displayName) || other.displayName == _this.displayName)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.pronouns, _this.pronouns) || other.pronouns == _this.pronouns)&&(identical(other.avatar, _this.avatar) || other.avatar == _this.avatar)&&(identical(other.banner, _this.banner) || other.banner == _this.banner)&&(identical(other.labels, _this.labels) || other.labels == _this.labels)&&(identical(other.joinedViaStarterPack, _this.joinedViaStarterPack) || other.joinedViaStarterPack == _this.joinedViaStarterPack)&&(identical(other.pinnedPost, _this.pinnedPost) || other.pinnedPost == _this.pinnedPost)&&const DeepCollectionEquality().equals(other.links, _this.links)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,displayName,description,pronouns,avatar,banner,labels,joinedViaStarterPack,pinnedPost,const DeepCollectionEquality().hash(links),createdAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ActorProfileRecord;
+  return Object.hash(runtimeType,_this.$type,_this.displayName,_this.description,_this.pronouns,_this.avatar,_this.banner,_this.labels,_this.joinedViaStarterPack,_this.pinnedPost,const DeepCollectionEquality().hash(_this.links),_this.createdAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ActorProfileRecord(\$type: ${$type}, displayName: $displayName, description: $description, pronouns: $pronouns, avatar: $avatar, banner: $banner, labels: $labels, joinedViaStarterPack: $joinedViaStarterPack, pinnedPost: $pinnedPost, links: $links, createdAt: $createdAt, \$unknown: ${$unknown})';
+  final _this = this as ActorProfileRecord;
+  return 'ActorProfileRecord(\$type: ${_this.$type}, displayName: ${_this.displayName}, description: ${_this.description}, pronouns: ${_this.pronouns}, avatar: ${_this.avatar}, banner: ${_this.banner}, labels: ${_this.labels}, joinedViaStarterPack: ${_this.joinedViaStarterPack}, pinnedPost: ${_this.pinnedPost}, links: ${_this.links}, createdAt: ${_this.createdAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$ActorProfileRecordCopyWithImpl<$Res>
 /// Create a copy of ActorProfileRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? displayName = freezed,Object? description = freezed,Object? pronouns = freezed,Object? avatar = freezed,Object? banner = freezed,Object? labels = freezed,Object? joinedViaStarterPack = freezed,Object? pinnedPost = freezed,Object? links = freezed,Object? createdAt = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ActorProfileRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,displayName: freezed == displayName ? _self.displayName : displayName // ignore: cast_nullable_to_non_nullable
 as String?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
@@ -284,7 +290,7 @@ return $default(_that.$type,_that.displayName,_that.description,_that.pronouns,_
 
 @JsonSerializable(includeIfNull: false)
 class _ActorProfileRecord implements ActorProfileRecord {
-  const _ActorProfileRecord({this.$type = 'app.bsky.actor.profile', this.displayName, this.description, this.pronouns, @BlobConverter() this.avatar, @BlobConverter() this.banner, @UActorProfileLabelsConverter() this.labels, @RepoStrongRefConverter() this.joinedViaStarterPack, @RepoStrongRefConverter() this.pinnedPost, @RepoStrongRefConverter() final  List<RepoStrongRef>? links, @JsonKey(toJson: iso8601) this.createdAt, final  Map<String, dynamic>? $unknown}): _links = links,_$unknown = $unknown;
+  const _ActorProfileRecord({this.$type = 'app.bsky.actor.profile', this.displayName, this.description, this.pronouns, @BlobConverter() this.avatar, @BlobConverter() this.banner, @UActorProfileLabelsConverter() this.labels, @RepoStrongRefConverter() this.joinedViaStarterPack, @RepoStrongRefConverter() this.pinnedPost, @RepoStrongRefConverter()  List<RepoStrongRef>? links, @JsonKey(toJson: iso8601) this.createdAt,  Map<String, dynamic>? $unknown}): _links = links,_$unknown = $unknown;
   factory _ActorProfileRecord.fromJson(Map<String, dynamic> json) => _$ActorProfileRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -333,16 +339,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActorProfileRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.description, description) || other.description == description)&&(identical(other.pronouns, pronouns) || other.pronouns == pronouns)&&(identical(other.avatar, avatar) || other.avatar == avatar)&&(identical(other.banner, banner) || other.banner == banner)&&(identical(other.labels, labels) || other.labels == labels)&&(identical(other.joinedViaStarterPack, joinedViaStarterPack) || other.joinedViaStarterPack == joinedViaStarterPack)&&(identical(other.pinnedPost, pinnedPost) || other.pinnedPost == pinnedPost)&&const DeepCollectionEquality().equals(other._links, _links)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActorProfileRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.description, description) || other.description == description)&&(identical(other.pronouns, pronouns) || other.pronouns == pronouns)&&(identical(other.avatar, avatar) || other.avatar == avatar)&&(identical(other.banner, banner) || other.banner == banner)&&(identical(other.labels, labels) || other.labels == labels)&&(identical(other.joinedViaStarterPack, joinedViaStarterPack) || other.joinedViaStarterPack == joinedViaStarterPack)&&(identical(other.pinnedPost, pinnedPost) || other.pinnedPost == pinnedPost)&&const DeepCollectionEquality().equals(other.links, _links)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,displayName,description,pronouns,avatar,banner,labels,joinedViaStarterPack,pinnedPost,const DeepCollectionEquality().hash(_links),createdAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,displayName,description,pronouns,avatar,banner,labels,joinedViaStarterPack,pinnedPost,const DeepCollectionEquality().hash(_links),createdAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ActorProfileRecord(\$type: ${$type}, displayName: $displayName, description: $description, pronouns: $pronouns, avatar: $avatar, banner: $banner, labels: $labels, joinedViaStarterPack: $joinedViaStarterPack, pinnedPost: $pinnedPost, links: $links, createdAt: $createdAt, \$unknown: ${$unknown})';
+    return 'ActorProfileRecord(\$type: ${$type}, displayName: $displayName, description: $description, pronouns: $pronouns, avatar: $avatar, banner: $banner, labels: $labels, joinedViaStarterPack: $joinedViaStarterPack, pinnedPost: $pinnedPost, links: $links, createdAt: $createdAt, \$unknown: ${$unknown})';
 }
 
 

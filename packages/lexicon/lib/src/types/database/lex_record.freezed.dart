@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_record.dart';
@@ -9,6 +9,7 @@ part of 'lex_record.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LexRecordCopyWith<LexRecord> get copyWith => _$LexRecordCopyWithImpl<LexRecord>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexRecord&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.key, key) || other.key == key)&&(identical(other.record, record) || other.record == record));
+  final _this = this as LexRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexRecord&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.key, _this.key) || other.key == _this.key)&&(identical(other.record, _this.record) || other.record == _this.record));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,key,record);
+int get hashCode {
+  final _this = this as LexRecord;
+  return Object.hash(runtimeType,_this.type,_this.description,_this.key,_this.record);
+}
 
 @override
 String toString() {
-  return 'LexRecord(type: $type, description: $description, key: $key, record: $record)';
+  final _this = this as LexRecord;
+  return 'LexRecord(type: ${_this.type}, description: ${_this.description}, key: ${_this.key}, record: ${_this.record})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LexRecordCopyWithImpl<$Res>
 /// Create a copy of LexRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? type = null,Object? description = freezed,Object? key = freezed,Object? record = null,}) {
-  return _then(_self.copyWith(
+  return _then(LexRecord(
 type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as String,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String?,key: freezed == key ? _self.key : key // ignore: cast_nullable_to_non_nullable
@@ -242,16 +248,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexRecord&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.key, key) || other.key == key)&&(identical(other.record, record) || other.record == record));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexRecord&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.key, key) || other.key == key)&&(identical(other.record, record) || other.record == record));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,key,record);
+int get hashCode {
+    return Object.hash(runtimeType,type,description,key,record);
+}
 
 @override
 String toString() {
-  return 'LexRecord(type: $type, description: $description, key: $key, record: $record)';
+    return 'LexRecord(type: $type, description: $description, key: $key, record: $record)';
 }
 
 

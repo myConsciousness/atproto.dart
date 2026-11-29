@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $ReportGetStatGroupDetailsOutputCopyWith<ReportGetStatGroupDetailsOutput> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportGetStatGroupDetailsOutput&&(identical(other.computedAt, computedAt) || other.computedAt == computedAt)&&(identical(other.startDate, startDate) || other.startDate == startDate)&&(identical(other.endDate, endDate) || other.endDate == endDate)&&(identical(other.reportTypeBreakdown, reportTypeBreakdown) || other.reportTypeBreakdown == reportTypeBreakdown)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportGetStatGroupDetailsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportGetStatGroupDetailsOutput&&(identical(other.computedAt, _this.computedAt) || other.computedAt == _this.computedAt)&&(identical(other.startDate, _this.startDate) || other.startDate == _this.startDate)&&(identical(other.endDate, _this.endDate) || other.endDate == _this.endDate)&&(identical(other.reportTypeBreakdown, _this.reportTypeBreakdown) || other.reportTypeBreakdown == _this.reportTypeBreakdown)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,computedAt,startDate,endDate,reportTypeBreakdown,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportGetStatGroupDetailsOutput;
+  return Object.hash(runtimeType,_this.computedAt,_this.startDate,_this.endDate,_this.reportTypeBreakdown,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportGetStatGroupDetailsOutput(computedAt: $computedAt, startDate: $startDate, endDate: $endDate, reportTypeBreakdown: $reportTypeBreakdown, \$unknown: ${$unknown})';
+  final _this = this as ReportGetStatGroupDetailsOutput;
+  return 'ReportGetStatGroupDetailsOutput(computedAt: ${_this.computedAt}, startDate: ${_this.startDate}, endDate: ${_this.endDate}, reportTypeBreakdown: ${_this.reportTypeBreakdown}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$ReportGetStatGroupDetailsOutputCopyWithImpl<$Res>
 /// Create a copy of ReportGetStatGroupDetailsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? computedAt = null,Object? startDate = null,Object? endDate = null,Object? reportTypeBreakdown = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportGetStatGroupDetailsOutput(
 computedAt: null == computedAt ? _self.computedAt : computedAt // ignore: cast_nullable_to_non_nullable
 as DateTime,startDate: null == startDate ? _self.startDate : startDate // ignore: cast_nullable_to_non_nullable
 as DateTime,endDate: null == endDate ? _self.endDate : endDate // ignore: cast_nullable_to_non_nullable
@@ -225,7 +231,7 @@ return $default(_that.computedAt,_that.startDate,_that.endDate,_that.reportTypeB
 
 @JsonSerializable(includeIfNull: false)
 class _ReportGetStatGroupDetailsOutput implements ReportGetStatGroupDetailsOutput {
-  const _ReportGetStatGroupDetailsOutput({@JsonKey(toJson: iso8601) required this.computedAt, @JsonKey(toJson: iso8601) required this.startDate, @JsonKey(toJson: iso8601) required this.endDate, @ReportTypeBreakdownConverter() required this.reportTypeBreakdown, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ReportGetStatGroupDetailsOutput({@JsonKey(toJson: iso8601) required this.computedAt, @JsonKey(toJson: iso8601) required this.startDate, @JsonKey(toJson: iso8601) required this.endDate, @ReportTypeBreakdownConverter() required this.reportTypeBreakdown,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ReportGetStatGroupDetailsOutput.fromJson(Map<String, dynamic> json) => _$ReportGetStatGroupDetailsOutputFromJson(json);
 
 /// When the live query started.
@@ -258,16 +264,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportGetStatGroupDetailsOutput&&(identical(other.computedAt, computedAt) || other.computedAt == computedAt)&&(identical(other.startDate, startDate) || other.startDate == startDate)&&(identical(other.endDate, endDate) || other.endDate == endDate)&&(identical(other.reportTypeBreakdown, reportTypeBreakdown) || other.reportTypeBreakdown == reportTypeBreakdown)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportGetStatGroupDetailsOutput&&(identical(other.computedAt, computedAt) || other.computedAt == computedAt)&&(identical(other.startDate, startDate) || other.startDate == startDate)&&(identical(other.endDate, endDate) || other.endDate == endDate)&&(identical(other.reportTypeBreakdown, reportTypeBreakdown) || other.reportTypeBreakdown == reportTypeBreakdown)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,computedAt,startDate,endDate,reportTypeBreakdown,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,computedAt,startDate,endDate,reportTypeBreakdown,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportGetStatGroupDetailsOutput(computedAt: $computedAt, startDate: $startDate, endDate: $endDate, reportTypeBreakdown: $reportTypeBreakdown, \$unknown: ${$unknown})';
+    return 'ReportGetStatGroupDetailsOutput(computedAt: $computedAt, startDate: $startDate, endDate: $endDate, reportTypeBreakdown: $reportTypeBreakdown, \$unknown: ${$unknown})';
 }
 
 

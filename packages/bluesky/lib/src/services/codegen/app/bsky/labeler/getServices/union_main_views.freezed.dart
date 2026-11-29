@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_main_views.dart';
@@ -9,6 +9,7 @@ part of 'union_main_views.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$ULabelerGetServicesViews {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelerGetServicesViews&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as ULabelerGetServicesViews;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelerGetServicesViews&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as ULabelerGetServicesViews;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'ULabelerGetServicesViews(data: $data)';
+  final _this = this as ULabelerGetServicesViews;
+  return 'ULabelerGetServicesViews(data: ${_this.data})';
 }
 
 
@@ -196,16 +202,18 @@ $ULabelerGetServicesViewsLabelerViewCopyWith<ULabelerGetServicesViewsLabelerView
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelerGetServicesViewsLabelerView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelerGetServicesViewsLabelerView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ULabelerGetServicesViews.labelerView(data: $data)';
+    return 'ULabelerGetServicesViews.labelerView(data: $data)';
 }
 
 
@@ -271,16 +279,18 @@ $ULabelerGetServicesViewsLabelerViewDetailedCopyWith<ULabelerGetServicesViewsLab
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelerGetServicesViewsLabelerViewDetailed&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelerGetServicesViewsLabelerViewDetailed&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ULabelerGetServicesViews.labelerViewDetailed(data: $data)';
+    return 'ULabelerGetServicesViews.labelerViewDetailed(data: $data)';
 }
 
 
@@ -331,7 +341,7 @@ $LabelerViewDetailedCopyWith<$Res> get data {
 
 
 class ULabelerGetServicesViewsUnknown extends ULabelerGetServicesViews {
-  const ULabelerGetServicesViewsUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const ULabelerGetServicesViewsUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -352,16 +362,18 @@ $ULabelerGetServicesViewsUnknownCopyWith<ULabelerGetServicesViewsUnknown> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelerGetServicesViewsUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelerGetServicesViewsUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'ULabelerGetServicesViews.unknown(data: $data)';
+    return 'ULabelerGetServicesViews.unknown(data: $data)';
 }
 
 

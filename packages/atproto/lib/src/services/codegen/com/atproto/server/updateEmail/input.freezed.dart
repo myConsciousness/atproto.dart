@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ServerUpdateEmailInputCopyWith<ServerUpdateEmailInput> get copyWith => _$Server
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerUpdateEmailInput&&(identical(other.email, email) || other.email == email)&&(identical(other.emailAuthFactor, emailAuthFactor) || other.emailAuthFactor == emailAuthFactor)&&(identical(other.token, token) || other.token == token)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ServerUpdateEmailInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerUpdateEmailInput&&(identical(other.email, _this.email) || other.email == _this.email)&&(identical(other.emailAuthFactor, _this.emailAuthFactor) || other.emailAuthFactor == _this.emailAuthFactor)&&(identical(other.token, _this.token) || other.token == _this.token)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,email,emailAuthFactor,token,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ServerUpdateEmailInput;
+  return Object.hash(runtimeType,_this.email,_this.emailAuthFactor,_this.token,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerUpdateEmailInput(email: $email, emailAuthFactor: $emailAuthFactor, token: $token, \$unknown: ${$unknown})';
+  final _this = this as ServerUpdateEmailInput;
+  return 'ServerUpdateEmailInput(email: ${_this.email}, emailAuthFactor: ${_this.emailAuthFactor}, token: ${_this.token}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ServerUpdateEmailInputCopyWithImpl<$Res>
 /// Create a copy of ServerUpdateEmailInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? email = null,Object? emailAuthFactor = freezed,Object? token = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ServerUpdateEmailInput(
 email: null == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
 as String,emailAuthFactor: freezed == emailAuthFactor ? _self.emailAuthFactor : emailAuthFactor // ignore: cast_nullable_to_non_nullable
 as bool?,token: freezed == token ? _self.token : token // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.email,_that.emailAuthFactor,_that.token,_that.$unknown);ca
 
 @JsonSerializable(includeIfNull: false)
 class _ServerUpdateEmailInput implements ServerUpdateEmailInput {
-  const _ServerUpdateEmailInput({required this.email, this.emailAuthFactor, this.token, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ServerUpdateEmailInput({required this.email, this.emailAuthFactor, this.token,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ServerUpdateEmailInput.fromJson(Map<String, dynamic> json) => _$ServerUpdateEmailInputFromJson(json);
 
 @override final  String email;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerUpdateEmailInput&&(identical(other.email, email) || other.email == email)&&(identical(other.emailAuthFactor, emailAuthFactor) || other.emailAuthFactor == emailAuthFactor)&&(identical(other.token, token) || other.token == token)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerUpdateEmailInput&&(identical(other.email, email) || other.email == email)&&(identical(other.emailAuthFactor, emailAuthFactor) || other.emailAuthFactor == emailAuthFactor)&&(identical(other.token, token) || other.token == token)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,email,emailAuthFactor,token,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,email,emailAuthFactor,token,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerUpdateEmailInput(email: $email, emailAuthFactor: $emailAuthFactor, token: $token, \$unknown: ${$unknown})';
+    return 'ServerUpdateEmailInput(email: $email, emailAuthFactor: $emailAuthFactor, token: $token, \$unknown: ${$unknown})';
 }
 
 

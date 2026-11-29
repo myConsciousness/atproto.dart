@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_event_details.dart';
@@ -9,6 +9,7 @@ part of 'union_event_details.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UEventDetails {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEventDetails&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UEventDetails;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEventDetails&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UEventDetails;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UEventDetails(data: $data)';
+  final _this = this as UEventDetails;
+  return 'UEventDetails(data: ${_this.data})';
 }
 
 
@@ -214,16 +220,18 @@ $UEventDetailsAccountCreatedCopyWith<UEventDetailsAccountCreated> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEventDetailsAccountCreated&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEventDetailsAccountCreated&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEventDetails.accountCreated(data: $data)';
+    return 'UEventDetails.accountCreated(data: $data)';
 }
 
 
@@ -289,16 +297,18 @@ $UEventDetailsEmailUpdatedCopyWith<UEventDetailsEmailUpdated> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEventDetailsEmailUpdated&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEventDetailsEmailUpdated&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEventDetails.emailUpdated(data: $data)';
+    return 'UEventDetails.emailUpdated(data: $data)';
 }
 
 
@@ -364,16 +374,18 @@ $UEventDetailsEmailConfirmedCopyWith<UEventDetailsEmailConfirmed> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEventDetailsEmailConfirmed&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEventDetailsEmailConfirmed&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEventDetails.emailConfirmed(data: $data)';
+    return 'UEventDetails.emailConfirmed(data: $data)';
 }
 
 
@@ -439,16 +451,18 @@ $UEventDetailsPasswordUpdatedCopyWith<UEventDetailsPasswordUpdated> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEventDetailsPasswordUpdated&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEventDetailsPasswordUpdated&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEventDetails.passwordUpdated(data: $data)';
+    return 'UEventDetails.passwordUpdated(data: $data)';
 }
 
 
@@ -514,16 +528,18 @@ $UEventDetailsHandleUpdatedCopyWith<UEventDetailsHandleUpdated> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEventDetailsHandleUpdated&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEventDetailsHandleUpdated&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEventDetails.handleUpdated(data: $data)';
+    return 'UEventDetails.handleUpdated(data: $data)';
 }
 
 
@@ -574,7 +590,7 @@ $HandleUpdatedCopyWith<$Res> get data {
 
 
 class UEventDetailsUnknown extends UEventDetails {
-  const UEventDetailsUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UEventDetailsUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -595,16 +611,18 @@ $UEventDetailsUnknownCopyWith<UEventDetailsUnknown> get copyWith => _$UEventDeta
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEventDetailsUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEventDetailsUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UEventDetails.unknown(data: $data)';
+    return 'UEventDetails.unknown(data: $data)';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'config_region.dart';
@@ -9,6 +9,7 @@ part of 'config_region.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $ConfigRegionCopyWith<ConfigRegion> get copyWith => _$ConfigRegionCopyWithImpl<C
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConfigRegion&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.platforms, platforms)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&(identical(other.regionCode, regionCode) || other.regionCode == regionCode)&&(identical(other.minAccessAge, minAccessAge) || other.minAccessAge == minAccessAge)&&const DeepCollectionEquality().equals(other.additionalVerificationMethods, additionalVerificationMethods)&&const DeepCollectionEquality().equals(other.rules, rules)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ConfigRegion;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConfigRegion&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&const DeepCollectionEquality().equals(other.platforms, _this.platforms)&&(identical(other.countryCode, _this.countryCode) || other.countryCode == _this.countryCode)&&(identical(other.regionCode, _this.regionCode) || other.regionCode == _this.regionCode)&&(identical(other.minAccessAge, _this.minAccessAge) || other.minAccessAge == _this.minAccessAge)&&const DeepCollectionEquality().equals(other.additionalVerificationMethods, _this.additionalVerificationMethods)&&const DeepCollectionEquality().equals(other.rules, _this.rules)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(platforms),countryCode,regionCode,minAccessAge,const DeepCollectionEquality().hash(additionalVerificationMethods),const DeepCollectionEquality().hash(rules),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ConfigRegion;
+  return Object.hash(runtimeType,_this.$type,const DeepCollectionEquality().hash(_this.platforms),_this.countryCode,_this.regionCode,_this.minAccessAge,const DeepCollectionEquality().hash(_this.additionalVerificationMethods),const DeepCollectionEquality().hash(_this.rules),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ConfigRegion(\$type: ${$type}, platforms: $platforms, countryCode: $countryCode, regionCode: $regionCode, minAccessAge: $minAccessAge, additionalVerificationMethods: $additionalVerificationMethods, rules: $rules, \$unknown: ${$unknown})';
+  final _this = this as ConfigRegion;
+  return 'ConfigRegion(\$type: ${_this.$type}, platforms: ${_this.platforms}, countryCode: ${_this.countryCode}, regionCode: ${_this.regionCode}, minAccessAge: ${_this.minAccessAge}, additionalVerificationMethods: ${_this.additionalVerificationMethods}, rules: ${_this.rules}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$ConfigRegionCopyWithImpl<$Res>
 /// Create a copy of ConfigRegion
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? platforms = freezed,Object? countryCode = null,Object? regionCode = freezed,Object? minAccessAge = null,Object? additionalVerificationMethods = freezed,Object? rules = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ConfigRegion(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,platforms: freezed == platforms ? _self.platforms : platforms // ignore: cast_nullable_to_non_nullable
 as List<ConfigRegionPlatforms>?,countryCode: null == countryCode ? _self.countryCode : countryCode // ignore: cast_nullable_to_non_nullable
@@ -219,7 +225,7 @@ return $default(_that.$type,_that.platforms,_that.countryCode,_that.regionCode,_
 
 @JsonSerializable(includeIfNull: false)
 class _ConfigRegion implements ConfigRegion {
-  const _ConfigRegion({this.$type = 'app.bsky.ageassurance.defs#configRegion', @ConfigRegionPlatformsConverter() final  List<ConfigRegionPlatforms>? platforms, required this.countryCode, this.regionCode, required this.minAccessAge, @ConfigRegionAdditionalVerificationMethodsConverter() final  List<ConfigRegionAdditionalVerificationMethods>? additionalVerificationMethods, @UConfigRegionRulesConverter() required final  List<UConfigRegionRules> rules, final  Map<String, dynamic>? $unknown}): _platforms = platforms,_additionalVerificationMethods = additionalVerificationMethods,_rules = rules,_$unknown = $unknown;
+  const _ConfigRegion({this.$type = 'app.bsky.ageassurance.defs#configRegion', @ConfigRegionPlatformsConverter()  List<ConfigRegionPlatforms>? platforms, required this.countryCode, this.regionCode, required this.minAccessAge, @ConfigRegionAdditionalVerificationMethodsConverter()  List<ConfigRegionAdditionalVerificationMethods>? additionalVerificationMethods, @UConfigRegionRulesConverter() required  List<UConfigRegionRules> rules,  Map<String, dynamic>? $unknown}): _platforms = platforms,_additionalVerificationMethods = additionalVerificationMethods,_rules = rules,_$unknown = $unknown;
   factory _ConfigRegion.fromJson(Map<String, dynamic> json) => _$ConfigRegionFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -277,16 +283,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConfigRegion&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other._platforms, _platforms)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&(identical(other.regionCode, regionCode) || other.regionCode == regionCode)&&(identical(other.minAccessAge, minAccessAge) || other.minAccessAge == minAccessAge)&&const DeepCollectionEquality().equals(other._additionalVerificationMethods, _additionalVerificationMethods)&&const DeepCollectionEquality().equals(other._rules, _rules)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConfigRegion&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.platforms, _platforms)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&(identical(other.regionCode, regionCode) || other.regionCode == regionCode)&&(identical(other.minAccessAge, minAccessAge) || other.minAccessAge == minAccessAge)&&const DeepCollectionEquality().equals(other.additionalVerificationMethods, _additionalVerificationMethods)&&const DeepCollectionEquality().equals(other.rules, _rules)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_platforms),countryCode,regionCode,minAccessAge,const DeepCollectionEquality().hash(_additionalVerificationMethods),const DeepCollectionEquality().hash(_rules),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_platforms),countryCode,regionCode,minAccessAge,const DeepCollectionEquality().hash(_additionalVerificationMethods),const DeepCollectionEquality().hash(_rules),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ConfigRegion(\$type: ${$type}, platforms: $platforms, countryCode: $countryCode, regionCode: $regionCode, minAccessAge: $minAccessAge, additionalVerificationMethods: $additionalVerificationMethods, rules: $rules, \$unknown: ${$unknown})';
+    return 'ConfigRegion(\$type: ${$type}, platforms: $platforms, countryCode: $countryCode, regionCode: $regionCode, minAccessAge: $minAccessAge, additionalVerificationMethods: $additionalVerificationMethods, rules: $rules, \$unknown: ${$unknown})';
 }
 
 

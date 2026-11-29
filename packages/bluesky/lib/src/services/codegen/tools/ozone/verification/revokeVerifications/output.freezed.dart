@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $VerificationRevokeVerificationsOutputCopyWith<VerificationRevokeVerificationsOu
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerificationRevokeVerificationsOutput&&const DeepCollectionEquality().equals(other.revokedVerifications, revokedVerifications)&&const DeepCollectionEquality().equals(other.failedRevocations, failedRevocations)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as VerificationRevokeVerificationsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerificationRevokeVerificationsOutput&&const DeepCollectionEquality().equals(other.revokedVerifications, _this.revokedVerifications)&&const DeepCollectionEquality().equals(other.failedRevocations, _this.failedRevocations)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(revokedVerifications),const DeepCollectionEquality().hash(failedRevocations),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as VerificationRevokeVerificationsOutput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.revokedVerifications),const DeepCollectionEquality().hash(_this.failedRevocations),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'VerificationRevokeVerificationsOutput(revokedVerifications: $revokedVerifications, failedRevocations: $failedRevocations, \$unknown: ${$unknown})';
+  final _this = this as VerificationRevokeVerificationsOutput;
+  return 'VerificationRevokeVerificationsOutput(revokedVerifications: ${_this.revokedVerifications}, failedRevocations: ${_this.failedRevocations}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$VerificationRevokeVerificationsOutputCopyWithImpl<$Res>
 /// Create a copy of VerificationRevokeVerificationsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? revokedVerifications = null,Object? failedRevocations = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(VerificationRevokeVerificationsOutput(
 revokedVerifications: null == revokedVerifications ? _self.revokedVerifications : revokedVerifications // ignore: cast_nullable_to_non_nullable
 as List<AtUri>,failedRevocations: null == failedRevocations ? _self.failedRevocations : failedRevocations // ignore: cast_nullable_to_non_nullable
 as List<RevokeError>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.revokedVerifications,_that.failedRevocations,_that.$unknow
 
 @JsonSerializable(includeIfNull: false)
 class _VerificationRevokeVerificationsOutput implements VerificationRevokeVerificationsOutput {
-  const _VerificationRevokeVerificationsOutput({@AtUriConverter() required final  List<AtUri> revokedVerifications, @RevokeErrorConverter() required final  List<RevokeError> failedRevocations, final  Map<String, dynamic>? $unknown}): _revokedVerifications = revokedVerifications,_failedRevocations = failedRevocations,_$unknown = $unknown;
+  const _VerificationRevokeVerificationsOutput({@AtUriConverter() required  List<AtUri> revokedVerifications, @RevokeErrorConverter() required  List<RevokeError> failedRevocations,  Map<String, dynamic>? $unknown}): _revokedVerifications = revokedVerifications,_failedRevocations = failedRevocations,_$unknown = $unknown;
   factory _VerificationRevokeVerificationsOutput.fromJson(Map<String, dynamic> json) => _$VerificationRevokeVerificationsOutputFromJson(json);
 
  final  List<AtUri> _revokedVerifications;
@@ -251,16 +257,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerificationRevokeVerificationsOutput&&const DeepCollectionEquality().equals(other._revokedVerifications, _revokedVerifications)&&const DeepCollectionEquality().equals(other._failedRevocations, _failedRevocations)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerificationRevokeVerificationsOutput&&const DeepCollectionEquality().equals(other.revokedVerifications, _revokedVerifications)&&const DeepCollectionEquality().equals(other.failedRevocations, _failedRevocations)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_revokedVerifications),const DeepCollectionEquality().hash(_failedRevocations),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_revokedVerifications),const DeepCollectionEquality().hash(_failedRevocations),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'VerificationRevokeVerificationsOutput(revokedVerifications: $revokedVerifications, failedRevocations: $failedRevocations, \$unknown: ${$unknown})';
+    return 'VerificationRevokeVerificationsOutput(revokedVerifications: $revokedVerifications, failedRevocations: $failedRevocations, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $QueueCreateQueueInputCopyWith<QueueCreateQueueInput> get copyWith => _$QueueCre
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is QueueCreateQueueInput&&(identical(other.name, name) || other.name == name)&&const DeepCollectionEquality().equals(other.subjectTypes, subjectTypes)&&(identical(other.collection, collection) || other.collection == collection)&&const DeepCollectionEquality().equals(other.reportTypes, reportTypes)&&const DeepCollectionEquality().equals(other.reporterTags, reporterTags)&&const DeepCollectionEquality().equals(other.accountTags, accountTags)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.recommendedPolicies, recommendedPolicies)&&const DeepCollectionEquality().equals(other.recommendedLabels, recommendedLabels)&&(identical(other.strictAccess, strictAccess) || other.strictAccess == strictAccess)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as QueueCreateQueueInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is QueueCreateQueueInput&&(identical(other.name, _this.name) || other.name == _this.name)&&const DeepCollectionEquality().equals(other.subjectTypes, _this.subjectTypes)&&(identical(other.collection, _this.collection) || other.collection == _this.collection)&&const DeepCollectionEquality().equals(other.reportTypes, _this.reportTypes)&&const DeepCollectionEquality().equals(other.reporterTags, _this.reporterTags)&&const DeepCollectionEquality().equals(other.accountTags, _this.accountTags)&&(identical(other.description, _this.description) || other.description == _this.description)&&const DeepCollectionEquality().equals(other.recommendedPolicies, _this.recommendedPolicies)&&const DeepCollectionEquality().equals(other.recommendedLabels, _this.recommendedLabels)&&(identical(other.strictAccess, _this.strictAccess) || other.strictAccess == _this.strictAccess)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,name,const DeepCollectionEquality().hash(subjectTypes),collection,const DeepCollectionEquality().hash(reportTypes),const DeepCollectionEquality().hash(reporterTags),const DeepCollectionEquality().hash(accountTags),description,const DeepCollectionEquality().hash(recommendedPolicies),const DeepCollectionEquality().hash(recommendedLabels),strictAccess,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as QueueCreateQueueInput;
+  return Object.hash(runtimeType,_this.name,const DeepCollectionEquality().hash(_this.subjectTypes),_this.collection,const DeepCollectionEquality().hash(_this.reportTypes),const DeepCollectionEquality().hash(_this.reporterTags),const DeepCollectionEquality().hash(_this.accountTags),_this.description,const DeepCollectionEquality().hash(_this.recommendedPolicies),const DeepCollectionEquality().hash(_this.recommendedLabels),_this.strictAccess,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'QueueCreateQueueInput(name: $name, subjectTypes: $subjectTypes, collection: $collection, reportTypes: $reportTypes, reporterTags: $reporterTags, accountTags: $accountTags, description: $description, recommendedPolicies: $recommendedPolicies, recommendedLabels: $recommendedLabels, strictAccess: $strictAccess, \$unknown: ${$unknown})';
+  final _this = this as QueueCreateQueueInput;
+  return 'QueueCreateQueueInput(name: ${_this.name}, subjectTypes: ${_this.subjectTypes}, collection: ${_this.collection}, reportTypes: ${_this.reportTypes}, reporterTags: ${_this.reporterTags}, accountTags: ${_this.accountTags}, description: ${_this.description}, recommendedPolicies: ${_this.recommendedPolicies}, recommendedLabels: ${_this.recommendedLabels}, strictAccess: ${_this.strictAccess}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$QueueCreateQueueInputCopyWithImpl<$Res>
 /// Create a copy of QueueCreateQueueInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? name = null,Object? subjectTypes = freezed,Object? collection = freezed,Object? reportTypes = freezed,Object? reporterTags = freezed,Object? accountTags = freezed,Object? description = freezed,Object? recommendedPolicies = freezed,Object? recommendedLabels = freezed,Object? strictAccess = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(QueueCreateQueueInput(
 name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,subjectTypes: freezed == subjectTypes ? _self.subjectTypes : subjectTypes // ignore: cast_nullable_to_non_nullable
 as List<QueueCreateQueueSubjectTypes>?,collection: freezed == collection ? _self.collection : collection // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.name,_that.subjectTypes,_that.collection,_that.reportTypes
 
 @JsonSerializable(includeIfNull: false)
 class _QueueCreateQueueInput implements QueueCreateQueueInput {
-  const _QueueCreateQueueInput({required this.name, @QueueCreateQueueSubjectTypesConverter() final  List<QueueCreateQueueSubjectTypes>? subjectTypes, this.collection, final  List<String>? reportTypes, final  List<String>? reporterTags, final  List<String>? accountTags, this.description, final  List<String>? recommendedPolicies, final  List<String>? recommendedLabels, this.strictAccess, final  Map<String, dynamic>? $unknown}): _subjectTypes = subjectTypes,_reportTypes = reportTypes,_reporterTags = reporterTags,_accountTags = accountTags,_recommendedPolicies = recommendedPolicies,_recommendedLabels = recommendedLabels,_$unknown = $unknown;
+  const _QueueCreateQueueInput({required this.name, @QueueCreateQueueSubjectTypesConverter()  List<QueueCreateQueueSubjectTypes>? subjectTypes, this.collection,  List<String>? reportTypes,  List<String>? reporterTags,  List<String>? accountTags, this.description,  List<String>? recommendedPolicies,  List<String>? recommendedLabels, this.strictAccess,  Map<String, dynamic>? $unknown}): _subjectTypes = subjectTypes,_reportTypes = reportTypes,_reporterTags = reporterTags,_accountTags = accountTags,_recommendedPolicies = recommendedPolicies,_recommendedLabels = recommendedLabels,_$unknown = $unknown;
   factory _QueueCreateQueueInput.fromJson(Map<String, dynamic> json) => _$QueueCreateQueueInputFromJson(json);
 
 /// Display name for the queue (must be unique)
@@ -311,16 +317,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _QueueCreateQueueInput&&(identical(other.name, name) || other.name == name)&&const DeepCollectionEquality().equals(other._subjectTypes, _subjectTypes)&&(identical(other.collection, collection) || other.collection == collection)&&const DeepCollectionEquality().equals(other._reportTypes, _reportTypes)&&const DeepCollectionEquality().equals(other._reporterTags, _reporterTags)&&const DeepCollectionEquality().equals(other._accountTags, _accountTags)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other._recommendedPolicies, _recommendedPolicies)&&const DeepCollectionEquality().equals(other._recommendedLabels, _recommendedLabels)&&(identical(other.strictAccess, strictAccess) || other.strictAccess == strictAccess)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _QueueCreateQueueInput&&(identical(other.name, name) || other.name == name)&&const DeepCollectionEquality().equals(other.subjectTypes, _subjectTypes)&&(identical(other.collection, collection) || other.collection == collection)&&const DeepCollectionEquality().equals(other.reportTypes, _reportTypes)&&const DeepCollectionEquality().equals(other.reporterTags, _reporterTags)&&const DeepCollectionEquality().equals(other.accountTags, _accountTags)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.recommendedPolicies, _recommendedPolicies)&&const DeepCollectionEquality().equals(other.recommendedLabels, _recommendedLabels)&&(identical(other.strictAccess, strictAccess) || other.strictAccess == strictAccess)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,name,const DeepCollectionEquality().hash(_subjectTypes),collection,const DeepCollectionEquality().hash(_reportTypes),const DeepCollectionEquality().hash(_reporterTags),const DeepCollectionEquality().hash(_accountTags),description,const DeepCollectionEquality().hash(_recommendedPolicies),const DeepCollectionEquality().hash(_recommendedLabels),strictAccess,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,name,const DeepCollectionEquality().hash(_subjectTypes),collection,const DeepCollectionEquality().hash(_reportTypes),const DeepCollectionEquality().hash(_reporterTags),const DeepCollectionEquality().hash(_accountTags),description,const DeepCollectionEquality().hash(_recommendedPolicies),const DeepCollectionEquality().hash(_recommendedLabels),strictAccess,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'QueueCreateQueueInput(name: $name, subjectTypes: $subjectTypes, collection: $collection, reportTypes: $reportTypes, reporterTags: $reporterTags, accountTags: $accountTags, description: $description, recommendedPolicies: $recommendedPolicies, recommendedLabels: $recommendedLabels, strictAccess: $strictAccess, \$unknown: ${$unknown})';
+    return 'QueueCreateQueueInput(name: $name, subjectTypes: $subjectTypes, collection: $collection, reportTypes: $reportTypes, reporterTags: $reporterTags, accountTags: $accountTags, description: $description, recommendedPolicies: $recommendedPolicies, recommendedLabels: $recommendedLabels, strictAccess: $strictAccess, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'app_password.dart';
@@ -9,6 +9,7 @@ part of 'app_password.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $AppPasswordCopyWith<AppPassword> get copyWith => _$AppPasswordCopyWithImpl<AppP
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AppPassword&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.name, name) || other.name == name)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.privileged, privileged) || other.privileged == privileged)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AppPassword;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AppPassword&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.privileged, _this.privileged) || other.privileged == _this.privileged)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,name,createdAt,privileged,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AppPassword;
+  return Object.hash(runtimeType,_this.$type,_this.name,_this.createdAt,_this.privileged,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AppPassword(\$type: ${$type}, name: $name, createdAt: $createdAt, privileged: $privileged, \$unknown: ${$unknown})';
+  final _this = this as AppPassword;
+  return 'AppPassword(\$type: ${_this.$type}, name: ${_this.name}, createdAt: ${_this.createdAt}, privileged: ${_this.privileged}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$AppPasswordCopyWithImpl<$Res>
 /// Create a copy of AppPassword
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? name = null,Object? createdAt = null,Object? privileged = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AppPassword(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.$type,_that.name,_that.createdAt,_that.privileged,_that.$u
 
 @JsonSerializable(includeIfNull: false)
 class _AppPassword implements AppPassword {
-  const _AppPassword({this.$type = 'com.atproto.server.listAppPasswords#appPassword', required this.name, @JsonKey(toJson: iso8601) required this.createdAt, this.privileged, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AppPassword({this.$type = 'com.atproto.server.listAppPasswords#appPassword', required this.name, @JsonKey(toJson: iso8601) required this.createdAt, this.privileged,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AppPassword.fromJson(Map<String, dynamic> json) => _$AppPasswordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AppPassword&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.name, name) || other.name == name)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.privileged, privileged) || other.privileged == privileged)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AppPassword&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.name, name) || other.name == name)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.privileged, privileged) || other.privileged == privileged)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,name,createdAt,privileged,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,name,createdAt,privileged,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AppPassword(\$type: ${$type}, name: $name, createdAt: $createdAt, privileged: $privileged, \$unknown: ${$unknown})';
+    return 'AppPassword(\$type: ${$type}, name: $name, createdAt: $createdAt, privileged: $privileged, \$unknown: ${$unknown})';
 }
 
 

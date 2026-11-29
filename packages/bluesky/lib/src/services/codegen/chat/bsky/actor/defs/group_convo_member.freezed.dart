@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'group_convo_member.dart';
@@ -9,6 +9,7 @@ part of 'group_convo_member.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $GroupConvoMemberCopyWith<GroupConvoMember> get copyWith => _$GroupConvoMemberCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GroupConvoMember&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.addedBy, addedBy) || other.addedBy == addedBy)&&(identical(other.role, role) || other.role == role)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GroupConvoMember;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GroupConvoMember&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.addedBy, _this.addedBy) || other.addedBy == _this.addedBy)&&(identical(other.role, _this.role) || other.role == _this.role)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,addedBy,role,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GroupConvoMember;
+  return Object.hash(runtimeType,_this.$type,_this.addedBy,_this.role,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GroupConvoMember(\$type: ${$type}, addedBy: $addedBy, role: $role, \$unknown: ${$unknown})';
+  final _this = this as GroupConvoMember;
+  return 'GroupConvoMember(\$type: ${_this.$type}, addedBy: ${_this.addedBy}, role: ${_this.role}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$GroupConvoMemberCopyWithImpl<$Res>
 /// Create a copy of GroupConvoMember
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? addedBy = freezed,Object? role = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GroupConvoMember(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,addedBy: freezed == addedBy ? _self.addedBy : addedBy // ignore: cast_nullable_to_non_nullable
 as ProfileViewBasic?,role: null == role ? _self.role : role // ignore: cast_nullable_to_non_nullable
@@ -235,7 +241,7 @@ return $default(_that.$type,_that.addedBy,_that.role,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _GroupConvoMember implements GroupConvoMember {
-  const _GroupConvoMember({this.$type = 'chat.bsky.actor.defs#groupConvoMember', @ProfileViewBasicConverter() this.addedBy, @MemberRoleConverter() required this.role, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _GroupConvoMember({this.$type = 'chat.bsky.actor.defs#groupConvoMember', @ProfileViewBasicConverter() this.addedBy, @MemberRoleConverter() required this.role,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _GroupConvoMember.fromJson(Map<String, dynamic> json) => _$GroupConvoMemberFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -266,16 +272,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GroupConvoMember&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.addedBy, addedBy) || other.addedBy == addedBy)&&(identical(other.role, role) || other.role == role)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GroupConvoMember&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.addedBy, addedBy) || other.addedBy == addedBy)&&(identical(other.role, role) || other.role == role)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,addedBy,role,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,addedBy,role,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GroupConvoMember(\$type: ${$type}, addedBy: $addedBy, role: $role, \$unknown: ${$unknown})';
+    return 'GroupConvoMember(\$type: ${$type}, addedBy: $addedBy, role: $role, \$unknown: ${$unknown})';
 }
 
 

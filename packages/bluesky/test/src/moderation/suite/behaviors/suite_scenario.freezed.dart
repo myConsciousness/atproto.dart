@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'suite_scenario.dart';
@@ -9,6 +9,7 @@ part of 'suite_scenario.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ModerationTestSuiteScenarioCopyWith<ModerationTestSuiteScenario> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationTestSuiteScenario&&(identical(other.cfg, cfg) || other.cfg == cfg)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.author, author) || other.author == author)&&(identical(other.quoteAuthor, quoteAuthor) || other.quoteAuthor == quoteAuthor)&&const DeepCollectionEquality().equals(other.labels, labels)&&const DeepCollectionEquality().equals(other.behaviors, behaviors));
+  final _this = this as ModerationTestSuiteScenario;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationTestSuiteScenario&&(identical(other.cfg, _this.cfg) || other.cfg == _this.cfg)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.author, _this.author) || other.author == _this.author)&&(identical(other.quoteAuthor, _this.quoteAuthor) || other.quoteAuthor == _this.quoteAuthor)&&const DeepCollectionEquality().equals(other.labels, _this.labels)&&const DeepCollectionEquality().equals(other.behaviors, _this.behaviors));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cfg,subject,author,quoteAuthor,const DeepCollectionEquality().hash(labels),const DeepCollectionEquality().hash(behaviors));
+int get hashCode {
+  final _this = this as ModerationTestSuiteScenario;
+  return Object.hash(runtimeType,_this.cfg,_this.subject,_this.author,_this.quoteAuthor,const DeepCollectionEquality().hash(_this.labels),const DeepCollectionEquality().hash(_this.behaviors));
+}
 
 @override
 String toString() {
-  return 'ModerationTestSuiteScenario(cfg: $cfg, subject: $subject, author: $author, quoteAuthor: $quoteAuthor, labels: $labels, behaviors: $behaviors)';
+  final _this = this as ModerationTestSuiteScenario;
+  return 'ModerationTestSuiteScenario(cfg: ${_this.cfg}, subject: ${_this.subject}, author: ${_this.author}, quoteAuthor: ${_this.quoteAuthor}, labels: ${_this.labels}, behaviors: ${_this.behaviors})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ModerationTestSuiteScenarioCopyWithImpl<$Res>
 /// Create a copy of ModerationTestSuiteScenario
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? cfg = null,Object? subject = null,Object? author = null,Object? quoteAuthor = freezed,Object? labels = null,Object? behaviors = null,}) {
-  return _then(_self.copyWith(
+  return _then(ModerationTestSuiteScenario(
 cfg: null == cfg ? _self.cfg : cfg // ignore: cast_nullable_to_non_nullable
 as String,subject: null == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
 as String,author: null == author ? _self.author : author // ignore: cast_nullable_to_non_nullable
@@ -214,7 +220,7 @@ return $default(_that.cfg,_that.subject,_that.author,_that.quoteAuthor,_that.lab
 @JsonSerializable()
 
 class _ModerationTestSuiteScenario implements ModerationTestSuiteScenario {
-  const _ModerationTestSuiteScenario({required this.cfg, required this.subject, required this.author, this.quoteAuthor, final  Map<String, List<String>> labels = const {}, final  Map<String, List<ModerationTestSuiteResultFlag>> behaviors = const {}}): _labels = labels,_behaviors = behaviors;
+  const _ModerationTestSuiteScenario({required this.cfg, required this.subject, required this.author, this.quoteAuthor,  Map<String, List<String>> labels = const {},  Map<String, List<ModerationTestSuiteResultFlag>> behaviors = const {}}): _labels = labels,_behaviors = behaviors;
   factory _ModerationTestSuiteScenario.fromJson(Map<String, dynamic> json) => _$ModerationTestSuiteScenarioFromJson(json);
 
 @override final  String cfg;
@@ -249,16 +255,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationTestSuiteScenario&&(identical(other.cfg, cfg) || other.cfg == cfg)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.author, author) || other.author == author)&&(identical(other.quoteAuthor, quoteAuthor) || other.quoteAuthor == quoteAuthor)&&const DeepCollectionEquality().equals(other._labels, _labels)&&const DeepCollectionEquality().equals(other._behaviors, _behaviors));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationTestSuiteScenario&&(identical(other.cfg, cfg) || other.cfg == cfg)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.author, author) || other.author == author)&&(identical(other.quoteAuthor, quoteAuthor) || other.quoteAuthor == quoteAuthor)&&const DeepCollectionEquality().equals(other.labels, _labels)&&const DeepCollectionEquality().equals(other.behaviors, _behaviors));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cfg,subject,author,quoteAuthor,const DeepCollectionEquality().hash(_labels),const DeepCollectionEquality().hash(_behaviors));
+int get hashCode {
+    return Object.hash(runtimeType,cfg,subject,author,quoteAuthor,const DeepCollectionEquality().hash(_labels),const DeepCollectionEquality().hash(_behaviors));
+}
 
 @override
 String toString() {
-  return 'ModerationTestSuiteScenario(cfg: $cfg, subject: $subject, author: $author, quoteAuthor: $quoteAuthor, labels: $labels, behaviors: $behaviors)';
+    return 'ModerationTestSuiteScenario(cfg: $cfg, subject: $subject, author: $author, quoteAuthor: $quoteAuthor, labels: $labels, behaviors: $behaviors)';
 }
 
 

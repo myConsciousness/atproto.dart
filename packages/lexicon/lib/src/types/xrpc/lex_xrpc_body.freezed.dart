@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_xrpc_body.dart';
@@ -9,6 +9,7 @@ part of 'lex_xrpc_body.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LexXrpcBodyCopyWith<LexXrpcBody> get copyWith => _$LexXrpcBodyCopyWithImpl<LexX
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexXrpcBody&&(identical(other.description, description) || other.description == description)&&(identical(other.encoding, encoding) || other.encoding == encoding)&&(identical(other.schema, schema) || other.schema == schema));
+  final _this = this as LexXrpcBody;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexXrpcBody&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.encoding, _this.encoding) || other.encoding == _this.encoding)&&(identical(other.schema, _this.schema) || other.schema == _this.schema));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,description,encoding,schema);
+int get hashCode {
+  final _this = this as LexXrpcBody;
+  return Object.hash(runtimeType,_this.description,_this.encoding,_this.schema);
+}
 
 @override
 String toString() {
-  return 'LexXrpcBody(description: $description, encoding: $encoding, schema: $schema)';
+  final _this = this as LexXrpcBody;
+  return 'LexXrpcBody(description: ${_this.description}, encoding: ${_this.encoding}, schema: ${_this.schema})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LexXrpcBodyCopyWithImpl<$Res>
 /// Create a copy of LexXrpcBody
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? description = freezed,Object? encoding = null,Object? schema = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LexXrpcBody(
 description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String?,encoding: null == encoding ? _self.encoding : encoding // ignore: cast_nullable_to_non_nullable
 as String,schema: freezed == schema ? _self.schema : schema // ignore: cast_nullable_to_non_nullable
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexXrpcBody&&(identical(other.description, description) || other.description == description)&&(identical(other.encoding, encoding) || other.encoding == encoding)&&(identical(other.schema, schema) || other.schema == schema));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexXrpcBody&&(identical(other.description, description) || other.description == description)&&(identical(other.encoding, encoding) || other.encoding == encoding)&&(identical(other.schema, schema) || other.schema == schema));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,description,encoding,schema);
+int get hashCode {
+    return Object.hash(runtimeType,description,encoding,schema);
+}
 
 @override
 String toString() {
-  return 'LexXrpcBody(description: $description, encoding: $encoding, schema: $schema)';
+    return 'LexXrpcBody(description: $description, encoding: $encoding, schema: $schema)';
 }
 
 

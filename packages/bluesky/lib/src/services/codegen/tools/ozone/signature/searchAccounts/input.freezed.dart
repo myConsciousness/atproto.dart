@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $SignatureSearchAccountsInputCopyWith<SignatureSearchAccountsInput> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SignatureSearchAccountsInput&&const DeepCollectionEquality().equals(other.values, values)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.limit, limit) || other.limit == limit)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SignatureSearchAccountsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SignatureSearchAccountsInput&&const DeepCollectionEquality().equals(other.values, _this.values)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(values),cursor,limit,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SignatureSearchAccountsInput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.values),_this.cursor,_this.limit,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SignatureSearchAccountsInput(values: $values, cursor: $cursor, limit: $limit, \$unknown: ${$unknown})';
+  final _this = this as SignatureSearchAccountsInput;
+  return 'SignatureSearchAccountsInput(values: ${_this.values}, cursor: ${_this.cursor}, limit: ${_this.limit}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$SignatureSearchAccountsInputCopyWithImpl<$Res>
 /// Create a copy of SignatureSearchAccountsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? values = null,Object? cursor = freezed,Object? limit = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SignatureSearchAccountsInput(
 values: null == values ? _self.values : values // ignore: cast_nullable_to_non_nullable
 as List<String>,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.values,_that.cursor,_that.limit,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _SignatureSearchAccountsInput implements SignatureSearchAccountsInput {
-  const _SignatureSearchAccountsInput({required final  List<String> values, this.cursor, this.limit = 50, final  Map<String, dynamic>? $unknown}): _values = values,_$unknown = $unknown;
+  const _SignatureSearchAccountsInput({required  List<String> values, this.cursor, this.limit = 50,  Map<String, dynamic>? $unknown}): _values = values,_$unknown = $unknown;
   factory _SignatureSearchAccountsInput.fromJson(Map<String, dynamic> json) => _$SignatureSearchAccountsInputFromJson(json);
 
  final  List<String> _values;
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SignatureSearchAccountsInput&&const DeepCollectionEquality().equals(other._values, _values)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.limit, limit) || other.limit == limit)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SignatureSearchAccountsInput&&const DeepCollectionEquality().equals(other.values, _values)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.limit, limit) || other.limit == limit)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_values),cursor,limit,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_values),cursor,limit,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SignatureSearchAccountsInput(values: $values, cursor: $cursor, limit: $limit, \$unknown: ${$unknown})';
+    return 'SignatureSearchAccountsInput(values: $values, cursor: $cursor, limit: $limit, \$unknown: ${$unknown})';
 }
 
 

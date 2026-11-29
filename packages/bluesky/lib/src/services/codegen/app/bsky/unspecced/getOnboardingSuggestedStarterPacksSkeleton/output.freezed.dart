@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutputCopyWith<UnspeccedGetO
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput&&const DeepCollectionEquality().equals(other.starterPacks, starterPacks)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput&&const DeepCollectionEquality().equals(other.starterPacks, _this.starterPacks)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(starterPacks),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.starterPacks),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput(starterPacks: $starterPacks, \$unknown: ${$unknown})';
+  final _this = this as UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput;
+  return 'UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput(starterPacks: ${_this.starterPacks}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutputCopyWithImpl<$R
 /// Create a copy of UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? starterPacks = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput(
 starterPacks: null == starterPacks ? _self.starterPacks : starterPacks // ignore: cast_nullable_to_non_nullable
 as List<AtUri>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -210,7 +216,7 @@ return $default(_that.starterPacks,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput implements UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput {
-  const _UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput({@AtUriConverter() required final  List<AtUri> starterPacks, final  Map<String, dynamic>? $unknown}): _starterPacks = starterPacks,_$unknown = $unknown;
+  const _UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput({@AtUriConverter() required  List<AtUri> starterPacks,  Map<String, dynamic>? $unknown}): _starterPacks = starterPacks,_$unknown = $unknown;
   factory _UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput.fromJson(Map<String, dynamic> json) => _$UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutputFromJson(json);
 
  final  List<AtUri> _starterPacks;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput&&const DeepCollectionEquality().equals(other._starterPacks, _starterPacks)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput&&const DeepCollectionEquality().equals(other.starterPacks, _starterPacks)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_starterPacks),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_starterPacks),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput(starterPacks: $starterPacks, \$unknown: ${$unknown})';
+    return 'UnspeccedGetOnboardingSuggestedStarterPacksSkeletonOutput(starterPacks: $starterPacks, \$unknown: ${$unknown})';
 }
 
 

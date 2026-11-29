@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $NotificationDeclarationRecordCopyWith<NotificationDeclarationRecord> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationDeclarationRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.allowSubscriptions, allowSubscriptions) || other.allowSubscriptions == allowSubscriptions)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as NotificationDeclarationRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationDeclarationRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.allowSubscriptions, _this.allowSubscriptions) || other.allowSubscriptions == _this.allowSubscriptions)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,allowSubscriptions,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as NotificationDeclarationRecord;
+  return Object.hash(runtimeType,_this.$type,_this.allowSubscriptions,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'NotificationDeclarationRecord(\$type: ${$type}, allowSubscriptions: $allowSubscriptions, \$unknown: ${$unknown})';
+  final _this = this as NotificationDeclarationRecord;
+  return 'NotificationDeclarationRecord(\$type: ${_this.$type}, allowSubscriptions: ${_this.allowSubscriptions}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$NotificationDeclarationRecordCopyWithImpl<$Res>
 /// Create a copy of NotificationDeclarationRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? allowSubscriptions = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(NotificationDeclarationRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,allowSubscriptions: null == allowSubscriptions ? _self.allowSubscriptions : allowSubscriptions // ignore: cast_nullable_to_non_nullable
 as NotificationDeclarationAllowSubscriptions,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -221,7 +227,7 @@ return $default(_that.$type,_that.allowSubscriptions,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _NotificationDeclarationRecord implements NotificationDeclarationRecord {
-  const _NotificationDeclarationRecord({this.$type = 'app.bsky.notification.declaration', @NotificationDeclarationAllowSubscriptionsConverter() required this.allowSubscriptions, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _NotificationDeclarationRecord({this.$type = 'app.bsky.notification.declaration', @NotificationDeclarationAllowSubscriptionsConverter() required this.allowSubscriptions,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _NotificationDeclarationRecord.fromJson(Map<String, dynamic> json) => _$NotificationDeclarationRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -250,16 +256,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotificationDeclarationRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.allowSubscriptions, allowSubscriptions) || other.allowSubscriptions == allowSubscriptions)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotificationDeclarationRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.allowSubscriptions, allowSubscriptions) || other.allowSubscriptions == allowSubscriptions)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,allowSubscriptions,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,allowSubscriptions,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'NotificationDeclarationRecord(\$type: ${$type}, allowSubscriptions: $allowSubscriptions, \$unknown: ${$unknown})';
+    return 'NotificationDeclarationRecord(\$type: ${$type}, allowSubscriptions: $allowSubscriptions, \$unknown: ${$unknown})';
 }
 
 

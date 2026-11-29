@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -33,16 +34,21 @@ $QueueUpdateQueueInputCopyWith<QueueUpdateQueueInput> get copyWith => _$QueueUpd
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is QueueUpdateQueueInput&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.name, name) || other.name == name)&&(identical(other.enabled, enabled) || other.enabled == enabled)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.recommendedPolicies, recommendedPolicies)&&const DeepCollectionEquality().equals(other.recommendedLabels, recommendedLabels)&&(identical(other.strictAccess, strictAccess) || other.strictAccess == strictAccess)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as QueueUpdateQueueInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is QueueUpdateQueueInput&&(identical(other.queueId, _this.queueId) || other.queueId == _this.queueId)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.enabled, _this.enabled) || other.enabled == _this.enabled)&&(identical(other.description, _this.description) || other.description == _this.description)&&const DeepCollectionEquality().equals(other.recommendedPolicies, _this.recommendedPolicies)&&const DeepCollectionEquality().equals(other.recommendedLabels, _this.recommendedLabels)&&(identical(other.strictAccess, _this.strictAccess) || other.strictAccess == _this.strictAccess)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,queueId,name,enabled,description,const DeepCollectionEquality().hash(recommendedPolicies),const DeepCollectionEquality().hash(recommendedLabels),strictAccess,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as QueueUpdateQueueInput;
+  return Object.hash(runtimeType,_this.queueId,_this.name,_this.enabled,_this.description,const DeepCollectionEquality().hash(_this.recommendedPolicies),const DeepCollectionEquality().hash(_this.recommendedLabels),_this.strictAccess,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'QueueUpdateQueueInput(queueId: $queueId, name: $name, enabled: $enabled, description: $description, recommendedPolicies: $recommendedPolicies, recommendedLabels: $recommendedLabels, strictAccess: $strictAccess, \$unknown: ${$unknown})';
+  final _this = this as QueueUpdateQueueInput;
+  return 'QueueUpdateQueueInput(queueId: ${_this.queueId}, name: ${_this.name}, enabled: ${_this.enabled}, description: ${_this.description}, recommendedPolicies: ${_this.recommendedPolicies}, recommendedLabels: ${_this.recommendedLabels}, strictAccess: ${_this.strictAccess}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -71,7 +77,7 @@ class _$QueueUpdateQueueInputCopyWithImpl<$Res>
 /// Create a copy of QueueUpdateQueueInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? queueId = null,Object? name = freezed,Object? enabled = freezed,Object? description = freezed,Object? recommendedPolicies = freezed,Object? recommendedLabels = freezed,Object? strictAccess = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(QueueUpdateQueueInput(
 queueId: null == queueId ? _self.queueId : queueId // ignore: cast_nullable_to_non_nullable
 as int,name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String?,enabled: freezed == enabled ? _self.enabled : enabled // ignore: cast_nullable_to_non_nullable
@@ -221,7 +227,7 @@ return $default(_that.queueId,_that.name,_that.enabled,_that.description,_that.r
 
 @JsonSerializable(includeIfNull: false)
 class _QueueUpdateQueueInput implements QueueUpdateQueueInput {
-  const _QueueUpdateQueueInput({required this.queueId, this.name, this.enabled, this.description, final  List<String>? recommendedPolicies, final  List<String>? recommendedLabels, this.strictAccess, final  Map<String, dynamic>? $unknown}): _recommendedPolicies = recommendedPolicies,_recommendedLabels = recommendedLabels,_$unknown = $unknown;
+  const _QueueUpdateQueueInput({required this.queueId, this.name, this.enabled, this.description,  List<String>? recommendedPolicies,  List<String>? recommendedLabels, this.strictAccess,  Map<String, dynamic>? $unknown}): _recommendedPolicies = recommendedPolicies,_recommendedLabels = recommendedLabels,_$unknown = $unknown;
   factory _QueueUpdateQueueInput.fromJson(Map<String, dynamic> json) => _$QueueUpdateQueueInputFromJson(json);
 
 /// ID of the queue to update
@@ -275,16 +281,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _QueueUpdateQueueInput&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.name, name) || other.name == name)&&(identical(other.enabled, enabled) || other.enabled == enabled)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other._recommendedPolicies, _recommendedPolicies)&&const DeepCollectionEquality().equals(other._recommendedLabels, _recommendedLabels)&&(identical(other.strictAccess, strictAccess) || other.strictAccess == strictAccess)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _QueueUpdateQueueInput&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.name, name) || other.name == name)&&(identical(other.enabled, enabled) || other.enabled == enabled)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.recommendedPolicies, _recommendedPolicies)&&const DeepCollectionEquality().equals(other.recommendedLabels, _recommendedLabels)&&(identical(other.strictAccess, strictAccess) || other.strictAccess == strictAccess)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,queueId,name,enabled,description,const DeepCollectionEquality().hash(_recommendedPolicies),const DeepCollectionEquality().hash(_recommendedLabels),strictAccess,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,queueId,name,enabled,description,const DeepCollectionEquality().hash(_recommendedPolicies),const DeepCollectionEquality().hash(_recommendedLabels),strictAccess,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'QueueUpdateQueueInput(queueId: $queueId, name: $name, enabled: $enabled, description: $description, recommendedPolicies: $recommendedPolicies, recommendedLabels: $recommendedLabels, strictAccess: $strictAccess, \$unknown: ${$unknown})';
+    return 'QueueUpdateQueueInput(queueId: $queueId, name: $name, enabled: $enabled, description: $description, recommendedPolicies: $recommendedPolicies, recommendedLabels: $recommendedLabels, strictAccess: $strictAccess, \$unknown: ${$unknown})';
 }
 
 

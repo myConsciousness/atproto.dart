@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'mod_event_label.dart';
@@ -9,6 +9,7 @@ part of 'mod_event_label.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ModEventLabelCopyWith<ModEventLabel> get copyWith => _$ModEventLabelCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventLabel&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other.createLabelVals, createLabelVals)&&const DeepCollectionEquality().equals(other.negateLabelVals, negateLabelVals)&&(identical(other.durationInHours, durationInHours) || other.durationInHours == durationInHours)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModEventLabel;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventLabel&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&const DeepCollectionEquality().equals(other.createLabelVals, _this.createLabelVals)&&const DeepCollectionEquality().equals(other.negateLabelVals, _this.negateLabelVals)&&(identical(other.durationInHours, _this.durationInHours) || other.durationInHours == _this.durationInHours)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,const DeepCollectionEquality().hash(createLabelVals),const DeepCollectionEquality().hash(negateLabelVals),durationInHours,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModEventLabel;
+  return Object.hash(runtimeType,_this.$type,_this.comment,const DeepCollectionEquality().hash(_this.createLabelVals),const DeepCollectionEquality().hash(_this.negateLabelVals),_this.durationInHours,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventLabel(\$type: ${$type}, comment: $comment, createLabelVals: $createLabelVals, negateLabelVals: $negateLabelVals, durationInHours: $durationInHours, \$unknown: ${$unknown})';
+  final _this = this as ModEventLabel;
+  return 'ModEventLabel(\$type: ${_this.$type}, comment: ${_this.comment}, createLabelVals: ${_this.createLabelVals}, negateLabelVals: ${_this.negateLabelVals}, durationInHours: ${_this.durationInHours}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ModEventLabelCopyWithImpl<$Res>
 /// Create a copy of ModEventLabel
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? comment = freezed,Object? createLabelVals = null,Object? negateLabelVals = null,Object? durationInHours = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModEventLabel(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,comment: freezed == comment ? _self.comment : comment // ignore: cast_nullable_to_non_nullable
 as String?,createLabelVals: null == createLabelVals ? _self.createLabelVals : createLabelVals // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.$type,_that.comment,_that.createLabelVals,_that.negateLabe
 
 @JsonSerializable(includeIfNull: false)
 class _ModEventLabel implements ModEventLabel {
-  const _ModEventLabel({this.$type = 'tools.ozone.moderation.defs#modEventLabel', this.comment, required final  List<String> createLabelVals, required final  List<String> negateLabelVals, this.durationInHours, final  Map<String, dynamic>? $unknown}): _createLabelVals = createLabelVals,_negateLabelVals = negateLabelVals,_$unknown = $unknown;
+  const _ModEventLabel({this.$type = 'tools.ozone.moderation.defs#modEventLabel', this.comment, required  List<String> createLabelVals, required  List<String> negateLabelVals, this.durationInHours,  Map<String, dynamic>? $unknown}): _createLabelVals = createLabelVals,_negateLabelVals = negateLabelVals,_$unknown = $unknown;
   factory _ModEventLabel.fromJson(Map<String, dynamic> json) => _$ModEventLabelFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -259,16 +265,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventLabel&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other._createLabelVals, _createLabelVals)&&const DeepCollectionEquality().equals(other._negateLabelVals, _negateLabelVals)&&(identical(other.durationInHours, durationInHours) || other.durationInHours == durationInHours)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventLabel&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other.createLabelVals, _createLabelVals)&&const DeepCollectionEquality().equals(other.negateLabelVals, _negateLabelVals)&&(identical(other.durationInHours, durationInHours) || other.durationInHours == durationInHours)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,const DeepCollectionEquality().hash(_createLabelVals),const DeepCollectionEquality().hash(_negateLabelVals),durationInHours,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,comment,const DeepCollectionEquality().hash(_createLabelVals),const DeepCollectionEquality().hash(_negateLabelVals),durationInHours,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventLabel(\$type: ${$type}, comment: $comment, createLabelVals: $createLabelVals, negateLabelVals: $negateLabelVals, durationInHours: $durationInHours, \$unknown: ${$unknown})';
+    return 'ModEventLabel(\$type: ${$type}, comment: $comment, createLabelVals: $createLabelVals, negateLabelVals: $negateLabelVals, durationInHours: $durationInHours, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'subject_view.dart';
@@ -9,6 +9,7 @@ part of 'subject_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $SubjectViewCopyWith<SubjectView> get copyWith => _$SubjectViewCopyWithImpl<Subj
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SubjectView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.type, type) || other.type == type)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.status, status) || other.status == status)&&(identical(other.repo, repo) || other.repo == repo)&&(identical(other.profile, profile) || other.profile == profile)&&(identical(other.record, record) || other.record == record)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SubjectView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SubjectView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.repo, _this.repo) || other.repo == _this.repo)&&(identical(other.profile, _this.profile) || other.profile == _this.profile)&&(identical(other.record, _this.record) || other.record == _this.record)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,type,subject,status,repo,profile,record,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SubjectView;
+  return Object.hash(runtimeType,_this.$type,_this.type,_this.subject,_this.status,_this.repo,_this.profile,_this.record,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SubjectView(\$type: ${$type}, type: $type, subject: $subject, status: $status, repo: $repo, profile: $profile, record: $record, \$unknown: ${$unknown})';
+  final _this = this as SubjectView;
+  return 'SubjectView(\$type: ${_this.$type}, type: ${_this.type}, subject: ${_this.subject}, status: ${_this.status}, repo: ${_this.repo}, profile: ${_this.profile}, record: ${_this.record}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -52,7 +58,7 @@ $Res call({
 });
 
 
-$SubjectTypeCopyWith<$Res> get type;$SubjectStatusViewCopyWith<$Res>? get status;$RepoViewDetailCopyWith<$Res>? get repo;$USubjectViewProfileCopyWith<$Res>? get profile;$RecordViewDetailCopyWith<$Res>? get record;
+$SubjectTypeCopyWith<$Res> get type;$SubjectStatusViewCopyWith<$Res>? get status;$RepoViewDetailCopyWith<$Res>? get repo;$RecordViewDetailCopyWith<$Res>? get record;
 
 }
 /// @nodoc
@@ -66,7 +72,7 @@ class _$SubjectViewCopyWithImpl<$Res>
 /// Create a copy of SubjectView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? type = null,Object? subject = null,Object? status = freezed,Object? repo = freezed,Object? profile = freezed,Object? record = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SubjectView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as SubjectType,subject: null == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
@@ -110,18 +116,6 @@ $RepoViewDetailCopyWith<$Res>? get repo {
 
   return $RepoViewDetailCopyWith<$Res>(_self.repo!, (value) {
     return _then(_self.copyWith(repo: value));
-  });
-}/// Create a copy of SubjectView
-/// with the given fields replaced by the non-null parameter values.
-@override
-@pragma('vm:prefer-inline')
-$USubjectViewProfileCopyWith<$Res>? get profile {
-    if (_self.profile == null) {
-    return null;
-  }
-
-  return $USubjectViewProfileCopyWith<$Res>(_self.profile!, (value) {
-    return _then(_self.copyWith(profile: value));
   });
 }/// Create a copy of SubjectView
 /// with the given fields replaced by the non-null parameter values.
@@ -273,7 +267,7 @@ return $default(_that.$type,_that.type,_that.subject,_that.status,_that.repo,_th
 
 @JsonSerializable(includeIfNull: false)
 class _SubjectView implements SubjectView {
-  const _SubjectView({this.$type = 'tools.ozone.moderation.defs#subjectView', @SubjectTypeConverter() required this.type, required this.subject, @SubjectStatusViewConverter() this.status, @RepoViewDetailConverter() this.repo, @USubjectViewProfileConverter() this.profile, @RecordViewDetailConverter() this.record, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SubjectView({this.$type = 'tools.ozone.moderation.defs#subjectView', @SubjectTypeConverter() required this.type, required this.subject, @SubjectStatusViewConverter() this.status, @RepoViewDetailConverter() this.repo, @USubjectViewProfileConverter() this.profile, @RecordViewDetailConverter() this.record,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SubjectView.fromJson(Map<String, dynamic> json) => _$SubjectViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -306,16 +300,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SubjectView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.type, type) || other.type == type)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.status, status) || other.status == status)&&(identical(other.repo, repo) || other.repo == repo)&&(identical(other.profile, profile) || other.profile == profile)&&(identical(other.record, record) || other.record == record)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SubjectView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.type, type) || other.type == type)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.status, status) || other.status == status)&&(identical(other.repo, repo) || other.repo == repo)&&(identical(other.profile, profile) || other.profile == profile)&&(identical(other.record, record) || other.record == record)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,type,subject,status,repo,profile,record,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,type,subject,status,repo,profile,record,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SubjectView(\$type: ${$type}, type: $type, subject: $subject, status: $status, repo: $repo, profile: $profile, record: $record, \$unknown: ${$unknown})';
+    return 'SubjectView(\$type: ${$type}, type: $type, subject: $subject, status: $status, repo: $repo, profile: $profile, record: $record, \$unknown: ${$unknown})';
 }
 
 
@@ -330,7 +326,7 @@ $Res call({
 });
 
 
-@override $SubjectTypeCopyWith<$Res> get type;@override $SubjectStatusViewCopyWith<$Res>? get status;@override $RepoViewDetailCopyWith<$Res>? get repo;@override $USubjectViewProfileCopyWith<$Res>? get profile;@override $RecordViewDetailCopyWith<$Res>? get record;
+@override $SubjectTypeCopyWith<$Res> get type;@override $SubjectStatusViewCopyWith<$Res>? get status;@override $RepoViewDetailCopyWith<$Res>? get repo;@override $RecordViewDetailCopyWith<$Res>? get record;
 
 }
 /// @nodoc
@@ -389,18 +385,6 @@ $RepoViewDetailCopyWith<$Res>? get repo {
 
   return $RepoViewDetailCopyWith<$Res>(_self.repo!, (value) {
     return _then(_self.copyWith(repo: value));
-  });
-}/// Create a copy of SubjectView
-/// with the given fields replaced by the non-null parameter values.
-@override
-@pragma('vm:prefer-inline')
-$USubjectViewProfileCopyWith<$Res>? get profile {
-    if (_self.profile == null) {
-    return null;
-  }
-
-  return $USubjectViewProfileCopyWith<$Res>(_self.profile!, (value) {
-    return _then(_self.copyWith(profile: value));
   });
 }/// Create a copy of SubjectView
 /// with the given fields replaced by the non-null parameter values.

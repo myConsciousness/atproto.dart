@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_subject_status_view_subject.dart';
@@ -9,6 +9,7 @@ part of 'union_subject_status_view_subject.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$USubjectStatusViewSubject {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectStatusViewSubject&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as USubjectStatusViewSubject;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectStatusViewSubject&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as USubjectStatusViewSubject;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'USubjectStatusViewSubject(data: $data)';
+  final _this = this as USubjectStatusViewSubject;
+  return 'USubjectStatusViewSubject(data: ${_this.data})';
 }
 
 
@@ -208,16 +214,18 @@ $USubjectStatusViewSubjectRepoRefCopyWith<USubjectStatusViewSubjectRepoRef> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectStatusViewSubjectRepoRef&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectStatusViewSubjectRepoRef&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USubjectStatusViewSubject.repoRef(data: $data)';
+    return 'USubjectStatusViewSubject.repoRef(data: $data)';
 }
 
 
@@ -283,16 +291,18 @@ $USubjectStatusViewSubjectRepoStrongRefCopyWith<USubjectStatusViewSubjectRepoStr
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectStatusViewSubjectRepoStrongRef&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectStatusViewSubjectRepoStrongRef&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USubjectStatusViewSubject.repoStrongRef(data: $data)';
+    return 'USubjectStatusViewSubject.repoStrongRef(data: $data)';
 }
 
 
@@ -358,16 +368,18 @@ $USubjectStatusViewSubjectMessageRefCopyWith<USubjectStatusViewSubjectMessageRef
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectStatusViewSubjectMessageRef&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectStatusViewSubjectMessageRef&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USubjectStatusViewSubject.messageRef(data: $data)';
+    return 'USubjectStatusViewSubject.messageRef(data: $data)';
 }
 
 
@@ -433,16 +445,18 @@ $USubjectStatusViewSubjectConvoRefCopyWith<USubjectStatusViewSubjectConvoRef> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectStatusViewSubjectConvoRef&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectStatusViewSubjectConvoRef&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USubjectStatusViewSubject.convoRef(data: $data)';
+    return 'USubjectStatusViewSubject.convoRef(data: $data)';
 }
 
 
@@ -493,7 +507,7 @@ $ConvoRefCopyWith<$Res> get data {
 
 
 class USubjectStatusViewSubjectUnknown extends USubjectStatusViewSubject {
-  const USubjectStatusViewSubjectUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const USubjectStatusViewSubjectUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -514,16 +528,18 @@ $USubjectStatusViewSubjectUnknownCopyWith<USubjectStatusViewSubjectUnknown> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectStatusViewSubjectUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectStatusViewSubjectUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'USubjectStatusViewSubject.unknown(data: $data)';
+    return 'USubjectStatusViewSubject.unknown(data: $data)';
 }
 
 

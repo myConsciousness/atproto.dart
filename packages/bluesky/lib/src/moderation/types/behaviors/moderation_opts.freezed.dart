@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'moderation_opts.dart';
@@ -9,6 +9,7 @@ part of 'moderation_opts.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -27,16 +28,21 @@ $ModerationOptsCopyWith<ModerationOpts> get copyWith => _$ModerationOptsCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationOpts&&(identical(other.userDid, userDid) || other.userDid == userDid)&&(identical(other.prefs, prefs) || other.prefs == prefs)&&const DeepCollectionEquality().equals(other.labelDefs, labelDefs)&&(identical(other.behaviors, behaviors) || other.behaviors == behaviors));
+  final _this = this as ModerationOpts;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationOpts&&(identical(other.userDid, _this.userDid) || other.userDid == _this.userDid)&&(identical(other.prefs, _this.prefs) || other.prefs == _this.prefs)&&const DeepCollectionEquality().equals(other.labelDefs, _this.labelDefs)&&(identical(other.behaviors, _this.behaviors) || other.behaviors == _this.behaviors));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,userDid,prefs,const DeepCollectionEquality().hash(labelDefs),behaviors);
+int get hashCode {
+  final _this = this as ModerationOpts;
+  return Object.hash(runtimeType,_this.userDid,_this.prefs,const DeepCollectionEquality().hash(_this.labelDefs),_this.behaviors);
+}
 
 @override
 String toString() {
-  return 'ModerationOpts(userDid: $userDid, prefs: $prefs, labelDefs: $labelDefs, behaviors: $behaviors)';
+  final _this = this as ModerationOpts;
+  return 'ModerationOpts(userDid: ${_this.userDid}, prefs: ${_this.prefs}, labelDefs: ${_this.labelDefs}, behaviors: ${_this.behaviors})';
 }
 
 
@@ -65,7 +71,7 @@ class _$ModerationOptsCopyWithImpl<$Res>
 /// Create a copy of ModerationOpts
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? userDid = freezed,Object? prefs = null,Object? labelDefs = null,Object? behaviors = null,}) {
-  return _then(_self.copyWith(
+  return _then(ModerationOpts(
 userDid: freezed == userDid ? _self.userDid : userDid // ignore: cast_nullable_to_non_nullable
 as String?,prefs: null == prefs ? _self.prefs : prefs // ignore: cast_nullable_to_non_nullable
 as ModerationPrefs,labelDefs: null == labelDefs ? _self.labelDefs : labelDefs // ignore: cast_nullable_to_non_nullable
@@ -220,7 +226,7 @@ return $default(_that.userDid,_that.prefs,_that.labelDefs,_that.behaviors);case 
 
 
 class _ModerationOpts implements ModerationOpts {
-  const _ModerationOpts({this.userDid, required this.prefs, final  Map<String, List<InterpretedLabelValueDefinition>> labelDefs = const {}, this.behaviors = const ModerationBehaviors()}): _labelDefs = labelDefs;
+  const _ModerationOpts({this.userDid, required this.prefs,  Map<String, List<InterpretedLabelValueDefinition>> labelDefs = const {}, this.behaviors = const ModerationBehaviors()}): _labelDefs = labelDefs;
   
 
 @override final  String? userDid;
@@ -246,16 +252,18 @@ _$ModerationOptsCopyWith<_ModerationOpts> get copyWith => __$ModerationOptsCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationOpts&&(identical(other.userDid, userDid) || other.userDid == userDid)&&(identical(other.prefs, prefs) || other.prefs == prefs)&&const DeepCollectionEquality().equals(other._labelDefs, _labelDefs)&&(identical(other.behaviors, behaviors) || other.behaviors == behaviors));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationOpts&&(identical(other.userDid, userDid) || other.userDid == userDid)&&(identical(other.prefs, prefs) || other.prefs == prefs)&&const DeepCollectionEquality().equals(other.labelDefs, _labelDefs)&&(identical(other.behaviors, behaviors) || other.behaviors == behaviors));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,userDid,prefs,const DeepCollectionEquality().hash(_labelDefs),behaviors);
+int get hashCode {
+    return Object.hash(runtimeType,userDid,prefs,const DeepCollectionEquality().hash(_labelDefs),behaviors);
+}
 
 @override
 String toString() {
-  return 'ModerationOpts(userDid: $userDid, prefs: $prefs, labelDefs: $labelDefs, behaviors: $behaviors)';
+    return 'ModerationOpts(userDid: $userDid, prefs: $prefs, labelDefs: $labelDefs, behaviors: $behaviors)';
 }
 
 

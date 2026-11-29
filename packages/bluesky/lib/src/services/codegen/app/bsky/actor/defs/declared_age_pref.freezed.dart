@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'declared_age_pref.dart';
@@ -9,6 +9,7 @@ part of 'declared_age_pref.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $DeclaredAgePrefCopyWith<DeclaredAgePref> get copyWith => _$DeclaredAgePrefCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DeclaredAgePref&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.isOverAge13, isOverAge13) || other.isOverAge13 == isOverAge13)&&(identical(other.isOverAge16, isOverAge16) || other.isOverAge16 == isOverAge16)&&(identical(other.isOverAge18, isOverAge18) || other.isOverAge18 == isOverAge18)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as DeclaredAgePref;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DeclaredAgePref&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.isOverAge13, _this.isOverAge13) || other.isOverAge13 == _this.isOverAge13)&&(identical(other.isOverAge16, _this.isOverAge16) || other.isOverAge16 == _this.isOverAge16)&&(identical(other.isOverAge18, _this.isOverAge18) || other.isOverAge18 == _this.isOverAge18)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,isOverAge13,isOverAge16,isOverAge18,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as DeclaredAgePref;
+  return Object.hash(runtimeType,_this.$type,_this.isOverAge13,_this.isOverAge16,_this.isOverAge18,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'DeclaredAgePref(\$type: ${$type}, isOverAge13: $isOverAge13, isOverAge16: $isOverAge16, isOverAge18: $isOverAge18, \$unknown: ${$unknown})';
+  final _this = this as DeclaredAgePref;
+  return 'DeclaredAgePref(\$type: ${_this.$type}, isOverAge13: ${_this.isOverAge13}, isOverAge16: ${_this.isOverAge16}, isOverAge18: ${_this.isOverAge18}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$DeclaredAgePrefCopyWithImpl<$Res>
 /// Create a copy of DeclaredAgePref
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? isOverAge13 = freezed,Object? isOverAge16 = freezed,Object? isOverAge18 = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(DeclaredAgePref(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,isOverAge13: freezed == isOverAge13 ? _self.isOverAge13 : isOverAge13 // ignore: cast_nullable_to_non_nullable
 as bool?,isOverAge16: freezed == isOverAge16 ? _self.isOverAge16 : isOverAge16 // ignore: cast_nullable_to_non_nullable
@@ -216,7 +222,7 @@ return $default(_that.$type,_that.isOverAge13,_that.isOverAge16,_that.isOverAge1
 
 @JsonSerializable(includeIfNull: false)
 class _DeclaredAgePref implements DeclaredAgePref {
-  const _DeclaredAgePref({this.$type = 'app.bsky.actor.defs#declaredAgePref', this.isOverAge13, this.isOverAge16, this.isOverAge18, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _DeclaredAgePref({this.$type = 'app.bsky.actor.defs#declaredAgePref', this.isOverAge13, this.isOverAge16, this.isOverAge18,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _DeclaredAgePref.fromJson(Map<String, dynamic> json) => _$DeclaredAgePrefFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -249,16 +255,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DeclaredAgePref&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.isOverAge13, isOverAge13) || other.isOverAge13 == isOverAge13)&&(identical(other.isOverAge16, isOverAge16) || other.isOverAge16 == isOverAge16)&&(identical(other.isOverAge18, isOverAge18) || other.isOverAge18 == isOverAge18)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _DeclaredAgePref&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.isOverAge13, isOverAge13) || other.isOverAge13 == isOverAge13)&&(identical(other.isOverAge16, isOverAge16) || other.isOverAge16 == isOverAge16)&&(identical(other.isOverAge18, isOverAge18) || other.isOverAge18 == isOverAge18)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,isOverAge13,isOverAge16,isOverAge18,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,isOverAge13,isOverAge16,isOverAge18,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'DeclaredAgePref(\$type: ${$type}, isOverAge13: $isOverAge13, isOverAge16: $isOverAge16, isOverAge18: $isOverAge18, \$unknown: ${$unknown})';
+    return 'DeclaredAgePref(\$type: ${$type}, isOverAge13: $isOverAge13, isOverAge16: $isOverAge16, isOverAge18: $isOverAge18, \$unknown: ${$unknown})';
 }
 
 

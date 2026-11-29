@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_main_message.dart';
@@ -9,6 +9,7 @@ part of 'union_main_message.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$USyncSubscribeReposMessage {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USyncSubscribeReposMessage&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as USyncSubscribeReposMessage;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is USyncSubscribeReposMessage&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as USyncSubscribeReposMessage;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'USyncSubscribeReposMessage(data: $data)';
+  final _this = this as USyncSubscribeReposMessage;
+  return 'USyncSubscribeReposMessage(data: ${_this.data})';
 }
 
 
@@ -214,16 +220,18 @@ $USyncSubscribeReposMessageCommitCopyWith<USyncSubscribeReposMessageCommit> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USyncSubscribeReposMessageCommit&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USyncSubscribeReposMessageCommit&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USyncSubscribeReposMessage.commit(data: $data)';
+    return 'USyncSubscribeReposMessage.commit(data: $data)';
 }
 
 
@@ -289,16 +297,18 @@ $USyncSubscribeReposMessageSyncCopyWith<USyncSubscribeReposMessageSync> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USyncSubscribeReposMessageSync&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USyncSubscribeReposMessageSync&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USyncSubscribeReposMessage.sync(data: $data)';
+    return 'USyncSubscribeReposMessage.sync(data: $data)';
 }
 
 
@@ -364,16 +374,18 @@ $USyncSubscribeReposMessageIdentityCopyWith<USyncSubscribeReposMessageIdentity> 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USyncSubscribeReposMessageIdentity&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USyncSubscribeReposMessageIdentity&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USyncSubscribeReposMessage.identity(data: $data)';
+    return 'USyncSubscribeReposMessage.identity(data: $data)';
 }
 
 
@@ -439,16 +451,18 @@ $USyncSubscribeReposMessageAccountCopyWith<USyncSubscribeReposMessageAccount> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USyncSubscribeReposMessageAccount&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USyncSubscribeReposMessageAccount&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USyncSubscribeReposMessage.account(data: $data)';
+    return 'USyncSubscribeReposMessage.account(data: $data)';
 }
 
 
@@ -514,16 +528,18 @@ $USyncSubscribeReposMessageInfoCopyWith<USyncSubscribeReposMessageInfo> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USyncSubscribeReposMessageInfo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USyncSubscribeReposMessageInfo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USyncSubscribeReposMessage.info(data: $data)';
+    return 'USyncSubscribeReposMessage.info(data: $data)';
 }
 
 
@@ -574,7 +590,7 @@ $InfoCopyWith<$Res> get data {
 
 
 class USyncSubscribeReposMessageUnknown extends USyncSubscribeReposMessage {
-  const USyncSubscribeReposMessageUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const USyncSubscribeReposMessageUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -595,16 +611,18 @@ $USyncSubscribeReposMessageUnknownCopyWith<USyncSubscribeReposMessageUnknown> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USyncSubscribeReposMessageUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USyncSubscribeReposMessageUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'USyncSubscribeReposMessage.unknown(data: $data)';
+    return 'USyncSubscribeReposMessage.unknown(data: $data)';
 }
 
 

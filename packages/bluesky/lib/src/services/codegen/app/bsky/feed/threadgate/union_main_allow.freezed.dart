@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_main_allow.dart';
@@ -9,6 +9,7 @@ part of 'union_main_allow.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UFeedThreadgateAllow {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedThreadgateAllow&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UFeedThreadgateAllow;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedThreadgateAllow&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UFeedThreadgateAllow;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UFeedThreadgateAllow(data: $data)';
+  final _this = this as UFeedThreadgateAllow;
+  return 'UFeedThreadgateAllow(data: ${_this.data})';
 }
 
 
@@ -208,16 +214,18 @@ $UFeedThreadgateAllowMentionRuleCopyWith<UFeedThreadgateAllowMentionRule> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedThreadgateAllowMentionRule&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedThreadgateAllowMentionRule&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UFeedThreadgateAllow.mentionRule(data: $data)';
+    return 'UFeedThreadgateAllow.mentionRule(data: $data)';
 }
 
 
@@ -283,16 +291,18 @@ $UFeedThreadgateAllowFollowerRuleCopyWith<UFeedThreadgateAllowFollowerRule> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedThreadgateAllowFollowerRule&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedThreadgateAllowFollowerRule&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UFeedThreadgateAllow.followerRule(data: $data)';
+    return 'UFeedThreadgateAllow.followerRule(data: $data)';
 }
 
 
@@ -358,16 +368,18 @@ $UFeedThreadgateAllowFollowingRuleCopyWith<UFeedThreadgateAllowFollowingRule> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedThreadgateAllowFollowingRule&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedThreadgateAllowFollowingRule&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UFeedThreadgateAllow.followingRule(data: $data)';
+    return 'UFeedThreadgateAllow.followingRule(data: $data)';
 }
 
 
@@ -433,16 +445,18 @@ $UFeedThreadgateAllowListRuleCopyWith<UFeedThreadgateAllowListRule> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedThreadgateAllowListRule&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedThreadgateAllowListRule&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UFeedThreadgateAllow.listRule(data: $data)';
+    return 'UFeedThreadgateAllow.listRule(data: $data)';
 }
 
 
@@ -493,7 +507,7 @@ $ListRuleCopyWith<$Res> get data {
 
 
 class UFeedThreadgateAllowUnknown extends UFeedThreadgateAllow {
-  const UFeedThreadgateAllowUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UFeedThreadgateAllowUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -514,16 +528,18 @@ $UFeedThreadgateAllowUnknownCopyWith<UFeedThreadgateAllowUnknown> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedThreadgateAllowUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedThreadgateAllowUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UFeedThreadgateAllow.unknown(data: $data)';
+    return 'UFeedThreadgateAllow.unknown(data: $data)';
 }
 
 

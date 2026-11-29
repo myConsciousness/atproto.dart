@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'activity_subject.dart';
@@ -9,6 +9,7 @@ part of 'activity_subject.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $ActivitySubjectCopyWith<ActivitySubject> get copyWith => _$ActivitySubjectCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivitySubject&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.viewerState, viewerState) || other.viewerState == viewerState)&&(identical(other.bskyPostRef, bskyPostRef) || other.bskyPostRef == bskyPostRef)&&(identical(other.viewBskyPost, viewBskyPost) || other.viewBskyPost == viewBskyPost)&&(identical(other.view, view) || other.view == view)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ActivitySubject;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivitySubject&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.viewerState, _this.viewerState) || other.viewerState == _this.viewerState)&&(identical(other.bskyPostRef, _this.bskyPostRef) || other.bskyPostRef == _this.bskyPostRef)&&(identical(other.viewBskyPost, _this.viewBskyPost) || other.viewBskyPost == _this.viewBskyPost)&&(identical(other.view, _this.view) || other.view == _this.view)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,viewerState,bskyPostRef,viewBskyPost,view,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ActivitySubject;
+  return Object.hash(runtimeType,_this.$type,_this.uri,_this.viewerState,_this.bskyPostRef,_this.viewBskyPost,_this.view,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ActivitySubject(\$type: ${$type}, uri: $uri, viewerState: $viewerState, bskyPostRef: $bskyPostRef, viewBskyPost: $viewBskyPost, view: $view, \$unknown: ${$unknown})';
+  final _this = this as ActivitySubject;
+  return 'ActivitySubject(\$type: ${_this.$type}, uri: ${_this.uri}, viewerState: ${_this.viewerState}, bskyPostRef: ${_this.bskyPostRef}, viewBskyPost: ${_this.viewBskyPost}, view: ${_this.view}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$ActivitySubjectCopyWithImpl<$Res>
 /// Create a copy of ActivitySubject
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = null,Object? viewerState = null,Object? bskyPostRef = freezed,Object? viewBskyPost = freezed,Object? view = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ActivitySubject(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as AtUri,viewerState: null == viewerState ? _self.viewerState : viewerState // ignore: cast_nullable_to_non_nullable
@@ -259,7 +265,7 @@ return $default(_that.$type,_that.uri,_that.viewerState,_that.bskyPostRef,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _ActivitySubject implements ActivitySubject {
-  const _ActivitySubject({this.$type = 'app.bsky.unspecced.getAtmosphereTimeline#activitySubject', @AtUriConverter() required this.uri, @ViewerStateConverter() required this.viewerState, @RepoStrongRefConverter() this.bskyPostRef, @PostViewConverter() this.viewBskyPost, @UActivitySubjectViewConverter() required this.view, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ActivitySubject({this.$type = 'app.bsky.unspecced.getAtmosphereTimeline#activitySubject', @AtUriConverter() required this.uri, @ViewerStateConverter() required this.viewerState, @RepoStrongRefConverter() this.bskyPostRef, @PostViewConverter() this.viewBskyPost, @UActivitySubjectViewConverter() required this.view,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ActivitySubject.fromJson(Map<String, dynamic> json) => _$ActivitySubjectFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -293,16 +299,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActivitySubject&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.viewerState, viewerState) || other.viewerState == viewerState)&&(identical(other.bskyPostRef, bskyPostRef) || other.bskyPostRef == bskyPostRef)&&(identical(other.viewBskyPost, viewBskyPost) || other.viewBskyPost == viewBskyPost)&&(identical(other.view, view) || other.view == view)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActivitySubject&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.viewerState, viewerState) || other.viewerState == viewerState)&&(identical(other.bskyPostRef, bskyPostRef) || other.bskyPostRef == bskyPostRef)&&(identical(other.viewBskyPost, viewBskyPost) || other.viewBskyPost == viewBskyPost)&&(identical(other.view, view) || other.view == view)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,viewerState,bskyPostRef,viewBskyPost,view,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,uri,viewerState,bskyPostRef,viewBskyPost,view,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ActivitySubject(\$type: ${$type}, uri: $uri, viewerState: $viewerState, bskyPostRef: $bskyPostRef, viewBskyPost: $viewBskyPost, view: $view, \$unknown: ${$unknown})';
+    return 'ActivitySubject(\$type: ${$type}, uri: $uri, viewerState: $viewerState, bskyPostRef: $bskyPostRef, viewBskyPost: $viewBskyPost, view: $view, \$unknown: ${$unknown})';
 }
 
 

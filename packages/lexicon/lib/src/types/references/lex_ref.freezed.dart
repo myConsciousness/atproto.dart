@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_ref.dart';
@@ -9,6 +9,7 @@ part of 'lex_ref.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LexRefCopyWith<LexRef> get copyWith => _$LexRefCopyWithImpl<LexRef>(this as Lex
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexRef&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.ref, ref) || other.ref == ref));
+  final _this = this as LexRef;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexRef&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.ref, _this.ref) || other.ref == _this.ref));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,ref);
+int get hashCode {
+  final _this = this as LexRef;
+  return Object.hash(runtimeType,_this.type,_this.description,_this.ref);
+}
 
 @override
 String toString() {
-  return 'LexRef(type: $type, description: $description, ref: $ref)';
+  final _this = this as LexRef;
+  return 'LexRef(type: ${_this.type}, description: ${_this.description}, ref: ${_this.ref})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LexRefCopyWithImpl<$Res>
 /// Create a copy of LexRef
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? type = null,Object? description = freezed,Object? ref = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LexRef(
 type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as String,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String?,ref: freezed == ref ? _self.ref : ref // ignore: cast_nullable_to_non_nullable
@@ -231,16 +237,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexRef&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.ref, ref) || other.ref == ref));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexRef&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.ref, ref) || other.ref == ref));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,ref);
+int get hashCode {
+    return Object.hash(runtimeType,type,description,ref);
+}
 
 @override
 String toString() {
-  return 'LexRef(type: $type, description: $description, ref: $ref)';
+    return 'LexRef(type: $type, description: $description, ref: $ref)';
 }
 
 

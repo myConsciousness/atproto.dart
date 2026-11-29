@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'retry_policy.dart';
@@ -9,6 +9,7 @@ part of 'retry_policy.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,7 +21,7 @@ mixin _$RetryPolicy {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RetryPolicy);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is RetryPolicy);
 }
 
 
@@ -29,7 +30,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString() {
-  return 'RetryPolicy()';
+    return 'RetryPolicy()';
 }
 
 
@@ -181,7 +182,7 @@ return aggressive(_that.maxAttempts,_that.initialDelay,_that.backoffMultiplier,_
 
 
 class _RetryPolicy implements RetryPolicy {
-  const _RetryPolicy({this.maxAttempts = 3, this.initialDelay = const Duration(seconds: 1), this.backoffMultiplier = 2.0, this.maxDelay = const Duration(seconds: 30), final  List<int> retryableStatusCodes = const [408, 429, 500, 502, 503, 504]}): _retryableStatusCodes = retryableStatusCodes;
+  const _RetryPolicy({this.maxAttempts = 3, this.initialDelay = const Duration(seconds: 1), this.backoffMultiplier = 2.0, this.maxDelay = const Duration(seconds: 30),  List<int> retryableStatusCodes = const [408, 429, 500, 502, 503, 504]}): _retryableStatusCodes = retryableStatusCodes;
   
 
 @JsonKey() final  int maxAttempts;
@@ -206,16 +207,18 @@ _$RetryPolicyCopyWith<_RetryPolicy> get copyWith => __$RetryPolicyCopyWithImpl<_
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RetryPolicy&&(identical(other.maxAttempts, maxAttempts) || other.maxAttempts == maxAttempts)&&(identical(other.initialDelay, initialDelay) || other.initialDelay == initialDelay)&&(identical(other.backoffMultiplier, backoffMultiplier) || other.backoffMultiplier == backoffMultiplier)&&(identical(other.maxDelay, maxDelay) || other.maxDelay == maxDelay)&&const DeepCollectionEquality().equals(other._retryableStatusCodes, _retryableStatusCodes));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RetryPolicy&&(identical(other.maxAttempts, maxAttempts) || other.maxAttempts == maxAttempts)&&(identical(other.initialDelay, initialDelay) || other.initialDelay == initialDelay)&&(identical(other.backoffMultiplier, backoffMultiplier) || other.backoffMultiplier == backoffMultiplier)&&(identical(other.maxDelay, maxDelay) || other.maxDelay == maxDelay)&&const DeepCollectionEquality().equals(other.retryableStatusCodes, _retryableStatusCodes));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,maxAttempts,initialDelay,backoffMultiplier,maxDelay,const DeepCollectionEquality().hash(_retryableStatusCodes));
+int get hashCode {
+    return Object.hash(runtimeType,maxAttempts,initialDelay,backoffMultiplier,maxDelay,const DeepCollectionEquality().hash(_retryableStatusCodes));
+}
 
 @override
 String toString() {
-  return 'RetryPolicy(maxAttempts: $maxAttempts, initialDelay: $initialDelay, backoffMultiplier: $backoffMultiplier, maxDelay: $maxDelay, retryableStatusCodes: $retryableStatusCodes)';
+    return 'RetryPolicy(maxAttempts: $maxAttempts, initialDelay: $initialDelay, backoffMultiplier: $backoffMultiplier, maxDelay: $maxDelay, retryableStatusCodes: $retryableStatusCodes)';
 }
 
 
@@ -271,7 +274,7 @@ class _RetryPolicyNone implements RetryPolicy {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RetryPolicyNone);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RetryPolicyNone);
 }
 
 
@@ -280,7 +283,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString() {
-  return 'RetryPolicy.none()';
+    return 'RetryPolicy.none()';
 }
 
 
@@ -311,16 +314,18 @@ _$RetryPolicyAggressiveCopyWith<_RetryPolicyAggressive> get copyWith => __$Retry
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RetryPolicyAggressive&&(identical(other.maxAttempts, maxAttempts) || other.maxAttempts == maxAttempts)&&(identical(other.initialDelay, initialDelay) || other.initialDelay == initialDelay)&&(identical(other.backoffMultiplier, backoffMultiplier) || other.backoffMultiplier == backoffMultiplier)&&(identical(other.maxDelay, maxDelay) || other.maxDelay == maxDelay));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RetryPolicyAggressive&&(identical(other.maxAttempts, maxAttempts) || other.maxAttempts == maxAttempts)&&(identical(other.initialDelay, initialDelay) || other.initialDelay == initialDelay)&&(identical(other.backoffMultiplier, backoffMultiplier) || other.backoffMultiplier == backoffMultiplier)&&(identical(other.maxDelay, maxDelay) || other.maxDelay == maxDelay));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,maxAttempts,initialDelay,backoffMultiplier,maxDelay);
+int get hashCode {
+    return Object.hash(runtimeType,maxAttempts,initialDelay,backoffMultiplier,maxDelay);
+}
 
 @override
 String toString() {
-  return 'RetryPolicy.aggressive(maxAttempts: $maxAttempts, initialDelay: $initialDelay, backoffMultiplier: $backoffMultiplier, maxDelay: $maxDelay)';
+    return 'RetryPolicy.aggressive(maxAttempts: $maxAttempts, initialDelay: $initialDelay, backoffMultiplier: $backoffMultiplier, maxDelay: $maxDelay)';
 }
 
 

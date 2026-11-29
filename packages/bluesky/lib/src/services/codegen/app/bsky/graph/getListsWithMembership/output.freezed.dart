@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $GraphGetListsWithMembershipOutputCopyWith<GraphGetListsWithMembershipOutput> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetListsWithMembershipOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.listsWithMembership, listsWithMembership)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GraphGetListsWithMembershipOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetListsWithMembershipOutput&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.listsWithMembership, _this.listsWithMembership)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(listsWithMembership),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GraphGetListsWithMembershipOutput;
+  return Object.hash(runtimeType,_this.cursor,const DeepCollectionEquality().hash(_this.listsWithMembership),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphGetListsWithMembershipOutput(cursor: $cursor, listsWithMembership: $listsWithMembership, \$unknown: ${$unknown})';
+  final _this = this as GraphGetListsWithMembershipOutput;
+  return 'GraphGetListsWithMembershipOutput(cursor: ${_this.cursor}, listsWithMembership: ${_this.listsWithMembership}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$GraphGetListsWithMembershipOutputCopyWithImpl<$Res>
 /// Create a copy of GraphGetListsWithMembershipOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? cursor = freezed,Object? listsWithMembership = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GraphGetListsWithMembershipOutput(
 cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,listsWithMembership: null == listsWithMembership ? _self.listsWithMembership : listsWithMembership // ignore: cast_nullable_to_non_nullable
 as List<ListWithMembership>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.cursor,_that.listsWithMembership,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _GraphGetListsWithMembershipOutput implements GraphGetListsWithMembershipOutput {
-  const _GraphGetListsWithMembershipOutput({this.cursor, @ListWithMembershipConverter() required final  List<ListWithMembership> listsWithMembership, final  Map<String, dynamic>? $unknown}): _listsWithMembership = listsWithMembership,_$unknown = $unknown;
+  const _GraphGetListsWithMembershipOutput({this.cursor, @ListWithMembershipConverter() required  List<ListWithMembership> listsWithMembership,  Map<String, dynamic>? $unknown}): _listsWithMembership = listsWithMembership,_$unknown = $unknown;
   factory _GraphGetListsWithMembershipOutput.fromJson(Map<String, dynamic> json) => _$GraphGetListsWithMembershipOutputFromJson(json);
 
 @override final  String? cursor;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphGetListsWithMembershipOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._listsWithMembership, _listsWithMembership)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphGetListsWithMembershipOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.listsWithMembership, _listsWithMembership)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(_listsWithMembership),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(_listsWithMembership),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphGetListsWithMembershipOutput(cursor: $cursor, listsWithMembership: $listsWithMembership, \$unknown: ${$unknown})';
+    return 'GraphGetListsWithMembershipOutput(cursor: $cursor, listsWithMembership: $listsWithMembership, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $TeamUpdateMemberInputCopyWith<TeamUpdateMemberInput> get copyWith => _$TeamUpda
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is TeamUpdateMemberInput&&(identical(other.did, did) || other.did == did)&&(identical(other.disabled, disabled) || other.disabled == disabled)&&(identical(other.role, role) || other.role == role)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as TeamUpdateMemberInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TeamUpdateMemberInput&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.disabled, _this.disabled) || other.disabled == _this.disabled)&&(identical(other.role, _this.role) || other.role == _this.role)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,did,disabled,role,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as TeamUpdateMemberInput;
+  return Object.hash(runtimeType,_this.did,_this.disabled,_this.role,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'TeamUpdateMemberInput(did: $did, disabled: $disabled, role: $role, \$unknown: ${$unknown})';
+  final _this = this as TeamUpdateMemberInput;
+  return 'TeamUpdateMemberInput(did: ${_this.did}, disabled: ${_this.disabled}, role: ${_this.role}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$TeamUpdateMemberInputCopyWithImpl<$Res>
 /// Create a copy of TeamUpdateMemberInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? did = null,Object? disabled = freezed,Object? role = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(TeamUpdateMemberInput(
 did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
 as String,disabled: freezed == disabled ? _self.disabled : disabled // ignore: cast_nullable_to_non_nullable
 as bool?,role: freezed == role ? _self.role : role // ignore: cast_nullable_to_non_nullable
@@ -224,7 +230,7 @@ return $default(_that.did,_that.disabled,_that.role,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _TeamUpdateMemberInput implements TeamUpdateMemberInput {
-  const _TeamUpdateMemberInput({required this.did, this.disabled, @TeamUpdateMemberRoleConverter() this.role, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _TeamUpdateMemberInput({required this.did, this.disabled, @TeamUpdateMemberRoleConverter() this.role,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _TeamUpdateMemberInput.fromJson(Map<String, dynamic> json) => _$TeamUpdateMemberInputFromJson(json);
 
 @override final  String did;
@@ -253,16 +259,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TeamUpdateMemberInput&&(identical(other.did, did) || other.did == did)&&(identical(other.disabled, disabled) || other.disabled == disabled)&&(identical(other.role, role) || other.role == role)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _TeamUpdateMemberInput&&(identical(other.did, did) || other.did == did)&&(identical(other.disabled, disabled) || other.disabled == disabled)&&(identical(other.role, role) || other.role == role)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,did,disabled,role,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,did,disabled,role,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'TeamUpdateMemberInput(did: $did, disabled: $disabled, role: $role, \$unknown: ${$unknown})';
+    return 'TeamUpdateMemberInput(did: $did, disabled: $disabled, role: $role, \$unknown: ${$unknown})';
 }
 
 

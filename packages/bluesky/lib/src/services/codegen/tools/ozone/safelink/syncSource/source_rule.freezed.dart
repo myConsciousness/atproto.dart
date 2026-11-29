@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'source_rule.dart';
@@ -9,6 +9,7 @@ part of 'source_rule.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $SourceRuleCopyWith<SourceRule> get copyWith => _$SourceRuleCopyWithImpl<SourceR
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SourceRule&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.action, action) || other.action == action)&&(identical(other.reason, reason) || other.reason == reason)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SourceRule;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SourceRule&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.url, _this.url) || other.url == _this.url)&&(identical(other.pattern, _this.pattern) || other.pattern == _this.pattern)&&(identical(other.action, _this.action) || other.action == _this.action)&&(identical(other.reason, _this.reason) || other.reason == _this.reason)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,url,pattern,action,reason,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SourceRule;
+  return Object.hash(runtimeType,_this.$type,_this.url,_this.pattern,_this.action,_this.reason,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SourceRule(\$type: ${$type}, url: $url, pattern: $pattern, action: $action, reason: $reason, \$unknown: ${$unknown})';
+  final _this = this as SourceRule;
+  return 'SourceRule(\$type: ${_this.$type}, url: ${_this.url}, pattern: ${_this.pattern}, action: ${_this.action}, reason: ${_this.reason}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$SourceRuleCopyWithImpl<$Res>
 /// Create a copy of SourceRule
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? url = null,Object? pattern = null,Object? action = null,Object? reason = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SourceRule(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
 as String,pattern: null == pattern ? _self.pattern : pattern // ignore: cast_nullable_to_non_nullable
@@ -241,7 +247,7 @@ return $default(_that.$type,_that.url,_that.pattern,_that.action,_that.reason,_t
 
 @JsonSerializable(includeIfNull: false)
 class _SourceRule implements SourceRule {
-  const _SourceRule({this.$type = 'tools.ozone.safelink.syncSource#sourceRule', required this.url, @PatternTypeConverter() required this.pattern, @ActionTypeConverter() required this.action, @ReasonTypeConverter() required this.reason, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SourceRule({this.$type = 'tools.ozone.safelink.syncSource#sourceRule', required this.url, @PatternTypeConverter() required this.pattern, @ActionTypeConverter() required this.action, @ReasonTypeConverter() required this.reason,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SourceRule.fromJson(Map<String, dynamic> json) => _$SourceRuleFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -272,16 +278,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SourceRule&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.action, action) || other.action == action)&&(identical(other.reason, reason) || other.reason == reason)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SourceRule&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.action, action) || other.action == action)&&(identical(other.reason, reason) || other.reason == reason)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,url,pattern,action,reason,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,url,pattern,action,reason,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SourceRule(\$type: ${$type}, url: $url, pattern: $pattern, action: $action, reason: $reason, \$unknown: ${$unknown})';
+    return 'SourceRule(\$type: ${$type}, url: $url, pattern: $pattern, action: $action, reason: $reason, \$unknown: ${$unknown})';
 }
 
 

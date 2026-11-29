@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -33,16 +34,21 @@ $ReportCreateActivityInputCopyWith<ReportCreateActivityInput> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportCreateActivityInput&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.eventId, eventId) || other.eventId == eventId)&&(identical(other.activity, activity) || other.activity == activity)&&(identical(other.internalNote, internalNote) || other.internalNote == internalNote)&&(identical(other.publicNote, publicNote) || other.publicNote == publicNote)&&(identical(other.isAutomated, isAutomated) || other.isAutomated == isAutomated)&&const DeepCollectionEquality().equals(other.meta, meta)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportCreateActivityInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportCreateActivityInput&&(identical(other.reportId, _this.reportId) || other.reportId == _this.reportId)&&(identical(other.eventId, _this.eventId) || other.eventId == _this.eventId)&&(identical(other.activity, _this.activity) || other.activity == _this.activity)&&(identical(other.internalNote, _this.internalNote) || other.internalNote == _this.internalNote)&&(identical(other.publicNote, _this.publicNote) || other.publicNote == _this.publicNote)&&(identical(other.isAutomated, _this.isAutomated) || other.isAutomated == _this.isAutomated)&&const DeepCollectionEquality().equals(other.meta, _this.meta)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,reportId,eventId,activity,internalNote,publicNote,isAutomated,const DeepCollectionEquality().hash(meta),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportCreateActivityInput;
+  return Object.hash(runtimeType,_this.reportId,_this.eventId,_this.activity,_this.internalNote,_this.publicNote,_this.isAutomated,const DeepCollectionEquality().hash(_this.meta),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportCreateActivityInput(reportId: $reportId, eventId: $eventId, activity: $activity, internalNote: $internalNote, publicNote: $publicNote, isAutomated: $isAutomated, meta: $meta, \$unknown: ${$unknown})';
+  final _this = this as ReportCreateActivityInput;
+  return 'ReportCreateActivityInput(reportId: ${_this.reportId}, eventId: ${_this.eventId}, activity: ${_this.activity}, internalNote: ${_this.internalNote}, publicNote: ${_this.publicNote}, isAutomated: ${_this.isAutomated}, meta: ${_this.meta}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -71,7 +77,7 @@ class _$ReportCreateActivityInputCopyWithImpl<$Res>
 /// Create a copy of ReportCreateActivityInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? reportId = freezed,Object? eventId = freezed,Object? activity = null,Object? internalNote = freezed,Object? publicNote = freezed,Object? isAutomated = null,Object? meta = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportCreateActivityInput(
 reportId: freezed == reportId ? _self.reportId : reportId // ignore: cast_nullable_to_non_nullable
 as int?,eventId: freezed == eventId ? _self.eventId : eventId // ignore: cast_nullable_to_non_nullable
 as int?,activity: null == activity ? _self.activity : activity // ignore: cast_nullable_to_non_nullable
@@ -230,7 +236,7 @@ return $default(_that.reportId,_that.eventId,_that.activity,_that.internalNote,_
 
 @JsonSerializable(includeIfNull: false)
 class _ReportCreateActivityInput implements ReportCreateActivityInput {
-  const _ReportCreateActivityInput({this.reportId, this.eventId, @UReportCreateActivityActivityConverter() required this.activity, this.internalNote, this.publicNote, this.isAutomated = false, final  Map<String, dynamic>? meta, final  Map<String, dynamic>? $unknown}): _meta = meta,_$unknown = $unknown;
+  const _ReportCreateActivityInput({this.reportId, this.eventId, @UReportCreateActivityActivityConverter() required this.activity, this.internalNote, this.publicNote, this.isAutomated = false,  Map<String, dynamic>? meta,  Map<String, dynamic>? $unknown}): _meta = meta,_$unknown = $unknown;
   factory _ReportCreateActivityInput.fromJson(Map<String, dynamic> json) => _$ReportCreateActivityInputFromJson(json);
 
 /// ID of the report to record activity on. Exactly one of reportId or eventId must be provided.
@@ -276,16 +282,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportCreateActivityInput&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.eventId, eventId) || other.eventId == eventId)&&(identical(other.activity, activity) || other.activity == activity)&&(identical(other.internalNote, internalNote) || other.internalNote == internalNote)&&(identical(other.publicNote, publicNote) || other.publicNote == publicNote)&&(identical(other.isAutomated, isAutomated) || other.isAutomated == isAutomated)&&const DeepCollectionEquality().equals(other._meta, _meta)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportCreateActivityInput&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.eventId, eventId) || other.eventId == eventId)&&(identical(other.activity, activity) || other.activity == activity)&&(identical(other.internalNote, internalNote) || other.internalNote == internalNote)&&(identical(other.publicNote, publicNote) || other.publicNote == publicNote)&&(identical(other.isAutomated, isAutomated) || other.isAutomated == isAutomated)&&const DeepCollectionEquality().equals(other.meta, _meta)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,reportId,eventId,activity,internalNote,publicNote,isAutomated,const DeepCollectionEquality().hash(_meta),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,reportId,eventId,activity,internalNote,publicNote,isAutomated,const DeepCollectionEquality().hash(_meta),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportCreateActivityInput(reportId: $reportId, eventId: $eventId, activity: $activity, internalNote: $internalNote, publicNote: $publicNote, isAutomated: $isAutomated, meta: $meta, \$unknown: ${$unknown})';
+    return 'ReportCreateActivityInput(reportId: $reportId, eventId: $eventId, activity: $activity, internalNote: $internalNote, publicNote: $publicNote, isAutomated: $isAutomated, meta: $meta, \$unknown: ${$unknown})';
 }
 
 

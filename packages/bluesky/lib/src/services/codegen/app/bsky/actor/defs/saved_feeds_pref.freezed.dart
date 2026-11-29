@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'saved_feeds_pref.dart';
@@ -9,6 +9,7 @@ part of 'saved_feeds_pref.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $SavedFeedsPrefCopyWith<SavedFeedsPref> get copyWith => _$SavedFeedsPrefCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SavedFeedsPref&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.pinned, pinned)&&const DeepCollectionEquality().equals(other.saved, saved)&&(identical(other.timelineIndex, timelineIndex) || other.timelineIndex == timelineIndex)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SavedFeedsPref;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SavedFeedsPref&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&const DeepCollectionEquality().equals(other.pinned, _this.pinned)&&const DeepCollectionEquality().equals(other.saved, _this.saved)&&(identical(other.timelineIndex, _this.timelineIndex) || other.timelineIndex == _this.timelineIndex)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(pinned),const DeepCollectionEquality().hash(saved),timelineIndex,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SavedFeedsPref;
+  return Object.hash(runtimeType,_this.$type,const DeepCollectionEquality().hash(_this.pinned),const DeepCollectionEquality().hash(_this.saved),_this.timelineIndex,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SavedFeedsPref(\$type: ${$type}, pinned: $pinned, saved: $saved, timelineIndex: $timelineIndex, \$unknown: ${$unknown})';
+  final _this = this as SavedFeedsPref;
+  return 'SavedFeedsPref(\$type: ${_this.$type}, pinned: ${_this.pinned}, saved: ${_this.saved}, timelineIndex: ${_this.timelineIndex}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$SavedFeedsPrefCopyWithImpl<$Res>
 /// Create a copy of SavedFeedsPref
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? pinned = null,Object? saved = null,Object? timelineIndex = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SavedFeedsPref(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,pinned: null == pinned ? _self.pinned : pinned // ignore: cast_nullable_to_non_nullable
 as List<AtUri>,saved: null == saved ? _self.saved : saved // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.$type,_that.pinned,_that.saved,_that.timelineIndex,_that.$
 
 @JsonSerializable(includeIfNull: false)
 class _SavedFeedsPref implements SavedFeedsPref {
-  const _SavedFeedsPref({this.$type = 'app.bsky.actor.defs#savedFeedsPref', @AtUriConverter() required final  List<AtUri> pinned, @AtUriConverter() required final  List<AtUri> saved, this.timelineIndex, final  Map<String, dynamic>? $unknown}): _pinned = pinned,_saved = saved,_$unknown = $unknown;
+  const _SavedFeedsPref({this.$type = 'app.bsky.actor.defs#savedFeedsPref', @AtUriConverter() required  List<AtUri> pinned, @AtUriConverter() required  List<AtUri> saved, this.timelineIndex,  Map<String, dynamic>? $unknown}): _pinned = pinned,_saved = saved,_$unknown = $unknown;
   factory _SavedFeedsPref.fromJson(Map<String, dynamic> json) => _$SavedFeedsPrefFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -255,16 +261,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SavedFeedsPref&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other._pinned, _pinned)&&const DeepCollectionEquality().equals(other._saved, _saved)&&(identical(other.timelineIndex, timelineIndex) || other.timelineIndex == timelineIndex)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SavedFeedsPref&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.pinned, _pinned)&&const DeepCollectionEquality().equals(other.saved, _saved)&&(identical(other.timelineIndex, timelineIndex) || other.timelineIndex == timelineIndex)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_pinned),const DeepCollectionEquality().hash(_saved),timelineIndex,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_pinned),const DeepCollectionEquality().hash(_saved),timelineIndex,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SavedFeedsPref(\$type: ${$type}, pinned: $pinned, saved: $saved, timelineIndex: $timelineIndex, \$unknown: ${$unknown})';
+    return 'SavedFeedsPref(\$type: ${$type}, pinned: $pinned, saved: $saved, timelineIndex: $timelineIndex, \$unknown: ${$unknown})';
 }
 
 

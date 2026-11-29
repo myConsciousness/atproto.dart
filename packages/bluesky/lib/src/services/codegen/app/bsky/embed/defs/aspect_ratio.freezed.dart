@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'aspect_ratio.dart';
@@ -9,6 +9,7 @@ part of 'aspect_ratio.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $AspectRatioCopyWith<AspectRatio> get copyWith => _$AspectRatioCopyWithImpl<Aspe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AspectRatio&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.width, width) || other.width == width)&&(identical(other.height, height) || other.height == height)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AspectRatio;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AspectRatio&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.width, _this.width) || other.width == _this.width)&&(identical(other.height, _this.height) || other.height == _this.height)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,width,height,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AspectRatio;
+  return Object.hash(runtimeType,_this.$type,_this.width,_this.height,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AspectRatio(\$type: ${$type}, width: $width, height: $height, \$unknown: ${$unknown})';
+  final _this = this as AspectRatio;
+  return 'AspectRatio(\$type: ${_this.$type}, width: ${_this.width}, height: ${_this.height}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$AspectRatioCopyWithImpl<$Res>
 /// Create a copy of AspectRatio
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? width = null,Object? height = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AspectRatio(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,width: null == width ? _self.width : width // ignore: cast_nullable_to_non_nullable
 as int,height: null == height ? _self.height : height // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.width,_that.height,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _AspectRatio implements AspectRatio {
-  const _AspectRatio({this.$type = 'app.bsky.embed.defs#aspectRatio', required this.width, required this.height, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AspectRatio({this.$type = 'app.bsky.embed.defs#aspectRatio', required this.width, required this.height,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AspectRatio.fromJson(Map<String, dynamic> json) => _$AspectRatioFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AspectRatio&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.width, width) || other.width == width)&&(identical(other.height, height) || other.height == height)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AspectRatio&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.width, width) || other.width == width)&&(identical(other.height, height) || other.height == height)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,width,height,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,width,height,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AspectRatio(\$type: ${$type}, width: $width, height: $height, \$unknown: ${$unknown})';
+    return 'AspectRatio(\$type: ${$type}, width: $width, height: $height, \$unknown: ${$unknown})';
 }
 
 

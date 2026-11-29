@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $AdminSendEmailOutputCopyWith<AdminSendEmailOutput> get copyWith => _$AdminSendE
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AdminSendEmailOutput&&(identical(other.sent, sent) || other.sent == sent)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AdminSendEmailOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AdminSendEmailOutput&&(identical(other.sent, _this.sent) || other.sent == _this.sent)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,sent,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AdminSendEmailOutput;
+  return Object.hash(runtimeType,_this.sent,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AdminSendEmailOutput(sent: $sent, \$unknown: ${$unknown})';
+  final _this = this as AdminSendEmailOutput;
+  return 'AdminSendEmailOutput(sent: ${_this.sent}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$AdminSendEmailOutputCopyWithImpl<$Res>
 /// Create a copy of AdminSendEmailOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? sent = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AdminSendEmailOutput(
 sent: null == sent ? _self.sent : sent // ignore: cast_nullable_to_non_nullable
 as bool,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -210,7 +216,7 @@ return $default(_that.sent,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _AdminSendEmailOutput implements AdminSendEmailOutput {
-  const _AdminSendEmailOutput({required this.sent, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AdminSendEmailOutput({required this.sent,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AdminSendEmailOutput.fromJson(Map<String, dynamic> json) => _$AdminSendEmailOutputFromJson(json);
 
 @override final  bool sent;
@@ -237,16 +243,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AdminSendEmailOutput&&(identical(other.sent, sent) || other.sent == sent)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AdminSendEmailOutput&&(identical(other.sent, sent) || other.sent == sent)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,sent,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,sent,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AdminSendEmailOutput(sent: $sent, \$unknown: ${$unknown})';
+    return 'AdminSendEmailOutput(sent: $sent, \$unknown: ${$unknown})';
 }
 
 

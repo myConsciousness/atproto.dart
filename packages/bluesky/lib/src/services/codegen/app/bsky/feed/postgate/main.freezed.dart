@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $FeedPostgateRecordCopyWith<FeedPostgateRecord> get copyWith => _$FeedPostgateRe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedPostgateRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.post, post) || other.post == post)&&const DeepCollectionEquality().equals(other.detachedEmbeddingUris, detachedEmbeddingUris)&&const DeepCollectionEquality().equals(other.embeddingRules, embeddingRules)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FeedPostgateRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedPostgateRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.post, _this.post) || other.post == _this.post)&&const DeepCollectionEquality().equals(other.detachedEmbeddingUris, _this.detachedEmbeddingUris)&&const DeepCollectionEquality().equals(other.embeddingRules, _this.embeddingRules)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,createdAt,post,const DeepCollectionEquality().hash(detachedEmbeddingUris),const DeepCollectionEquality().hash(embeddingRules),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FeedPostgateRecord;
+  return Object.hash(runtimeType,_this.$type,_this.createdAt,_this.post,const DeepCollectionEquality().hash(_this.detachedEmbeddingUris),const DeepCollectionEquality().hash(_this.embeddingRules),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedPostgateRecord(\$type: ${$type}, createdAt: $createdAt, post: $post, detachedEmbeddingUris: $detachedEmbeddingUris, embeddingRules: $embeddingRules, \$unknown: ${$unknown})';
+  final _this = this as FeedPostgateRecord;
+  return 'FeedPostgateRecord(\$type: ${_this.$type}, createdAt: ${_this.createdAt}, post: ${_this.post}, detachedEmbeddingUris: ${_this.detachedEmbeddingUris}, embeddingRules: ${_this.embeddingRules}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$FeedPostgateRecordCopyWithImpl<$Res>
 /// Create a copy of FeedPostgateRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? createdAt = null,Object? post = null,Object? detachedEmbeddingUris = freezed,Object? embeddingRules = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FeedPostgateRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
 as DateTime,post: null == post ? _self.post : post // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.$type,_that.createdAt,_that.post,_that.detachedEmbeddingUr
 
 @JsonSerializable(includeIfNull: false)
 class _FeedPostgateRecord implements FeedPostgateRecord {
-  const _FeedPostgateRecord({this.$type = 'app.bsky.feed.postgate', @JsonKey(toJson: iso8601) required this.createdAt, @AtUriConverter() required this.post, @AtUriConverter() final  List<AtUri>? detachedEmbeddingUris, @UFeedPostgateEmbeddingRulesConverter() final  List<UFeedPostgateEmbeddingRules>? embeddingRules, final  Map<String, dynamic>? $unknown}): _detachedEmbeddingUris = detachedEmbeddingUris,_embeddingRules = embeddingRules,_$unknown = $unknown;
+  const _FeedPostgateRecord({this.$type = 'app.bsky.feed.postgate', @JsonKey(toJson: iso8601) required this.createdAt, @AtUriConverter() required this.post, @AtUriConverter()  List<AtUri>? detachedEmbeddingUris, @UFeedPostgateEmbeddingRulesConverter()  List<UFeedPostgateEmbeddingRules>? embeddingRules,  Map<String, dynamic>? $unknown}): _detachedEmbeddingUris = detachedEmbeddingUris,_embeddingRules = embeddingRules,_$unknown = $unknown;
   factory _FeedPostgateRecord.fromJson(Map<String, dynamic> json) => _$FeedPostgateRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -263,16 +269,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedPostgateRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.post, post) || other.post == post)&&const DeepCollectionEquality().equals(other._detachedEmbeddingUris, _detachedEmbeddingUris)&&const DeepCollectionEquality().equals(other._embeddingRules, _embeddingRules)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedPostgateRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.post, post) || other.post == post)&&const DeepCollectionEquality().equals(other.detachedEmbeddingUris, _detachedEmbeddingUris)&&const DeepCollectionEquality().equals(other.embeddingRules, _embeddingRules)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,createdAt,post,const DeepCollectionEquality().hash(_detachedEmbeddingUris),const DeepCollectionEquality().hash(_embeddingRules),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,createdAt,post,const DeepCollectionEquality().hash(_detachedEmbeddingUris),const DeepCollectionEquality().hash(_embeddingRules),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedPostgateRecord(\$type: ${$type}, createdAt: $createdAt, post: $post, detachedEmbeddingUris: $detachedEmbeddingUris, embeddingRules: $embeddingRules, \$unknown: ${$unknown})';
+    return 'FeedPostgateRecord(\$type: ${$type}, createdAt: $createdAt, post: $post, detachedEmbeddingUris: $detachedEmbeddingUris, embeddingRules: $embeddingRules, \$unknown: ${$unknown})';
 }
 
 

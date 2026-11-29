@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $SetQuerySetsInputCopyWith<SetQuerySetsInput> get copyWith => _$SetQuerySetsInpu
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SetQuerySetsInput&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.namePrefix, namePrefix) || other.namePrefix == namePrefix)&&(identical(other.sortBy, sortBy) || other.sortBy == sortBy)&&(identical(other.sortDirection, sortDirection) || other.sortDirection == sortDirection)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SetQuerySetsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SetQuerySetsInput&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&(identical(other.namePrefix, _this.namePrefix) || other.namePrefix == _this.namePrefix)&&(identical(other.sortBy, _this.sortBy) || other.sortBy == _this.sortBy)&&(identical(other.sortDirection, _this.sortDirection) || other.sortDirection == _this.sortDirection)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,limit,cursor,namePrefix,sortBy,sortDirection,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SetQuerySetsInput;
+  return Object.hash(runtimeType,_this.limit,_this.cursor,_this.namePrefix,_this.sortBy,_this.sortDirection,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SetQuerySetsInput(limit: $limit, cursor: $cursor, namePrefix: $namePrefix, sortBy: $sortBy, sortDirection: $sortDirection, \$unknown: ${$unknown})';
+  final _this = this as SetQuerySetsInput;
+  return 'SetQuerySetsInput(limit: ${_this.limit}, cursor: ${_this.cursor}, namePrefix: ${_this.namePrefix}, sortBy: ${_this.sortBy}, sortDirection: ${_this.sortDirection}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$SetQuerySetsInputCopyWithImpl<$Res>
 /// Create a copy of SetQuerySetsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? limit = null,Object? cursor = freezed,Object? namePrefix = freezed,Object? sortBy = null,Object? sortDirection = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SetQuerySetsInput(
 limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
 as int,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,namePrefix: freezed == namePrefix ? _self.namePrefix : namePrefix // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.limit,_that.cursor,_that.namePrefix,_that.sortBy,_that.sor
 
 @JsonSerializable(includeIfNull: false)
 class _SetQuerySetsInput implements SetQuerySetsInput {
-  const _SetQuerySetsInput({this.limit = 50, this.cursor, this.namePrefix, this.sortBy = 'name', this.sortDirection = 'asc', final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SetQuerySetsInput({this.limit = 50, this.cursor, this.namePrefix, this.sortBy = 'name', this.sortDirection = 'asc',  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SetQuerySetsInput.fromJson(Map<String, dynamic> json) => _$SetQuerySetsInputFromJson(json);
 
 @override@JsonKey() final  int limit;
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SetQuerySetsInput&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.namePrefix, namePrefix) || other.namePrefix == namePrefix)&&(identical(other.sortBy, sortBy) || other.sortBy == sortBy)&&(identical(other.sortDirection, sortDirection) || other.sortDirection == sortDirection)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SetQuerySetsInput&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.namePrefix, namePrefix) || other.namePrefix == namePrefix)&&(identical(other.sortBy, sortBy) || other.sortBy == sortBy)&&(identical(other.sortDirection, sortDirection) || other.sortDirection == sortDirection)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,limit,cursor,namePrefix,sortBy,sortDirection,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,limit,cursor,namePrefix,sortBy,sortDirection,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SetQuerySetsInput(limit: $limit, cursor: $cursor, namePrefix: $namePrefix, sortBy: $sortBy, sortDirection: $sortDirection, \$unknown: ${$unknown})';
+    return 'SetQuerySetsInput(limit: $limit, cursor: $cursor, namePrefix: $namePrefix, sortBy: $sortBy, sortDirection: $sortDirection, \$unknown: ${$unknown})';
 }
 
 

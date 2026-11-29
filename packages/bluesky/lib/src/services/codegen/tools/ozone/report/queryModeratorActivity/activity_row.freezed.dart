@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'activity_row.dart';
@@ -9,6 +9,7 @@ part of 'activity_row.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ActivityRowCopyWith<ActivityRow> get copyWith => _$ActivityRowCopyWithImpl<Acti
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityRow&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.source, source) || other.source == source)&&(identical(other.id, id) || other.id == id)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.type, type) || other.type == type)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.actionEventId, actionEventId) || other.actionEventId == actionEventId)&&(identical(other.event, event) || other.event == event)&&(identical(other.activity, activity) || other.activity == activity)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ActivityRow;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityRow&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.source, _this.source) || other.source == _this.source)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.reportId, _this.reportId) || other.reportId == _this.reportId)&&(identical(other.actionEventId, _this.actionEventId) || other.actionEventId == _this.actionEventId)&&(identical(other.event, _this.event) || other.event == _this.event)&&(identical(other.activity, _this.activity) || other.activity == _this.activity)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,source,id,createdAt,createdBy,type,subject,reportId,actionEventId,event,activity,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ActivityRow;
+  return Object.hash(runtimeType,_this.$type,_this.source,_this.id,_this.createdAt,_this.createdBy,_this.type,_this.subject,_this.reportId,_this.actionEventId,_this.event,_this.activity,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ActivityRow(\$type: ${$type}, source: $source, id: $id, createdAt: $createdAt, createdBy: $createdBy, type: $type, subject: $subject, reportId: $reportId, actionEventId: $actionEventId, event: $event, activity: $activity, \$unknown: ${$unknown})';
+  final _this = this as ActivityRow;
+  return 'ActivityRow(\$type: ${_this.$type}, source: ${_this.source}, id: ${_this.id}, createdAt: ${_this.createdAt}, createdBy: ${_this.createdBy}, type: ${_this.type}, subject: ${_this.subject}, reportId: ${_this.reportId}, actionEventId: ${_this.actionEventId}, event: ${_this.event}, activity: ${_this.activity}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ActivityRowCopyWithImpl<$Res>
 /// Create a copy of ActivityRow
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? source = null,Object? id = null,Object? createdAt = null,Object? createdBy = null,Object? type = null,Object? subject = freezed,Object? reportId = freezed,Object? actionEventId = freezed,Object? event = freezed,Object? activity = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ActivityRow(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,source: null == source ? _self.source : source // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
@@ -244,7 +250,7 @@ return $default(_that.$type,_that.source,_that.id,_that.createdAt,_that.createdB
 
 @JsonSerializable(includeIfNull: false)
 class _ActivityRow implements ActivityRow {
-  const _ActivityRow({this.$type = 'tools.ozone.report.queryModeratorActivity#activityRow', required this.source, required this.id, @JsonKey(toJson: iso8601) required this.createdAt, required this.createdBy, required this.type, this.subject, this.reportId, this.actionEventId, @ModEventViewConverter() this.event, @ReportActivityViewConverter() this.activity, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ActivityRow({this.$type = 'tools.ozone.report.queryModeratorActivity#activityRow', required this.source, required this.id, @JsonKey(toJson: iso8601) required this.createdAt, required this.createdBy, required this.type, this.subject, this.reportId, this.actionEventId, @ModEventViewConverter() this.event, @ReportActivityViewConverter() this.activity,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ActivityRow.fromJson(Map<String, dynamic> json) => _$ActivityRowFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -281,16 +287,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActivityRow&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.source, source) || other.source == source)&&(identical(other.id, id) || other.id == id)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.type, type) || other.type == type)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.actionEventId, actionEventId) || other.actionEventId == actionEventId)&&(identical(other.event, event) || other.event == event)&&(identical(other.activity, activity) || other.activity == activity)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActivityRow&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.source, source) || other.source == source)&&(identical(other.id, id) || other.id == id)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.type, type) || other.type == type)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.actionEventId, actionEventId) || other.actionEventId == actionEventId)&&(identical(other.event, event) || other.event == event)&&(identical(other.activity, activity) || other.activity == activity)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,source,id,createdAt,createdBy,type,subject,reportId,actionEventId,event,activity,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,source,id,createdAt,createdBy,type,subject,reportId,actionEventId,event,activity,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ActivityRow(\$type: ${$type}, source: $source, id: $id, createdAt: $createdAt, createdBy: $createdBy, type: $type, subject: $subject, reportId: $reportId, actionEventId: $actionEventId, event: $event, activity: $activity, \$unknown: ${$unknown})';
+    return 'ActivityRow(\$type: ${$type}, source: $source, id: $id, createdAt: $createdAt, createdBy: $createdBy, type: $type, subject: $subject, reportId: $reportId, actionEventId: $actionEventId, event: $event, activity: $activity, \$unknown: ${$unknown})';
 }
 
 

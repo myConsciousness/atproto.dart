@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_bytes.dart';
@@ -9,6 +9,7 @@ part of 'lex_bytes.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LexBytesCopyWith<LexBytes> get copyWith => _$LexBytesCopyWithImpl<LexBytes>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexBytes&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.maxLength, maxLength) || other.maxLength == maxLength)&&(identical(other.minLength, minLength) || other.minLength == minLength));
+  final _this = this as LexBytes;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexBytes&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.maxLength, _this.maxLength) || other.maxLength == _this.maxLength)&&(identical(other.minLength, _this.minLength) || other.minLength == _this.minLength));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,maxLength,minLength);
+int get hashCode {
+  final _this = this as LexBytes;
+  return Object.hash(runtimeType,_this.type,_this.description,_this.maxLength,_this.minLength);
+}
 
 @override
 String toString() {
-  return 'LexBytes(type: $type, description: $description, maxLength: $maxLength, minLength: $minLength)';
+  final _this = this as LexBytes;
+  return 'LexBytes(type: ${_this.type}, description: ${_this.description}, maxLength: ${_this.maxLength}, minLength: ${_this.minLength})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LexBytesCopyWithImpl<$Res>
 /// Create a copy of LexBytes
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? type = null,Object? description = freezed,Object? maxLength = freezed,Object? minLength = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LexBytes(
 type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as String,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String?,maxLength: freezed == maxLength ? _self.maxLength : maxLength // ignore: cast_nullable_to_non_nullable
@@ -233,16 +239,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexBytes&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.maxLength, maxLength) || other.maxLength == maxLength)&&(identical(other.minLength, minLength) || other.minLength == minLength));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexBytes&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.maxLength, maxLength) || other.maxLength == maxLength)&&(identical(other.minLength, minLength) || other.minLength == minLength));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,maxLength,minLength);
+int get hashCode {
+    return Object.hash(runtimeType,type,description,maxLength,minLength);
+}
 
 @override
 String toString() {
-  return 'LexBytes(type: $type, description: $description, maxLength: $maxLength, minLength: $minLength)';
+    return 'LexBytes(type: $type, description: $description, maxLength: $maxLength, minLength: $minLength)';
 }
 
 

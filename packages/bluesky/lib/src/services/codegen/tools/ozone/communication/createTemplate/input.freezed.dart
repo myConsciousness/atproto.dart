@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -33,16 +34,21 @@ $CommunicationCreateTemplateInputCopyWith<CommunicationCreateTemplateInput> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CommunicationCreateTemplateInput&&(identical(other.name, name) || other.name == name)&&(identical(other.contentMarkdown, contentMarkdown) || other.contentMarkdown == contentMarkdown)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.lang, lang) || other.lang == lang)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as CommunicationCreateTemplateInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CommunicationCreateTemplateInput&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.contentMarkdown, _this.contentMarkdown) || other.contentMarkdown == _this.contentMarkdown)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.lang, _this.lang) || other.lang == _this.lang)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,name,contentMarkdown,subject,lang,createdBy,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as CommunicationCreateTemplateInput;
+  return Object.hash(runtimeType,_this.name,_this.contentMarkdown,_this.subject,_this.lang,_this.createdBy,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'CommunicationCreateTemplateInput(name: $name, contentMarkdown: $contentMarkdown, subject: $subject, lang: $lang, createdBy: $createdBy, \$unknown: ${$unknown})';
+  final _this = this as CommunicationCreateTemplateInput;
+  return 'CommunicationCreateTemplateInput(name: ${_this.name}, contentMarkdown: ${_this.contentMarkdown}, subject: ${_this.subject}, lang: ${_this.lang}, createdBy: ${_this.createdBy}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -71,7 +77,7 @@ class _$CommunicationCreateTemplateInputCopyWithImpl<$Res>
 /// Create a copy of CommunicationCreateTemplateInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? name = null,Object? contentMarkdown = null,Object? subject = null,Object? lang = freezed,Object? createdBy = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(CommunicationCreateTemplateInput(
 name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,contentMarkdown: null == contentMarkdown ? _self.contentMarkdown : contentMarkdown // ignore: cast_nullable_to_non_nullable
 as String,subject: null == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
@@ -219,7 +225,7 @@ return $default(_that.name,_that.contentMarkdown,_that.subject,_that.lang,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _CommunicationCreateTemplateInput implements CommunicationCreateTemplateInput {
-  const _CommunicationCreateTemplateInput({required this.name, required this.contentMarkdown, required this.subject, this.lang, this.createdBy, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _CommunicationCreateTemplateInput({required this.name, required this.contentMarkdown, required this.subject, this.lang, this.createdBy,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _CommunicationCreateTemplateInput.fromJson(Map<String, dynamic> json) => _$CommunicationCreateTemplateInputFromJson(json);
 
 /// Name of the template.
@@ -255,16 +261,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CommunicationCreateTemplateInput&&(identical(other.name, name) || other.name == name)&&(identical(other.contentMarkdown, contentMarkdown) || other.contentMarkdown == contentMarkdown)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.lang, lang) || other.lang == lang)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CommunicationCreateTemplateInput&&(identical(other.name, name) || other.name == name)&&(identical(other.contentMarkdown, contentMarkdown) || other.contentMarkdown == contentMarkdown)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.lang, lang) || other.lang == lang)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,name,contentMarkdown,subject,lang,createdBy,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,name,contentMarkdown,subject,lang,createdBy,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'CommunicationCreateTemplateInput(name: $name, contentMarkdown: $contentMarkdown, subject: $subject, lang: $lang, createdBy: $createdBy, \$unknown: ${$unknown})';
+    return 'CommunicationCreateTemplateInput(name: $name, contentMarkdown: $contentMarkdown, subject: $subject, lang: $lang, createdBy: $createdBy, \$unknown: ${$unknown})';
 }
 
 

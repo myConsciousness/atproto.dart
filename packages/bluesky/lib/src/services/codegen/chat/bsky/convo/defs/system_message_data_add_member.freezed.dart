@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'system_message_data_add_member.dart';
@@ -9,6 +9,7 @@ part of 'system_message_data_add_member.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $SystemMessageDataAddMemberCopyWith<SystemMessageDataAddMember> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SystemMessageDataAddMember&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.member, member) || other.member == member)&&(identical(other.role, role) || other.role == role)&&(identical(other.addedBy, addedBy) || other.addedBy == addedBy)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SystemMessageDataAddMember;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SystemMessageDataAddMember&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.member, _this.member) || other.member == _this.member)&&(identical(other.role, _this.role) || other.role == _this.role)&&(identical(other.addedBy, _this.addedBy) || other.addedBy == _this.addedBy)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,member,role,addedBy,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SystemMessageDataAddMember;
+  return Object.hash(runtimeType,_this.$type,_this.member,_this.role,_this.addedBy,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SystemMessageDataAddMember(\$type: ${$type}, member: $member, role: $role, addedBy: $addedBy, \$unknown: ${$unknown})';
+  final _this = this as SystemMessageDataAddMember;
+  return 'SystemMessageDataAddMember(\$type: ${_this.$type}, member: ${_this.member}, role: ${_this.role}, addedBy: ${_this.addedBy}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$SystemMessageDataAddMemberCopyWithImpl<$Res>
 /// Create a copy of SystemMessageDataAddMember
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? member = null,Object? role = null,Object? addedBy = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SystemMessageDataAddMember(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,member: null == member ? _self.member : member // ignore: cast_nullable_to_non_nullable
 as SystemMessageReferredUser,role: null == role ? _self.role : role // ignore: cast_nullable_to_non_nullable
@@ -242,7 +248,7 @@ return $default(_that.$type,_that.member,_that.role,_that.addedBy,_that.$unknown
 
 @JsonSerializable(includeIfNull: false)
 class _SystemMessageDataAddMember implements SystemMessageDataAddMember {
-  const _SystemMessageDataAddMember({this.$type = 'chat.bsky.convo.defs#systemMessageDataAddMember', @SystemMessageReferredUserConverter() required this.member, @MemberRoleConverter() required this.role, @SystemMessageReferredUserConverter() required this.addedBy, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SystemMessageDataAddMember({this.$type = 'chat.bsky.convo.defs#systemMessageDataAddMember', @SystemMessageReferredUserConverter() required this.member, @MemberRoleConverter() required this.role, @SystemMessageReferredUserConverter() required this.addedBy,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SystemMessageDataAddMember.fromJson(Map<String, dynamic> json) => _$SystemMessageDataAddMemberFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -274,16 +280,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SystemMessageDataAddMember&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.member, member) || other.member == member)&&(identical(other.role, role) || other.role == role)&&(identical(other.addedBy, addedBy) || other.addedBy == addedBy)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SystemMessageDataAddMember&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.member, member) || other.member == member)&&(identical(other.role, role) || other.role == role)&&(identical(other.addedBy, addedBy) || other.addedBy == addedBy)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,member,role,addedBy,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,member,role,addedBy,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SystemMessageDataAddMember(\$type: ${$type}, member: $member, role: $role, addedBy: $addedBy, \$unknown: ${$unknown})';
+    return 'SystemMessageDataAddMember(\$type: ${$type}, member: $member, role: $role, addedBy: $addedBy, \$unknown: ${$unknown})';
 }
 
 

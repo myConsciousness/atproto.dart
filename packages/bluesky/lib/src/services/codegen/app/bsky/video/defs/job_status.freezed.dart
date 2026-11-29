@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'job_status.dart';
@@ -9,6 +9,7 @@ part of 'job_status.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $JobStatusCopyWith<JobStatus> get copyWith => _$JobStatusCopyWithImpl<JobStatus>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is JobStatus&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.jobId, jobId) || other.jobId == jobId)&&(identical(other.did, did) || other.did == did)&&(identical(other.state, state) || other.state == state)&&(identical(other.progress, progress) || other.progress == progress)&&(identical(other.blob, blob) || other.blob == blob)&&(identical(other.error, error) || other.error == error)&&(identical(other.failureCode, failureCode) || other.failureCode == failureCode)&&(identical(other.message, message) || other.message == message)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as JobStatus;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is JobStatus&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.jobId, _this.jobId) || other.jobId == _this.jobId)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.state, _this.state) || other.state == _this.state)&&(identical(other.progress, _this.progress) || other.progress == _this.progress)&&(identical(other.blob, _this.blob) || other.blob == _this.blob)&&(identical(other.error, _this.error) || other.error == _this.error)&&(identical(other.failureCode, _this.failureCode) || other.failureCode == _this.failureCode)&&(identical(other.message, _this.message) || other.message == _this.message)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,jobId,did,state,progress,blob,error,failureCode,message,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as JobStatus;
+  return Object.hash(runtimeType,_this.$type,_this.jobId,_this.did,_this.state,_this.progress,_this.blob,_this.error,_this.failureCode,_this.message,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'JobStatus(\$type: ${$type}, jobId: $jobId, did: $did, state: $state, progress: $progress, blob: $blob, error: $error, failureCode: $failureCode, message: $message, \$unknown: ${$unknown})';
+  final _this = this as JobStatus;
+  return 'JobStatus(\$type: ${_this.$type}, jobId: ${_this.jobId}, did: ${_this.did}, state: ${_this.state}, progress: ${_this.progress}, blob: ${_this.blob}, error: ${_this.error}, failureCode: ${_this.failureCode}, message: ${_this.message}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$JobStatusCopyWithImpl<$Res>
 /// Create a copy of JobStatus
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? jobId = null,Object? did = null,Object? state = null,Object? progress = freezed,Object? blob = freezed,Object? error = freezed,Object? failureCode = freezed,Object? message = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(JobStatus(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,jobId: null == jobId ? _self.jobId : jobId // ignore: cast_nullable_to_non_nullable
 as String,did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
@@ -254,7 +260,7 @@ return $default(_that.$type,_that.jobId,_that.did,_that.state,_that.progress,_th
 
 @JsonSerializable(includeIfNull: false)
 class _JobStatus implements JobStatus {
-  const _JobStatus({this.$type = 'app.bsky.video.defs#jobStatus', required this.jobId, required this.did, @JobStatusStateConverter() required this.state, this.progress, @BlobConverter() this.blob, this.error, @JobStatusFailureCodeConverter() this.failureCode, this.message, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _JobStatus({this.$type = 'app.bsky.video.defs#jobStatus', required this.jobId, required this.did, @JobStatusStateConverter() required this.state, this.progress, @BlobConverter() this.blob, this.error, @JobStatusFailureCodeConverter() this.failureCode, this.message,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _JobStatus.fromJson(Map<String, dynamic> json) => _$JobStatusFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -292,16 +298,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _JobStatus&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.jobId, jobId) || other.jobId == jobId)&&(identical(other.did, did) || other.did == did)&&(identical(other.state, state) || other.state == state)&&(identical(other.progress, progress) || other.progress == progress)&&(identical(other.blob, blob) || other.blob == blob)&&(identical(other.error, error) || other.error == error)&&(identical(other.failureCode, failureCode) || other.failureCode == failureCode)&&(identical(other.message, message) || other.message == message)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _JobStatus&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.jobId, jobId) || other.jobId == jobId)&&(identical(other.did, did) || other.did == did)&&(identical(other.state, state) || other.state == state)&&(identical(other.progress, progress) || other.progress == progress)&&(identical(other.blob, blob) || other.blob == blob)&&(identical(other.error, error) || other.error == error)&&(identical(other.failureCode, failureCode) || other.failureCode == failureCode)&&(identical(other.message, message) || other.message == message)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,jobId,did,state,progress,blob,error,failureCode,message,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,jobId,did,state,progress,blob,error,failureCode,message,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'JobStatus(\$type: ${$type}, jobId: $jobId, did: $did, state: $state, progress: $progress, blob: $blob, error: $error, failureCode: $failureCode, message: $message, \$unknown: ${$unknown})';
+    return 'JobStatus(\$type: ${$type}, jobId: $jobId, did: $did, state: $state, progress: $progress, blob: $blob, error: $error, failureCode: $failureCode, message: $message, \$unknown: ${$unknown})';
 }
 
 

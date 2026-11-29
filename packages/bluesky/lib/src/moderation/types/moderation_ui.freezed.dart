@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'moderation_ui.dart';
@@ -9,6 +9,7 @@ part of 'moderation_ui.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $ModerationUICopyWith<ModerationUI> get copyWith => _$ModerationUICopyWithImpl<M
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationUI&&(identical(other.noOverride, noOverride) || other.noOverride == noOverride)&&const DeepCollectionEquality().equals(other.filters, filters)&&const DeepCollectionEquality().equals(other.blurs, blurs)&&const DeepCollectionEquality().equals(other.alerts, alerts)&&const DeepCollectionEquality().equals(other.informs, informs));
+  final _this = this as ModerationUI;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationUI&&(identical(other.noOverride, _this.noOverride) || other.noOverride == _this.noOverride)&&const DeepCollectionEquality().equals(other.filters, _this.filters)&&const DeepCollectionEquality().equals(other.blurs, _this.blurs)&&const DeepCollectionEquality().equals(other.alerts, _this.alerts)&&const DeepCollectionEquality().equals(other.informs, _this.informs));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,noOverride,const DeepCollectionEquality().hash(filters),const DeepCollectionEquality().hash(blurs),const DeepCollectionEquality().hash(alerts),const DeepCollectionEquality().hash(informs));
+int get hashCode {
+  final _this = this as ModerationUI;
+  return Object.hash(runtimeType,_this.noOverride,const DeepCollectionEquality().hash(_this.filters),const DeepCollectionEquality().hash(_this.blurs),const DeepCollectionEquality().hash(_this.alerts),const DeepCollectionEquality().hash(_this.informs));
+}
 
 @override
 String toString() {
-  return 'ModerationUI(noOverride: $noOverride, filters: $filters, blurs: $blurs, alerts: $alerts, informs: $informs)';
+  final _this = this as ModerationUI;
+  return 'ModerationUI(noOverride: ${_this.noOverride}, filters: ${_this.filters}, blurs: ${_this.blurs}, alerts: ${_this.alerts}, informs: ${_this.informs})';
 }
 
 
@@ -63,7 +69,7 @@ class _$ModerationUICopyWithImpl<$Res>
 /// Create a copy of ModerationUI
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? noOverride = null,Object? filters = null,Object? blurs = null,Object? alerts = null,Object? informs = null,}) {
-  return _then(_self.copyWith(
+  return _then(ModerationUI(
 noOverride: null == noOverride ? _self.noOverride : noOverride // ignore: cast_nullable_to_non_nullable
 as bool,filters: null == filters ? _self.filters : filters // ignore: cast_nullable_to_non_nullable
 as List<ModerationCause>,blurs: null == blurs ? _self.blurs : blurs // ignore: cast_nullable_to_non_nullable
@@ -210,7 +216,7 @@ return $default(_that.noOverride,_that.filters,_that.blurs,_that.alerts,_that.in
 
 
 class _ModerationUI implements ModerationUI {
-  const _ModerationUI({this.noOverride = false, final  List<ModerationCause> filters = const [], final  List<ModerationCause> blurs = const [], final  List<ModerationCause> alerts = const [], final  List<ModerationCause> informs = const []}): _filters = filters,_blurs = blurs,_alerts = alerts,_informs = informs;
+  const _ModerationUI({this.noOverride = false,  List<ModerationCause> filters = const [],  List<ModerationCause> blurs = const [],  List<ModerationCause> alerts = const [],  List<ModerationCause> informs = const []}): _filters = filters,_blurs = blurs,_alerts = alerts,_informs = informs;
   
 
 @override@JsonKey() final  bool noOverride;
@@ -253,16 +259,18 @@ _$ModerationUICopyWith<_ModerationUI> get copyWith => __$ModerationUICopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationUI&&(identical(other.noOverride, noOverride) || other.noOverride == noOverride)&&const DeepCollectionEquality().equals(other._filters, _filters)&&const DeepCollectionEquality().equals(other._blurs, _blurs)&&const DeepCollectionEquality().equals(other._alerts, _alerts)&&const DeepCollectionEquality().equals(other._informs, _informs));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationUI&&(identical(other.noOverride, noOverride) || other.noOverride == noOverride)&&const DeepCollectionEquality().equals(other.filters, _filters)&&const DeepCollectionEquality().equals(other.blurs, _blurs)&&const DeepCollectionEquality().equals(other.alerts, _alerts)&&const DeepCollectionEquality().equals(other.informs, _informs));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,noOverride,const DeepCollectionEquality().hash(_filters),const DeepCollectionEquality().hash(_blurs),const DeepCollectionEquality().hash(_alerts),const DeepCollectionEquality().hash(_informs));
+int get hashCode {
+    return Object.hash(runtimeType,noOverride,const DeepCollectionEquality().hash(_filters),const DeepCollectionEquality().hash(_blurs),const DeepCollectionEquality().hash(_alerts),const DeepCollectionEquality().hash(_informs));
+}
 
 @override
 String toString() {
-  return 'ModerationUI(noOverride: $noOverride, filters: $filters, blurs: $blurs, alerts: $alerts, informs: $informs)';
+    return 'ModerationUI(noOverride: $noOverride, filters: $filters, blurs: $blurs, alerts: $alerts, informs: $informs)';
 }
 
 

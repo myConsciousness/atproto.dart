@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $SafelinkSyncSourceOutputCopyWith<SafelinkSyncSourceOutput> get copyWith => _$Sa
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SafelinkSyncSourceOutput&&(identical(other.added, added) || other.added == added)&&(identical(other.updated, updated) || other.updated == updated)&&(identical(other.removed, removed) || other.removed == removed)&&(identical(other.events, events) || other.events == events)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SafelinkSyncSourceOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SafelinkSyncSourceOutput&&(identical(other.added, _this.added) || other.added == _this.added)&&(identical(other.updated, _this.updated) || other.updated == _this.updated)&&(identical(other.removed, _this.removed) || other.removed == _this.removed)&&(identical(other.events, _this.events) || other.events == _this.events)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,added,updated,removed,events,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SafelinkSyncSourceOutput;
+  return Object.hash(runtimeType,_this.added,_this.updated,_this.removed,_this.events,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SafelinkSyncSourceOutput(added: $added, updated: $updated, removed: $removed, events: $events, \$unknown: ${$unknown})';
+  final _this = this as SafelinkSyncSourceOutput;
+  return 'SafelinkSyncSourceOutput(added: ${_this.added}, updated: ${_this.updated}, removed: ${_this.removed}, events: ${_this.events}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$SafelinkSyncSourceOutputCopyWithImpl<$Res>
 /// Create a copy of SafelinkSyncSourceOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? added = null,Object? updated = null,Object? removed = null,Object? events = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SafelinkSyncSourceOutput(
 added: null == added ? _self.added : added // ignore: cast_nullable_to_non_nullable
 as int,updated: null == updated ? _self.updated : updated // ignore: cast_nullable_to_non_nullable
 as int,removed: null == removed ? _self.removed : removed // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.added,_that.updated,_that.removed,_that.events,_that.$unkn
 
 @JsonSerializable(includeIfNull: false)
 class _SafelinkSyncSourceOutput implements SafelinkSyncSourceOutput {
-  const _SafelinkSyncSourceOutput({required this.added, required this.updated, required this.removed, required this.events, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SafelinkSyncSourceOutput({required this.added, required this.updated, required this.removed, required this.events,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SafelinkSyncSourceOutput.fromJson(Map<String, dynamic> json) => _$SafelinkSyncSourceOutputFromJson(json);
 
 @override final  int added;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SafelinkSyncSourceOutput&&(identical(other.added, added) || other.added == added)&&(identical(other.updated, updated) || other.updated == updated)&&(identical(other.removed, removed) || other.removed == removed)&&(identical(other.events, events) || other.events == events)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SafelinkSyncSourceOutput&&(identical(other.added, added) || other.added == added)&&(identical(other.updated, updated) || other.updated == updated)&&(identical(other.removed, removed) || other.removed == removed)&&(identical(other.events, events) || other.events == events)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,added,updated,removed,events,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,added,updated,removed,events,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SafelinkSyncSourceOutput(added: $added, updated: $updated, removed: $removed, events: $events, \$unknown: ${$unknown})';
+    return 'SafelinkSyncSourceOutput(added: $added, updated: $updated, removed: $removed, events: $events, \$unknown: ${$unknown})';
 }
 
 

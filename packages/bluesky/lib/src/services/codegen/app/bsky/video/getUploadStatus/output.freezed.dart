@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $VideoGetUploadStatusOutputCopyWith<VideoGetUploadStatusOutput> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VideoGetUploadStatusOutput&&(identical(other.jobId, jobId) || other.jobId == jobId)&&(identical(other.partSizeBytes, partSizeBytes) || other.partSizeBytes == partSizeBytes)&&(identical(other.partCount, partCount) || other.partCount == partCount)&&const DeepCollectionEquality().equals(other.receivedParts, receivedParts)&&(identical(other.expiresAt, expiresAt) || other.expiresAt == expiresAt)&&(identical(other.state, state) || other.state == state)&&(identical(other.completedJobId, completedJobId) || other.completedJobId == completedJobId)&&(identical(other.jobStatus, jobStatus) || other.jobStatus == jobStatus)&&(identical(other.failureReason, failureReason) || other.failureReason == failureReason)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as VideoGetUploadStatusOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is VideoGetUploadStatusOutput&&(identical(other.jobId, _this.jobId) || other.jobId == _this.jobId)&&(identical(other.partSizeBytes, _this.partSizeBytes) || other.partSizeBytes == _this.partSizeBytes)&&(identical(other.partCount, _this.partCount) || other.partCount == _this.partCount)&&const DeepCollectionEquality().equals(other.receivedParts, _this.receivedParts)&&(identical(other.expiresAt, _this.expiresAt) || other.expiresAt == _this.expiresAt)&&(identical(other.state, _this.state) || other.state == _this.state)&&(identical(other.completedJobId, _this.completedJobId) || other.completedJobId == _this.completedJobId)&&(identical(other.jobStatus, _this.jobStatus) || other.jobStatus == _this.jobStatus)&&(identical(other.failureReason, _this.failureReason) || other.failureReason == _this.failureReason)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,jobId,partSizeBytes,partCount,const DeepCollectionEquality().hash(receivedParts),expiresAt,state,completedJobId,jobStatus,failureReason,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as VideoGetUploadStatusOutput;
+  return Object.hash(runtimeType,_this.jobId,_this.partSizeBytes,_this.partCount,const DeepCollectionEquality().hash(_this.receivedParts),_this.expiresAt,_this.state,_this.completedJobId,_this.jobStatus,_this.failureReason,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'VideoGetUploadStatusOutput(jobId: $jobId, partSizeBytes: $partSizeBytes, partCount: $partCount, receivedParts: $receivedParts, expiresAt: $expiresAt, state: $state, completedJobId: $completedJobId, jobStatus: $jobStatus, failureReason: $failureReason, \$unknown: ${$unknown})';
+  final _this = this as VideoGetUploadStatusOutput;
+  return 'VideoGetUploadStatusOutput(jobId: ${_this.jobId}, partSizeBytes: ${_this.partSizeBytes}, partCount: ${_this.partCount}, receivedParts: ${_this.receivedParts}, expiresAt: ${_this.expiresAt}, state: ${_this.state}, completedJobId: ${_this.completedJobId}, jobStatus: ${_this.jobStatus}, failureReason: ${_this.failureReason}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$VideoGetUploadStatusOutputCopyWithImpl<$Res>
 /// Create a copy of VideoGetUploadStatusOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? jobId = null,Object? partSizeBytes = null,Object? partCount = null,Object? receivedParts = null,Object? expiresAt = null,Object? state = null,Object? completedJobId = freezed,Object? jobStatus = freezed,Object? failureReason = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(VideoGetUploadStatusOutput(
 jobId: null == jobId ? _self.jobId : jobId // ignore: cast_nullable_to_non_nullable
 as String,partSizeBytes: null == partSizeBytes ? _self.partSizeBytes : partSizeBytes // ignore: cast_nullable_to_non_nullable
 as int,partCount: null == partCount ? _self.partCount : partCount // ignore: cast_nullable_to_non_nullable
@@ -242,7 +248,7 @@ return $default(_that.jobId,_that.partSizeBytes,_that.partCount,_that.receivedPa
 
 @JsonSerializable(includeIfNull: false)
 class _VideoGetUploadStatusOutput implements VideoGetUploadStatusOutput {
-  const _VideoGetUploadStatusOutput({required this.jobId, required this.partSizeBytes, required this.partCount, required final  List<int> receivedParts, @JsonKey(toJson: iso8601) required this.expiresAt, @VideoGetUploadStatusStateConverter() required this.state, this.completedJobId, @JobStatusConverter() this.jobStatus, this.failureReason, final  Map<String, dynamic>? $unknown}): _receivedParts = receivedParts,_$unknown = $unknown;
+  const _VideoGetUploadStatusOutput({required this.jobId, required this.partSizeBytes, required this.partCount, required  List<int> receivedParts, @JsonKey(toJson: iso8601) required this.expiresAt, @VideoGetUploadStatusStateConverter() required this.state, this.completedJobId, @JobStatusConverter() this.jobStatus, this.failureReason,  Map<String, dynamic>? $unknown}): _receivedParts = receivedParts,_$unknown = $unknown;
   factory _VideoGetUploadStatusOutput.fromJson(Map<String, dynamic> json) => _$VideoGetUploadStatusOutputFromJson(json);
 
 @override final  String jobId;
@@ -286,16 +292,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _VideoGetUploadStatusOutput&&(identical(other.jobId, jobId) || other.jobId == jobId)&&(identical(other.partSizeBytes, partSizeBytes) || other.partSizeBytes == partSizeBytes)&&(identical(other.partCount, partCount) || other.partCount == partCount)&&const DeepCollectionEquality().equals(other._receivedParts, _receivedParts)&&(identical(other.expiresAt, expiresAt) || other.expiresAt == expiresAt)&&(identical(other.state, state) || other.state == state)&&(identical(other.completedJobId, completedJobId) || other.completedJobId == completedJobId)&&(identical(other.jobStatus, jobStatus) || other.jobStatus == jobStatus)&&(identical(other.failureReason, failureReason) || other.failureReason == failureReason)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _VideoGetUploadStatusOutput&&(identical(other.jobId, jobId) || other.jobId == jobId)&&(identical(other.partSizeBytes, partSizeBytes) || other.partSizeBytes == partSizeBytes)&&(identical(other.partCount, partCount) || other.partCount == partCount)&&const DeepCollectionEquality().equals(other.receivedParts, _receivedParts)&&(identical(other.expiresAt, expiresAt) || other.expiresAt == expiresAt)&&(identical(other.state, state) || other.state == state)&&(identical(other.completedJobId, completedJobId) || other.completedJobId == completedJobId)&&(identical(other.jobStatus, jobStatus) || other.jobStatus == jobStatus)&&(identical(other.failureReason, failureReason) || other.failureReason == failureReason)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,jobId,partSizeBytes,partCount,const DeepCollectionEquality().hash(_receivedParts),expiresAt,state,completedJobId,jobStatus,failureReason,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,jobId,partSizeBytes,partCount,const DeepCollectionEquality().hash(_receivedParts),expiresAt,state,completedJobId,jobStatus,failureReason,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'VideoGetUploadStatusOutput(jobId: $jobId, partSizeBytes: $partSizeBytes, partCount: $partCount, receivedParts: $receivedParts, expiresAt: $expiresAt, state: $state, completedJobId: $completedJobId, jobStatus: $jobStatus, failureReason: $failureReason, \$unknown: ${$unknown})';
+    return 'VideoGetUploadStatusOutput(jobId: $jobId, partSizeBytes: $partSizeBytes, partCount: $partCount, receivedParts: $receivedParts, expiresAt: $expiresAt, state: $state, completedJobId: $completedJobId, jobStatus: $jobStatus, failureReason: $failureReason, \$unknown: ${$unknown})';
 }
 
 

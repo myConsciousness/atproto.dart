@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'url_rule.dart';
@@ -9,6 +9,7 @@ part of 'url_rule.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -34,16 +35,21 @@ $UrlRuleCopyWith<UrlRule> get copyWith => _$UrlRuleCopyWithImpl<UrlRule>(this as
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UrlRule&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.action, action) || other.action == action)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.source, source) || other.source == source)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as UrlRule;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UrlRule&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.url, _this.url) || other.url == _this.url)&&(identical(other.pattern, _this.pattern) || other.pattern == _this.pattern)&&(identical(other.action, _this.action) || other.action == _this.action)&&(identical(other.reason, _this.reason) || other.reason == _this.reason)&&(identical(other.source, _this.source) || other.source == _this.source)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,url,pattern,action,reason,source,comment,createdBy,createdAt,updatedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as UrlRule;
+  return Object.hash(runtimeType,_this.$type,_this.url,_this.pattern,_this.action,_this.reason,_this.source,_this.comment,_this.createdBy,_this.createdAt,_this.updatedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'UrlRule(\$type: ${$type}, url: $url, pattern: $pattern, action: $action, reason: $reason, source: $source, comment: $comment, createdBy: $createdBy, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
+  final _this = this as UrlRule;
+  return 'UrlRule(\$type: ${_this.$type}, url: ${_this.url}, pattern: ${_this.pattern}, action: ${_this.action}, reason: ${_this.reason}, source: ${_this.source}, comment: ${_this.comment}, createdBy: ${_this.createdBy}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -72,7 +78,7 @@ class _$UrlRuleCopyWithImpl<$Res>
 /// Create a copy of UrlRule
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? url = null,Object? pattern = null,Object? action = null,Object? reason = null,Object? source = null,Object? comment = freezed,Object? createdBy = null,Object? createdAt = null,Object? updatedAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UrlRule(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
 as String,pattern: null == pattern ? _self.pattern : pattern // ignore: cast_nullable_to_non_nullable
@@ -252,7 +258,7 @@ return $default(_that.$type,_that.url,_that.pattern,_that.action,_that.reason,_t
 
 @JsonSerializable(includeIfNull: false)
 class _UrlRule implements UrlRule {
-  const _UrlRule({this.$type = 'tools.ozone.safelink.defs#urlRule', required this.url, @PatternTypeConverter() required this.pattern, @ActionTypeConverter() required this.action, @ReasonTypeConverter() required this.reason, this.source = 'ozone/default', this.comment, required this.createdBy, @JsonKey(toJson: iso8601) required this.createdAt, @JsonKey(toJson: iso8601) required this.updatedAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _UrlRule({this.$type = 'tools.ozone.safelink.defs#urlRule', required this.url, @PatternTypeConverter() required this.pattern, @ActionTypeConverter() required this.action, @ReasonTypeConverter() required this.reason, this.source = 'ozone/default', this.comment, required this.createdBy, @JsonKey(toJson: iso8601) required this.createdAt, @JsonKey(toJson: iso8601) required this.updatedAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _UrlRule.fromJson(Map<String, dynamic> json) => _$UrlRuleFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -294,16 +300,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UrlRule&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.action, action) || other.action == action)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.source, source) || other.source == source)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UrlRule&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.action, action) || other.action == action)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.source, source) || other.source == source)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,url,pattern,action,reason,source,comment,createdBy,createdAt,updatedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,url,pattern,action,reason,source,comment,createdBy,createdAt,updatedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'UrlRule(\$type: ${$type}, url: $url, pattern: $pattern, action: $action, reason: $reason, source: $source, comment: $comment, createdBy: $createdBy, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
+    return 'UrlRule(\$type: ${$type}, url: $url, pattern: $pattern, action: $action, reason: $reason, source: $source, comment: $comment, createdBy: $createdBy, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
 }
 
 

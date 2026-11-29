@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'profile_associated_germ.dart';
@@ -9,6 +9,7 @@ part of 'profile_associated_germ.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ProfileAssociatedGermCopyWith<ProfileAssociatedGerm> get copyWith => _$ProfileA
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProfileAssociatedGerm&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.messageMeUrl, messageMeUrl) || other.messageMeUrl == messageMeUrl)&&(identical(other.showButtonTo, showButtonTo) || other.showButtonTo == showButtonTo)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ProfileAssociatedGerm;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProfileAssociatedGerm&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.messageMeUrl, _this.messageMeUrl) || other.messageMeUrl == _this.messageMeUrl)&&(identical(other.showButtonTo, _this.showButtonTo) || other.showButtonTo == _this.showButtonTo)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,messageMeUrl,showButtonTo,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ProfileAssociatedGerm;
+  return Object.hash(runtimeType,_this.$type,_this.messageMeUrl,_this.showButtonTo,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ProfileAssociatedGerm(\$type: ${$type}, messageMeUrl: $messageMeUrl, showButtonTo: $showButtonTo, \$unknown: ${$unknown})';
+  final _this = this as ProfileAssociatedGerm;
+  return 'ProfileAssociatedGerm(\$type: ${_this.$type}, messageMeUrl: ${_this.messageMeUrl}, showButtonTo: ${_this.showButtonTo}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ProfileAssociatedGermCopyWithImpl<$Res>
 /// Create a copy of ProfileAssociatedGerm
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? messageMeUrl = null,Object? showButtonTo = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ProfileAssociatedGerm(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,messageMeUrl: null == messageMeUrl ? _self.messageMeUrl : messageMeUrl // ignore: cast_nullable_to_non_nullable
 as String,showButtonTo: null == showButtonTo ? _self.showButtonTo : showButtonTo // ignore: cast_nullable_to_non_nullable
@@ -221,7 +227,7 @@ return $default(_that.$type,_that.messageMeUrl,_that.showButtonTo,_that.$unknown
 
 @JsonSerializable(includeIfNull: false)
 class _ProfileAssociatedGerm implements ProfileAssociatedGerm {
-  const _ProfileAssociatedGerm({this.$type = 'app.bsky.actor.defs#profileAssociatedGerm', required this.messageMeUrl, @ProfileAssociatedGermShowButtonToConverter() required this.showButtonTo, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ProfileAssociatedGerm({this.$type = 'app.bsky.actor.defs#profileAssociatedGerm', required this.messageMeUrl, @ProfileAssociatedGermShowButtonToConverter() required this.showButtonTo,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ProfileAssociatedGerm.fromJson(Map<String, dynamic> json) => _$ProfileAssociatedGermFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -250,16 +256,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProfileAssociatedGerm&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.messageMeUrl, messageMeUrl) || other.messageMeUrl == messageMeUrl)&&(identical(other.showButtonTo, showButtonTo) || other.showButtonTo == showButtonTo)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProfileAssociatedGerm&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.messageMeUrl, messageMeUrl) || other.messageMeUrl == messageMeUrl)&&(identical(other.showButtonTo, showButtonTo) || other.showButtonTo == showButtonTo)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,messageMeUrl,showButtonTo,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,messageMeUrl,showButtonTo,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ProfileAssociatedGerm(\$type: ${$type}, messageMeUrl: $messageMeUrl, showButtonTo: $showButtonTo, \$unknown: ${$unknown})';
+    return 'ProfileAssociatedGerm(\$type: ${$type}, messageMeUrl: $messageMeUrl, showButtonTo: $showButtonTo, \$unknown: ${$unknown})';
 }
 
 

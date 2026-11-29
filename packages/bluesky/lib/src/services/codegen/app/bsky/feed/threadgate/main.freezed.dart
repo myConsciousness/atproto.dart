@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $FeedThreadgateRecordCopyWith<FeedThreadgateRecord> get copyWith => _$FeedThread
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedThreadgateRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&const DeepCollectionEquality().equals(other.allow, allow)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.hiddenReplies, hiddenReplies)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FeedThreadgateRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedThreadgateRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.post, _this.post) || other.post == _this.post)&&const DeepCollectionEquality().equals(other.allow, _this.allow)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.hiddenReplies, _this.hiddenReplies)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,post,const DeepCollectionEquality().hash(allow),createdAt,const DeepCollectionEquality().hash(hiddenReplies),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FeedThreadgateRecord;
+  return Object.hash(runtimeType,_this.$type,_this.post,const DeepCollectionEquality().hash(_this.allow),_this.createdAt,const DeepCollectionEquality().hash(_this.hiddenReplies),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedThreadgateRecord(\$type: ${$type}, post: $post, allow: $allow, createdAt: $createdAt, hiddenReplies: $hiddenReplies, \$unknown: ${$unknown})';
+  final _this = this as FeedThreadgateRecord;
+  return 'FeedThreadgateRecord(\$type: ${_this.$type}, post: ${_this.post}, allow: ${_this.allow}, createdAt: ${_this.createdAt}, hiddenReplies: ${_this.hiddenReplies}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$FeedThreadgateRecordCopyWithImpl<$Res>
 /// Create a copy of FeedThreadgateRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? post = null,Object? allow = freezed,Object? createdAt = null,Object? hiddenReplies = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FeedThreadgateRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,post: null == post ? _self.post : post // ignore: cast_nullable_to_non_nullable
 as AtUri,allow: freezed == allow ? _self.allow : allow // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.$type,_that.post,_that.allow,_that.createdAt,_that.hiddenR
 
 @JsonSerializable(includeIfNull: false)
 class _FeedThreadgateRecord implements FeedThreadgateRecord {
-  const _FeedThreadgateRecord({this.$type = 'app.bsky.feed.threadgate', @AtUriConverter() required this.post, @UFeedThreadgateAllowConverter() final  List<UFeedThreadgateAllow>? allow, @JsonKey(toJson: iso8601) required this.createdAt, @AtUriConverter() final  List<AtUri>? hiddenReplies, final  Map<String, dynamic>? $unknown}): _allow = allow,_hiddenReplies = hiddenReplies,_$unknown = $unknown;
+  const _FeedThreadgateRecord({this.$type = 'app.bsky.feed.threadgate', @AtUriConverter() required this.post, @UFeedThreadgateAllowConverter()  List<UFeedThreadgateAllow>? allow, @JsonKey(toJson: iso8601) required this.createdAt, @AtUriConverter()  List<AtUri>? hiddenReplies,  Map<String, dynamic>? $unknown}): _allow = allow,_hiddenReplies = hiddenReplies,_$unknown = $unknown;
   factory _FeedThreadgateRecord.fromJson(Map<String, dynamic> json) => _$FeedThreadgateRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -263,16 +269,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedThreadgateRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&const DeepCollectionEquality().equals(other._allow, _allow)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other._hiddenReplies, _hiddenReplies)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedThreadgateRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&const DeepCollectionEquality().equals(other.allow, _allow)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.hiddenReplies, _hiddenReplies)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,post,const DeepCollectionEquality().hash(_allow),createdAt,const DeepCollectionEquality().hash(_hiddenReplies),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,post,const DeepCollectionEquality().hash(_allow),createdAt,const DeepCollectionEquality().hash(_hiddenReplies),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedThreadgateRecord(\$type: ${$type}, post: $post, allow: $allow, createdAt: $createdAt, hiddenReplies: $hiddenReplies, \$unknown: ${$unknown})';
+    return 'FeedThreadgateRecord(\$type: ${$type}, post: $post, allow: $allow, createdAt: $createdAt, hiddenReplies: $hiddenReplies, \$unknown: ${$unknown})';
 }
 
 

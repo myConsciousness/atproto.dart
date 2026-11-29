@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'preferences.dart';
@@ -9,6 +9,7 @@ part of 'preferences.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $PreferencesCopyWith<Preferences> get copyWith => _$PreferencesCopyWithImpl<Pref
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Preferences&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.follow, follow) || other.follow == follow)&&(identical(other.like, like) || other.like == like)&&(identical(other.likeViaRepost, likeViaRepost) || other.likeViaRepost == likeViaRepost)&&(identical(other.mention, mention) || other.mention == mention)&&(identical(other.quote, quote) || other.quote == quote)&&(identical(other.reply, reply) || other.reply == reply)&&(identical(other.repost, repost) || other.repost == repost)&&(identical(other.repostViaRepost, repostViaRepost) || other.repostViaRepost == repostViaRepost)&&(identical(other.starterpackJoined, starterpackJoined) || other.starterpackJoined == starterpackJoined)&&(identical(other.subscribedPost, subscribedPost) || other.subscribedPost == subscribedPost)&&(identical(other.unverified, unverified) || other.unverified == unverified)&&(identical(other.verified, verified) || other.verified == verified)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Preferences;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Preferences&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.follow, _this.follow) || other.follow == _this.follow)&&(identical(other.like, _this.like) || other.like == _this.like)&&(identical(other.likeViaRepost, _this.likeViaRepost) || other.likeViaRepost == _this.likeViaRepost)&&(identical(other.mention, _this.mention) || other.mention == _this.mention)&&(identical(other.quote, _this.quote) || other.quote == _this.quote)&&(identical(other.reply, _this.reply) || other.reply == _this.reply)&&(identical(other.repost, _this.repost) || other.repost == _this.repost)&&(identical(other.repostViaRepost, _this.repostViaRepost) || other.repostViaRepost == _this.repostViaRepost)&&(identical(other.starterpackJoined, _this.starterpackJoined) || other.starterpackJoined == _this.starterpackJoined)&&(identical(other.subscribedPost, _this.subscribedPost) || other.subscribedPost == _this.subscribedPost)&&(identical(other.unverified, _this.unverified) || other.unverified == _this.unverified)&&(identical(other.verified, _this.verified) || other.verified == _this.verified)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,follow,like,likeViaRepost,mention,quote,reply,repost,repostViaRepost,starterpackJoined,subscribedPost,unverified,verified,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Preferences;
+  return Object.hash(runtimeType,_this.$type,_this.follow,_this.like,_this.likeViaRepost,_this.mention,_this.quote,_this.reply,_this.repost,_this.repostViaRepost,_this.starterpackJoined,_this.subscribedPost,_this.unverified,_this.verified,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Preferences(\$type: ${$type}, follow: $follow, like: $like, likeViaRepost: $likeViaRepost, mention: $mention, quote: $quote, reply: $reply, repost: $repost, repostViaRepost: $repostViaRepost, starterpackJoined: $starterpackJoined, subscribedPost: $subscribedPost, unverified: $unverified, verified: $verified, \$unknown: ${$unknown})';
+  final _this = this as Preferences;
+  return 'Preferences(\$type: ${_this.$type}, follow: ${_this.follow}, like: ${_this.like}, likeViaRepost: ${_this.likeViaRepost}, mention: ${_this.mention}, quote: ${_this.quote}, reply: ${_this.reply}, repost: ${_this.repost}, repostViaRepost: ${_this.repostViaRepost}, starterpackJoined: ${_this.starterpackJoined}, subscribedPost: ${_this.subscribedPost}, unverified: ${_this.unverified}, verified: ${_this.verified}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$PreferencesCopyWithImpl<$Res>
 /// Create a copy of Preferences
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? follow = null,Object? like = null,Object? likeViaRepost = null,Object? mention = null,Object? quote = null,Object? reply = null,Object? repost = null,Object? repostViaRepost = null,Object? starterpackJoined = null,Object? subscribedPost = null,Object? unverified = null,Object? verified = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Preferences(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,follow: null == follow ? _self.follow : follow // ignore: cast_nullable_to_non_nullable
 as FilterablePreference,like: null == like ? _self.like : like // ignore: cast_nullable_to_non_nullable
@@ -330,7 +336,7 @@ return $default(_that.$type,_that.follow,_that.like,_that.likeViaRepost,_that.me
 
 @JsonSerializable(includeIfNull: false)
 class _Preferences implements Preferences {
-  const _Preferences({this.$type = 'app.bsky.notification.defs#preferences', @FilterablePreferenceConverter() required this.follow, @FilterablePreferenceConverter() required this.like, @FilterablePreferenceConverter() required this.likeViaRepost, @FilterablePreferenceConverter() required this.mention, @FilterablePreferenceConverter() required this.quote, @FilterablePreferenceConverter() required this.reply, @FilterablePreferenceConverter() required this.repost, @FilterablePreferenceConverter() required this.repostViaRepost, @PreferenceConverter() required this.starterpackJoined, @PreferenceConverter() required this.subscribedPost, @PreferenceConverter() required this.unverified, @PreferenceConverter() required this.verified, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _Preferences({this.$type = 'app.bsky.notification.defs#preferences', @FilterablePreferenceConverter() required this.follow, @FilterablePreferenceConverter() required this.like, @FilterablePreferenceConverter() required this.likeViaRepost, @FilterablePreferenceConverter() required this.mention, @FilterablePreferenceConverter() required this.quote, @FilterablePreferenceConverter() required this.reply, @FilterablePreferenceConverter() required this.repost, @FilterablePreferenceConverter() required this.repostViaRepost, @PreferenceConverter() required this.starterpackJoined, @PreferenceConverter() required this.subscribedPost, @PreferenceConverter() required this.unverified, @PreferenceConverter() required this.verified,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _Preferences.fromJson(Map<String, dynamic> json) => _$PreferencesFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -369,16 +375,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Preferences&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.follow, follow) || other.follow == follow)&&(identical(other.like, like) || other.like == like)&&(identical(other.likeViaRepost, likeViaRepost) || other.likeViaRepost == likeViaRepost)&&(identical(other.mention, mention) || other.mention == mention)&&(identical(other.quote, quote) || other.quote == quote)&&(identical(other.reply, reply) || other.reply == reply)&&(identical(other.repost, repost) || other.repost == repost)&&(identical(other.repostViaRepost, repostViaRepost) || other.repostViaRepost == repostViaRepost)&&(identical(other.starterpackJoined, starterpackJoined) || other.starterpackJoined == starterpackJoined)&&(identical(other.subscribedPost, subscribedPost) || other.subscribedPost == subscribedPost)&&(identical(other.unverified, unverified) || other.unverified == unverified)&&(identical(other.verified, verified) || other.verified == verified)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Preferences&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.follow, follow) || other.follow == follow)&&(identical(other.like, like) || other.like == like)&&(identical(other.likeViaRepost, likeViaRepost) || other.likeViaRepost == likeViaRepost)&&(identical(other.mention, mention) || other.mention == mention)&&(identical(other.quote, quote) || other.quote == quote)&&(identical(other.reply, reply) || other.reply == reply)&&(identical(other.repost, repost) || other.repost == repost)&&(identical(other.repostViaRepost, repostViaRepost) || other.repostViaRepost == repostViaRepost)&&(identical(other.starterpackJoined, starterpackJoined) || other.starterpackJoined == starterpackJoined)&&(identical(other.subscribedPost, subscribedPost) || other.subscribedPost == subscribedPost)&&(identical(other.unverified, unverified) || other.unverified == unverified)&&(identical(other.verified, verified) || other.verified == verified)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,follow,like,likeViaRepost,mention,quote,reply,repost,repostViaRepost,starterpackJoined,subscribedPost,unverified,verified,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,follow,like,likeViaRepost,mention,quote,reply,repost,repostViaRepost,starterpackJoined,subscribedPost,unverified,verified,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Preferences(\$type: ${$type}, follow: $follow, like: $like, likeViaRepost: $likeViaRepost, mention: $mention, quote: $quote, reply: $reply, repost: $repost, repostViaRepost: $repostViaRepost, starterpackJoined: $starterpackJoined, subscribedPost: $subscribedPost, unverified: $unverified, verified: $verified, \$unknown: ${$unknown})';
+    return 'Preferences(\$type: ${$type}, follow: $follow, like: $like, likeViaRepost: $likeViaRepost, mention: $mention, quote: $quote, reply: $reply, repost: $repost, repostViaRepost: $repostViaRepost, starterpackJoined: $starterpackJoined, subscribedPost: $subscribedPost, unverified: $unverified, verified: $verified, \$unknown: ${$unknown})';
 }
 
 

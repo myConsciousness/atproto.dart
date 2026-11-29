@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $ReportReassignQueueInputCopyWith<ReportReassignQueueInput> get copyWith => _$Re
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportReassignQueueInput&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportReassignQueueInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportReassignQueueInput&&(identical(other.reportId, _this.reportId) || other.reportId == _this.reportId)&&(identical(other.queueId, _this.queueId) || other.queueId == _this.queueId)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,reportId,queueId,comment,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportReassignQueueInput;
+  return Object.hash(runtimeType,_this.reportId,_this.queueId,_this.comment,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportReassignQueueInput(reportId: $reportId, queueId: $queueId, comment: $comment, \$unknown: ${$unknown})';
+  final _this = this as ReportReassignQueueInput;
+  return 'ReportReassignQueueInput(reportId: ${_this.reportId}, queueId: ${_this.queueId}, comment: ${_this.comment}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$ReportReassignQueueInputCopyWithImpl<$Res>
 /// Create a copy of ReportReassignQueueInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? reportId = null,Object? queueId = null,Object? comment = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportReassignQueueInput(
 reportId: null == reportId ? _self.reportId : reportId // ignore: cast_nullable_to_non_nullable
 as int,queueId: null == queueId ? _self.queueId : queueId // ignore: cast_nullable_to_non_nullable
 as int,comment: freezed == comment ? _self.comment : comment // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.reportId,_that.queueId,_that.comment,_that.$unknown);case 
 
 @JsonSerializable(includeIfNull: false)
 class _ReportReassignQueueInput implements ReportReassignQueueInput {
-  const _ReportReassignQueueInput({required this.reportId, required this.queueId, this.comment, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ReportReassignQueueInput({required this.reportId, required this.queueId, this.comment,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ReportReassignQueueInput.fromJson(Map<String, dynamic> json) => _$ReportReassignQueueInputFromJson(json);
 
 /// ID of the report to reassign
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportReassignQueueInput&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportReassignQueueInput&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,reportId,queueId,comment,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,reportId,queueId,comment,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportReassignQueueInput(reportId: $reportId, queueId: $queueId, comment: $comment, \$unknown: ${$unknown})';
+    return 'ReportReassignQueueInput(reportId: $reportId, queueId: $queueId, comment: $comment, \$unknown: ${$unknown})';
 }
 
 

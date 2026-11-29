@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_item_target.dart';
@@ -9,6 +9,7 @@ part of 'union_item_target.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UItemTarget {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UItemTarget&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UItemTarget;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UItemTarget&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UItemTarget;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UItemTarget(data: $data)';
+  final _this = this as UItemTarget;
+  return 'UItemTarget(data: ${_this.data})';
 }
 
 
@@ -202,16 +208,18 @@ $UItemTargetReportRefCopyWith<UItemTargetReportRef> get copyWith => _$UItemTarge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UItemTargetReportRef&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UItemTargetReportRef&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UItemTarget.reportRef(data: $data)';
+    return 'UItemTarget.reportRef(data: $data)';
 }
 
 
@@ -277,16 +285,18 @@ $UItemTargetSubjectRefCopyWith<UItemTargetSubjectRef> get copyWith => _$UItemTar
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UItemTargetSubjectRef&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UItemTargetSubjectRef&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UItemTarget.subjectRef(data: $data)';
+    return 'UItemTarget.subjectRef(data: $data)';
 }
 
 
@@ -352,16 +362,18 @@ $UItemTargetStandingRefCopyWith<UItemTargetStandingRef> get copyWith => _$UItemT
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UItemTargetStandingRef&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UItemTargetStandingRef&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UItemTarget.standingRef(data: $data)';
+    return 'UItemTarget.standingRef(data: $data)';
 }
 
 
@@ -412,7 +424,7 @@ $StandingRefCopyWith<$Res> get data {
 
 
 class UItemTargetUnknown extends UItemTarget {
-  const UItemTargetUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UItemTargetUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -433,16 +445,18 @@ $UItemTargetUnknownCopyWith<UItemTargetUnknown> get copyWith => _$UItemTargetUnk
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UItemTargetUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UItemTargetUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UItemTarget.unknown(data: $data)';
+    return 'UItemTarget.unknown(data: $data)';
 }
 
 

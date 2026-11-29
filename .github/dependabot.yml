@@ -39,29 +39,23 @@ updates:
       # below, because that release is a PRERELEASE and Dependabot does not
       # classify it the same way as a stable major. freezed 4.0.0-dev.3 is
       # the exact version that previously broke union codegen and left `main`
-      # unbuildable, so it is pinned out explicitly by version range as well.
-      # `>=4.0.0-0` sorts below every 4.x prerelease, so it covers -dev/-beta
-      # builds that a plain `>=4.0.0` would let through.
+      # unbuildable. A `versions: [">=4.0.0-0"]` range was tried next; it did
+      # not hold either, which led to the unconditional form described below.
       #
-      # This single pin also holds back build_runner and `test`, and that is
-      # intended rather than collateral damage. The whole codegen toolchain is
-      # coupled through `analyzer`:
+      # The codegen toolchain is coupled through `analyzer`, so a minor
+      # build_runner or `test` bump can drag freezed across a major on its own
+      # (build_runner 2.17 requires build 5, which only freezed 4.0.3+ allows).
+      # #2616 did exactly that: its body listed build_runner, cli_util and test,
+      # yet it rewrote `freezed` to ^4.0.3 despite the ignore below. An ignore
+      # rule does not stop that drag-in; regenerating and compiling does.
       #
-      #   freezed 3.x          -> analyzer <11.0.0
-      #   build_runner 2.15.2+ -> analyzer >=13.3.0
-      #   test 1.31.0+         -> analyzer >=13.0.0
-      #
-      # So neither build_runner nor `test` can move while freezed is on 3.x -
-      # verified by `dart pub get`, which fails version solving on either bump
-      # alone. That is exactly why Dependabot bundled the freezed prerelease
-      # into #2508: it is the only resolvable combination, not an oversight on
-      # its part. With freezed pinned, Dependabot finds no resolvable set and
-      # simply stops proposing the group, instead of opening PRs every week
-      # that cannot resolve.
-      #
-      # Lifting this is a deliberate migration, not a version bump: move to
-      # freezed 4 once it is stable, regenerate all sources, and confirm union
-      # codegen survives. build_runner and `test` then unblock on their own.
+      # freezed 4 was adopted on purpose after #2616: all sources were
+      # regenerated, and lex_gen emits unions that declare no refs as
+      # `@Freezed(copyWith: false)`, because freezed 4.0.x miscompiles that
+      # single-factory shape (rrousselGit/freezed#1376). The ignore below now
+      # only stops Dependabot from proposing a freezed constraint bump
+      # directly; a freezed 5 dragged in by build_runner or `test` can still
+      # arrive the same way #2616 did.
       #
       # These two are ignored UNCONDITIONALLY -- no `versions`, no
       # `update-types` -- after three attempts at a narrower rule all failed to
@@ -77,8 +71,8 @@ updates:
       # week has cost more than the rule is worth.
       #
       # The cost of the blunt form is close to nil. Dependabot only proposes
-      # changes to the CONSTRAINT in pubspec.yaml; `freezed: ^3.2.0` already
-      # floats to the newest 3.x at `dart pub get` time, so patch and minor
+      # changes to the CONSTRAINT in pubspec.yaml; `freezed: ^4.0.3` already
+      # floats to the newest 4.x at `dart pub get` time, so patch and minor
       # releases still reach the build. What is suppressed is the constraint
       # rewrite, which is exactly what was unwanted.
       #
@@ -92,13 +86,10 @@ updates:
       # hand; only the absence of a NEW one after the next scheduled run tells
       # you whether the rule holds.
       #
-      # Removing these is part of the freezed 4 migration, not a maintenance
-      # step: freezed 4 has no stable release (only 4.0.0-dev.1/2/3), it raises
-      # the SDK floor from 3.8.0 to 3.12.0 across every published package, and
-      # 4.0.0-dev.3 miscompiles single-variant sealed unions -- `copyWith`
-      # instantiates the abstract base class and drops its own argument.
-      # Reproduced against this repo: 3 of 263 unions fail to compile, and
-      # `dart analyze` does not report it -- only `dart test` does.
+      # Before taking freezed 5 (or any codegen bump that changes its output),
+      # regenerate every package and run `dart test` in each one: `dart
+      # analyze` does not report errors in generated parts, because
+      # analysis_options.yaml excludes them.
       - dependency-name: "freezed"
       - dependency-name: "freezed_annotation"
       - dependency-name: "build_runner"

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'activity_related_group.dart';
@@ -9,6 +9,7 @@ part of 'activity_related_group.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ActivityRelatedGroupCopyWith<ActivityRelatedGroup> get copyWith => _$ActivityRe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityRelatedGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.collection, collection) || other.collection == collection)&&const DeepCollectionEquality().equals(other.activities, activities)&&const DeepCollectionEquality().equals(other.actors, actors)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ActivityRelatedGroup;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityRelatedGroup&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.collection, _this.collection) || other.collection == _this.collection)&&const DeepCollectionEquality().equals(other.activities, _this.activities)&&const DeepCollectionEquality().equals(other.actors, _this.actors)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,collection,const DeepCollectionEquality().hash(activities),const DeepCollectionEquality().hash(actors),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ActivityRelatedGroup;
+  return Object.hash(runtimeType,_this.$type,_this.collection,const DeepCollectionEquality().hash(_this.activities),const DeepCollectionEquality().hash(_this.actors),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ActivityRelatedGroup(\$type: ${$type}, collection: $collection, activities: $activities, actors: $actors, \$unknown: ${$unknown})';
+  final _this = this as ActivityRelatedGroup;
+  return 'ActivityRelatedGroup(\$type: ${_this.$type}, collection: ${_this.collection}, activities: ${_this.activities}, actors: ${_this.actors}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ActivityRelatedGroupCopyWithImpl<$Res>
 /// Create a copy of ActivityRelatedGroup
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? collection = null,Object? activities = null,Object? actors = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ActivityRelatedGroup(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,collection: null == collection ? _self.collection : collection // ignore: cast_nullable_to_non_nullable
 as String,activities: null == activities ? _self.activities : activities // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.$type,_that.collection,_that.activities,_that.actors,_that
 
 @JsonSerializable(includeIfNull: false)
 class _ActivityRelatedGroup implements ActivityRelatedGroup {
-  const _ActivityRelatedGroup({this.$type = 'app.bsky.unspecced.getAtmosphereTimeline#activityRelatedGroup', required this.collection, @ActivityGroupItemConverter() required final  List<ActivityGroupItem> activities, @ProfileViewBasicConverter() required final  List<ProfileViewBasic> actors, final  Map<String, dynamic>? $unknown}): _activities = activities,_actors = actors,_$unknown = $unknown;
+  const _ActivityRelatedGroup({this.$type = 'app.bsky.unspecced.getAtmosphereTimeline#activityRelatedGroup', required this.collection, @ActivityGroupItemConverter() required  List<ActivityGroupItem> activities, @ProfileViewBasicConverter() required  List<ProfileViewBasic> actors,  Map<String, dynamic>? $unknown}): _activities = activities,_actors = actors,_$unknown = $unknown;
   factory _ActivityRelatedGroup.fromJson(Map<String, dynamic> json) => _$ActivityRelatedGroupFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -255,16 +261,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActivityRelatedGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.collection, collection) || other.collection == collection)&&const DeepCollectionEquality().equals(other._activities, _activities)&&const DeepCollectionEquality().equals(other._actors, _actors)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActivityRelatedGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.collection, collection) || other.collection == collection)&&const DeepCollectionEquality().equals(other.activities, _activities)&&const DeepCollectionEquality().equals(other.actors, _actors)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,collection,const DeepCollectionEquality().hash(_activities),const DeepCollectionEquality().hash(_actors),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,collection,const DeepCollectionEquality().hash(_activities),const DeepCollectionEquality().hash(_actors),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ActivityRelatedGroup(\$type: ${$type}, collection: $collection, activities: $activities, actors: $actors, \$unknown: ${$unknown})';
+    return 'ActivityRelatedGroup(\$type: ${$type}, collection: $collection, activities: $activities, actors: $actors, \$unknown: ${$unknown})';
 }
 
 

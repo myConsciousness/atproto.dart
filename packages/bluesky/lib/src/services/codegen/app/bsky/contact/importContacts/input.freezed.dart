@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ContactImportContactsInputCopyWith<ContactImportContactsInput> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ContactImportContactsInput&&(identical(other.token, token) || other.token == token)&&const DeepCollectionEquality().equals(other.contacts, contacts)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ContactImportContactsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ContactImportContactsInput&&(identical(other.token, _this.token) || other.token == _this.token)&&const DeepCollectionEquality().equals(other.contacts, _this.contacts)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,token,const DeepCollectionEquality().hash(contacts),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ContactImportContactsInput;
+  return Object.hash(runtimeType,_this.token,const DeepCollectionEquality().hash(_this.contacts),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ContactImportContactsInput(token: $token, contacts: $contacts, \$unknown: ${$unknown})';
+  final _this = this as ContactImportContactsInput;
+  return 'ContactImportContactsInput(token: ${_this.token}, contacts: ${_this.contacts}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ContactImportContactsInputCopyWithImpl<$Res>
 /// Create a copy of ContactImportContactsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? token = null,Object? contacts = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ContactImportContactsInput(
 token: null == token ? _self.token : token // ignore: cast_nullable_to_non_nullable
 as String,contacts: null == contacts ? _self.contacts : contacts // ignore: cast_nullable_to_non_nullable
 as List<String>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.token,_that.contacts,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ContactImportContactsInput implements ContactImportContactsInput {
-  const _ContactImportContactsInput({required this.token, required final  List<String> contacts, final  Map<String, dynamic>? $unknown}): _contacts = contacts,_$unknown = $unknown;
+  const _ContactImportContactsInput({required this.token, required  List<String> contacts,  Map<String, dynamic>? $unknown}): _contacts = contacts,_$unknown = $unknown;
   factory _ContactImportContactsInput.fromJson(Map<String, dynamic> json) => _$ContactImportContactsInputFromJson(json);
 
 /// JWT to authenticate the call. Use the JWT received as a response to the call to `app.bsky.contact.verifyPhone`.
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ContactImportContactsInput&&(identical(other.token, token) || other.token == token)&&const DeepCollectionEquality().equals(other._contacts, _contacts)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ContactImportContactsInput&&(identical(other.token, token) || other.token == token)&&const DeepCollectionEquality().equals(other.contacts, _contacts)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,token,const DeepCollectionEquality().hash(_contacts),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,token,const DeepCollectionEquality().hash(_contacts),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ContactImportContactsInput(token: $token, contacts: $contacts, \$unknown: ${$unknown})';
+    return 'ContactImportContactsInput(token: $token, contacts: $contacts, \$unknown: ${$unknown})';
 }
 
 

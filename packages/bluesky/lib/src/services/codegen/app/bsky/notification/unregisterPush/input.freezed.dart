@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $NotificationUnregisterPushInputCopyWith<NotificationUnregisterPushInput> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationUnregisterPushInput&&(identical(other.serviceDid, serviceDid) || other.serviceDid == serviceDid)&&(identical(other.token, token) || other.token == token)&&(identical(other.platform, platform) || other.platform == platform)&&(identical(other.appId, appId) || other.appId == appId)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as NotificationUnregisterPushInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationUnregisterPushInput&&(identical(other.serviceDid, _this.serviceDid) || other.serviceDid == _this.serviceDid)&&(identical(other.token, _this.token) || other.token == _this.token)&&(identical(other.platform, _this.platform) || other.platform == _this.platform)&&(identical(other.appId, _this.appId) || other.appId == _this.appId)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,serviceDid,token,platform,appId,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as NotificationUnregisterPushInput;
+  return Object.hash(runtimeType,_this.serviceDid,_this.token,_this.platform,_this.appId,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'NotificationUnregisterPushInput(serviceDid: $serviceDid, token: $token, platform: $platform, appId: $appId, \$unknown: ${$unknown})';
+  final _this = this as NotificationUnregisterPushInput;
+  return 'NotificationUnregisterPushInput(serviceDid: ${_this.serviceDid}, token: ${_this.token}, platform: ${_this.platform}, appId: ${_this.appId}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$NotificationUnregisterPushInputCopyWithImpl<$Res>
 /// Create a copy of NotificationUnregisterPushInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? serviceDid = null,Object? token = null,Object? platform = null,Object? appId = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(NotificationUnregisterPushInput(
 serviceDid: null == serviceDid ? _self.serviceDid : serviceDid // ignore: cast_nullable_to_non_nullable
 as String,token: null == token ? _self.token : token // ignore: cast_nullable_to_non_nullable
 as String,platform: null == platform ? _self.platform : platform // ignore: cast_nullable_to_non_nullable
@@ -222,7 +228,7 @@ return $default(_that.serviceDid,_that.token,_that.platform,_that.appId,_that.$u
 
 @JsonSerializable(includeIfNull: false)
 class _NotificationUnregisterPushInput implements NotificationUnregisterPushInput {
-  const _NotificationUnregisterPushInput({required this.serviceDid, required this.token, @NotificationUnregisterPushPlatformConverter() required this.platform, required this.appId, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _NotificationUnregisterPushInput({required this.serviceDid, required this.token, @NotificationUnregisterPushPlatformConverter() required this.platform, required this.appId,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _NotificationUnregisterPushInput.fromJson(Map<String, dynamic> json) => _$NotificationUnregisterPushInputFromJson(json);
 
 @override final  String serviceDid;
@@ -252,16 +258,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotificationUnregisterPushInput&&(identical(other.serviceDid, serviceDid) || other.serviceDid == serviceDid)&&(identical(other.token, token) || other.token == token)&&(identical(other.platform, platform) || other.platform == platform)&&(identical(other.appId, appId) || other.appId == appId)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotificationUnregisterPushInput&&(identical(other.serviceDid, serviceDid) || other.serviceDid == serviceDid)&&(identical(other.token, token) || other.token == token)&&(identical(other.platform, platform) || other.platform == platform)&&(identical(other.appId, appId) || other.appId == appId)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,serviceDid,token,platform,appId,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,serviceDid,token,platform,appId,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'NotificationUnregisterPushInput(serviceDid: $serviceDid, token: $token, platform: $platform, appId: $appId, \$unknown: ${$unknown})';
+    return 'NotificationUnregisterPushInput(serviceDid: $serviceDid, token: $token, platform: $platform, appId: $appId, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'moderation.dart';
@@ -9,6 +9,7 @@ part of 'moderation.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ModerationCopyWith<Moderation> get copyWith => _$ModerationCopyWithImpl<Moderat
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Moderation&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subjectStatus, subjectStatus) || other.subjectStatus == subjectStatus)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Moderation;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Moderation&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.subjectStatus, _this.subjectStatus) || other.subjectStatus == _this.subjectStatus)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,subjectStatus,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Moderation;
+  return Object.hash(runtimeType,_this.$type,_this.subjectStatus,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Moderation(\$type: ${$type}, subjectStatus: $subjectStatus, \$unknown: ${$unknown})';
+  final _this = this as Moderation;
+  return 'Moderation(\$type: ${_this.$type}, subjectStatus: ${_this.subjectStatus}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ModerationCopyWithImpl<$Res>
 /// Create a copy of Moderation
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? subjectStatus = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Moderation(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,subjectStatus: freezed == subjectStatus ? _self.subjectStatus : subjectStatus // ignore: cast_nullable_to_non_nullable
 as SubjectStatusView?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.$type,_that.subjectStatus,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _Moderation implements Moderation {
-  const _Moderation({this.$type = 'tools.ozone.moderation.defs#moderation', @SubjectStatusViewConverter() this.subjectStatus, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _Moderation({this.$type = 'tools.ozone.moderation.defs#moderation', @SubjectStatusViewConverter() this.subjectStatus,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _Moderation.fromJson(Map<String, dynamic> json) => _$ModerationFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -251,16 +257,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Moderation&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subjectStatus, subjectStatus) || other.subjectStatus == subjectStatus)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Moderation&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subjectStatus, subjectStatus) || other.subjectStatus == subjectStatus)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,subjectStatus,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,subjectStatus,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Moderation(\$type: ${$type}, subjectStatus: $subjectStatus, \$unknown: ${$unknown})';
+    return 'Moderation(\$type: ${$type}, subjectStatus: $subjectStatus, \$unknown: ${$unknown})';
 }
 
 

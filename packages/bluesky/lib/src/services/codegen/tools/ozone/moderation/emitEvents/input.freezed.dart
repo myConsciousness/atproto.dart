@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ModerationEmitEventsInputCopyWith<ModerationEmitEventsInput> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationEmitEventsInput&&(identical(other.event, event) || other.event == event)&&const DeepCollectionEquality().equals(other.subjects, subjects)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModerationEmitEventsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationEmitEventsInput&&(identical(other.event, _this.event) || other.event == _this.event)&&const DeepCollectionEquality().equals(other.subjects, _this.subjects)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.modTool, _this.modTool) || other.modTool == _this.modTool)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,event,const DeepCollectionEquality().hash(subjects),createdBy,modTool,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModerationEmitEventsInput;
+  return Object.hash(runtimeType,_this.event,const DeepCollectionEquality().hash(_this.subjects),_this.createdBy,_this.modTool,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModerationEmitEventsInput(event: $event, subjects: $subjects, createdBy: $createdBy, modTool: $modTool, \$unknown: ${$unknown})';
+  final _this = this as ModerationEmitEventsInput;
+  return 'ModerationEmitEventsInput(event: ${_this.event}, subjects: ${_this.subjects}, createdBy: ${_this.createdBy}, modTool: ${_this.modTool}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ModerationEmitEventsInputCopyWithImpl<$Res>
 /// Create a copy of ModerationEmitEventsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? event = null,Object? subjects = null,Object? createdBy = null,Object? modTool = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModerationEmitEventsInput(
 event: null == event ? _self.event : event // ignore: cast_nullable_to_non_nullable
 as UModerationEmitEventsEvent,subjects: null == subjects ? _self.subjects : subjects // ignore: cast_nullable_to_non_nullable
 as List<SubjectEntry>,createdBy: null == createdBy ? _self.createdBy : createdBy // ignore: cast_nullable_to_non_nullable
@@ -234,7 +240,7 @@ return $default(_that.event,_that.subjects,_that.createdBy,_that.modTool,_that.$
 
 @JsonSerializable(includeIfNull: false)
 class _ModerationEmitEventsInput implements ModerationEmitEventsInput {
-  const _ModerationEmitEventsInput({@UModerationEmitEventsEventConverter() required this.event, @SubjectEntryConverter() required final  List<SubjectEntry> subjects, required this.createdBy, @ModToolConverter() this.modTool, final  Map<String, dynamic>? $unknown}): _subjects = subjects,_$unknown = $unknown;
+  const _ModerationEmitEventsInput({@UModerationEmitEventsEventConverter() required this.event, @SubjectEntryConverter() required  List<SubjectEntry> subjects, required this.createdBy, @ModToolConverter() this.modTool,  Map<String, dynamic>? $unknown}): _subjects = subjects,_$unknown = $unknown;
   factory _ModerationEmitEventsInput.fromJson(Map<String, dynamic> json) => _$ModerationEmitEventsInputFromJson(json);
 
 @override@UModerationEmitEventsEventConverter() final  UModerationEmitEventsEvent event;
@@ -270,16 +276,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationEmitEventsInput&&(identical(other.event, event) || other.event == event)&&const DeepCollectionEquality().equals(other._subjects, _subjects)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationEmitEventsInput&&(identical(other.event, event) || other.event == event)&&const DeepCollectionEquality().equals(other.subjects, _subjects)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,event,const DeepCollectionEquality().hash(_subjects),createdBy,modTool,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,event,const DeepCollectionEquality().hash(_subjects),createdBy,modTool,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModerationEmitEventsInput(event: $event, subjects: $subjects, createdBy: $createdBy, modTool: $modTool, \$unknown: ${$unknown})';
+    return 'ModerationEmitEventsInput(event: $event, subjects: $subjects, createdBy: $createdBy, modTool: $modTool, \$unknown: ${$unknown})';
 }
 
 

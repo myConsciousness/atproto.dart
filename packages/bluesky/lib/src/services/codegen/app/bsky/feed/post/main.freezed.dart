@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $FeedPostRecordCopyWith<FeedPostRecord> get copyWith => _$FeedPostRecordCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedPostRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other.facets, facets)&&(identical(other.reply, reply) || other.reply == reply)&&(identical(other.embed, embed) || other.embed == embed)&&const DeepCollectionEquality().equals(other.langs, langs)&&(identical(other.labels, labels) || other.labels == labels)&&const DeepCollectionEquality().equals(other.tags, tags)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FeedPostRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedPostRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.text, _this.text) || other.text == _this.text)&&const DeepCollectionEquality().equals(other.facets, _this.facets)&&(identical(other.reply, _this.reply) || other.reply == _this.reply)&&(identical(other.embed, _this.embed) || other.embed == _this.embed)&&const DeepCollectionEquality().equals(other.langs, _this.langs)&&(identical(other.labels, _this.labels) || other.labels == _this.labels)&&const DeepCollectionEquality().equals(other.tags, _this.tags)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,text,const DeepCollectionEquality().hash(facets),reply,embed,const DeepCollectionEquality().hash(langs),labels,const DeepCollectionEquality().hash(tags),createdAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FeedPostRecord;
+  return Object.hash(runtimeType,_this.$type,_this.text,const DeepCollectionEquality().hash(_this.facets),_this.reply,_this.embed,const DeepCollectionEquality().hash(_this.langs),_this.labels,const DeepCollectionEquality().hash(_this.tags),_this.createdAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedPostRecord(\$type: ${$type}, text: $text, facets: $facets, reply: $reply, embed: $embed, langs: $langs, labels: $labels, tags: $tags, createdAt: $createdAt, \$unknown: ${$unknown})';
+  final _this = this as FeedPostRecord;
+  return 'FeedPostRecord(\$type: ${_this.$type}, text: ${_this.text}, facets: ${_this.facets}, reply: ${_this.reply}, embed: ${_this.embed}, langs: ${_this.langs}, labels: ${_this.labels}, tags: ${_this.tags}, createdAt: ${_this.createdAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$FeedPostRecordCopyWithImpl<$Res>
 /// Create a copy of FeedPostRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? text = null,Object? facets = freezed,Object? reply = freezed,Object? embed = freezed,Object? langs = freezed,Object? labels = freezed,Object? tags = freezed,Object? createdAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FeedPostRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,text: null == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
 as String,facets: freezed == facets ? _self.facets : facets // ignore: cast_nullable_to_non_nullable
@@ -256,7 +262,7 @@ return $default(_that.$type,_that.text,_that.facets,_that.reply,_that.embed,_tha
 
 @JsonSerializable(includeIfNull: false)
 class _FeedPostRecord implements FeedPostRecord {
-  const _FeedPostRecord({this.$type = 'app.bsky.feed.post', required this.text, @RichtextFacetConverter() final  List<RichtextFacet>? facets, @ReplyRefConverter() this.reply, @UFeedPostEmbedConverter() this.embed, final  List<String>? langs, @UFeedPostLabelsConverter() this.labels, final  List<String>? tags, @JsonKey(toJson: iso8601) required this.createdAt, final  Map<String, dynamic>? $unknown}): _facets = facets,_langs = langs,_tags = tags,_$unknown = $unknown;
+  const _FeedPostRecord({this.$type = 'app.bsky.feed.post', required this.text, @RichtextFacetConverter()  List<RichtextFacet>? facets, @ReplyRefConverter() this.reply, @UFeedPostEmbedConverter() this.embed,  List<String>? langs, @UFeedPostLabelsConverter() this.labels,  List<String>? tags, @JsonKey(toJson: iso8601) required this.createdAt,  Map<String, dynamic>? $unknown}): _facets = facets,_langs = langs,_tags = tags,_$unknown = $unknown;
   factory _FeedPostRecord.fromJson(Map<String, dynamic> json) => _$FeedPostRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -317,16 +323,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedPostRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other._facets, _facets)&&(identical(other.reply, reply) || other.reply == reply)&&(identical(other.embed, embed) || other.embed == embed)&&const DeepCollectionEquality().equals(other._langs, _langs)&&(identical(other.labels, labels) || other.labels == labels)&&const DeepCollectionEquality().equals(other._tags, _tags)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedPostRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other.facets, _facets)&&(identical(other.reply, reply) || other.reply == reply)&&(identical(other.embed, embed) || other.embed == embed)&&const DeepCollectionEquality().equals(other.langs, _langs)&&(identical(other.labels, labels) || other.labels == labels)&&const DeepCollectionEquality().equals(other.tags, _tags)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,text,const DeepCollectionEquality().hash(_facets),reply,embed,const DeepCollectionEquality().hash(_langs),labels,const DeepCollectionEquality().hash(_tags),createdAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,text,const DeepCollectionEquality().hash(_facets),reply,embed,const DeepCollectionEquality().hash(_langs),labels,const DeepCollectionEquality().hash(_tags),createdAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedPostRecord(\$type: ${$type}, text: $text, facets: $facets, reply: $reply, embed: $embed, langs: $langs, labels: $labels, tags: $tags, createdAt: $createdAt, \$unknown: ${$unknown})';
+    return 'FeedPostRecord(\$type: ${$type}, text: $text, facets: $facets, reply: $reply, embed: $embed, langs: $langs, labels: $labels, tags: $tags, createdAt: $createdAt, \$unknown: ${$unknown})';
 }
 
 

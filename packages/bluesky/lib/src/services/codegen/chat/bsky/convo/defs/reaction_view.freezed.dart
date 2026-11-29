@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'reaction_view.dart';
@@ -9,6 +9,7 @@ part of 'reaction_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ReactionViewCopyWith<ReactionView> get copyWith => _$ReactionViewCopyWithImpl<R
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReactionView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.value, value) || other.value == value)&&(identical(other.sender, sender) || other.sender == sender)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReactionView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReactionView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.value, _this.value) || other.value == _this.value)&&(identical(other.sender, _this.sender) || other.sender == _this.sender)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,value,sender,createdAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReactionView;
+  return Object.hash(runtimeType,_this.$type,_this.value,_this.sender,_this.createdAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReactionView(\$type: ${$type}, value: $value, sender: $sender, createdAt: $createdAt, \$unknown: ${$unknown})';
+  final _this = this as ReactionView;
+  return 'ReactionView(\$type: ${_this.$type}, value: ${_this.value}, sender: ${_this.sender}, createdAt: ${_this.createdAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ReactionViewCopyWithImpl<$Res>
 /// Create a copy of ReactionView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? value = null,Object? sender = null,Object? createdAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReactionView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,value: null == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
 as String,sender: null == sender ? _self.sender : sender // ignore: cast_nullable_to_non_nullable
@@ -222,7 +228,7 @@ return $default(_that.$type,_that.value,_that.sender,_that.createdAt,_that.$unkn
 
 @JsonSerializable(includeIfNull: false)
 class _ReactionView implements ReactionView {
-  const _ReactionView({this.$type = 'chat.bsky.convo.defs#reactionView', required this.value, @ReactionViewSenderConverter() required this.sender, @JsonKey(toJson: iso8601) required this.createdAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ReactionView({this.$type = 'chat.bsky.convo.defs#reactionView', required this.value, @ReactionViewSenderConverter() required this.sender, @JsonKey(toJson: iso8601) required this.createdAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ReactionView.fromJson(Map<String, dynamic> json) => _$ReactionViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -252,16 +258,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReactionView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.value, value) || other.value == value)&&(identical(other.sender, sender) || other.sender == sender)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReactionView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.value, value) || other.value == value)&&(identical(other.sender, sender) || other.sender == sender)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,value,sender,createdAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,value,sender,createdAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReactionView(\$type: ${$type}, value: $value, sender: $sender, createdAt: $createdAt, \$unknown: ${$unknown})';
+    return 'ReactionView(\$type: ${$type}, value: $value, sender: $sender, createdAt: $createdAt, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'subject_view_detail.dart';
@@ -9,6 +9,7 @@ part of 'subject_view_detail.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $SubjectViewDetailCopyWith<SubjectViewDetail> get copyWith => _$SubjectViewDetai
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SubjectViewDetail&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.src, src) || other.src == src)&&(identical(other.isRead, isRead) || other.isRead == isRead)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.record, record)&&(identical(other.account, account) || other.account == account)&&(identical(other.enforcement, enforcement) || other.enforcement == enforcement)&&(identical(other.appeal, appeal) || other.appeal == appeal)&&const DeepCollectionEquality().equals(other.availableActions, availableActions)&&const DeepCollectionEquality().equals(other.actions, actions)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.reports, reports) || other.reports == reports)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SubjectViewDetail;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SubjectViewDetail&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.src, _this.src) || other.src == _this.src)&&(identical(other.isRead, _this.isRead) || other.isRead == _this.isRead)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&const DeepCollectionEquality().equals(other.record, _this.record)&&(identical(other.account, _this.account) || other.account == _this.account)&&(identical(other.enforcement, _this.enforcement) || other.enforcement == _this.enforcement)&&(identical(other.appeal, _this.appeal) || other.appeal == _this.appeal)&&const DeepCollectionEquality().equals(other.availableActions, _this.availableActions)&&const DeepCollectionEquality().equals(other.actions, _this.actions)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&(identical(other.reports, _this.reports) || other.reports == _this.reports)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,src,isRead,subject,const DeepCollectionEquality().hash(record),account,enforcement,appeal,const DeepCollectionEquality().hash(availableActions),const DeepCollectionEquality().hash(actions),cursor,reports,createdAt,updatedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SubjectViewDetail;
+  return Object.hash(runtimeType,_this.$type,_this.src,_this.isRead,_this.subject,const DeepCollectionEquality().hash(_this.record),_this.account,_this.enforcement,_this.appeal,const DeepCollectionEquality().hash(_this.availableActions),const DeepCollectionEquality().hash(_this.actions),_this.cursor,_this.reports,_this.createdAt,_this.updatedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SubjectViewDetail(\$type: ${$type}, src: $src, isRead: $isRead, subject: $subject, record: $record, account: $account, enforcement: $enforcement, appeal: $appeal, availableActions: $availableActions, actions: $actions, cursor: $cursor, reports: $reports, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
+  final _this = this as SubjectViewDetail;
+  return 'SubjectViewDetail(\$type: ${_this.$type}, src: ${_this.src}, isRead: ${_this.isRead}, subject: ${_this.subject}, record: ${_this.record}, account: ${_this.account}, enforcement: ${_this.enforcement}, appeal: ${_this.appeal}, availableActions: ${_this.availableActions}, actions: ${_this.actions}, cursor: ${_this.cursor}, reports: ${_this.reports}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$SubjectViewDetailCopyWithImpl<$Res>
 /// Create a copy of SubjectViewDetail
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? src = null,Object? isRead = null,Object? subject = null,Object? record = freezed,Object? account = freezed,Object? enforcement = null,Object? appeal = freezed,Object? availableActions = freezed,Object? actions = null,Object? cursor = freezed,Object? reports = freezed,Object? createdAt = null,Object? updatedAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SubjectViewDetail(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,src: null == src ? _self.src : src // ignore: cast_nullable_to_non_nullable
 as String,isRead: null == isRead ? _self.isRead : isRead // ignore: cast_nullable_to_non_nullable
@@ -280,7 +286,7 @@ return $default(_that.$type,_that.src,_that.isRead,_that.subject,_that.record,_t
 
 @JsonSerializable(includeIfNull: false)
 class _SubjectViewDetail implements SubjectViewDetail {
-  const _SubjectViewDetail({this.$type = 'tools.ozone.inbox.defs#subjectViewDetail', required this.src, required this.isRead, @USubjectViewDetailSubjectConverter() required this.subject, final  Map<String, dynamic>? record, @AccountPreviewConverter() this.account, @EnforcementViewConverter() required this.enforcement, @AppealViewConverter() this.appeal, @SubjectViewDetailAvailableActionsConverter() final  List<SubjectViewDetailAvailableActions>? availableActions, @ActionViewConverter() required final  List<ActionView> actions, this.cursor, @ReportsSummaryConverter() this.reports, @JsonKey(toJson: iso8601) required this.createdAt, @JsonKey(toJson: iso8601) required this.updatedAt, final  Map<String, dynamic>? $unknown}): _record = record,_availableActions = availableActions,_actions = actions,_$unknown = $unknown;
+  const _SubjectViewDetail({this.$type = 'tools.ozone.inbox.defs#subjectViewDetail', required this.src, required this.isRead, @USubjectViewDetailSubjectConverter() required this.subject,  Map<String, dynamic>? record, @AccountPreviewConverter() this.account, @EnforcementViewConverter() required this.enforcement, @AppealViewConverter() this.appeal, @SubjectViewDetailAvailableActionsConverter()  List<SubjectViewDetailAvailableActions>? availableActions, @ActionViewConverter() required  List<ActionView> actions, this.cursor, @ReportsSummaryConverter() this.reports, @JsonKey(toJson: iso8601) required this.createdAt, @JsonKey(toJson: iso8601) required this.updatedAt,  Map<String, dynamic>? $unknown}): _record = record,_availableActions = availableActions,_actions = actions,_$unknown = $unknown;
   factory _SubjectViewDetail.fromJson(Map<String, dynamic> json) => _$SubjectViewDetailFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -345,16 +351,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SubjectViewDetail&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.src, src) || other.src == src)&&(identical(other.isRead, isRead) || other.isRead == isRead)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other._record, _record)&&(identical(other.account, account) || other.account == account)&&(identical(other.enforcement, enforcement) || other.enforcement == enforcement)&&(identical(other.appeal, appeal) || other.appeal == appeal)&&const DeepCollectionEquality().equals(other._availableActions, _availableActions)&&const DeepCollectionEquality().equals(other._actions, _actions)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.reports, reports) || other.reports == reports)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SubjectViewDetail&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.src, src) || other.src == src)&&(identical(other.isRead, isRead) || other.isRead == isRead)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.record, _record)&&(identical(other.account, account) || other.account == account)&&(identical(other.enforcement, enforcement) || other.enforcement == enforcement)&&(identical(other.appeal, appeal) || other.appeal == appeal)&&const DeepCollectionEquality().equals(other.availableActions, _availableActions)&&const DeepCollectionEquality().equals(other.actions, _actions)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.reports, reports) || other.reports == reports)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,src,isRead,subject,const DeepCollectionEquality().hash(_record),account,enforcement,appeal,const DeepCollectionEquality().hash(_availableActions),const DeepCollectionEquality().hash(_actions),cursor,reports,createdAt,updatedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,src,isRead,subject,const DeepCollectionEquality().hash(_record),account,enforcement,appeal,const DeepCollectionEquality().hash(_availableActions),const DeepCollectionEquality().hash(_actions),cursor,reports,createdAt,updatedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SubjectViewDetail(\$type: ${$type}, src: $src, isRead: $isRead, subject: $subject, record: $record, account: $account, enforcement: $enforcement, appeal: $appeal, availableActions: $availableActions, actions: $actions, cursor: $cursor, reports: $reports, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
+    return 'SubjectViewDetail(\$type: ${$type}, src: $src, isRead: $isRead, subject: $subject, record: $record, account: $account, enforcement: $enforcement, appeal: $appeal, availableActions: $availableActions, actions: $actions, cursor: $cursor, reports: $reports, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
 }
 
 

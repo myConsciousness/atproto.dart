@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'identity.dart';
@@ -9,6 +9,7 @@ part of 'identity.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $IdentityCopyWith<Identity> get copyWith => _$IdentityCopyWithImpl<Identity>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Identity&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.seq, seq) || other.seq == seq)&&(identical(other.did, did) || other.did == did)&&(identical(other.time, time) || other.time == time)&&(identical(other.handle, handle) || other.handle == handle)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Identity;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Identity&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.seq, _this.seq) || other.seq == _this.seq)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.time, _this.time) || other.time == _this.time)&&(identical(other.handle, _this.handle) || other.handle == _this.handle)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,seq,did,time,handle,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Identity;
+  return Object.hash(runtimeType,_this.$type,_this.seq,_this.did,_this.time,_this.handle,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Identity(\$type: ${$type}, seq: $seq, did: $did, time: $time, handle: $handle, \$unknown: ${$unknown})';
+  final _this = this as Identity;
+  return 'Identity(\$type: ${_this.$type}, seq: ${_this.seq}, did: ${_this.did}, time: ${_this.time}, handle: ${_this.handle}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$IdentityCopyWithImpl<$Res>
 /// Create a copy of Identity
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? seq = null,Object? did = null,Object? time = null,Object? handle = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Identity(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,seq: null == seq ? _self.seq : seq // ignore: cast_nullable_to_non_nullable
 as int,did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.$type,_that.seq,_that.did,_that.time,_that.handle,_that.$u
 
 @JsonSerializable(includeIfNull: false)
 class _Identity implements Identity {
-  const _Identity({this.$type = 'com.atproto.sync.subscribeRepos#identity', required this.seq, required this.did, @JsonKey(toJson: iso8601) required this.time, this.handle, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _Identity({this.$type = 'com.atproto.sync.subscribeRepos#identity', required this.seq, required this.did, @JsonKey(toJson: iso8601) required this.time, this.handle,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _Identity.fromJson(Map<String, dynamic> json) => _$IdentityFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Identity&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.seq, seq) || other.seq == seq)&&(identical(other.did, did) || other.did == did)&&(identical(other.time, time) || other.time == time)&&(identical(other.handle, handle) || other.handle == handle)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Identity&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.seq, seq) || other.seq == seq)&&(identical(other.did, did) || other.did == did)&&(identical(other.time, time) || other.time == time)&&(identical(other.handle, handle) || other.handle == handle)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,seq,did,time,handle,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,seq,did,time,handle,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Identity(\$type: ${$type}, seq: $seq, did: $did, time: $time, handle: $handle, \$unknown: ${$unknown})';
+    return 'Identity(\$type: ${$type}, seq: $seq, did: $did, time: $time, handle: $handle, \$unknown: ${$unknown})';
 }
 
 

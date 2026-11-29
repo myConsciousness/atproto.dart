@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'interpreted_label_value_definition.dart';
@@ -9,6 +9,7 @@ part of 'interpreted_label_value_definition.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $InterpretedLabelValueDefinitionCopyWith<InterpretedLabelValueDefinition> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is InterpretedLabelValueDefinition&&(identical(other.identifier, identifier) || other.identifier == identifier)&&const DeepCollectionEquality().equals(other.flags, flags)&&(identical(other.configurable, configurable) || other.configurable == configurable)&&(identical(other.defaultSetting, defaultSetting) || other.defaultSetting == defaultSetting)&&(identical(other.severity, severity) || other.severity == severity)&&(identical(other.blurs, blurs) || other.blurs == blurs)&&const DeepCollectionEquality().equals(other.behaviors, behaviors)&&(identical(other.definedBy, definedBy) || other.definedBy == definedBy));
+  final _this = this as InterpretedLabelValueDefinition;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is InterpretedLabelValueDefinition&&(identical(other.identifier, _this.identifier) || other.identifier == _this.identifier)&&const DeepCollectionEquality().equals(other.flags, _this.flags)&&(identical(other.configurable, _this.configurable) || other.configurable == _this.configurable)&&(identical(other.defaultSetting, _this.defaultSetting) || other.defaultSetting == _this.defaultSetting)&&(identical(other.severity, _this.severity) || other.severity == _this.severity)&&(identical(other.blurs, _this.blurs) || other.blurs == _this.blurs)&&const DeepCollectionEquality().equals(other.behaviors, _this.behaviors)&&(identical(other.definedBy, _this.definedBy) || other.definedBy == _this.definedBy));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,identifier,const DeepCollectionEquality().hash(flags),configurable,defaultSetting,severity,blurs,const DeepCollectionEquality().hash(behaviors),definedBy);
+int get hashCode {
+  final _this = this as InterpretedLabelValueDefinition;
+  return Object.hash(runtimeType,_this.identifier,const DeepCollectionEquality().hash(_this.flags),_this.configurable,_this.defaultSetting,_this.severity,_this.blurs,const DeepCollectionEquality().hash(_this.behaviors),_this.definedBy);
+}
 
 @override
 String toString() {
-  return 'InterpretedLabelValueDefinition(identifier: $identifier, flags: $flags, configurable: $configurable, defaultSetting: $defaultSetting, severity: $severity, blurs: $blurs, behaviors: $behaviors, definedBy: $definedBy)';
+  final _this = this as InterpretedLabelValueDefinition;
+  return 'InterpretedLabelValueDefinition(identifier: ${_this.identifier}, flags: ${_this.flags}, configurable: ${_this.configurable}, defaultSetting: ${_this.defaultSetting}, severity: ${_this.severity}, blurs: ${_this.blurs}, behaviors: ${_this.behaviors}, definedBy: ${_this.definedBy})';
 }
 
 
@@ -63,7 +69,7 @@ class _$InterpretedLabelValueDefinitionCopyWithImpl<$Res>
 /// Create a copy of InterpretedLabelValueDefinition
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? identifier = null,Object? flags = null,Object? configurable = null,Object? defaultSetting = null,Object? severity = null,Object? blurs = null,Object? behaviors = null,Object? definedBy = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(InterpretedLabelValueDefinition(
 identifier: null == identifier ? _self.identifier : identifier // ignore: cast_nullable_to_non_nullable
 as String,flags: null == flags ? _self.flags : flags // ignore: cast_nullable_to_non_nullable
 as List<LabelValueDefinitionFlag>,configurable: null == configurable ? _self.configurable : configurable // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.identifier,_that.flags,_that.configurable,_that.defaultSet
 
 
 class _InterpretedLabelValueDefinition implements InterpretedLabelValueDefinition {
-  const _InterpretedLabelValueDefinition({required this.identifier, final  List<LabelValueDefinitionFlag> flags = const [], this.configurable = false, this.defaultSetting = LabelPreference.warn, required this.severity, required this.blurs, final  Map<LabelTarget, Map<ModerationBehaviorContext, ModerationBehavior>> behaviors = const {}, this.definedBy}): _flags = flags,_behaviors = behaviors;
+  const _InterpretedLabelValueDefinition({required this.identifier,  List<LabelValueDefinitionFlag> flags = const [], this.configurable = false, this.defaultSetting = LabelPreference.warn, required this.severity, required this.blurs,  Map<LabelTarget, Map<ModerationBehaviorContext, ModerationBehavior>> behaviors = const {}, this.definedBy}): _flags = flags,_behaviors = behaviors;
   
 
 @override final  String identifier;
@@ -247,16 +253,18 @@ _$InterpretedLabelValueDefinitionCopyWith<_InterpretedLabelValueDefinition> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InterpretedLabelValueDefinition&&(identical(other.identifier, identifier) || other.identifier == identifier)&&const DeepCollectionEquality().equals(other._flags, _flags)&&(identical(other.configurable, configurable) || other.configurable == configurable)&&(identical(other.defaultSetting, defaultSetting) || other.defaultSetting == defaultSetting)&&(identical(other.severity, severity) || other.severity == severity)&&(identical(other.blurs, blurs) || other.blurs == blurs)&&const DeepCollectionEquality().equals(other._behaviors, _behaviors)&&(identical(other.definedBy, definedBy) || other.definedBy == definedBy));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _InterpretedLabelValueDefinition&&(identical(other.identifier, identifier) || other.identifier == identifier)&&const DeepCollectionEquality().equals(other.flags, _flags)&&(identical(other.configurable, configurable) || other.configurable == configurable)&&(identical(other.defaultSetting, defaultSetting) || other.defaultSetting == defaultSetting)&&(identical(other.severity, severity) || other.severity == severity)&&(identical(other.blurs, blurs) || other.blurs == blurs)&&const DeepCollectionEquality().equals(other.behaviors, _behaviors)&&(identical(other.definedBy, definedBy) || other.definedBy == definedBy));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,identifier,const DeepCollectionEquality().hash(_flags),configurable,defaultSetting,severity,blurs,const DeepCollectionEquality().hash(_behaviors),definedBy);
+int get hashCode {
+    return Object.hash(runtimeType,identifier,const DeepCollectionEquality().hash(_flags),configurable,defaultSetting,severity,blurs,const DeepCollectionEquality().hash(_behaviors),definedBy);
+}
 
 @override
 String toString() {
-  return 'InterpretedLabelValueDefinition(identifier: $identifier, flags: $flags, configurable: $configurable, defaultSetting: $defaultSetting, severity: $severity, blurs: $blurs, behaviors: $behaviors, definedBy: $definedBy)';
+    return 'InterpretedLabelValueDefinition(identifier: $identifier, flags: $flags, configurable: $configurable, defaultSetting: $defaultSetting, severity: $severity, blurs: $blurs, behaviors: $behaviors, definedBy: $definedBy)';
 }
 
 

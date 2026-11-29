@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'reporter_stats.dart';
@@ -9,6 +9,7 @@ part of 'reporter_stats.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -36,16 +37,21 @@ $ReporterStatsCopyWith<ReporterStats> get copyWith => _$ReporterStatsCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReporterStats&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.accountReportCount, accountReportCount) || other.accountReportCount == accountReportCount)&&(identical(other.recordReportCount, recordReportCount) || other.recordReportCount == recordReportCount)&&(identical(other.reportedAccountCount, reportedAccountCount) || other.reportedAccountCount == reportedAccountCount)&&(identical(other.reportedRecordCount, reportedRecordCount) || other.reportedRecordCount == reportedRecordCount)&&(identical(other.takendownAccountCount, takendownAccountCount) || other.takendownAccountCount == takendownAccountCount)&&(identical(other.takendownRecordCount, takendownRecordCount) || other.takendownRecordCount == takendownRecordCount)&&(identical(other.labeledAccountCount, labeledAccountCount) || other.labeledAccountCount == labeledAccountCount)&&(identical(other.labeledRecordCount, labeledRecordCount) || other.labeledRecordCount == labeledRecordCount)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReporterStats;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReporterStats&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.accountReportCount, _this.accountReportCount) || other.accountReportCount == _this.accountReportCount)&&(identical(other.recordReportCount, _this.recordReportCount) || other.recordReportCount == _this.recordReportCount)&&(identical(other.reportedAccountCount, _this.reportedAccountCount) || other.reportedAccountCount == _this.reportedAccountCount)&&(identical(other.reportedRecordCount, _this.reportedRecordCount) || other.reportedRecordCount == _this.reportedRecordCount)&&(identical(other.takendownAccountCount, _this.takendownAccountCount) || other.takendownAccountCount == _this.takendownAccountCount)&&(identical(other.takendownRecordCount, _this.takendownRecordCount) || other.takendownRecordCount == _this.takendownRecordCount)&&(identical(other.labeledAccountCount, _this.labeledAccountCount) || other.labeledAccountCount == _this.labeledAccountCount)&&(identical(other.labeledRecordCount, _this.labeledRecordCount) || other.labeledRecordCount == _this.labeledRecordCount)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,did,accountReportCount,recordReportCount,reportedAccountCount,reportedRecordCount,takendownAccountCount,takendownRecordCount,labeledAccountCount,labeledRecordCount,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReporterStats;
+  return Object.hash(runtimeType,_this.$type,_this.did,_this.accountReportCount,_this.recordReportCount,_this.reportedAccountCount,_this.reportedRecordCount,_this.takendownAccountCount,_this.takendownRecordCount,_this.labeledAccountCount,_this.labeledRecordCount,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReporterStats(\$type: ${$type}, did: $did, accountReportCount: $accountReportCount, recordReportCount: $recordReportCount, reportedAccountCount: $reportedAccountCount, reportedRecordCount: $reportedRecordCount, takendownAccountCount: $takendownAccountCount, takendownRecordCount: $takendownRecordCount, labeledAccountCount: $labeledAccountCount, labeledRecordCount: $labeledRecordCount, \$unknown: ${$unknown})';
+  final _this = this as ReporterStats;
+  return 'ReporterStats(\$type: ${_this.$type}, did: ${_this.did}, accountReportCount: ${_this.accountReportCount}, recordReportCount: ${_this.recordReportCount}, reportedAccountCount: ${_this.reportedAccountCount}, reportedRecordCount: ${_this.reportedRecordCount}, takendownAccountCount: ${_this.takendownAccountCount}, takendownRecordCount: ${_this.takendownRecordCount}, labeledAccountCount: ${_this.labeledAccountCount}, labeledRecordCount: ${_this.labeledRecordCount}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -74,7 +80,7 @@ class _$ReporterStatsCopyWithImpl<$Res>
 /// Create a copy of ReporterStats
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? did = null,Object? accountReportCount = null,Object? recordReportCount = null,Object? reportedAccountCount = null,Object? reportedRecordCount = null,Object? takendownAccountCount = null,Object? takendownRecordCount = null,Object? labeledAccountCount = null,Object? labeledRecordCount = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReporterStats(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
 as String,accountReportCount: null == accountReportCount ? _self.accountReportCount : accountReportCount // ignore: cast_nullable_to_non_nullable
@@ -227,7 +233,7 @@ return $default(_that.$type,_that.did,_that.accountReportCount,_that.recordRepor
 
 @JsonSerializable(includeIfNull: false)
 class _ReporterStats implements ReporterStats {
-  const _ReporterStats({this.$type = 'tools.ozone.moderation.defs#reporterStats', required this.did, required this.accountReportCount, required this.recordReportCount, required this.reportedAccountCount, required this.reportedRecordCount, required this.takendownAccountCount, required this.takendownRecordCount, required this.labeledAccountCount, required this.labeledRecordCount, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ReporterStats({this.$type = 'tools.ozone.moderation.defs#reporterStats', required this.did, required this.accountReportCount, required this.recordReportCount, required this.reportedAccountCount, required this.reportedRecordCount, required this.takendownAccountCount, required this.takendownRecordCount, required this.labeledAccountCount, required this.labeledRecordCount,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ReporterStats.fromJson(Map<String, dynamic> json) => _$ReporterStatsFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -271,16 +277,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReporterStats&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.accountReportCount, accountReportCount) || other.accountReportCount == accountReportCount)&&(identical(other.recordReportCount, recordReportCount) || other.recordReportCount == recordReportCount)&&(identical(other.reportedAccountCount, reportedAccountCount) || other.reportedAccountCount == reportedAccountCount)&&(identical(other.reportedRecordCount, reportedRecordCount) || other.reportedRecordCount == reportedRecordCount)&&(identical(other.takendownAccountCount, takendownAccountCount) || other.takendownAccountCount == takendownAccountCount)&&(identical(other.takendownRecordCount, takendownRecordCount) || other.takendownRecordCount == takendownRecordCount)&&(identical(other.labeledAccountCount, labeledAccountCount) || other.labeledAccountCount == labeledAccountCount)&&(identical(other.labeledRecordCount, labeledRecordCount) || other.labeledRecordCount == labeledRecordCount)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReporterStats&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.accountReportCount, accountReportCount) || other.accountReportCount == accountReportCount)&&(identical(other.recordReportCount, recordReportCount) || other.recordReportCount == recordReportCount)&&(identical(other.reportedAccountCount, reportedAccountCount) || other.reportedAccountCount == reportedAccountCount)&&(identical(other.reportedRecordCount, reportedRecordCount) || other.reportedRecordCount == reportedRecordCount)&&(identical(other.takendownAccountCount, takendownAccountCount) || other.takendownAccountCount == takendownAccountCount)&&(identical(other.takendownRecordCount, takendownRecordCount) || other.takendownRecordCount == takendownRecordCount)&&(identical(other.labeledAccountCount, labeledAccountCount) || other.labeledAccountCount == labeledAccountCount)&&(identical(other.labeledRecordCount, labeledRecordCount) || other.labeledRecordCount == labeledRecordCount)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,did,accountReportCount,recordReportCount,reportedAccountCount,reportedRecordCount,takendownAccountCount,takendownRecordCount,labeledAccountCount,labeledRecordCount,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,did,accountReportCount,recordReportCount,reportedAccountCount,reportedRecordCount,takendownAccountCount,takendownRecordCount,labeledAccountCount,labeledRecordCount,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReporterStats(\$type: ${$type}, did: $did, accountReportCount: $accountReportCount, recordReportCount: $recordReportCount, reportedAccountCount: $reportedAccountCount, reportedRecordCount: $reportedRecordCount, takendownAccountCount: $takendownAccountCount, takendownRecordCount: $takendownRecordCount, labeledAccountCount: $labeledAccountCount, labeledRecordCount: $labeledRecordCount, \$unknown: ${$unknown})';
+    return 'ReporterStats(\$type: ${$type}, did: $did, accountReportCount: $accountReportCount, recordReportCount: $recordReportCount, reportedAccountCount: $reportedAccountCount, reportedRecordCount: $reportedRecordCount, takendownAccountCount: $takendownAccountCount, takendownRecordCount: $takendownRecordCount, labeledAccountCount: $labeledAccountCount, labeledRecordCount: $labeledRecordCount, \$unknown: ${$unknown})';
 }
 
 

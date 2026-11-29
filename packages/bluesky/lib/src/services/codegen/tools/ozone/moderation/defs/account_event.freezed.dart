@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'account_event.dart';
@@ -9,6 +9,7 @@ part of 'account_event.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $AccountEventCopyWith<AccountEvent> get copyWith => _$AccountEventCopyWithImpl<A
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.active, active) || other.active == active)&&(identical(other.status, status) || other.status == status)&&(identical(other.timestamp, timestamp) || other.timestamp == timestamp)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AccountEvent;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountEvent&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&(identical(other.active, _this.active) || other.active == _this.active)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.timestamp, _this.timestamp) || other.timestamp == _this.timestamp)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,active,status,timestamp,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AccountEvent;
+  return Object.hash(runtimeType,_this.$type,_this.comment,_this.active,_this.status,_this.timestamp,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AccountEvent(\$type: ${$type}, comment: $comment, active: $active, status: $status, timestamp: $timestamp, \$unknown: ${$unknown})';
+  final _this = this as AccountEvent;
+  return 'AccountEvent(\$type: ${_this.$type}, comment: ${_this.comment}, active: ${_this.active}, status: ${_this.status}, timestamp: ${_this.timestamp}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$AccountEventCopyWithImpl<$Res>
 /// Create a copy of AccountEvent
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? comment = freezed,Object? active = null,Object? status = freezed,Object? timestamp = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AccountEvent(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,comment: freezed == comment ? _self.comment : comment // ignore: cast_nullable_to_non_nullable
 as String?,active: null == active ? _self.active : active // ignore: cast_nullable_to_non_nullable
@@ -227,7 +233,7 @@ return $default(_that.$type,_that.comment,_that.active,_that.status,_that.timest
 
 @JsonSerializable(includeIfNull: false)
 class _AccountEvent implements AccountEvent {
-  const _AccountEvent({this.$type = 'tools.ozone.moderation.defs#accountEvent', this.comment, required this.active, @AccountEventStatusConverter() this.status, @JsonKey(toJson: iso8601) required this.timestamp, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AccountEvent({this.$type = 'tools.ozone.moderation.defs#accountEvent', this.comment, required this.active, @AccountEventStatusConverter() this.status, @JsonKey(toJson: iso8601) required this.timestamp,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AccountEvent.fromJson(Map<String, dynamic> json) => _$AccountEventFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -259,16 +265,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AccountEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.active, active) || other.active == active)&&(identical(other.status, status) || other.status == status)&&(identical(other.timestamp, timestamp) || other.timestamp == timestamp)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AccountEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.active, active) || other.active == active)&&(identical(other.status, status) || other.status == status)&&(identical(other.timestamp, timestamp) || other.timestamp == timestamp)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,active,status,timestamp,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,comment,active,status,timestamp,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AccountEvent(\$type: ${$type}, comment: $comment, active: $active, status: $status, timestamp: $timestamp, \$unknown: ${$unknown})';
+    return 'AccountEvent(\$type: ${$type}, comment: $comment, active: $active, status: $status, timestamp: $timestamp, \$unknown: ${$unknown})';
 }
 
 

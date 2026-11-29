@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'event_convo_first_message.dart';
@@ -9,6 +9,7 @@ part of 'event_convo_first_message.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $EventConvoFirstMessageCopyWith<EventConvoFirstMessage> get copyWith => _$EventC
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EventConvoFirstMessage&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.messageId, messageId) || other.messageId == messageId)&&const DeepCollectionEquality().equals(other.recipients, recipients)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.user, user) || other.user == user)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EventConvoFirstMessage;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EventConvoFirstMessage&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.convoId, _this.convoId) || other.convoId == _this.convoId)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.messageId, _this.messageId) || other.messageId == _this.messageId)&&const DeepCollectionEquality().equals(other.recipients, _this.recipients)&&(identical(other.rev, _this.rev) || other.rev == _this.rev)&&(identical(other.user, _this.user) || other.user == _this.user)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,convoId,createdAt,messageId,const DeepCollectionEquality().hash(recipients),rev,user,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EventConvoFirstMessage;
+  return Object.hash(runtimeType,_this.$type,_this.convoId,_this.createdAt,_this.messageId,const DeepCollectionEquality().hash(_this.recipients),_this.rev,_this.user,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EventConvoFirstMessage(\$type: ${$type}, convoId: $convoId, createdAt: $createdAt, messageId: $messageId, recipients: $recipients, rev: $rev, user: $user, \$unknown: ${$unknown})';
+  final _this = this as EventConvoFirstMessage;
+  return 'EventConvoFirstMessage(\$type: ${_this.$type}, convoId: ${_this.convoId}, createdAt: ${_this.createdAt}, messageId: ${_this.messageId}, recipients: ${_this.recipients}, rev: ${_this.rev}, user: ${_this.user}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$EventConvoFirstMessageCopyWithImpl<$Res>
 /// Create a copy of EventConvoFirstMessage
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? convoId = null,Object? createdAt = null,Object? messageId = freezed,Object? recipients = null,Object? rev = null,Object? user = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EventConvoFirstMessage(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,convoId: null == convoId ? _self.convoId : convoId // ignore: cast_nullable_to_non_nullable
 as String,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
@@ -217,7 +223,7 @@ return $default(_that.$type,_that.convoId,_that.createdAt,_that.messageId,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _EventConvoFirstMessage implements EventConvoFirstMessage {
-  const _EventConvoFirstMessage({this.$type = 'chat.bsky.moderation.subscribeModEvents#eventConvoFirstMessage', required this.convoId, @JsonKey(toJson: iso8601) required this.createdAt, this.messageId, required final  List<String> recipients, required this.rev, required this.user, final  Map<String, dynamic>? $unknown}): _recipients = recipients,_$unknown = $unknown;
+  const _EventConvoFirstMessage({this.$type = 'chat.bsky.moderation.subscribeModEvents#eventConvoFirstMessage', required this.convoId, @JsonKey(toJson: iso8601) required this.createdAt, this.messageId, required  List<String> recipients, required this.rev, required this.user,  Map<String, dynamic>? $unknown}): _recipients = recipients,_$unknown = $unknown;
   factory _EventConvoFirstMessage.fromJson(Map<String, dynamic> json) => _$EventConvoFirstMessageFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -257,16 +263,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventConvoFirstMessage&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.messageId, messageId) || other.messageId == messageId)&&const DeepCollectionEquality().equals(other._recipients, _recipients)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.user, user) || other.user == user)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventConvoFirstMessage&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.messageId, messageId) || other.messageId == messageId)&&const DeepCollectionEquality().equals(other.recipients, _recipients)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.user, user) || other.user == user)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,convoId,createdAt,messageId,const DeepCollectionEquality().hash(_recipients),rev,user,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,convoId,createdAt,messageId,const DeepCollectionEquality().hash(_recipients),rev,user,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EventConvoFirstMessage(\$type: ${$type}, convoId: $convoId, createdAt: $createdAt, messageId: $messageId, recipients: $recipients, rev: $rev, user: $user, \$unknown: ${$unknown})';
+    return 'EventConvoFirstMessage(\$type: ${$type}, convoId: $convoId, createdAt: $createdAt, messageId: $messageId, recipients: $recipients, rev: $rev, user: $user, \$unknown: ${$unknown})';
 }
 
 

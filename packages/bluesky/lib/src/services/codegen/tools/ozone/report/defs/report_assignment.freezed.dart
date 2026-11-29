@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'report_assignment.dart';
@@ -9,6 +9,7 @@ part of 'report_assignment.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $ReportAssignmentCopyWith<ReportAssignment> get copyWith => _$ReportAssignmentCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportAssignment&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.moderator, moderator) || other.moderator == moderator)&&(identical(other.assignedAt, assignedAt) || other.assignedAt == assignedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportAssignment;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportAssignment&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.moderator, _this.moderator) || other.moderator == _this.moderator)&&(identical(other.assignedAt, _this.assignedAt) || other.assignedAt == _this.assignedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,did,moderator,assignedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportAssignment;
+  return Object.hash(runtimeType,_this.$type,_this.did,_this.moderator,_this.assignedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportAssignment(\$type: ${$type}, did: $did, moderator: $moderator, assignedAt: $assignedAt, \$unknown: ${$unknown})';
+  final _this = this as ReportAssignment;
+  return 'ReportAssignment(\$type: ${_this.$type}, did: ${_this.did}, moderator: ${_this.moderator}, assignedAt: ${_this.assignedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$ReportAssignmentCopyWithImpl<$Res>
 /// Create a copy of ReportAssignment
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? did = null,Object? moderator = freezed,Object? assignedAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportAssignment(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
 as String,moderator: freezed == moderator ? _self.moderator : moderator // ignore: cast_nullable_to_non_nullable
@@ -228,7 +234,7 @@ return $default(_that.$type,_that.did,_that.moderator,_that.assignedAt,_that.$un
 
 @JsonSerializable(includeIfNull: false)
 class _ReportAssignment implements ReportAssignment {
-  const _ReportAssignment({this.$type = 'tools.ozone.report.defs#reportAssignment', required this.did, @MemberConverter() this.moderator, @JsonKey(toJson: iso8601) required this.assignedAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ReportAssignment({this.$type = 'tools.ozone.report.defs#reportAssignment', required this.did, @MemberConverter() this.moderator, @JsonKey(toJson: iso8601) required this.assignedAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ReportAssignment.fromJson(Map<String, dynamic> json) => _$ReportAssignmentFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -261,16 +267,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportAssignment&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.moderator, moderator) || other.moderator == moderator)&&(identical(other.assignedAt, assignedAt) || other.assignedAt == assignedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportAssignment&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.moderator, moderator) || other.moderator == moderator)&&(identical(other.assignedAt, assignedAt) || other.assignedAt == assignedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,did,moderator,assignedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,did,moderator,assignedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportAssignment(\$type: ${$type}, did: $did, moderator: $moderator, assignedAt: $assignedAt, \$unknown: ${$unknown})';
+    return 'ReportAssignment(\$type: ${$type}, did: $did, moderator: $moderator, assignedAt: $assignedAt, \$unknown: ${$unknown})';
 }
 
 

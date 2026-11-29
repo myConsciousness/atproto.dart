@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'feed_view_pref.dart';
@@ -9,6 +9,7 @@ part of 'feed_view_pref.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -34,16 +35,21 @@ $FeedViewPrefCopyWith<FeedViewPref> get copyWith => _$FeedViewPrefCopyWithImpl<F
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedViewPref&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.feed, feed) || other.feed == feed)&&(identical(other.hideReplies, hideReplies) || other.hideReplies == hideReplies)&&(identical(other.hideRepliesByUnfollowed, hideRepliesByUnfollowed) || other.hideRepliesByUnfollowed == hideRepliesByUnfollowed)&&(identical(other.hideRepliesByLikeCount, hideRepliesByLikeCount) || other.hideRepliesByLikeCount == hideRepliesByLikeCount)&&(identical(other.hideReposts, hideReposts) || other.hideReposts == hideReposts)&&(identical(other.hideQuotePosts, hideQuotePosts) || other.hideQuotePosts == hideQuotePosts)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FeedViewPref;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedViewPref&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.feed, _this.feed) || other.feed == _this.feed)&&(identical(other.hideReplies, _this.hideReplies) || other.hideReplies == _this.hideReplies)&&(identical(other.hideRepliesByUnfollowed, _this.hideRepliesByUnfollowed) || other.hideRepliesByUnfollowed == _this.hideRepliesByUnfollowed)&&(identical(other.hideRepliesByLikeCount, _this.hideRepliesByLikeCount) || other.hideRepliesByLikeCount == _this.hideRepliesByLikeCount)&&(identical(other.hideReposts, _this.hideReposts) || other.hideReposts == _this.hideReposts)&&(identical(other.hideQuotePosts, _this.hideQuotePosts) || other.hideQuotePosts == _this.hideQuotePosts)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,feed,hideReplies,hideRepliesByUnfollowed,hideRepliesByLikeCount,hideReposts,hideQuotePosts,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FeedViewPref;
+  return Object.hash(runtimeType,_this.$type,_this.feed,_this.hideReplies,_this.hideRepliesByUnfollowed,_this.hideRepliesByLikeCount,_this.hideReposts,_this.hideQuotePosts,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedViewPref(\$type: ${$type}, feed: $feed, hideReplies: $hideReplies, hideRepliesByUnfollowed: $hideRepliesByUnfollowed, hideRepliesByLikeCount: $hideRepliesByLikeCount, hideReposts: $hideReposts, hideQuotePosts: $hideQuotePosts, \$unknown: ${$unknown})';
+  final _this = this as FeedViewPref;
+  return 'FeedViewPref(\$type: ${_this.$type}, feed: ${_this.feed}, hideReplies: ${_this.hideReplies}, hideRepliesByUnfollowed: ${_this.hideRepliesByUnfollowed}, hideRepliesByLikeCount: ${_this.hideRepliesByLikeCount}, hideReposts: ${_this.hideReposts}, hideQuotePosts: ${_this.hideQuotePosts}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -72,7 +78,7 @@ class _$FeedViewPrefCopyWithImpl<$Res>
 /// Create a copy of FeedViewPref
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? feed = null,Object? hideReplies = freezed,Object? hideRepliesByUnfollowed = null,Object? hideRepliesByLikeCount = freezed,Object? hideReposts = freezed,Object? hideQuotePosts = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FeedViewPref(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,feed: null == feed ? _self.feed : feed // ignore: cast_nullable_to_non_nullable
 as String,hideReplies: freezed == hideReplies ? _self.hideReplies : hideReplies // ignore: cast_nullable_to_non_nullable
@@ -222,7 +228,7 @@ return $default(_that.$type,_that.feed,_that.hideReplies,_that.hideRepliesByUnfo
 
 @JsonSerializable(includeIfNull: false)
 class _FeedViewPref implements FeedViewPref {
-  const _FeedViewPref({this.$type = 'app.bsky.actor.defs#feedViewPref', required this.feed, this.hideReplies, this.hideRepliesByUnfollowed = true, this.hideRepliesByLikeCount, this.hideReposts, this.hideQuotePosts, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _FeedViewPref({this.$type = 'app.bsky.actor.defs#feedViewPref', required this.feed, this.hideReplies, this.hideRepliesByUnfollowed = true, this.hideRepliesByLikeCount, this.hideReposts, this.hideQuotePosts,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _FeedViewPref.fromJson(Map<String, dynamic> json) => _$FeedViewPrefFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -261,16 +267,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedViewPref&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.feed, feed) || other.feed == feed)&&(identical(other.hideReplies, hideReplies) || other.hideReplies == hideReplies)&&(identical(other.hideRepliesByUnfollowed, hideRepliesByUnfollowed) || other.hideRepliesByUnfollowed == hideRepliesByUnfollowed)&&(identical(other.hideRepliesByLikeCount, hideRepliesByLikeCount) || other.hideRepliesByLikeCount == hideRepliesByLikeCount)&&(identical(other.hideReposts, hideReposts) || other.hideReposts == hideReposts)&&(identical(other.hideQuotePosts, hideQuotePosts) || other.hideQuotePosts == hideQuotePosts)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedViewPref&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.feed, feed) || other.feed == feed)&&(identical(other.hideReplies, hideReplies) || other.hideReplies == hideReplies)&&(identical(other.hideRepliesByUnfollowed, hideRepliesByUnfollowed) || other.hideRepliesByUnfollowed == hideRepliesByUnfollowed)&&(identical(other.hideRepliesByLikeCount, hideRepliesByLikeCount) || other.hideRepliesByLikeCount == hideRepliesByLikeCount)&&(identical(other.hideReposts, hideReposts) || other.hideReposts == hideReposts)&&(identical(other.hideQuotePosts, hideQuotePosts) || other.hideQuotePosts == hideQuotePosts)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,feed,hideReplies,hideRepliesByUnfollowed,hideRepliesByLikeCount,hideReposts,hideQuotePosts,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,feed,hideReplies,hideRepliesByUnfollowed,hideRepliesByLikeCount,hideReposts,hideQuotePosts,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedViewPref(\$type: ${$type}, feed: $feed, hideReplies: $hideReplies, hideRepliesByUnfollowed: $hideRepliesByUnfollowed, hideRepliesByLikeCount: $hideRepliesByLikeCount, hideReposts: $hideReposts, hideQuotePosts: $hideQuotePosts, \$unknown: ${$unknown})';
+    return 'FeedViewPref(\$type: ${$type}, feed: $feed, hideReplies: $hideReplies, hideRepliesByUnfollowed: $hideRepliesByUnfollowed, hideRepliesByLikeCount: $hideRepliesByLikeCount, hideReposts: $hideReposts, hideQuotePosts: $hideQuotePosts, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $GroupRejectJoinRequestInputCopyWith<GroupRejectJoinRequestInput> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GroupRejectJoinRequestInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.member, member) || other.member == member)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GroupRejectJoinRequestInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GroupRejectJoinRequestInput&&(identical(other.convoId, _this.convoId) || other.convoId == _this.convoId)&&(identical(other.member, _this.member) || other.member == _this.member)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,convoId,member,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GroupRejectJoinRequestInput;
+  return Object.hash(runtimeType,_this.convoId,_this.member,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GroupRejectJoinRequestInput(convoId: $convoId, member: $member, \$unknown: ${$unknown})';
+  final _this = this as GroupRejectJoinRequestInput;
+  return 'GroupRejectJoinRequestInput(convoId: ${_this.convoId}, member: ${_this.member}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$GroupRejectJoinRequestInputCopyWithImpl<$Res>
 /// Create a copy of GroupRejectJoinRequestInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? convoId = null,Object? member = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GroupRejectJoinRequestInput(
 convoId: null == convoId ? _self.convoId : convoId // ignore: cast_nullable_to_non_nullable
 as String,member: null == member ? _self.member : member // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.convoId,_that.member,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _GroupRejectJoinRequestInput implements GroupRejectJoinRequestInput {
-  const _GroupRejectJoinRequestInput({required this.convoId, required this.member, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _GroupRejectJoinRequestInput({required this.convoId, required this.member,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _GroupRejectJoinRequestInput.fromJson(Map<String, dynamic> json) => _$GroupRejectJoinRequestInputFromJson(json);
 
 @override final  String convoId;
@@ -239,16 +245,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GroupRejectJoinRequestInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.member, member) || other.member == member)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GroupRejectJoinRequestInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.member, member) || other.member == member)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,convoId,member,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,convoId,member,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GroupRejectJoinRequestInput(convoId: $convoId, member: $member, \$unknown: ${$unknown})';
+    return 'GroupRejectJoinRequestInput(convoId: $convoId, member: $member, \$unknown: ${$unknown})';
 }
 
 

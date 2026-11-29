@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'verification_view.dart';
@@ -9,6 +9,7 @@ part of 'verification_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -34,16 +35,21 @@ $VerificationViewCopyWith<VerificationView> get copyWith => _$VerificationViewCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerificationView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.issuer, issuer) || other.issuer == issuer)&&(identical(other.issuerDisplayName, issuerDisplayName) || other.issuerDisplayName == issuerDisplayName)&&(identical(other.issuerHandle, issuerHandle) || other.issuerHandle == issuerHandle)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.isValid, isValid) || other.isValid == isValid)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as VerificationView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerificationView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.issuer, _this.issuer) || other.issuer == _this.issuer)&&(identical(other.issuerDisplayName, _this.issuerDisplayName) || other.issuerDisplayName == _this.issuerDisplayName)&&(identical(other.issuerHandle, _this.issuerHandle) || other.issuerHandle == _this.issuerHandle)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.isValid, _this.isValid) || other.isValid == _this.isValid)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,issuer,issuerDisplayName,issuerHandle,uri,isValid,createdAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as VerificationView;
+  return Object.hash(runtimeType,_this.$type,_this.issuer,_this.issuerDisplayName,_this.issuerHandle,_this.uri,_this.isValid,_this.createdAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'VerificationView(\$type: ${$type}, issuer: $issuer, issuerDisplayName: $issuerDisplayName, issuerHandle: $issuerHandle, uri: $uri, isValid: $isValid, createdAt: $createdAt, \$unknown: ${$unknown})';
+  final _this = this as VerificationView;
+  return 'VerificationView(\$type: ${_this.$type}, issuer: ${_this.issuer}, issuerDisplayName: ${_this.issuerDisplayName}, issuerHandle: ${_this.issuerHandle}, uri: ${_this.uri}, isValid: ${_this.isValid}, createdAt: ${_this.createdAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -72,7 +78,7 @@ class _$VerificationViewCopyWithImpl<$Res>
 /// Create a copy of VerificationView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? issuer = null,Object? issuerDisplayName = freezed,Object? issuerHandle = freezed,Object? uri = null,Object? isValid = null,Object? createdAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(VerificationView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,issuer: null == issuer ? _self.issuer : issuer // ignore: cast_nullable_to_non_nullable
 as String,issuerDisplayName: freezed == issuerDisplayName ? _self.issuerDisplayName : issuerDisplayName // ignore: cast_nullable_to_non_nullable
@@ -222,7 +228,7 @@ return $default(_that.$type,_that.issuer,_that.issuerDisplayName,_that.issuerHan
 
 @JsonSerializable(includeIfNull: false)
 class _VerificationView implements VerificationView {
-  const _VerificationView({this.$type = 'app.bsky.actor.defs#verificationView', required this.issuer, this.issuerDisplayName, this.issuerHandle, @AtUriConverter() required this.uri, required this.isValid, @JsonKey(toJson: iso8601) required this.createdAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _VerificationView({this.$type = 'app.bsky.actor.defs#verificationView', required this.issuer, this.issuerDisplayName, this.issuerHandle, @AtUriConverter() required this.uri, required this.isValid, @JsonKey(toJson: iso8601) required this.createdAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _VerificationView.fromJson(Map<String, dynamic> json) => _$VerificationViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -261,16 +267,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerificationView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.issuer, issuer) || other.issuer == issuer)&&(identical(other.issuerDisplayName, issuerDisplayName) || other.issuerDisplayName == issuerDisplayName)&&(identical(other.issuerHandle, issuerHandle) || other.issuerHandle == issuerHandle)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.isValid, isValid) || other.isValid == isValid)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerificationView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.issuer, issuer) || other.issuer == issuer)&&(identical(other.issuerDisplayName, issuerDisplayName) || other.issuerDisplayName == issuerDisplayName)&&(identical(other.issuerHandle, issuerHandle) || other.issuerHandle == issuerHandle)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.isValid, isValid) || other.isValid == isValid)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,issuer,issuerDisplayName,issuerHandle,uri,isValid,createdAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,issuer,issuerDisplayName,issuerHandle,uri,isValid,createdAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'VerificationView(\$type: ${$type}, issuer: $issuer, issuerDisplayName: $issuerDisplayName, issuerHandle: $issuerHandle, uri: $uri, isValid: $isValid, createdAt: $createdAt, \$unknown: ${$unknown})';
+    return 'VerificationView(\$type: ${$type}, issuer: $issuer, issuerDisplayName: $issuerDisplayName, issuerHandle: $issuerHandle, uri: $uri, isValid: $isValid, createdAt: $createdAt, \$unknown: ${$unknown})';
 }
 
 

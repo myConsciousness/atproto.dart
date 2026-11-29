@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'join_link_viewer_state.dart';
@@ -9,6 +9,7 @@ part of 'join_link_viewer_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $JoinLinkViewerStateCopyWith<JoinLinkViewerState> get copyWith => _$JoinLinkView
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is JoinLinkViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.requestedAt, requestedAt) || other.requestedAt == requestedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as JoinLinkViewerState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is JoinLinkViewerState&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.requestedAt, _this.requestedAt) || other.requestedAt == _this.requestedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,requestedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as JoinLinkViewerState;
+  return Object.hash(runtimeType,_this.$type,_this.requestedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'JoinLinkViewerState(\$type: ${$type}, requestedAt: $requestedAt, \$unknown: ${$unknown})';
+  final _this = this as JoinLinkViewerState;
+  return 'JoinLinkViewerState(\$type: ${_this.$type}, requestedAt: ${_this.requestedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$JoinLinkViewerStateCopyWithImpl<$Res>
 /// Create a copy of JoinLinkViewerState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? requestedAt = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(JoinLinkViewerState(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,requestedAt: freezed == requestedAt ? _self.requestedAt : requestedAt // ignore: cast_nullable_to_non_nullable
 as DateTime?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.$type,_that.requestedAt,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _JoinLinkViewerState implements JoinLinkViewerState {
-  const _JoinLinkViewerState({this.$type = 'chat.bsky.group.defs#joinLinkViewerState', @JsonKey(toJson: iso8601) this.requestedAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _JoinLinkViewerState({this.$type = 'chat.bsky.group.defs#joinLinkViewerState', @JsonKey(toJson: iso8601) this.requestedAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _JoinLinkViewerState.fromJson(Map<String, dynamic> json) => _$JoinLinkViewerStateFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -239,16 +245,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _JoinLinkViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.requestedAt, requestedAt) || other.requestedAt == requestedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _JoinLinkViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.requestedAt, requestedAt) || other.requestedAt == requestedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,requestedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,requestedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'JoinLinkViewerState(\$type: ${$type}, requestedAt: $requestedAt, \$unknown: ${$unknown})';
+    return 'JoinLinkViewerState(\$type: ${$type}, requestedAt: $requestedAt, \$unknown: ${$unknown})';
 }
 
 

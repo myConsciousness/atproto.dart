@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'generator_view.dart';
@@ -9,6 +9,7 @@ part of 'generator_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $GeneratorViewCopyWith<GeneratorView> get copyWith => _$GeneratorViewCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GeneratorView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.did, did) || other.did == did)&&(identical(other.creator, creator) || other.creator == creator)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.descriptionFacets, descriptionFacets)&&(identical(other.avatar, avatar) || other.avatar == avatar)&&(identical(other.likeCount, likeCount) || other.likeCount == likeCount)&&(identical(other.acceptsInteractions, acceptsInteractions) || other.acceptsInteractions == acceptsInteractions)&&const DeepCollectionEquality().equals(other.labels, labels)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.contentMode, contentMode) || other.contentMode == contentMode)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GeneratorView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GeneratorView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.creator, _this.creator) || other.creator == _this.creator)&&(identical(other.displayName, _this.displayName) || other.displayName == _this.displayName)&&(identical(other.description, _this.description) || other.description == _this.description)&&const DeepCollectionEquality().equals(other.descriptionFacets, _this.descriptionFacets)&&(identical(other.avatar, _this.avatar) || other.avatar == _this.avatar)&&(identical(other.likeCount, _this.likeCount) || other.likeCount == _this.likeCount)&&(identical(other.acceptsInteractions, _this.acceptsInteractions) || other.acceptsInteractions == _this.acceptsInteractions)&&const DeepCollectionEquality().equals(other.labels, _this.labels)&&(identical(other.viewer, _this.viewer) || other.viewer == _this.viewer)&&(identical(other.contentMode, _this.contentMode) || other.contentMode == _this.contentMode)&&(identical(other.indexedAt, _this.indexedAt) || other.indexedAt == _this.indexedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,did,creator,displayName,description,const DeepCollectionEquality().hash(descriptionFacets),avatar,likeCount,acceptsInteractions,const DeepCollectionEquality().hash(labels),viewer,contentMode,indexedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GeneratorView;
+  return Object.hash(runtimeType,_this.$type,_this.uri,_this.cid,_this.did,_this.creator,_this.displayName,_this.description,const DeepCollectionEquality().hash(_this.descriptionFacets),_this.avatar,_this.likeCount,_this.acceptsInteractions,const DeepCollectionEquality().hash(_this.labels),_this.viewer,_this.contentMode,_this.indexedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GeneratorView(\$type: ${$type}, uri: $uri, cid: $cid, did: $did, creator: $creator, displayName: $displayName, description: $description, descriptionFacets: $descriptionFacets, avatar: $avatar, likeCount: $likeCount, acceptsInteractions: $acceptsInteractions, labels: $labels, viewer: $viewer, contentMode: $contentMode, indexedAt: $indexedAt, \$unknown: ${$unknown})';
+  final _this = this as GeneratorView;
+  return 'GeneratorView(\$type: ${_this.$type}, uri: ${_this.uri}, cid: ${_this.cid}, did: ${_this.did}, creator: ${_this.creator}, displayName: ${_this.displayName}, description: ${_this.description}, descriptionFacets: ${_this.descriptionFacets}, avatar: ${_this.avatar}, likeCount: ${_this.likeCount}, acceptsInteractions: ${_this.acceptsInteractions}, labels: ${_this.labels}, viewer: ${_this.viewer}, contentMode: ${_this.contentMode}, indexedAt: ${_this.indexedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$GeneratorViewCopyWithImpl<$Res>
 /// Create a copy of GeneratorView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = null,Object? cid = null,Object? did = null,Object? creator = null,Object? displayName = null,Object? description = freezed,Object? descriptionFacets = freezed,Object? avatar = freezed,Object? likeCount = freezed,Object? acceptsInteractions = freezed,Object? labels = freezed,Object? viewer = freezed,Object? contentMode = freezed,Object? indexedAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GeneratorView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as AtUri,cid: null == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
@@ -257,7 +263,7 @@ return $default(_that.$type,_that.uri,_that.cid,_that.did,_that.creator,_that.di
 
 @JsonSerializable(includeIfNull: false)
 class _GeneratorView implements GeneratorView {
-  const _GeneratorView({this.$type = 'app.bsky.feed.defs#generatorView', @AtUriConverter() required this.uri, required this.cid, required this.did, @ProfileViewConverter() required this.creator, required this.displayName, this.description, @RichtextFacetConverter() final  List<RichtextFacet>? descriptionFacets, this.avatar, this.likeCount, this.acceptsInteractions, @LabelConverter() final  List<Label>? labels, @GeneratorViewerStateConverter() this.viewer, @GeneratorViewContentModeConverter() this.contentMode, @JsonKey(toJson: iso8601) required this.indexedAt, final  Map<String, dynamic>? $unknown}): _descriptionFacets = descriptionFacets,_labels = labels,_$unknown = $unknown;
+  const _GeneratorView({this.$type = 'app.bsky.feed.defs#generatorView', @AtUriConverter() required this.uri, required this.cid, required this.did, @ProfileViewConverter() required this.creator, required this.displayName, this.description, @RichtextFacetConverter()  List<RichtextFacet>? descriptionFacets, this.avatar, this.likeCount, this.acceptsInteractions, @LabelConverter()  List<Label>? labels, @GeneratorViewerStateConverter() this.viewer, @GeneratorViewContentModeConverter() this.contentMode, @JsonKey(toJson: iso8601) required this.indexedAt,  Map<String, dynamic>? $unknown}): _descriptionFacets = descriptionFacets,_labels = labels,_$unknown = $unknown;
   factory _GeneratorView.fromJson(Map<String, dynamic> json) => _$GeneratorViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -314,16 +320,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GeneratorView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.did, did) || other.did == did)&&(identical(other.creator, creator) || other.creator == creator)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other._descriptionFacets, _descriptionFacets)&&(identical(other.avatar, avatar) || other.avatar == avatar)&&(identical(other.likeCount, likeCount) || other.likeCount == likeCount)&&(identical(other.acceptsInteractions, acceptsInteractions) || other.acceptsInteractions == acceptsInteractions)&&const DeepCollectionEquality().equals(other._labels, _labels)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.contentMode, contentMode) || other.contentMode == contentMode)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GeneratorView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.did, did) || other.did == did)&&(identical(other.creator, creator) || other.creator == creator)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.descriptionFacets, _descriptionFacets)&&(identical(other.avatar, avatar) || other.avatar == avatar)&&(identical(other.likeCount, likeCount) || other.likeCount == likeCount)&&(identical(other.acceptsInteractions, acceptsInteractions) || other.acceptsInteractions == acceptsInteractions)&&const DeepCollectionEquality().equals(other.labels, _labels)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.contentMode, contentMode) || other.contentMode == contentMode)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,did,creator,displayName,description,const DeepCollectionEquality().hash(_descriptionFacets),avatar,likeCount,acceptsInteractions,const DeepCollectionEquality().hash(_labels),viewer,contentMode,indexedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,uri,cid,did,creator,displayName,description,const DeepCollectionEquality().hash(_descriptionFacets),avatar,likeCount,acceptsInteractions,const DeepCollectionEquality().hash(_labels),viewer,contentMode,indexedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GeneratorView(\$type: ${$type}, uri: $uri, cid: $cid, did: $did, creator: $creator, displayName: $displayName, description: $description, descriptionFacets: $descriptionFacets, avatar: $avatar, likeCount: $likeCount, acceptsInteractions: $acceptsInteractions, labels: $labels, viewer: $viewer, contentMode: $contentMode, indexedAt: $indexedAt, \$unknown: ${$unknown})';
+    return 'GeneratorView(\$type: ${$type}, uri: $uri, cid: $cid, did: $did, creator: $creator, displayName: $displayName, description: $description, descriptionFacets: $descriptionFacets, avatar: $avatar, likeCount: $likeCount, acceptsInteractions: $acceptsInteractions, labels: $labels, viewer: $viewer, contentMode: $contentMode, indexedAt: $indexedAt, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'message_ref.dart';
@@ -9,6 +9,7 @@ part of 'message_ref.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $MessageRefCopyWith<MessageRef> get copyWith => _$MessageRefCopyWithImpl<Message
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MessageRef&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.messageId, messageId) || other.messageId == messageId)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as MessageRef;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MessageRef&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.convoId, _this.convoId) || other.convoId == _this.convoId)&&(identical(other.messageId, _this.messageId) || other.messageId == _this.messageId)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,did,convoId,messageId,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as MessageRef;
+  return Object.hash(runtimeType,_this.$type,_this.did,_this.convoId,_this.messageId,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'MessageRef(\$type: ${$type}, did: $did, convoId: $convoId, messageId: $messageId, \$unknown: ${$unknown})';
+  final _this = this as MessageRef;
+  return 'MessageRef(\$type: ${_this.$type}, did: ${_this.did}, convoId: ${_this.convoId}, messageId: ${_this.messageId}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$MessageRefCopyWithImpl<$Res>
 /// Create a copy of MessageRef
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? did = null,Object? convoId = null,Object? messageId = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(MessageRef(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
 as String,convoId: null == convoId ? _self.convoId : convoId // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.$type,_that.did,_that.convoId,_that.messageId,_that.$unkno
 
 @JsonSerializable(includeIfNull: false)
 class _MessageRef implements MessageRef {
-  const _MessageRef({this.$type = 'chat.bsky.convo.defs#messageRef', required this.did, required this.convoId, required this.messageId, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _MessageRef({this.$type = 'chat.bsky.convo.defs#messageRef', required this.did, required this.convoId, required this.messageId,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _MessageRef.fromJson(Map<String, dynamic> json) => _$MessageRefFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MessageRef&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.messageId, messageId) || other.messageId == messageId)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MessageRef&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.messageId, messageId) || other.messageId == messageId)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,did,convoId,messageId,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,did,convoId,messageId,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'MessageRef(\$type: ${$type}, did: $did, convoId: $convoId, messageId: $messageId, \$unknown: ${$unknown})';
+    return 'MessageRef(\$type: ${$type}, did: $did, convoId: $convoId, messageId: $messageId, \$unknown: ${$unknown})';
 }
 
 

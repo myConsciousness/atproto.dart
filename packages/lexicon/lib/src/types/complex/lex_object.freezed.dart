@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_object.dart';
@@ -9,6 +9,7 @@ part of 'lex_object.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LexObjectCopyWith<LexObject> get copyWith => _$LexObjectCopyWithImpl<LexObject>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexObject&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.requiredProperties, requiredProperties)&&const DeepCollectionEquality().equals(other.nullableProperties, nullableProperties)&&const DeepCollectionEquality().equals(other.properties, properties));
+  final _this = this as LexObject;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexObject&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.description, _this.description) || other.description == _this.description)&&const DeepCollectionEquality().equals(other.requiredProperties, _this.requiredProperties)&&const DeepCollectionEquality().equals(other.nullableProperties, _this.nullableProperties)&&const DeepCollectionEquality().equals(other.properties, _this.properties));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,const DeepCollectionEquality().hash(requiredProperties),const DeepCollectionEquality().hash(nullableProperties),const DeepCollectionEquality().hash(properties));
+int get hashCode {
+  final _this = this as LexObject;
+  return Object.hash(runtimeType,_this.type,_this.description,const DeepCollectionEquality().hash(_this.requiredProperties),const DeepCollectionEquality().hash(_this.nullableProperties),const DeepCollectionEquality().hash(_this.properties));
+}
 
 @override
 String toString() {
-  return 'LexObject(type: $type, description: $description, requiredProperties: $requiredProperties, nullableProperties: $nullableProperties, properties: $properties)';
+  final _this = this as LexObject;
+  return 'LexObject(type: ${_this.type}, description: ${_this.description}, requiredProperties: ${_this.requiredProperties}, nullableProperties: ${_this.nullableProperties}, properties: ${_this.properties})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LexObjectCopyWithImpl<$Res>
 /// Create a copy of LexObject
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? type = null,Object? description = freezed,Object? requiredProperties = freezed,Object? nullableProperties = freezed,Object? properties = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LexObject(
 type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as String,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String?,requiredProperties: freezed == requiredProperties ? _self.requiredProperties : requiredProperties // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.type,_that.description,_that.requiredProperties,_that.null
 
 @JsonSerializable(includeIfNull: false)
 class _LexObject implements LexObject {
-  const _LexObject({this.type = 'object', this.description, @JsonKey(name: 'required') final  List<String>? requiredProperties, @JsonKey(name: 'nullable') final  List<String>? nullableProperties, @LexObjectPropertyConverter() final  Map<String, LexObjectProperty>? properties}): _requiredProperties = requiredProperties,_nullableProperties = nullableProperties,_properties = properties;
+  const _LexObject({this.type = 'object', this.description, @JsonKey(name: 'required')  List<String>? requiredProperties, @JsonKey(name: 'nullable')  List<String>? nullableProperties, @LexObjectPropertyConverter()  Map<String, LexObjectProperty>? properties}): _requiredProperties = requiredProperties,_nullableProperties = nullableProperties,_properties = properties;
   factory _LexObject.fromJson(Map<String, dynamic> json) => _$LexObjectFromJson(json);
 
 @override@JsonKey() final  String type;
@@ -259,16 +265,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexObject&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other._requiredProperties, _requiredProperties)&&const DeepCollectionEquality().equals(other._nullableProperties, _nullableProperties)&&const DeepCollectionEquality().equals(other._properties, _properties));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexObject&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.requiredProperties, _requiredProperties)&&const DeepCollectionEquality().equals(other.nullableProperties, _nullableProperties)&&const DeepCollectionEquality().equals(other.properties, _properties));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,const DeepCollectionEquality().hash(_requiredProperties),const DeepCollectionEquality().hash(_nullableProperties),const DeepCollectionEquality().hash(_properties));
+int get hashCode {
+    return Object.hash(runtimeType,type,description,const DeepCollectionEquality().hash(_requiredProperties),const DeepCollectionEquality().hash(_nullableProperties),const DeepCollectionEquality().hash(_properties));
+}
 
 @override
 String toString() {
-  return 'LexObject(type: $type, description: $description, requiredProperties: $requiredProperties, nullableProperties: $nullableProperties, properties: $properties)';
+    return 'LexObject(type: $type, description: $description, requiredProperties: $requiredProperties, nullableProperties: $nullableProperties, properties: $properties)';
 }
 
 

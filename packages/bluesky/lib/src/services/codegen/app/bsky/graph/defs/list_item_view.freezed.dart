@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'list_item_view.dart';
@@ -9,6 +9,7 @@ part of 'list_item_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ListItemViewCopyWith<ListItemView> get copyWith => _$ListItemViewCopyWithImpl<L
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ListItemView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.subjectOptedOut, subjectOptedOut) || other.subjectOptedOut == subjectOptedOut)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ListItemView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ListItemView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.subjectOptedOut, _this.subjectOptedOut) || other.subjectOptedOut == _this.subjectOptedOut)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,subject,subjectOptedOut,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ListItemView;
+  return Object.hash(runtimeType,_this.$type,_this.uri,_this.subject,_this.subjectOptedOut,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ListItemView(\$type: ${$type}, uri: $uri, subject: $subject, subjectOptedOut: $subjectOptedOut, \$unknown: ${$unknown})';
+  final _this = this as ListItemView;
+  return 'ListItemView(\$type: ${_this.$type}, uri: ${_this.uri}, subject: ${_this.subject}, subjectOptedOut: ${_this.subjectOptedOut}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ListItemViewCopyWithImpl<$Res>
 /// Create a copy of ListItemView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = null,Object? subject = null,Object? subjectOptedOut = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ListItemView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as AtUri,subject: null == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.$type,_that.uri,_that.subject,_that.subjectOptedOut,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _ListItemView implements ListItemView {
-  const _ListItemView({this.$type = 'app.bsky.graph.defs#listItemView', @AtUriConverter() required this.uri, @ProfileViewConverter() required this.subject, this.subjectOptedOut, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ListItemView({this.$type = 'app.bsky.graph.defs#listItemView', @AtUriConverter() required this.uri, @ProfileViewConverter() required this.subject, this.subjectOptedOut,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ListItemView.fromJson(Map<String, dynamic> json) => _$ListItemViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -254,16 +260,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ListItemView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.subjectOptedOut, subjectOptedOut) || other.subjectOptedOut == subjectOptedOut)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ListItemView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.subjectOptedOut, subjectOptedOut) || other.subjectOptedOut == subjectOptedOut)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,subject,subjectOptedOut,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,uri,subject,subjectOptedOut,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ListItemView(\$type: ${$type}, uri: $uri, subject: $subject, subjectOptedOut: $subjectOptedOut, \$unknown: ${$unknown})';
+    return 'ListItemView(\$type: ${$type}, uri: $uri, subject: $subject, subjectOptedOut: $subjectOptedOut, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $SetQuerySetsOutputCopyWith<SetQuerySetsOutput> get copyWith => _$SetQuerySetsOu
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SetQuerySetsOutput&&const DeepCollectionEquality().equals(other.sets, sets)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SetQuerySetsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SetQuerySetsOutput&&const DeepCollectionEquality().equals(other.sets, _this.sets)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(sets),cursor,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SetQuerySetsOutput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.sets),_this.cursor,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SetQuerySetsOutput(sets: $sets, cursor: $cursor, \$unknown: ${$unknown})';
+  final _this = this as SetQuerySetsOutput;
+  return 'SetQuerySetsOutput(sets: ${_this.sets}, cursor: ${_this.cursor}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$SetQuerySetsOutputCopyWithImpl<$Res>
 /// Create a copy of SetQuerySetsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? sets = null,Object? cursor = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SetQuerySetsOutput(
 sets: null == sets ? _self.sets : sets // ignore: cast_nullable_to_non_nullable
 as List<SetView>,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.sets,_that.cursor,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _SetQuerySetsOutput implements SetQuerySetsOutput {
-  const _SetQuerySetsOutput({@SetViewConverter() required final  List<SetView> sets, this.cursor, final  Map<String, dynamic>? $unknown}): _sets = sets,_$unknown = $unknown;
+  const _SetQuerySetsOutput({@SetViewConverter() required  List<SetView> sets, this.cursor,  Map<String, dynamic>? $unknown}): _sets = sets,_$unknown = $unknown;
   factory _SetQuerySetsOutput.fromJson(Map<String, dynamic> json) => _$SetQuerySetsOutputFromJson(json);
 
  final  List<SetView> _sets;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SetQuerySetsOutput&&const DeepCollectionEquality().equals(other._sets, _sets)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SetQuerySetsOutput&&const DeepCollectionEquality().equals(other.sets, _sets)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_sets),cursor,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_sets),cursor,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SetQuerySetsOutput(sets: $sets, cursor: $cursor, \$unknown: ${$unknown})';
+    return 'SetQuerySetsOutput(sets: $sets, cursor: $cursor, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'event_rate_limit_exceeded.dart';
@@ -9,6 +9,7 @@ part of 'event_rate_limit_exceeded.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $EventRateLimitExceededCopyWith<EventRateLimitExceeded> get copyWith => _$EventR
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EventRateLimitExceeded&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actorDid, actorDid) || other.actorDid == actorDid)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.endpoint, endpoint) || other.endpoint == endpoint)&&(identical(other.rev, rev) || other.rev == rev)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EventRateLimitExceeded;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EventRateLimitExceeded&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.actorDid, _this.actorDid) || other.actorDid == _this.actorDid)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.endpoint, _this.endpoint) || other.endpoint == _this.endpoint)&&(identical(other.rev, _this.rev) || other.rev == _this.rev)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,actorDid,createdAt,endpoint,rev,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EventRateLimitExceeded;
+  return Object.hash(runtimeType,_this.$type,_this.actorDid,_this.createdAt,_this.endpoint,_this.rev,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EventRateLimitExceeded(\$type: ${$type}, actorDid: $actorDid, createdAt: $createdAt, endpoint: $endpoint, rev: $rev, \$unknown: ${$unknown})';
+  final _this = this as EventRateLimitExceeded;
+  return 'EventRateLimitExceeded(\$type: ${_this.$type}, actorDid: ${_this.actorDid}, createdAt: ${_this.createdAt}, endpoint: ${_this.endpoint}, rev: ${_this.rev}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$EventRateLimitExceededCopyWithImpl<$Res>
 /// Create a copy of EventRateLimitExceeded
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? actorDid = null,Object? createdAt = null,Object? endpoint = null,Object? rev = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EventRateLimitExceeded(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,actorDid: null == actorDid ? _self.actorDid : actorDid // ignore: cast_nullable_to_non_nullable
 as String,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
@@ -216,7 +222,7 @@ return $default(_that.$type,_that.actorDid,_that.createdAt,_that.endpoint,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _EventRateLimitExceeded implements EventRateLimitExceeded {
-  const _EventRateLimitExceeded({this.$type = 'chat.bsky.moderation.subscribeModEvents#eventRateLimitExceeded', required this.actorDid, @JsonKey(toJson: iso8601) required this.createdAt, required this.endpoint, required this.rev, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _EventRateLimitExceeded({this.$type = 'chat.bsky.moderation.subscribeModEvents#eventRateLimitExceeded', required this.actorDid, @JsonKey(toJson: iso8601) required this.createdAt, required this.endpoint, required this.rev,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _EventRateLimitExceeded.fromJson(Map<String, dynamic> json) => _$EventRateLimitExceededFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -249,16 +255,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventRateLimitExceeded&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actorDid, actorDid) || other.actorDid == actorDid)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.endpoint, endpoint) || other.endpoint == endpoint)&&(identical(other.rev, rev) || other.rev == rev)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventRateLimitExceeded&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actorDid, actorDid) || other.actorDid == actorDid)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.endpoint, endpoint) || other.endpoint == endpoint)&&(identical(other.rev, rev) || other.rev == rev)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,actorDid,createdAt,endpoint,rev,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,actorDid,createdAt,endpoint,rev,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EventRateLimitExceeded(\$type: ${$type}, actorDid: $actorDid, createdAt: $createdAt, endpoint: $endpoint, rev: $rev, \$unknown: ${$unknown})';
+    return 'EventRateLimitExceeded(\$type: ${$type}, actorDid: $actorDid, createdAt: $createdAt, endpoint: $endpoint, rev: $rev, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'view_external_source.dart';
@@ -9,6 +9,7 @@ part of 'view_external_source.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $EmbedExternalViewExternalSourceCopyWith<EmbedExternalViewExternalSource> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedExternalViewExternalSource&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.icon, icon) || other.icon == icon)&&(identical(other.title, title) || other.title == title)&&(identical(other.description, description) || other.description == description)&&(identical(other.theme, theme) || other.theme == theme)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EmbedExternalViewExternalSource;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedExternalViewExternalSource&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.icon, _this.icon) || other.icon == _this.icon)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.theme, _this.theme) || other.theme == _this.theme)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,icon,title,description,theme,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EmbedExternalViewExternalSource;
+  return Object.hash(runtimeType,_this.$type,_this.uri,_this.icon,_this.title,_this.description,_this.theme,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedExternalViewExternalSource(\$type: ${$type}, uri: $uri, icon: $icon, title: $title, description: $description, theme: $theme, \$unknown: ${$unknown})';
+  final _this = this as EmbedExternalViewExternalSource;
+  return 'EmbedExternalViewExternalSource(\$type: ${_this.$type}, uri: ${_this.uri}, icon: ${_this.icon}, title: ${_this.title}, description: ${_this.description}, theme: ${_this.theme}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$EmbedExternalViewExternalSourceCopyWithImpl<$Res>
 /// Create a copy of EmbedExternalViewExternalSource
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = null,Object? icon = freezed,Object? title = null,Object? description = freezed,Object? theme = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EmbedExternalViewExternalSource(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as String,icon: freezed == icon ? _self.icon : icon // ignore: cast_nullable_to_non_nullable
@@ -229,7 +235,7 @@ return $default(_that.$type,_that.uri,_that.icon,_that.title,_that.description,_
 
 @JsonSerializable(includeIfNull: false)
 class _EmbedExternalViewExternalSource implements EmbedExternalViewExternalSource {
-  const _EmbedExternalViewExternalSource({this.$type = 'app.bsky.embed.external#viewExternalSource', required this.uri, this.icon, required this.title, this.description, @EmbedExternalViewExternalSourceThemeConverter() this.theme, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _EmbedExternalViewExternalSource({this.$type = 'app.bsky.embed.external#viewExternalSource', required this.uri, this.icon, required this.title, this.description, @EmbedExternalViewExternalSourceThemeConverter() this.theme,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _EmbedExternalViewExternalSource.fromJson(Map<String, dynamic> json) => _$EmbedExternalViewExternalSourceFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -263,16 +269,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedExternalViewExternalSource&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.icon, icon) || other.icon == icon)&&(identical(other.title, title) || other.title == title)&&(identical(other.description, description) || other.description == description)&&(identical(other.theme, theme) || other.theme == theme)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedExternalViewExternalSource&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.icon, icon) || other.icon == icon)&&(identical(other.title, title) || other.title == title)&&(identical(other.description, description) || other.description == description)&&(identical(other.theme, theme) || other.theme == theme)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,icon,title,description,theme,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,uri,icon,title,description,theme,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedExternalViewExternalSource(\$type: ${$type}, uri: $uri, icon: $icon, title: $title, description: $description, theme: $theme, \$unknown: ${$unknown})';
+    return 'EmbedExternalViewExternalSource(\$type: ${$type}, uri: $uri, icon: $icon, title: $title, description: $description, theme: $theme, \$unknown: ${$unknown})';
 }
 
 

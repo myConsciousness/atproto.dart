@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'account_status.dart';
@@ -9,6 +9,7 @@ part of 'account_status.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $AccountStatusCopyWith<AccountStatus> get copyWith => _$AccountStatusCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountStatus&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.enforcement, enforcement) || other.enforcement == enforcement)&&(identical(other.hosting, hosting) || other.hosting == hosting)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AccountStatus;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountStatus&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.enforcement, _this.enforcement) || other.enforcement == _this.enforcement)&&(identical(other.hosting, _this.hosting) || other.hosting == _this.hosting)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,enforcement,hosting,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AccountStatus;
+  return Object.hash(runtimeType,_this.$type,_this.enforcement,_this.hosting,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AccountStatus(\$type: ${$type}, enforcement: $enforcement, hosting: $hosting, \$unknown: ${$unknown})';
+  final _this = this as AccountStatus;
+  return 'AccountStatus(\$type: ${_this.$type}, enforcement: ${_this.enforcement}, hosting: ${_this.hosting}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$AccountStatusCopyWithImpl<$Res>
 /// Create a copy of AccountStatus
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? enforcement = null,Object? hosting = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AccountStatus(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,enforcement: null == enforcement ? _self.enforcement : enforcement // ignore: cast_nullable_to_non_nullable
 as AccountStatusEnforcement,hosting: freezed == hosting ? _self.hosting : hosting // ignore: cast_nullable_to_non_nullable
@@ -235,7 +241,7 @@ return $default(_that.$type,_that.enforcement,_that.hosting,_that.$unknown);case
 
 @JsonSerializable(includeIfNull: false)
 class _AccountStatus implements AccountStatus {
-  const _AccountStatus({this.$type = 'tools.ozone.inbox.getReport#accountStatus', @AccountStatusEnforcementConverter() required this.enforcement, @AccountStatusHostingConverter() this.hosting, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AccountStatus({this.$type = 'tools.ozone.inbox.getReport#accountStatus', @AccountStatusEnforcementConverter() required this.enforcement, @AccountStatusHostingConverter() this.hosting,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AccountStatus.fromJson(Map<String, dynamic> json) => _$AccountStatusFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -266,16 +272,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AccountStatus&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.enforcement, enforcement) || other.enforcement == enforcement)&&(identical(other.hosting, hosting) || other.hosting == hosting)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AccountStatus&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.enforcement, enforcement) || other.enforcement == enforcement)&&(identical(other.hosting, hosting) || other.hosting == hosting)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,enforcement,hosting,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,enforcement,hosting,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AccountStatus(\$type: ${$type}, enforcement: $enforcement, hosting: $hosting, \$unknown: ${$unknown})';
+    return 'AccountStatus(\$type: ${$type}, enforcement: $enforcement, hosting: $hosting, \$unknown: ${$unknown})';
 }
 
 

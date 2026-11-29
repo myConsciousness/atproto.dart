@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'entity.dart';
@@ -9,6 +9,7 @@ part of 'entity.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $EntityCopyWith<Entity> get copyWith => _$EntityCopyWithImpl<Entity>(this as Ent
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Entity&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.index, index) || other.index == index)&&(identical(other.type, type) || other.type == type)&&(identical(other.value, value) || other.value == value)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Entity;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Entity&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.index, _this.index) || other.index == _this.index)&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.value, _this.value) || other.value == _this.value)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,index,type,value,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Entity;
+  return Object.hash(runtimeType,_this.$type,_this.index,_this.type,_this.value,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Entity(\$type: ${$type}, index: $index, type: $type, value: $value, \$unknown: ${$unknown})';
+  final _this = this as Entity;
+  return 'Entity(\$type: ${_this.$type}, index: ${_this.index}, type: ${_this.type}, value: ${_this.value}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$EntityCopyWithImpl<$Res>
 /// Create a copy of Entity
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? index = null,Object? type = null,Object? value = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Entity(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,index: null == index ? _self.index : index // ignore: cast_nullable_to_non_nullable
 as TextSlice,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.$type,_that.index,_that.type,_that.value,_that.$unknown);c
 
 @JsonSerializable(includeIfNull: false)
 class _Entity implements Entity {
-  const _Entity({this.$type = 'app.bsky.feed.post#entity', @TextSliceConverter() required this.index, required this.type, required this.value, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _Entity({this.$type = 'app.bsky.feed.post#entity', @TextSliceConverter() required this.index, required this.type, required this.value,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _Entity.fromJson(Map<String, dynamic> json) => _$EntityFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -254,16 +260,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Entity&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.index, index) || other.index == index)&&(identical(other.type, type) || other.type == type)&&(identical(other.value, value) || other.value == value)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Entity&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.index, index) || other.index == index)&&(identical(other.type, type) || other.type == type)&&(identical(other.value, value) || other.value == value)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,index,type,value,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,index,type,value,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Entity(\$type: ${$type}, index: $index, type: $type, value: $value, \$unknown: ${$unknown})';
+    return 'Entity(\$type: ${$type}, index: $index, type: $type, value: $value, \$unknown: ${$unknown})';
 }
 
 

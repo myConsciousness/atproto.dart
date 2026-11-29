@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $GraphGetListsInputCopyWith<GraphGetListsInput> get copyWith => _$GraphGetListsI
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetListsInput&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.purposes, purposes)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GraphGetListsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetListsInput&&(identical(other.actor, _this.actor) || other.actor == _this.actor)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.purposes, _this.purposes)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,actor,limit,cursor,const DeepCollectionEquality().hash(purposes),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GraphGetListsInput;
+  return Object.hash(runtimeType,_this.actor,_this.limit,_this.cursor,const DeepCollectionEquality().hash(_this.purposes),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphGetListsInput(actor: $actor, limit: $limit, cursor: $cursor, purposes: $purposes, \$unknown: ${$unknown})';
+  final _this = this as GraphGetListsInput;
+  return 'GraphGetListsInput(actor: ${_this.actor}, limit: ${_this.limit}, cursor: ${_this.cursor}, purposes: ${_this.purposes}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$GraphGetListsInputCopyWithImpl<$Res>
 /// Create a copy of GraphGetListsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? actor = null,Object? limit = null,Object? cursor = freezed,Object? purposes = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GraphGetListsInput(
 actor: null == actor ? _self.actor : actor // ignore: cast_nullable_to_non_nullable
 as String,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
 as int,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
@@ -214,7 +220,7 @@ return $default(_that.actor,_that.limit,_that.cursor,_that.purposes,_that.$unkno
 
 @JsonSerializable(includeIfNull: false)
 class _GraphGetListsInput implements GraphGetListsInput {
-  const _GraphGetListsInput({required this.actor, this.limit = 50, this.cursor, @GraphGetListsPurposesConverter() final  List<GraphGetListsPurposes>? purposes, final  Map<String, dynamic>? $unknown}): _purposes = purposes,_$unknown = $unknown;
+  const _GraphGetListsInput({required this.actor, this.limit = 50, this.cursor, @GraphGetListsPurposesConverter()  List<GraphGetListsPurposes>? purposes,  Map<String, dynamic>? $unknown}): _purposes = purposes,_$unknown = $unknown;
   factory _GraphGetListsInput.fromJson(Map<String, dynamic> json) => _$GraphGetListsInputFromJson(json);
 
 /// The account (actor) to enumerate lists from.
@@ -253,16 +259,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphGetListsInput&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._purposes, _purposes)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphGetListsInput&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.purposes, _purposes)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,actor,limit,cursor,const DeepCollectionEquality().hash(_purposes),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,actor,limit,cursor,const DeepCollectionEquality().hash(_purposes),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphGetListsInput(actor: $actor, limit: $limit, cursor: $cursor, purposes: $purposes, \$unknown: ${$unknown})';
+    return 'GraphGetListsInput(actor: $actor, limit: $limit, cursor: $cursor, purposes: $purposes, \$unknown: ${$unknown})';
 }
 
 

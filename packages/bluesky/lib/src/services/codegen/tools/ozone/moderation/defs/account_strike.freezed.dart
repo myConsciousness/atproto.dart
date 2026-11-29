@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'account_strike.dart';
@@ -9,6 +9,7 @@ part of 'account_strike.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $AccountStrikeCopyWith<AccountStrike> get copyWith => _$AccountStrikeCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountStrike&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.activeStrikeCount, activeStrikeCount) || other.activeStrikeCount == activeStrikeCount)&&(identical(other.totalStrikeCount, totalStrikeCount) || other.totalStrikeCount == totalStrikeCount)&&(identical(other.firstStrikeAt, firstStrikeAt) || other.firstStrikeAt == firstStrikeAt)&&(identical(other.lastStrikeAt, lastStrikeAt) || other.lastStrikeAt == lastStrikeAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AccountStrike;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountStrike&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.activeStrikeCount, _this.activeStrikeCount) || other.activeStrikeCount == _this.activeStrikeCount)&&(identical(other.totalStrikeCount, _this.totalStrikeCount) || other.totalStrikeCount == _this.totalStrikeCount)&&(identical(other.firstStrikeAt, _this.firstStrikeAt) || other.firstStrikeAt == _this.firstStrikeAt)&&(identical(other.lastStrikeAt, _this.lastStrikeAt) || other.lastStrikeAt == _this.lastStrikeAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,activeStrikeCount,totalStrikeCount,firstStrikeAt,lastStrikeAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AccountStrike;
+  return Object.hash(runtimeType,_this.$type,_this.activeStrikeCount,_this.totalStrikeCount,_this.firstStrikeAt,_this.lastStrikeAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AccountStrike(\$type: ${$type}, activeStrikeCount: $activeStrikeCount, totalStrikeCount: $totalStrikeCount, firstStrikeAt: $firstStrikeAt, lastStrikeAt: $lastStrikeAt, \$unknown: ${$unknown})';
+  final _this = this as AccountStrike;
+  return 'AccountStrike(\$type: ${_this.$type}, activeStrikeCount: ${_this.activeStrikeCount}, totalStrikeCount: ${_this.totalStrikeCount}, firstStrikeAt: ${_this.firstStrikeAt}, lastStrikeAt: ${_this.lastStrikeAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$AccountStrikeCopyWithImpl<$Res>
 /// Create a copy of AccountStrike
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? activeStrikeCount = freezed,Object? totalStrikeCount = freezed,Object? firstStrikeAt = freezed,Object? lastStrikeAt = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AccountStrike(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,activeStrikeCount: freezed == activeStrikeCount ? _self.activeStrikeCount : activeStrikeCount // ignore: cast_nullable_to_non_nullable
 as int?,totalStrikeCount: freezed == totalStrikeCount ? _self.totalStrikeCount : totalStrikeCount // ignore: cast_nullable_to_non_nullable
@@ -218,7 +224,7 @@ return $default(_that.$type,_that.activeStrikeCount,_that.totalStrikeCount,_that
 
 @JsonSerializable(includeIfNull: false)
 class _AccountStrike implements AccountStrike {
-  const _AccountStrike({this.$type = 'tools.ozone.moderation.defs#accountStrike', this.activeStrikeCount, this.totalStrikeCount, @JsonKey(toJson: iso8601) this.firstStrikeAt, @JsonKey(toJson: iso8601) this.lastStrikeAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AccountStrike({this.$type = 'tools.ozone.moderation.defs#accountStrike', this.activeStrikeCount, this.totalStrikeCount, @JsonKey(toJson: iso8601) this.firstStrikeAt, @JsonKey(toJson: iso8601) this.lastStrikeAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AccountStrike.fromJson(Map<String, dynamic> json) => _$AccountStrikeFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -253,16 +259,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AccountStrike&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.activeStrikeCount, activeStrikeCount) || other.activeStrikeCount == activeStrikeCount)&&(identical(other.totalStrikeCount, totalStrikeCount) || other.totalStrikeCount == totalStrikeCount)&&(identical(other.firstStrikeAt, firstStrikeAt) || other.firstStrikeAt == firstStrikeAt)&&(identical(other.lastStrikeAt, lastStrikeAt) || other.lastStrikeAt == lastStrikeAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AccountStrike&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.activeStrikeCount, activeStrikeCount) || other.activeStrikeCount == activeStrikeCount)&&(identical(other.totalStrikeCount, totalStrikeCount) || other.totalStrikeCount == totalStrikeCount)&&(identical(other.firstStrikeAt, firstStrikeAt) || other.firstStrikeAt == firstStrikeAt)&&(identical(other.lastStrikeAt, lastStrikeAt) || other.lastStrikeAt == lastStrikeAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,activeStrikeCount,totalStrikeCount,firstStrikeAt,lastStrikeAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,activeStrikeCount,totalStrikeCount,firstStrikeAt,lastStrikeAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AccountStrike(\$type: ${$type}, activeStrikeCount: $activeStrikeCount, totalStrikeCount: $totalStrikeCount, firstStrikeAt: $firstStrikeAt, lastStrikeAt: $lastStrikeAt, \$unknown: ${$unknown})';
+    return 'AccountStrike(\$type: ${$type}, activeStrikeCount: $activeStrikeCount, totalStrikeCount: $totalStrikeCount, firstStrikeAt: $firstStrikeAt, lastStrikeAt: $lastStrikeAt, \$unknown: ${$unknown})';
 }
 
 

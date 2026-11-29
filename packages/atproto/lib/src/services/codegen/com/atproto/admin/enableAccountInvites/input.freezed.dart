@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $AdminEnableAccountInvitesInputCopyWith<AdminEnableAccountInvitesInput> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AdminEnableAccountInvitesInput&&(identical(other.account, account) || other.account == account)&&(identical(other.note, note) || other.note == note)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AdminEnableAccountInvitesInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AdminEnableAccountInvitesInput&&(identical(other.account, _this.account) || other.account == _this.account)&&(identical(other.note, _this.note) || other.note == _this.note)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,account,note,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AdminEnableAccountInvitesInput;
+  return Object.hash(runtimeType,_this.account,_this.note,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AdminEnableAccountInvitesInput(account: $account, note: $note, \$unknown: ${$unknown})';
+  final _this = this as AdminEnableAccountInvitesInput;
+  return 'AdminEnableAccountInvitesInput(account: ${_this.account}, note: ${_this.note}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$AdminEnableAccountInvitesInputCopyWithImpl<$Res>
 /// Create a copy of AdminEnableAccountInvitesInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? account = null,Object? note = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AdminEnableAccountInvitesInput(
 account: null == account ? _self.account : account // ignore: cast_nullable_to_non_nullable
 as String,note: freezed == note ? _self.note : note // ignore: cast_nullable_to_non_nullable
 as String?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.account,_that.note,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _AdminEnableAccountInvitesInput implements AdminEnableAccountInvitesInput {
-  const _AdminEnableAccountInvitesInput({required this.account, this.note, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AdminEnableAccountInvitesInput({required this.account, this.note,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AdminEnableAccountInvitesInput.fromJson(Map<String, dynamic> json) => _$AdminEnableAccountInvitesInputFromJson(json);
 
 @override final  String account;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AdminEnableAccountInvitesInput&&(identical(other.account, account) || other.account == account)&&(identical(other.note, note) || other.note == note)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AdminEnableAccountInvitesInput&&(identical(other.account, account) || other.account == account)&&(identical(other.note, note) || other.note == note)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,account,note,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,account,note,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AdminEnableAccountInvitesInput(account: $account, note: $note, \$unknown: ${$unknown})';
+    return 'AdminEnableAccountInvitesInput(account: $account, note: $note, \$unknown: ${$unknown})';
 }
 
 

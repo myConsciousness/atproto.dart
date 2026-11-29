@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'reports_summary.dart';
@@ -9,6 +9,7 @@ part of 'reports_summary.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $ReportsSummaryCopyWith<ReportsSummary> get copyWith => _$ReportsSummaryCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportsSummary&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.reasonTypes, reasonTypes)&&(identical(other.firstReportedOn, firstReportedOn) || other.firstReportedOn == firstReportedOn)&&(identical(other.lastReportedOn, lastReportedOn) || other.lastReportedOn == lastReportedOn)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportsSummary;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportsSummary&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&const DeepCollectionEquality().equals(other.reasonTypes, _this.reasonTypes)&&(identical(other.firstReportedOn, _this.firstReportedOn) || other.firstReportedOn == _this.firstReportedOn)&&(identical(other.lastReportedOn, _this.lastReportedOn) || other.lastReportedOn == _this.lastReportedOn)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(reasonTypes),firstReportedOn,lastReportedOn,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportsSummary;
+  return Object.hash(runtimeType,_this.$type,const DeepCollectionEquality().hash(_this.reasonTypes),_this.firstReportedOn,_this.lastReportedOn,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportsSummary(\$type: ${$type}, reasonTypes: $reasonTypes, firstReportedOn: $firstReportedOn, lastReportedOn: $lastReportedOn, \$unknown: ${$unknown})';
+  final _this = this as ReportsSummary;
+  return 'ReportsSummary(\$type: ${_this.$type}, reasonTypes: ${_this.reasonTypes}, firstReportedOn: ${_this.firstReportedOn}, lastReportedOn: ${_this.lastReportedOn}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$ReportsSummaryCopyWithImpl<$Res>
 /// Create a copy of ReportsSummary
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? reasonTypes = null,Object? firstReportedOn = null,Object? lastReportedOn = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportsSummary(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,reasonTypes: null == reasonTypes ? _self.reasonTypes : reasonTypes // ignore: cast_nullable_to_non_nullable
 as List<String>,firstReportedOn: null == firstReportedOn ? _self.firstReportedOn : firstReportedOn // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.$type,_that.reasonTypes,_that.firstReportedOn,_that.lastRe
 
 @JsonSerializable(includeIfNull: false)
 class _ReportsSummary implements ReportsSummary {
-  const _ReportsSummary({this.$type = 'tools.ozone.inbox.defs#reportsSummary', required final  List<String> reasonTypes, @JsonKey(toJson: iso8601) required this.firstReportedOn, @JsonKey(toJson: iso8601) required this.lastReportedOn, final  Map<String, dynamic>? $unknown}): _reasonTypes = reasonTypes,_$unknown = $unknown;
+  const _ReportsSummary({this.$type = 'tools.ozone.inbox.defs#reportsSummary', required  List<String> reasonTypes, @JsonKey(toJson: iso8601) required this.firstReportedOn, @JsonKey(toJson: iso8601) required this.lastReportedOn,  Map<String, dynamic>? $unknown}): _reasonTypes = reasonTypes,_$unknown = $unknown;
   factory _ReportsSummary.fromJson(Map<String, dynamic> json) => _$ReportsSummaryFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -253,16 +259,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportsSummary&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other._reasonTypes, _reasonTypes)&&(identical(other.firstReportedOn, firstReportedOn) || other.firstReportedOn == firstReportedOn)&&(identical(other.lastReportedOn, lastReportedOn) || other.lastReportedOn == lastReportedOn)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportsSummary&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.reasonTypes, _reasonTypes)&&(identical(other.firstReportedOn, firstReportedOn) || other.firstReportedOn == firstReportedOn)&&(identical(other.lastReportedOn, lastReportedOn) || other.lastReportedOn == lastReportedOn)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_reasonTypes),firstReportedOn,lastReportedOn,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_reasonTypes),firstReportedOn,lastReportedOn,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportsSummary(\$type: ${$type}, reasonTypes: $reasonTypes, firstReportedOn: $firstReportedOn, lastReportedOn: $lastReportedOn, \$unknown: ${$unknown})';
+    return 'ReportsSummary(\$type: ${$type}, reasonTypes: $reasonTypes, firstReportedOn: $firstReportedOn, lastReportedOn: $lastReportedOn, \$unknown: ${$unknown})';
 }
 
 

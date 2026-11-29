@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_convo_view_last_message.dart';
@@ -9,6 +9,7 @@ part of 'union_convo_view_last_message.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UConvoViewLastMessage {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewLastMessage&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UConvoViewLastMessage;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewLastMessage&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UConvoViewLastMessage;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UConvoViewLastMessage(data: $data)';
+  final _this = this as UConvoViewLastMessage;
+  return 'UConvoViewLastMessage(data: ${_this.data})';
 }
 
 
@@ -202,16 +208,18 @@ $UConvoViewLastMessageMessageViewCopyWith<UConvoViewLastMessageMessageView> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewLastMessageMessageView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewLastMessageMessageView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoViewLastMessage.messageView(data: $data)';
+    return 'UConvoViewLastMessage.messageView(data: $data)';
 }
 
 
@@ -277,16 +285,18 @@ $UConvoViewLastMessageDeletedMessageViewCopyWith<UConvoViewLastMessageDeletedMes
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewLastMessageDeletedMessageView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewLastMessageDeletedMessageView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoViewLastMessage.deletedMessageView(data: $data)';
+    return 'UConvoViewLastMessage.deletedMessageView(data: $data)';
 }
 
 
@@ -352,16 +362,18 @@ $UConvoViewLastMessageSystemMessageViewCopyWith<UConvoViewLastMessageSystemMessa
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewLastMessageSystemMessageView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewLastMessageSystemMessageView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoViewLastMessage.systemMessageView(data: $data)';
+    return 'UConvoViewLastMessage.systemMessageView(data: $data)';
 }
 
 
@@ -412,7 +424,7 @@ $SystemMessageViewCopyWith<$Res> get data {
 
 
 class UConvoViewLastMessageUnknown extends UConvoViewLastMessage {
-  const UConvoViewLastMessageUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UConvoViewLastMessageUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -433,16 +445,18 @@ $UConvoViewLastMessageUnknownCopyWith<UConvoViewLastMessageUnknown> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewLastMessageUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewLastMessageUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UConvoViewLastMessage.unknown(data: $data)';
+    return 'UConvoViewLastMessage.unknown(data: $data)';
 }
 
 

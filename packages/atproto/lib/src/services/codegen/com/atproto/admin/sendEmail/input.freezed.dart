@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $AdminSendEmailInputCopyWith<AdminSendEmailInput> get copyWith => _$AdminSendEma
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AdminSendEmailInput&&(identical(other.recipientDid, recipientDid) || other.recipientDid == recipientDid)&&(identical(other.content, content) || other.content == content)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.senderDid, senderDid) || other.senderDid == senderDid)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AdminSendEmailInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AdminSendEmailInput&&(identical(other.recipientDid, _this.recipientDid) || other.recipientDid == _this.recipientDid)&&(identical(other.content, _this.content) || other.content == _this.content)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.senderDid, _this.senderDid) || other.senderDid == _this.senderDid)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,recipientDid,content,subject,senderDid,comment,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AdminSendEmailInput;
+  return Object.hash(runtimeType,_this.recipientDid,_this.content,_this.subject,_this.senderDid,_this.comment,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AdminSendEmailInput(recipientDid: $recipientDid, content: $content, subject: $subject, senderDid: $senderDid, comment: $comment, \$unknown: ${$unknown})';
+  final _this = this as AdminSendEmailInput;
+  return 'AdminSendEmailInput(recipientDid: ${_this.recipientDid}, content: ${_this.content}, subject: ${_this.subject}, senderDid: ${_this.senderDid}, comment: ${_this.comment}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$AdminSendEmailInputCopyWithImpl<$Res>
 /// Create a copy of AdminSendEmailInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? recipientDid = null,Object? content = null,Object? subject = freezed,Object? senderDid = null,Object? comment = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AdminSendEmailInput(
 recipientDid: null == recipientDid ? _self.recipientDid : recipientDid // ignore: cast_nullable_to_non_nullable
 as String,content: null == content ? _self.content : content // ignore: cast_nullable_to_non_nullable
 as String,subject: freezed == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.recipientDid,_that.content,_that.subject,_that.senderDid,_
 
 @JsonSerializable(includeIfNull: false)
 class _AdminSendEmailInput implements AdminSendEmailInput {
-  const _AdminSendEmailInput({required this.recipientDid, required this.content, this.subject, required this.senderDid, this.comment, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AdminSendEmailInput({required this.recipientDid, required this.content, this.subject, required this.senderDid, this.comment,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AdminSendEmailInput.fromJson(Map<String, dynamic> json) => _$AdminSendEmailInputFromJson(json);
 
 @override final  String recipientDid;
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AdminSendEmailInput&&(identical(other.recipientDid, recipientDid) || other.recipientDid == recipientDid)&&(identical(other.content, content) || other.content == content)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.senderDid, senderDid) || other.senderDid == senderDid)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AdminSendEmailInput&&(identical(other.recipientDid, recipientDid) || other.recipientDid == recipientDid)&&(identical(other.content, content) || other.content == content)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.senderDid, senderDid) || other.senderDid == senderDid)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,recipientDid,content,subject,senderDid,comment,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,recipientDid,content,subject,senderDid,comment,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AdminSendEmailInput(recipientDid: $recipientDid, content: $content, subject: $subject, senderDid: $senderDid, comment: $comment, \$unknown: ${$unknown})';
+    return 'AdminSendEmailInput(recipientDid: $recipientDid, content: $content, subject: $subject, senderDid: $senderDid, comment: $comment, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $GraphStarterpackRecordCopyWith<GraphStarterpackRecord> get copyWith => _$GraphS
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphStarterpackRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.descriptionFacets, descriptionFacets)&&(identical(other.list, list) || other.list == list)&&const DeepCollectionEquality().equals(other.feeds, feeds)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GraphStarterpackRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphStarterpackRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.description, _this.description) || other.description == _this.description)&&const DeepCollectionEquality().equals(other.descriptionFacets, _this.descriptionFacets)&&(identical(other.list, _this.list) || other.list == _this.list)&&const DeepCollectionEquality().equals(other.feeds, _this.feeds)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,name,description,const DeepCollectionEquality().hash(descriptionFacets),list,const DeepCollectionEquality().hash(feeds),createdAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GraphStarterpackRecord;
+  return Object.hash(runtimeType,_this.$type,_this.name,_this.description,const DeepCollectionEquality().hash(_this.descriptionFacets),_this.list,const DeepCollectionEquality().hash(_this.feeds),_this.createdAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphStarterpackRecord(\$type: ${$type}, name: $name, description: $description, descriptionFacets: $descriptionFacets, list: $list, feeds: $feeds, createdAt: $createdAt, \$unknown: ${$unknown})';
+  final _this = this as GraphStarterpackRecord;
+  return 'GraphStarterpackRecord(\$type: ${_this.$type}, name: ${_this.name}, description: ${_this.description}, descriptionFacets: ${_this.descriptionFacets}, list: ${_this.list}, feeds: ${_this.feeds}, createdAt: ${_this.createdAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$GraphStarterpackRecordCopyWithImpl<$Res>
 /// Create a copy of GraphStarterpackRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? name = null,Object? description = freezed,Object? descriptionFacets = freezed,Object? list = null,Object? feeds = freezed,Object? createdAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GraphStarterpackRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
@@ -218,7 +224,7 @@ return $default(_that.$type,_that.name,_that.description,_that.descriptionFacets
 
 @JsonSerializable(includeIfNull: false)
 class _GraphStarterpackRecord implements GraphStarterpackRecord {
-  const _GraphStarterpackRecord({this.$type = 'app.bsky.graph.starterpack', required this.name, this.description, @RichtextFacetConverter() final  List<RichtextFacet>? descriptionFacets, @AtUriConverter() required this.list, @FeedItemConverter() final  List<FeedItem>? feeds, @JsonKey(toJson: iso8601) required this.createdAt, final  Map<String, dynamic>? $unknown}): _descriptionFacets = descriptionFacets,_feeds = feeds,_$unknown = $unknown;
+  const _GraphStarterpackRecord({this.$type = 'app.bsky.graph.starterpack', required this.name, this.description, @RichtextFacetConverter()  List<RichtextFacet>? descriptionFacets, @AtUriConverter() required this.list, @FeedItemConverter()  List<FeedItem>? feeds, @JsonKey(toJson: iso8601) required this.createdAt,  Map<String, dynamic>? $unknown}): _descriptionFacets = descriptionFacets,_feeds = feeds,_$unknown = $unknown;
   factory _GraphStarterpackRecord.fromJson(Map<String, dynamic> json) => _$GraphStarterpackRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -269,16 +275,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphStarterpackRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other._descriptionFacets, _descriptionFacets)&&(identical(other.list, list) || other.list == list)&&const DeepCollectionEquality().equals(other._feeds, _feeds)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphStarterpackRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.descriptionFacets, _descriptionFacets)&&(identical(other.list, list) || other.list == list)&&const DeepCollectionEquality().equals(other.feeds, _feeds)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,name,description,const DeepCollectionEquality().hash(_descriptionFacets),list,const DeepCollectionEquality().hash(_feeds),createdAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,name,description,const DeepCollectionEquality().hash(_descriptionFacets),list,const DeepCollectionEquality().hash(_feeds),createdAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphStarterpackRecord(\$type: ${$type}, name: $name, description: $description, descriptionFacets: $descriptionFacets, list: $list, feeds: $feeds, createdAt: $createdAt, \$unknown: ${$unknown})';
+    return 'GraphStarterpackRecord(\$type: ${$type}, name: $name, description: $description, descriptionFacets: $descriptionFacets, list: $list, feeds: $feeds, createdAt: $createdAt, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'draft.dart';
@@ -9,6 +9,7 @@ part of 'draft.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $DraftCopyWith<Draft> get copyWith => _$DraftCopyWithImpl<Draft>(this as Draft, 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Draft&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.deviceId, deviceId) || other.deviceId == deviceId)&&(identical(other.deviceName, deviceName) || other.deviceName == deviceName)&&const DeepCollectionEquality().equals(other.posts, posts)&&const DeepCollectionEquality().equals(other.langs, langs)&&const DeepCollectionEquality().equals(other.postgateEmbeddingRules, postgateEmbeddingRules)&&const DeepCollectionEquality().equals(other.threadgateAllow, threadgateAllow)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Draft;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Draft&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.deviceId, _this.deviceId) || other.deviceId == _this.deviceId)&&(identical(other.deviceName, _this.deviceName) || other.deviceName == _this.deviceName)&&const DeepCollectionEquality().equals(other.posts, _this.posts)&&const DeepCollectionEquality().equals(other.langs, _this.langs)&&const DeepCollectionEquality().equals(other.postgateEmbeddingRules, _this.postgateEmbeddingRules)&&const DeepCollectionEquality().equals(other.threadgateAllow, _this.threadgateAllow)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,deviceId,deviceName,const DeepCollectionEquality().hash(posts),const DeepCollectionEquality().hash(langs),const DeepCollectionEquality().hash(postgateEmbeddingRules),const DeepCollectionEquality().hash(threadgateAllow),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Draft;
+  return Object.hash(runtimeType,_this.$type,_this.deviceId,_this.deviceName,const DeepCollectionEquality().hash(_this.posts),const DeepCollectionEquality().hash(_this.langs),const DeepCollectionEquality().hash(_this.postgateEmbeddingRules),const DeepCollectionEquality().hash(_this.threadgateAllow),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Draft(\$type: ${$type}, deviceId: $deviceId, deviceName: $deviceName, posts: $posts, langs: $langs, postgateEmbeddingRules: $postgateEmbeddingRules, threadgateAllow: $threadgateAllow, \$unknown: ${$unknown})';
+  final _this = this as Draft;
+  return 'Draft(\$type: ${_this.$type}, deviceId: ${_this.deviceId}, deviceName: ${_this.deviceName}, posts: ${_this.posts}, langs: ${_this.langs}, postgateEmbeddingRules: ${_this.postgateEmbeddingRules}, threadgateAllow: ${_this.threadgateAllow}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$DraftCopyWithImpl<$Res>
 /// Create a copy of Draft
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? deviceId = freezed,Object? deviceName = freezed,Object? posts = null,Object? langs = freezed,Object? postgateEmbeddingRules = freezed,Object? threadgateAllow = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Draft(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,deviceId: freezed == deviceId ? _self.deviceId : deviceId // ignore: cast_nullable_to_non_nullable
 as String?,deviceName: freezed == deviceName ? _self.deviceName : deviceName // ignore: cast_nullable_to_non_nullable
@@ -218,7 +224,7 @@ return $default(_that.$type,_that.deviceId,_that.deviceName,_that.posts,_that.la
 
 @JsonSerializable(includeIfNull: false)
 class _Draft implements Draft {
-  const _Draft({this.$type = 'app.bsky.draft.defs#draft', this.deviceId, this.deviceName, @DraftPostConverter() required final  List<DraftPost> posts, final  List<String>? langs, @UDraftPostgateEmbeddingRulesConverter() final  List<UDraftPostgateEmbeddingRules>? postgateEmbeddingRules, @UDraftThreadgateAllowConverter() final  List<UDraftThreadgateAllow>? threadgateAllow, final  Map<String, dynamic>? $unknown}): _posts = posts,_langs = langs,_postgateEmbeddingRules = postgateEmbeddingRules,_threadgateAllow = threadgateAllow,_$unknown = $unknown;
+  const _Draft({this.$type = 'app.bsky.draft.defs#draft', this.deviceId, this.deviceName, @DraftPostConverter() required  List<DraftPost> posts,  List<String>? langs, @UDraftPostgateEmbeddingRulesConverter()  List<UDraftPostgateEmbeddingRules>? postgateEmbeddingRules, @UDraftThreadgateAllowConverter()  List<UDraftThreadgateAllow>? threadgateAllow,  Map<String, dynamic>? $unknown}): _posts = posts,_langs = langs,_postgateEmbeddingRules = postgateEmbeddingRules,_threadgateAllow = threadgateAllow,_$unknown = $unknown;
   factory _Draft.fromJson(Map<String, dynamic> json) => _$DraftFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -283,16 +289,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Draft&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.deviceId, deviceId) || other.deviceId == deviceId)&&(identical(other.deviceName, deviceName) || other.deviceName == deviceName)&&const DeepCollectionEquality().equals(other._posts, _posts)&&const DeepCollectionEquality().equals(other._langs, _langs)&&const DeepCollectionEquality().equals(other._postgateEmbeddingRules, _postgateEmbeddingRules)&&const DeepCollectionEquality().equals(other._threadgateAllow, _threadgateAllow)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Draft&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.deviceId, deviceId) || other.deviceId == deviceId)&&(identical(other.deviceName, deviceName) || other.deviceName == deviceName)&&const DeepCollectionEquality().equals(other.posts, _posts)&&const DeepCollectionEquality().equals(other.langs, _langs)&&const DeepCollectionEquality().equals(other.postgateEmbeddingRules, _postgateEmbeddingRules)&&const DeepCollectionEquality().equals(other.threadgateAllow, _threadgateAllow)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,deviceId,deviceName,const DeepCollectionEquality().hash(_posts),const DeepCollectionEquality().hash(_langs),const DeepCollectionEquality().hash(_postgateEmbeddingRules),const DeepCollectionEquality().hash(_threadgateAllow),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,deviceId,deviceName,const DeepCollectionEquality().hash(_posts),const DeepCollectionEquality().hash(_langs),const DeepCollectionEquality().hash(_postgateEmbeddingRules),const DeepCollectionEquality().hash(_threadgateAllow),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Draft(\$type: ${$type}, deviceId: $deviceId, deviceName: $deviceName, posts: $posts, langs: $langs, postgateEmbeddingRules: $postgateEmbeddingRules, threadgateAllow: $threadgateAllow, \$unknown: ${$unknown})';
+    return 'Draft(\$type: ${$type}, deviceId: $deviceId, deviceName: $deviceName, posts: $posts, langs: $langs, postgateEmbeddingRules: $postgateEmbeddingRules, threadgateAllow: $threadgateAllow, \$unknown: ${$unknown})';
 }
 
 

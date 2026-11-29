@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'like_via_repost_group.dart';
@@ -9,6 +9,7 @@ part of 'like_via_repost_group.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LikeViaRepostGroupCopyWith<LikeViaRepostGroup> get copyWith => _$LikeViaRepostG
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LikeViaRepostGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.viaRepost, viaRepost) || other.viaRepost == viaRepost)&&const DeepCollectionEquality().equals(other.items, items)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as LikeViaRepostGroup;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LikeViaRepostGroup&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.post, _this.post) || other.post == _this.post)&&(identical(other.viaRepost, _this.viaRepost) || other.viaRepost == _this.viaRepost)&&const DeepCollectionEquality().equals(other.items, _this.items)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,post,viaRepost,const DeepCollectionEquality().hash(items),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as LikeViaRepostGroup;
+  return Object.hash(runtimeType,_this.$type,_this.post,_this.viaRepost,const DeepCollectionEquality().hash(_this.items),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'LikeViaRepostGroup(\$type: ${$type}, post: $post, viaRepost: $viaRepost, items: $items, \$unknown: ${$unknown})';
+  final _this = this as LikeViaRepostGroup;
+  return 'LikeViaRepostGroup(\$type: ${_this.$type}, post: ${_this.post}, viaRepost: ${_this.viaRepost}, items: ${_this.items}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LikeViaRepostGroupCopyWithImpl<$Res>
 /// Create a copy of LikeViaRepostGroup
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? post = null,Object? viaRepost = null,Object? items = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LikeViaRepostGroup(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,post: null == post ? _self.post : post // ignore: cast_nullable_to_non_nullable
 as AtUri,viaRepost: null == viaRepost ? _self.viaRepost : viaRepost // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.$type,_that.post,_that.viaRepost,_that.items,_that.$unknow
 
 @JsonSerializable(includeIfNull: false)
 class _LikeViaRepostGroup implements LikeViaRepostGroup {
-  const _LikeViaRepostGroup({this.$type = 'app.bsky.notification.getGroupedNotifications#likeViaRepostGroup', @AtUriConverter() required this.post, @AtUriConverter() required this.viaRepost, @LikeViaRepostItemConverter() required final  List<LikeViaRepostItem> items, final  Map<String, dynamic>? $unknown}): _items = items,_$unknown = $unknown;
+  const _LikeViaRepostGroup({this.$type = 'app.bsky.notification.getGroupedNotifications#likeViaRepostGroup', @AtUriConverter() required this.post, @AtUriConverter() required this.viaRepost, @LikeViaRepostItemConverter() required  List<LikeViaRepostItem> items,  Map<String, dynamic>? $unknown}): _items = items,_$unknown = $unknown;
   factory _LikeViaRepostGroup.fromJson(Map<String, dynamic> json) => _$LikeViaRepostGroupFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -249,16 +255,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LikeViaRepostGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.viaRepost, viaRepost) || other.viaRepost == viaRepost)&&const DeepCollectionEquality().equals(other._items, _items)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LikeViaRepostGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.viaRepost, viaRepost) || other.viaRepost == viaRepost)&&const DeepCollectionEquality().equals(other.items, _items)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,post,viaRepost,const DeepCollectionEquality().hash(_items),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,post,viaRepost,const DeepCollectionEquality().hash(_items),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'LikeViaRepostGroup(\$type: ${$type}, post: $post, viaRepost: $viaRepost, items: $items, \$unknown: ${$unknown})';
+    return 'LikeViaRepostGroup(\$type: ${$type}, post: $post, viaRepost: $viaRepost, items: $items, \$unknown: ${$unknown})';
 }
 
 

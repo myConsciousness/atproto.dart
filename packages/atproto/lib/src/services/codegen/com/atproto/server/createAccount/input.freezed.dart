@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $ServerCreateAccountInputCopyWith<ServerCreateAccountInput> get copyWith => _$Se
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerCreateAccountInput&&(identical(other.email, email) || other.email == email)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.did, did) || other.did == did)&&(identical(other.inviteCode, inviteCode) || other.inviteCode == inviteCode)&&(identical(other.verificationCode, verificationCode) || other.verificationCode == verificationCode)&&(identical(other.verificationPhone, verificationPhone) || other.verificationPhone == verificationPhone)&&(identical(other.password, password) || other.password == password)&&(identical(other.recoveryKey, recoveryKey) || other.recoveryKey == recoveryKey)&&const DeepCollectionEquality().equals(other.plcOp, plcOp)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ServerCreateAccountInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerCreateAccountInput&&(identical(other.email, _this.email) || other.email == _this.email)&&(identical(other.handle, _this.handle) || other.handle == _this.handle)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.inviteCode, _this.inviteCode) || other.inviteCode == _this.inviteCode)&&(identical(other.verificationCode, _this.verificationCode) || other.verificationCode == _this.verificationCode)&&(identical(other.verificationPhone, _this.verificationPhone) || other.verificationPhone == _this.verificationPhone)&&(identical(other.password, _this.password) || other.password == _this.password)&&(identical(other.recoveryKey, _this.recoveryKey) || other.recoveryKey == _this.recoveryKey)&&const DeepCollectionEquality().equals(other.plcOp, _this.plcOp)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,email,handle,did,inviteCode,verificationCode,verificationPhone,password,recoveryKey,const DeepCollectionEquality().hash(plcOp),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ServerCreateAccountInput;
+  return Object.hash(runtimeType,_this.email,_this.handle,_this.did,_this.inviteCode,_this.verificationCode,_this.verificationPhone,_this.password,_this.recoveryKey,const DeepCollectionEquality().hash(_this.plcOp),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerCreateAccountInput(email: $email, handle: $handle, did: $did, inviteCode: $inviteCode, verificationCode: $verificationCode, verificationPhone: $verificationPhone, password: $password, recoveryKey: $recoveryKey, plcOp: $plcOp, \$unknown: ${$unknown})';
+  final _this = this as ServerCreateAccountInput;
+  return 'ServerCreateAccountInput(email: ${_this.email}, handle: ${_this.handle}, did: ${_this.did}, inviteCode: ${_this.inviteCode}, verificationCode: ${_this.verificationCode}, verificationPhone: ${_this.verificationPhone}, password: ${_this.password}, recoveryKey: ${_this.recoveryKey}, plcOp: ${_this.plcOp}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$ServerCreateAccountInputCopyWithImpl<$Res>
 /// Create a copy of ServerCreateAccountInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? email = freezed,Object? handle = null,Object? did = freezed,Object? inviteCode = freezed,Object? verificationCode = freezed,Object? verificationPhone = freezed,Object? password = freezed,Object? recoveryKey = freezed,Object? plcOp = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ServerCreateAccountInput(
 email: freezed == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
 as String?,handle: null == handle ? _self.handle : handle // ignore: cast_nullable_to_non_nullable
 as String,did: freezed == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
@@ -222,7 +228,7 @@ return $default(_that.email,_that.handle,_that.did,_that.inviteCode,_that.verifi
 
 @JsonSerializable(includeIfNull: false)
 class _ServerCreateAccountInput implements ServerCreateAccountInput {
-  const _ServerCreateAccountInput({this.email, required this.handle, this.did, this.inviteCode, this.verificationCode, this.verificationPhone, this.password, this.recoveryKey, final  Map<String, dynamic>? plcOp, final  Map<String, dynamic>? $unknown}): _plcOp = plcOp,_$unknown = $unknown;
+  const _ServerCreateAccountInput({this.email, required this.handle, this.did, this.inviteCode, this.verificationCode, this.verificationPhone, this.password, this.recoveryKey,  Map<String, dynamic>? plcOp,  Map<String, dynamic>? $unknown}): _plcOp = plcOp,_$unknown = $unknown;
   factory _ServerCreateAccountInput.fromJson(Map<String, dynamic> json) => _$ServerCreateAccountInputFromJson(json);
 
 @override final  String? email;
@@ -269,16 +275,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerCreateAccountInput&&(identical(other.email, email) || other.email == email)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.did, did) || other.did == did)&&(identical(other.inviteCode, inviteCode) || other.inviteCode == inviteCode)&&(identical(other.verificationCode, verificationCode) || other.verificationCode == verificationCode)&&(identical(other.verificationPhone, verificationPhone) || other.verificationPhone == verificationPhone)&&(identical(other.password, password) || other.password == password)&&(identical(other.recoveryKey, recoveryKey) || other.recoveryKey == recoveryKey)&&const DeepCollectionEquality().equals(other._plcOp, _plcOp)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerCreateAccountInput&&(identical(other.email, email) || other.email == email)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.did, did) || other.did == did)&&(identical(other.inviteCode, inviteCode) || other.inviteCode == inviteCode)&&(identical(other.verificationCode, verificationCode) || other.verificationCode == verificationCode)&&(identical(other.verificationPhone, verificationPhone) || other.verificationPhone == verificationPhone)&&(identical(other.password, password) || other.password == password)&&(identical(other.recoveryKey, recoveryKey) || other.recoveryKey == recoveryKey)&&const DeepCollectionEquality().equals(other.plcOp, _plcOp)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,email,handle,did,inviteCode,verificationCode,verificationPhone,password,recoveryKey,const DeepCollectionEquality().hash(_plcOp),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,email,handle,did,inviteCode,verificationCode,verificationPhone,password,recoveryKey,const DeepCollectionEquality().hash(_plcOp),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerCreateAccountInput(email: $email, handle: $handle, did: $did, inviteCode: $inviteCode, verificationCode: $verificationCode, verificationPhone: $verificationPhone, password: $password, recoveryKey: $recoveryKey, plcOp: $plcOp, \$unknown: ${$unknown})';
+    return 'ServerCreateAccountInput(email: $email, handle: $handle, did: $did, inviteCode: $inviteCode, verificationCode: $verificationCode, verificationPhone: $verificationPhone, password: $password, recoveryKey: $recoveryKey, plcOp: $plcOp, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'invite_code_use.dart';
@@ -9,6 +9,7 @@ part of 'invite_code_use.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $InviteCodeUseCopyWith<InviteCodeUse> get copyWith => _$InviteCodeUseCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is InviteCodeUse&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.usedBy, usedBy) || other.usedBy == usedBy)&&(identical(other.usedAt, usedAt) || other.usedAt == usedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as InviteCodeUse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is InviteCodeUse&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.usedBy, _this.usedBy) || other.usedBy == _this.usedBy)&&(identical(other.usedAt, _this.usedAt) || other.usedAt == _this.usedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,usedBy,usedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as InviteCodeUse;
+  return Object.hash(runtimeType,_this.$type,_this.usedBy,_this.usedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'InviteCodeUse(\$type: ${$type}, usedBy: $usedBy, usedAt: $usedAt, \$unknown: ${$unknown})';
+  final _this = this as InviteCodeUse;
+  return 'InviteCodeUse(\$type: ${_this.$type}, usedBy: ${_this.usedBy}, usedAt: ${_this.usedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$InviteCodeUseCopyWithImpl<$Res>
 /// Create a copy of InviteCodeUse
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? usedBy = null,Object? usedAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(InviteCodeUse(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,usedBy: null == usedBy ? _self.usedBy : usedBy // ignore: cast_nullable_to_non_nullable
 as String,usedAt: null == usedAt ? _self.usedAt : usedAt // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.usedBy,_that.usedAt,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _InviteCodeUse implements InviteCodeUse {
-  const _InviteCodeUse({this.$type = 'com.atproto.server.defs#inviteCodeUse', required this.usedBy, @JsonKey(toJson: iso8601) required this.usedAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _InviteCodeUse({this.$type = 'com.atproto.server.defs#inviteCodeUse', required this.usedBy, @JsonKey(toJson: iso8601) required this.usedAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _InviteCodeUse.fromJson(Map<String, dynamic> json) => _$InviteCodeUseFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InviteCodeUse&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.usedBy, usedBy) || other.usedBy == usedBy)&&(identical(other.usedAt, usedAt) || other.usedAt == usedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _InviteCodeUse&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.usedBy, usedBy) || other.usedBy == usedBy)&&(identical(other.usedAt, usedAt) || other.usedAt == usedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,usedBy,usedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,usedBy,usedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'InviteCodeUse(\$type: ${$type}, usedBy: $usedBy, usedAt: $usedAt, \$unknown: ${$unknown})';
+    return 'InviteCodeUse(\$type: ${$type}, usedBy: $usedBy, usedAt: $usedAt, \$unknown: ${$unknown})';
 }
 
 

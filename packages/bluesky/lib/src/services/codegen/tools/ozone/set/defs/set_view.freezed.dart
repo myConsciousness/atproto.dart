@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'set_view.dart';
@@ -9,6 +9,7 @@ part of 'set_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $SetViewCopyWith<SetView> get copyWith => _$SetViewCopyWithImpl<SetView>(this as
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SetView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.setSize, setSize) || other.setSize == setSize)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SetView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SetView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.setSize, _this.setSize) || other.setSize == _this.setSize)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,name,description,setSize,createdAt,updatedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SetView;
+  return Object.hash(runtimeType,_this.$type,_this.name,_this.description,_this.setSize,_this.createdAt,_this.updatedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SetView(\$type: ${$type}, name: $name, description: $description, setSize: $setSize, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
+  final _this = this as SetView;
+  return 'SetView(\$type: ${_this.$type}, name: ${_this.name}, description: ${_this.description}, setSize: ${_this.setSize}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$SetViewCopyWithImpl<$Res>
 /// Create a copy of SetView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? name = null,Object? description = freezed,Object? setSize = null,Object? createdAt = null,Object? updatedAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SetView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.$type,_that.name,_that.description,_that.setSize,_that.cre
 
 @JsonSerializable(includeIfNull: false)
 class _SetView implements SetView {
-  const _SetView({this.$type = 'tools.ozone.set.defs#setView', required this.name, this.description, required this.setSize, @JsonKey(toJson: iso8601) required this.createdAt, @JsonKey(toJson: iso8601) required this.updatedAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SetView({this.$type = 'tools.ozone.set.defs#setView', required this.name, this.description, required this.setSize, @JsonKey(toJson: iso8601) required this.createdAt, @JsonKey(toJson: iso8601) required this.updatedAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SetView.fromJson(Map<String, dynamic> json) => _$SetViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SetView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.setSize, setSize) || other.setSize == setSize)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SetView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.setSize, setSize) || other.setSize == setSize)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,name,description,setSize,createdAt,updatedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,name,description,setSize,createdAt,updatedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SetView(\$type: ${$type}, name: $name, description: $description, setSize: $setSize, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
+    return 'SetView(\$type: ${$type}, name: $name, description: $description, setSize: $setSize, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
 }
 
 

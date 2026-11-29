@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_message_input_embed.dart';
@@ -9,6 +9,7 @@ part of 'union_message_input_embed.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UMessageInputEmbed {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UMessageInputEmbed&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UMessageInputEmbed;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UMessageInputEmbed&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UMessageInputEmbed;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UMessageInputEmbed(data: $data)';
+  final _this = this as UMessageInputEmbed;
+  return 'UMessageInputEmbed(data: ${_this.data})';
 }
 
 
@@ -196,16 +202,18 @@ $UMessageInputEmbedEmbedRecordCopyWith<UMessageInputEmbedEmbedRecord> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UMessageInputEmbedEmbedRecord&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UMessageInputEmbedEmbedRecord&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UMessageInputEmbed.embedRecord(data: $data)';
+    return 'UMessageInputEmbed.embedRecord(data: $data)';
 }
 
 
@@ -271,16 +279,18 @@ $UMessageInputEmbedEmbedJoinLinkCopyWith<UMessageInputEmbedEmbedJoinLink> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UMessageInputEmbedEmbedJoinLink&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UMessageInputEmbedEmbedJoinLink&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UMessageInputEmbed.embedJoinLink(data: $data)';
+    return 'UMessageInputEmbed.embedJoinLink(data: $data)';
 }
 
 
@@ -331,7 +341,7 @@ $EmbedJoinLinkCopyWith<$Res> get data {
 
 
 class UMessageInputEmbedUnknown extends UMessageInputEmbed {
-  const UMessageInputEmbedUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UMessageInputEmbedUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -352,16 +362,18 @@ $UMessageInputEmbedUnknownCopyWith<UMessageInputEmbedUnknown> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UMessageInputEmbedUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UMessageInputEmbedUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UMessageInputEmbed.unknown(data: $data)';
+    return 'UMessageInputEmbed.unknown(data: $data)';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'view_article_viewer_state.dart';
@@ -9,6 +9,7 @@ part of 'view_article_viewer_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $EmbedExternalViewArticleViewerStateCopyWith<EmbedExternalViewArticleViewerState
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedExternalViewArticleViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.like, like) || other.like == like)&&const DeepCollectionEquality().equals(other.knownLikers, knownLikers)&&(identical(other.knownLikerCount, knownLikerCount) || other.knownLikerCount == knownLikerCount)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EmbedExternalViewArticleViewerState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedExternalViewArticleViewerState&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.like, _this.like) || other.like == _this.like)&&const DeepCollectionEquality().equals(other.knownLikers, _this.knownLikers)&&(identical(other.knownLikerCount, _this.knownLikerCount) || other.knownLikerCount == _this.knownLikerCount)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,like,const DeepCollectionEquality().hash(knownLikers),knownLikerCount,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EmbedExternalViewArticleViewerState;
+  return Object.hash(runtimeType,_this.$type,_this.like,const DeepCollectionEquality().hash(_this.knownLikers),_this.knownLikerCount,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedExternalViewArticleViewerState(\$type: ${$type}, like: $like, knownLikers: $knownLikers, knownLikerCount: $knownLikerCount, \$unknown: ${$unknown})';
+  final _this = this as EmbedExternalViewArticleViewerState;
+  return 'EmbedExternalViewArticleViewerState(\$type: ${_this.$type}, like: ${_this.like}, knownLikers: ${_this.knownLikers}, knownLikerCount: ${_this.knownLikerCount}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$EmbedExternalViewArticleViewerStateCopyWithImpl<$Res>
 /// Create a copy of EmbedExternalViewArticleViewerState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? like = freezed,Object? knownLikers = freezed,Object? knownLikerCount = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EmbedExternalViewArticleViewerState(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,like: freezed == like ? _self.like : like // ignore: cast_nullable_to_non_nullable
 as AtUri?,knownLikers: freezed == knownLikers ? _self.knownLikers : knownLikers // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.$type,_that.like,_that.knownLikers,_that.knownLikerCount,_
 
 @JsonSerializable(includeIfNull: false)
 class _EmbedExternalViewArticleViewerState implements EmbedExternalViewArticleViewerState {
-  const _EmbedExternalViewArticleViewerState({this.$type = 'app.bsky.embed.external#viewArticleViewerState', @AtUriConverter() this.like, @ProfileViewBasicConverter() final  List<ProfileViewBasic>? knownLikers, this.knownLikerCount, final  Map<String, dynamic>? $unknown}): _knownLikers = knownLikers,_$unknown = $unknown;
+  const _EmbedExternalViewArticleViewerState({this.$type = 'app.bsky.embed.external#viewArticleViewerState', @AtUriConverter() this.like, @ProfileViewBasicConverter()  List<ProfileViewBasic>? knownLikers, this.knownLikerCount,  Map<String, dynamic>? $unknown}): _knownLikers = knownLikers,_$unknown = $unknown;
   factory _EmbedExternalViewArticleViewerState.fromJson(Map<String, dynamic> json) => _$EmbedExternalViewArticleViewerStateFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -255,16 +261,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedExternalViewArticleViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.like, like) || other.like == like)&&const DeepCollectionEquality().equals(other._knownLikers, _knownLikers)&&(identical(other.knownLikerCount, knownLikerCount) || other.knownLikerCount == knownLikerCount)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedExternalViewArticleViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.like, like) || other.like == like)&&const DeepCollectionEquality().equals(other.knownLikers, _knownLikers)&&(identical(other.knownLikerCount, knownLikerCount) || other.knownLikerCount == knownLikerCount)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,like,const DeepCollectionEquality().hash(_knownLikers),knownLikerCount,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,like,const DeepCollectionEquality().hash(_knownLikers),knownLikerCount,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedExternalViewArticleViewerState(\$type: ${$type}, like: $like, knownLikers: $knownLikers, knownLikerCount: $knownLikerCount, \$unknown: ${$unknown})';
+    return 'EmbedExternalViewArticleViewerState(\$type: ${$type}, like: $like, knownLikers: $knownLikers, knownLikerCount: $knownLikerCount, \$unknown: ${$unknown})';
 }
 
 

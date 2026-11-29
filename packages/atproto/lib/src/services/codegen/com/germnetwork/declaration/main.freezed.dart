@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $DeclarationRecordCopyWith<DeclarationRecord> get copyWith => _$DeclarationRecor
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DeclarationRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.version, version) || other.version == version)&&const DeepCollectionEquality().equals(other.currentKey, currentKey)&&(identical(other.messageMe, messageMe) || other.messageMe == messageMe)&&const DeepCollectionEquality().equals(other.keyPackage, keyPackage)&&const DeepCollectionEquality().equals(other.continuityProofs, continuityProofs)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as DeclarationRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DeclarationRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.version, _this.version) || other.version == _this.version)&&const DeepCollectionEquality().equals(other.currentKey, _this.currentKey)&&(identical(other.messageMe, _this.messageMe) || other.messageMe == _this.messageMe)&&const DeepCollectionEquality().equals(other.keyPackage, _this.keyPackage)&&const DeepCollectionEquality().equals(other.continuityProofs, _this.continuityProofs)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,version,const DeepCollectionEquality().hash(currentKey),messageMe,const DeepCollectionEquality().hash(keyPackage),const DeepCollectionEquality().hash(continuityProofs),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as DeclarationRecord;
+  return Object.hash(runtimeType,_this.$type,_this.version,const DeepCollectionEquality().hash(_this.currentKey),_this.messageMe,const DeepCollectionEquality().hash(_this.keyPackage),const DeepCollectionEquality().hash(_this.continuityProofs),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'DeclarationRecord(\$type: ${$type}, version: $version, currentKey: $currentKey, messageMe: $messageMe, keyPackage: $keyPackage, continuityProofs: $continuityProofs, \$unknown: ${$unknown})';
+  final _this = this as DeclarationRecord;
+  return 'DeclarationRecord(\$type: ${_this.$type}, version: ${_this.version}, currentKey: ${_this.currentKey}, messageMe: ${_this.messageMe}, keyPackage: ${_this.keyPackage}, continuityProofs: ${_this.continuityProofs}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$DeclarationRecordCopyWithImpl<$Res>
 /// Create a copy of DeclarationRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? version = null,Object? currentKey = null,Object? messageMe = freezed,Object? keyPackage = freezed,Object? continuityProofs = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(DeclarationRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,version: null == version ? _self.version : version // ignore: cast_nullable_to_non_nullable
 as String,currentKey: null == currentKey ? _self.currentKey : currentKey // ignore: cast_nullable_to_non_nullable
@@ -231,7 +237,7 @@ return $default(_that.$type,_that.version,_that.currentKey,_that.messageMe,_that
 
 @JsonSerializable(includeIfNull: false)
 class _DeclarationRecord implements DeclarationRecord {
-  const _DeclarationRecord({this.$type = 'com.germnetwork.declaration', required this.version, required final  Map<String, dynamic> currentKey, @MessageMeConverter() this.messageMe, final  Map<String, dynamic>? keyPackage, final  List<Map<String, dynamic>>? continuityProofs, final  Map<String, dynamic>? $unknown}): _currentKey = currentKey,_keyPackage = keyPackage,_continuityProofs = continuityProofs,_$unknown = $unknown;
+  const _DeclarationRecord({this.$type = 'com.germnetwork.declaration', required this.version, required  Map<String, dynamic> currentKey, @MessageMeConverter() this.messageMe,  Map<String, dynamic>? keyPackage,  List<Map<String, dynamic>>? continuityProofs,  Map<String, dynamic>? $unknown}): _currentKey = currentKey,_keyPackage = keyPackage,_continuityProofs = continuityProofs,_$unknown = $unknown;
   factory _DeclarationRecord.fromJson(Map<String, dynamic> json) => _$DeclarationRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -291,16 +297,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DeclarationRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.version, version) || other.version == version)&&const DeepCollectionEquality().equals(other._currentKey, _currentKey)&&(identical(other.messageMe, messageMe) || other.messageMe == messageMe)&&const DeepCollectionEquality().equals(other._keyPackage, _keyPackage)&&const DeepCollectionEquality().equals(other._continuityProofs, _continuityProofs)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _DeclarationRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.version, version) || other.version == version)&&const DeepCollectionEquality().equals(other.currentKey, _currentKey)&&(identical(other.messageMe, messageMe) || other.messageMe == messageMe)&&const DeepCollectionEquality().equals(other.keyPackage, _keyPackage)&&const DeepCollectionEquality().equals(other.continuityProofs, _continuityProofs)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,version,const DeepCollectionEquality().hash(_currentKey),messageMe,const DeepCollectionEquality().hash(_keyPackage),const DeepCollectionEquality().hash(_continuityProofs),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,version,const DeepCollectionEquality().hash(_currentKey),messageMe,const DeepCollectionEquality().hash(_keyPackage),const DeepCollectionEquality().hash(_continuityProofs),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'DeclarationRecord(\$type: ${$type}, version: $version, currentKey: $currentKey, messageMe: $messageMe, keyPackage: $keyPackage, continuityProofs: $continuityProofs, \$unknown: ${$unknown})';
+    return 'DeclarationRecord(\$type: ${$type}, version: $version, currentKey: $currentKey, messageMe: $messageMe, keyPackage: $keyPackage, continuityProofs: $continuityProofs, \$unknown: ${$unknown})';
 }
 
 

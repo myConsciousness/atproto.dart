@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $FeedSearchPostsOutputCopyWith<FeedSearchPostsOutput> get copyWith => _$FeedSear
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedSearchPostsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.hitsTotal, hitsTotal) || other.hitsTotal == hitsTotal)&&const DeepCollectionEquality().equals(other.posts, posts)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FeedSearchPostsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedSearchPostsOutput&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&(identical(other.hitsTotal, _this.hitsTotal) || other.hitsTotal == _this.hitsTotal)&&const DeepCollectionEquality().equals(other.posts, _this.posts)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,hitsTotal,const DeepCollectionEquality().hash(posts),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FeedSearchPostsOutput;
+  return Object.hash(runtimeType,_this.cursor,_this.hitsTotal,const DeepCollectionEquality().hash(_this.posts),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedSearchPostsOutput(cursor: $cursor, hitsTotal: $hitsTotal, posts: $posts, \$unknown: ${$unknown})';
+  final _this = this as FeedSearchPostsOutput;
+  return 'FeedSearchPostsOutput(cursor: ${_this.cursor}, hitsTotal: ${_this.hitsTotal}, posts: ${_this.posts}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$FeedSearchPostsOutputCopyWithImpl<$Res>
 /// Create a copy of FeedSearchPostsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? cursor = freezed,Object? hitsTotal = freezed,Object? posts = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FeedSearchPostsOutput(
 cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,hitsTotal: freezed == hitsTotal ? _self.hitsTotal : hitsTotal // ignore: cast_nullable_to_non_nullable
 as int?,posts: null == posts ? _self.posts : posts // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.cursor,_that.hitsTotal,_that.posts,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _FeedSearchPostsOutput implements FeedSearchPostsOutput {
-  const _FeedSearchPostsOutput({this.cursor, this.hitsTotal, @PostViewConverter() required final  List<PostView> posts, final  Map<String, dynamic>? $unknown}): _posts = posts,_$unknown = $unknown;
+  const _FeedSearchPostsOutput({this.cursor, this.hitsTotal, @PostViewConverter() required  List<PostView> posts,  Map<String, dynamic>? $unknown}): _posts = posts,_$unknown = $unknown;
   factory _FeedSearchPostsOutput.fromJson(Map<String, dynamic> json) => _$FeedSearchPostsOutputFromJson(json);
 
 @override final  String? cursor;
@@ -249,16 +255,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedSearchPostsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.hitsTotal, hitsTotal) || other.hitsTotal == hitsTotal)&&const DeepCollectionEquality().equals(other._posts, _posts)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedSearchPostsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.hitsTotal, hitsTotal) || other.hitsTotal == hitsTotal)&&const DeepCollectionEquality().equals(other.posts, _posts)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,hitsTotal,const DeepCollectionEquality().hash(_posts),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,cursor,hitsTotal,const DeepCollectionEquality().hash(_posts),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedSearchPostsOutput(cursor: $cursor, hitsTotal: $hitsTotal, posts: $posts, \$unknown: ${$unknown})';
+    return 'FeedSearchPostsOutput(cursor: $cursor, hitsTotal: $hitsTotal, posts: $posts, \$unknown: ${$unknown})';
 }
 
 

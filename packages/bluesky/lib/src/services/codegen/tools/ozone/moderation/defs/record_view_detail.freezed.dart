@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'record_view_detail.dart';
@@ -9,6 +9,7 @@ part of 'record_view_detail.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $RecordViewDetailCopyWith<RecordViewDetail> get copyWith => _$RecordViewDetailCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RecordViewDetail&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&const DeepCollectionEquality().equals(other.value, value)&&const DeepCollectionEquality().equals(other.blobs, blobs)&&const DeepCollectionEquality().equals(other.labels, labels)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.moderation, moderation) || other.moderation == moderation)&&(identical(other.repo, repo) || other.repo == repo)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as RecordViewDetail;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RecordViewDetail&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&const DeepCollectionEquality().equals(other.value, _this.value)&&const DeepCollectionEquality().equals(other.blobs, _this.blobs)&&const DeepCollectionEquality().equals(other.labels, _this.labels)&&(identical(other.indexedAt, _this.indexedAt) || other.indexedAt == _this.indexedAt)&&(identical(other.moderation, _this.moderation) || other.moderation == _this.moderation)&&(identical(other.repo, _this.repo) || other.repo == _this.repo)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,const DeepCollectionEquality().hash(value),const DeepCollectionEquality().hash(blobs),const DeepCollectionEquality().hash(labels),indexedAt,moderation,repo,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as RecordViewDetail;
+  return Object.hash(runtimeType,_this.$type,_this.uri,_this.cid,const DeepCollectionEquality().hash(_this.value),const DeepCollectionEquality().hash(_this.blobs),const DeepCollectionEquality().hash(_this.labels),_this.indexedAt,_this.moderation,_this.repo,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'RecordViewDetail(\$type: ${$type}, uri: $uri, cid: $cid, value: $value, blobs: $blobs, labels: $labels, indexedAt: $indexedAt, moderation: $moderation, repo: $repo, \$unknown: ${$unknown})';
+  final _this = this as RecordViewDetail;
+  return 'RecordViewDetail(\$type: ${_this.$type}, uri: ${_this.uri}, cid: ${_this.cid}, value: ${_this.value}, blobs: ${_this.blobs}, labels: ${_this.labels}, indexedAt: ${_this.indexedAt}, moderation: ${_this.moderation}, repo: ${_this.repo}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$RecordViewDetailCopyWithImpl<$Res>
 /// Create a copy of RecordViewDetail
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = null,Object? cid = null,Object? value = null,Object? blobs = null,Object? labels = freezed,Object? indexedAt = null,Object? moderation = null,Object? repo = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(RecordViewDetail(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as AtUri,cid: null == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
@@ -236,7 +242,7 @@ return $default(_that.$type,_that.uri,_that.cid,_that.value,_that.blobs,_that.la
 
 @JsonSerializable(includeIfNull: false)
 class _RecordViewDetail implements RecordViewDetail {
-  const _RecordViewDetail({this.$type = 'tools.ozone.moderation.defs#recordViewDetail', @AtUriConverter() required this.uri, required this.cid, required final  Map<String, dynamic> value, @BlobViewConverter() required final  List<BlobView> blobs, @LabelConverter() final  List<Label>? labels, @JsonKey(toJson: iso8601) required this.indexedAt, @ModerationDetailConverter() required this.moderation, @RepoViewConverter() required this.repo, final  Map<String, dynamic>? $unknown}): _value = value,_blobs = blobs,_labels = labels,_$unknown = $unknown;
+  const _RecordViewDetail({this.$type = 'tools.ozone.moderation.defs#recordViewDetail', @AtUriConverter() required this.uri, required this.cid, required  Map<String, dynamic> value, @BlobViewConverter() required  List<BlobView> blobs, @LabelConverter()  List<Label>? labels, @JsonKey(toJson: iso8601) required this.indexedAt, @ModerationDetailConverter() required this.moderation, @RepoViewConverter() required this.repo,  Map<String, dynamic>? $unknown}): _value = value,_blobs = blobs,_labels = labels,_$unknown = $unknown;
   factory _RecordViewDetail.fromJson(Map<String, dynamic> json) => _$RecordViewDetailFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -291,16 +297,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RecordViewDetail&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&const DeepCollectionEquality().equals(other._value, _value)&&const DeepCollectionEquality().equals(other._blobs, _blobs)&&const DeepCollectionEquality().equals(other._labels, _labels)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.moderation, moderation) || other.moderation == moderation)&&(identical(other.repo, repo) || other.repo == repo)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RecordViewDetail&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&const DeepCollectionEquality().equals(other.value, _value)&&const DeepCollectionEquality().equals(other.blobs, _blobs)&&const DeepCollectionEquality().equals(other.labels, _labels)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.moderation, moderation) || other.moderation == moderation)&&(identical(other.repo, repo) || other.repo == repo)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,const DeepCollectionEquality().hash(_value),const DeepCollectionEquality().hash(_blobs),const DeepCollectionEquality().hash(_labels),indexedAt,moderation,repo,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,uri,cid,const DeepCollectionEquality().hash(_value),const DeepCollectionEquality().hash(_blobs),const DeepCollectionEquality().hash(_labels),indexedAt,moderation,repo,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'RecordViewDetail(\$type: ${$type}, uri: $uri, cid: $cid, value: $value, blobs: $blobs, labels: $labels, indexedAt: $indexedAt, moderation: $moderation, repo: $repo, \$unknown: ${$unknown})';
+    return 'RecordViewDetail(\$type: ${$type}, uri: $uri, cid: $cid, value: $value, blobs: $blobs, labels: $labels, indexedAt: $indexedAt, moderation: $moderation, repo: $repo, \$unknown: ${$unknown})';
 }
 
 

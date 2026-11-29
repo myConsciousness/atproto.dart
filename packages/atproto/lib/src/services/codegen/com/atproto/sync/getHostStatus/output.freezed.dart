@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $SyncGetHostStatusOutputCopyWith<SyncGetHostStatusOutput> get copyWith => _$Sync
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SyncGetHostStatusOutput&&(identical(other.hostname, hostname) || other.hostname == hostname)&&(identical(other.seq, seq) || other.seq == seq)&&(identical(other.accountCount, accountCount) || other.accountCount == accountCount)&&(identical(other.status, status) || other.status == status)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SyncGetHostStatusOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SyncGetHostStatusOutput&&(identical(other.hostname, _this.hostname) || other.hostname == _this.hostname)&&(identical(other.seq, _this.seq) || other.seq == _this.seq)&&(identical(other.accountCount, _this.accountCount) || other.accountCount == _this.accountCount)&&(identical(other.status, _this.status) || other.status == _this.status)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,hostname,seq,accountCount,status,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SyncGetHostStatusOutput;
+  return Object.hash(runtimeType,_this.hostname,_this.seq,_this.accountCount,_this.status,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SyncGetHostStatusOutput(hostname: $hostname, seq: $seq, accountCount: $accountCount, status: $status, \$unknown: ${$unknown})';
+  final _this = this as SyncGetHostStatusOutput;
+  return 'SyncGetHostStatusOutput(hostname: ${_this.hostname}, seq: ${_this.seq}, accountCount: ${_this.accountCount}, status: ${_this.status}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$SyncGetHostStatusOutputCopyWithImpl<$Res>
 /// Create a copy of SyncGetHostStatusOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? hostname = null,Object? seq = freezed,Object? accountCount = freezed,Object? status = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SyncGetHostStatusOutput(
 hostname: null == hostname ? _self.hostname : hostname // ignore: cast_nullable_to_non_nullable
 as String,seq: freezed == seq ? _self.seq : seq // ignore: cast_nullable_to_non_nullable
 as int?,accountCount: freezed == accountCount ? _self.accountCount : accountCount // ignore: cast_nullable_to_non_nullable
@@ -227,7 +233,7 @@ return $default(_that.hostname,_that.seq,_that.accountCount,_that.status,_that.$
 
 @JsonSerializable(includeIfNull: false)
 class _SyncGetHostStatusOutput implements SyncGetHostStatusOutput {
-  const _SyncGetHostStatusOutput({required this.hostname, this.seq, this.accountCount, @HostStatusConverter() this.status, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SyncGetHostStatusOutput({required this.hostname, this.seq, this.accountCount, @HostStatusConverter() this.status,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SyncGetHostStatusOutput.fromJson(Map<String, dynamic> json) => _$SyncGetHostStatusOutputFromJson(json);
 
 @override final  String hostname;
@@ -259,16 +265,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SyncGetHostStatusOutput&&(identical(other.hostname, hostname) || other.hostname == hostname)&&(identical(other.seq, seq) || other.seq == seq)&&(identical(other.accountCount, accountCount) || other.accountCount == accountCount)&&(identical(other.status, status) || other.status == status)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SyncGetHostStatusOutput&&(identical(other.hostname, hostname) || other.hostname == hostname)&&(identical(other.seq, seq) || other.seq == seq)&&(identical(other.accountCount, accountCount) || other.accountCount == accountCount)&&(identical(other.status, status) || other.status == status)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,hostname,seq,accountCount,status,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,hostname,seq,accountCount,status,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SyncGetHostStatusOutput(hostname: $hostname, seq: $seq, accountCount: $accountCount, status: $status, \$unknown: ${$unknown})';
+    return 'SyncGetHostStatusOutput(hostname: $hostname, seq: $seq, accountCount: $accountCount, status: $status, \$unknown: ${$unknown})';
 }
 
 

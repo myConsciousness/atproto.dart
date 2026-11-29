@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_main_activity.dart';
@@ -9,6 +9,7 @@ part of 'union_main_activity.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UReportCreateActivityActivity {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivity&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UReportCreateActivityActivity;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivity&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UReportCreateActivityActivity;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UReportCreateActivityActivity(data: $data)';
+  final _this = this as UReportCreateActivityActivity;
+  return 'UReportCreateActivityActivity(data: ${_this.data})';
 }
 
 
@@ -220,16 +226,18 @@ $UReportCreateActivityActivityQueueActivityCopyWith<UReportCreateActivityActivit
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivityQueueActivity&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivityQueueActivity&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UReportCreateActivityActivity.queueActivity(data: $data)';
+    return 'UReportCreateActivityActivity.queueActivity(data: $data)';
 }
 
 
@@ -295,16 +303,18 @@ $UReportCreateActivityActivityAssignmentActivityCopyWith<UReportCreateActivityAc
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivityAssignmentActivity&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivityAssignmentActivity&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UReportCreateActivityActivity.assignmentActivity(data: $data)';
+    return 'UReportCreateActivityActivity.assignmentActivity(data: $data)';
 }
 
 
@@ -370,16 +380,18 @@ $UReportCreateActivityActivityEscalationActivityCopyWith<UReportCreateActivityAc
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivityEscalationActivity&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivityEscalationActivity&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UReportCreateActivityActivity.escalationActivity(data: $data)';
+    return 'UReportCreateActivityActivity.escalationActivity(data: $data)';
 }
 
 
@@ -445,16 +457,18 @@ $UReportCreateActivityActivityCloseActivityCopyWith<UReportCreateActivityActivit
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivityCloseActivity&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivityCloseActivity&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UReportCreateActivityActivity.closeActivity(data: $data)';
+    return 'UReportCreateActivityActivity.closeActivity(data: $data)';
 }
 
 
@@ -520,16 +534,18 @@ $UReportCreateActivityActivityReopenActivityCopyWith<UReportCreateActivityActivi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivityReopenActivity&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivityReopenActivity&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UReportCreateActivityActivity.reopenActivity(data: $data)';
+    return 'UReportCreateActivityActivity.reopenActivity(data: $data)';
 }
 
 
@@ -595,16 +611,18 @@ $UReportCreateActivityActivityNoteActivityCopyWith<UReportCreateActivityActivity
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivityNoteActivity&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivityNoteActivity&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UReportCreateActivityActivity.noteActivity(data: $data)';
+    return 'UReportCreateActivityActivity.noteActivity(data: $data)';
 }
 
 
@@ -655,7 +673,7 @@ $NoteActivityCopyWith<$Res> get data {
 
 
 class UReportCreateActivityActivityUnknown extends UReportCreateActivityActivity {
-  const UReportCreateActivityActivityUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UReportCreateActivityActivityUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -676,16 +694,18 @@ $UReportCreateActivityActivityUnknownCopyWith<UReportCreateActivityActivityUnkno
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivityUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UReportCreateActivityActivityUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UReportCreateActivityActivity.unknown(data: $data)';
+    return 'UReportCreateActivityActivity.unknown(data: $data)';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $ConvoListConvosInputCopyWith<ConvoListConvosInput> get copyWith => _$ConvoListC
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConvoListConvosInput&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.readState, readState) || other.readState == readState)&&(identical(other.status, status) || other.status == status)&&(identical(other.kind, kind) || other.kind == kind)&&(identical(other.lockStatus, lockStatus) || other.lockStatus == lockStatus)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ConvoListConvosInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConvoListConvosInput&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&(identical(other.readState, _this.readState) || other.readState == _this.readState)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.kind, _this.kind) || other.kind == _this.kind)&&(identical(other.lockStatus, _this.lockStatus) || other.lockStatus == _this.lockStatus)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,limit,cursor,readState,status,kind,lockStatus,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ConvoListConvosInput;
+  return Object.hash(runtimeType,_this.limit,_this.cursor,_this.readState,_this.status,_this.kind,_this.lockStatus,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ConvoListConvosInput(limit: $limit, cursor: $cursor, readState: $readState, status: $status, kind: $kind, lockStatus: $lockStatus, \$unknown: ${$unknown})';
+  final _this = this as ConvoListConvosInput;
+  return 'ConvoListConvosInput(limit: ${_this.limit}, cursor: ${_this.cursor}, readState: ${_this.readState}, status: ${_this.status}, kind: ${_this.kind}, lockStatus: ${_this.lockStatus}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$ConvoListConvosInputCopyWithImpl<$Res>
 /// Create a copy of ConvoListConvosInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? limit = null,Object? cursor = freezed,Object? readState = freezed,Object? status = freezed,Object? kind = freezed,Object? lockStatus = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ConvoListConvosInput(
 limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
 as int,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,readState: freezed == readState ? _self.readState : readState // ignore: cast_nullable_to_non_nullable
@@ -266,7 +272,7 @@ return $default(_that.limit,_that.cursor,_that.readState,_that.status,_that.kind
 
 @JsonSerializable(includeIfNull: false)
 class _ConvoListConvosInput implements ConvoListConvosInput {
-  const _ConvoListConvosInput({this.limit = 50, this.cursor, @ConvoListConvosReadStateConverter() this.readState, @ConvoListConvosStatusConverter() this.status, @ConvoListConvosKindConverter() this.kind, @ConvoListConvosLockStatusConverter() this.lockStatus, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ConvoListConvosInput({this.limit = 50, this.cursor, @ConvoListConvosReadStateConverter() this.readState, @ConvoListConvosStatusConverter() this.status, @ConvoListConvosKindConverter() this.kind, @ConvoListConvosLockStatusConverter() this.lockStatus,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ConvoListConvosInput.fromJson(Map<String, dynamic> json) => _$ConvoListConvosInputFromJson(json);
 
 @override@JsonKey() final  int limit;
@@ -301,16 +307,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConvoListConvosInput&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.readState, readState) || other.readState == readState)&&(identical(other.status, status) || other.status == status)&&(identical(other.kind, kind) || other.kind == kind)&&(identical(other.lockStatus, lockStatus) || other.lockStatus == lockStatus)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConvoListConvosInput&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.readState, readState) || other.readState == readState)&&(identical(other.status, status) || other.status == status)&&(identical(other.kind, kind) || other.kind == kind)&&(identical(other.lockStatus, lockStatus) || other.lockStatus == lockStatus)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,limit,cursor,readState,status,kind,lockStatus,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,limit,cursor,readState,status,kind,lockStatus,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ConvoListConvosInput(limit: $limit, cursor: $cursor, readState: $readState, status: $status, kind: $kind, lockStatus: $lockStatus, \$unknown: ${$unknown})';
+    return 'ConvoListConvosInput(limit: $limit, cursor: $cursor, readState: $readState, status: $status, kind: $kind, lockStatus: $lockStatus, \$unknown: ${$unknown})';
 }
 
 

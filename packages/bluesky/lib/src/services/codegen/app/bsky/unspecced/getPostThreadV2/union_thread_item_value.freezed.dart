@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_thread_item_value.dart';
@@ -9,6 +9,7 @@ part of 'union_thread_item_value.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UThreadItemValue {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UThreadItemValue&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UThreadItemValue;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UThreadItemValue&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UThreadItemValue;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UThreadItemValue(data: $data)';
+  final _this = this as UThreadItemValue;
+  return 'UThreadItemValue(data: ${_this.data})';
 }
 
 
@@ -208,16 +214,18 @@ $UThreadItemValueThreadItemPostCopyWith<UThreadItemValueThreadItemPost> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UThreadItemValueThreadItemPost&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UThreadItemValueThreadItemPost&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UThreadItemValue.threadItemPost(data: $data)';
+    return 'UThreadItemValue.threadItemPost(data: $data)';
 }
 
 
@@ -283,16 +291,18 @@ $UThreadItemValueThreadItemNoUnauthenticatedCopyWith<UThreadItemValueThreadItemN
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UThreadItemValueThreadItemNoUnauthenticated&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UThreadItemValueThreadItemNoUnauthenticated&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UThreadItemValue.threadItemNoUnauthenticated(data: $data)';
+    return 'UThreadItemValue.threadItemNoUnauthenticated(data: $data)';
 }
 
 
@@ -358,16 +368,18 @@ $UThreadItemValueThreadItemNotFoundCopyWith<UThreadItemValueThreadItemNotFound> 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UThreadItemValueThreadItemNotFound&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UThreadItemValueThreadItemNotFound&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UThreadItemValue.threadItemNotFound(data: $data)';
+    return 'UThreadItemValue.threadItemNotFound(data: $data)';
 }
 
 
@@ -433,16 +445,18 @@ $UThreadItemValueThreadItemBlockedCopyWith<UThreadItemValueThreadItemBlocked> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UThreadItemValueThreadItemBlocked&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UThreadItemValueThreadItemBlocked&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UThreadItemValue.threadItemBlocked(data: $data)';
+    return 'UThreadItemValue.threadItemBlocked(data: $data)';
 }
 
 
@@ -493,7 +507,7 @@ $ThreadItemBlockedCopyWith<$Res> get data {
 
 
 class UThreadItemValueUnknown extends UThreadItemValue {
-  const UThreadItemValueUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UThreadItemValueUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -514,16 +528,18 @@ $UThreadItemValueUnknownCopyWith<UThreadItemValueUnknown> get copyWith => _$UThr
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UThreadItemValueUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UThreadItemValueUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UThreadItemValue.unknown(data: $data)';
+    return 'UThreadItemValue.unknown(data: $data)';
 }
 
 

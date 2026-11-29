@@ -39,7 +39,7 @@ Breaking changes must end with `!` (e.g., `feat!: Remove deprecated API`)
 ## Development Setup
 
 ### Prerequisites
-- Dart SDK 3.0.0 or later
+- Dart SDK 3.13.0 or later (the workspace dev toolchain, freezed 4, requires it)
 - Git
 
 ### Local Development

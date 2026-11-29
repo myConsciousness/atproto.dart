@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'tombstone.dart';
@@ -9,6 +9,7 @@ part of 'tombstone.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $TombstoneCopyWith<Tombstone> get copyWith => _$TombstoneCopyWithImpl<Tombstone>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Tombstone&&(identical(other.sig, sig) || other.sig == sig)&&(identical(other.type, type) || other.type == type)&&(identical(other.prev, prev) || other.prev == prev));
+  final _this = this as Tombstone;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Tombstone&&(identical(other.sig, _this.sig) || other.sig == _this.sig)&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.prev, _this.prev) || other.prev == _this.prev));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,sig,type,prev);
+int get hashCode {
+  final _this = this as Tombstone;
+  return Object.hash(runtimeType,_this.sig,_this.type,_this.prev);
+}
 
 @override
 String toString() {
-  return 'Tombstone(sig: $sig, type: $type, prev: $prev)';
+  final _this = this as Tombstone;
+  return 'Tombstone(sig: ${_this.sig}, type: ${_this.type}, prev: ${_this.prev})';
 }
 
 
@@ -66,7 +72,7 @@ class _$TombstoneCopyWithImpl<$Res>
 /// Create a copy of Tombstone
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? sig = null,Object? type = null,Object? prev = null,}) {
-  return _then(_self.copyWith(
+  return _then(Tombstone(
 sig: null == sig ? _self.sig : sig // ignore: cast_nullable_to_non_nullable
 as String,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as String,prev: null == prev ? _self.prev : prev // ignore: cast_nullable_to_non_nullable
@@ -231,16 +237,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Tombstone&&(identical(other.sig, sig) || other.sig == sig)&&(identical(other.type, type) || other.type == type)&&(identical(other.prev, prev) || other.prev == prev));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Tombstone&&(identical(other.sig, sig) || other.sig == sig)&&(identical(other.type, type) || other.type == type)&&(identical(other.prev, prev) || other.prev == prev));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,sig,type,prev);
+int get hashCode {
+    return Object.hash(runtimeType,sig,type,prev);
+}
 
 @override
 String toString() {
-  return 'Tombstone(sig: $sig, type: $type, prev: $prev)';
+    return 'Tombstone(sig: $sig, type: $type, prev: $prev)';
 }
 
 

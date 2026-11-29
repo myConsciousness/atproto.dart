@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $VerificationGrantVerificationsOutputCopyWith<VerificationGrantVerificationsOutp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerificationGrantVerificationsOutput&&const DeepCollectionEquality().equals(other.verifications, verifications)&&const DeepCollectionEquality().equals(other.failedVerifications, failedVerifications)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as VerificationGrantVerificationsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerificationGrantVerificationsOutput&&const DeepCollectionEquality().equals(other.verifications, _this.verifications)&&const DeepCollectionEquality().equals(other.failedVerifications, _this.failedVerifications)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(verifications),const DeepCollectionEquality().hash(failedVerifications),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as VerificationGrantVerificationsOutput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.verifications),const DeepCollectionEquality().hash(_this.failedVerifications),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'VerificationGrantVerificationsOutput(verifications: $verifications, failedVerifications: $failedVerifications, \$unknown: ${$unknown})';
+  final _this = this as VerificationGrantVerificationsOutput;
+  return 'VerificationGrantVerificationsOutput(verifications: ${_this.verifications}, failedVerifications: ${_this.failedVerifications}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$VerificationGrantVerificationsOutputCopyWithImpl<$Res>
 /// Create a copy of VerificationGrantVerificationsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? verifications = null,Object? failedVerifications = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(VerificationGrantVerificationsOutput(
 verifications: null == verifications ? _self.verifications : verifications // ignore: cast_nullable_to_non_nullable
 as List<VerificationView>,failedVerifications: null == failedVerifications ? _self.failedVerifications : failedVerifications // ignore: cast_nullable_to_non_nullable
 as List<GrantError>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.verifications,_that.failedVerifications,_that.$unknown);ca
 
 @JsonSerializable(includeIfNull: false)
 class _VerificationGrantVerificationsOutput implements VerificationGrantVerificationsOutput {
-  const _VerificationGrantVerificationsOutput({@VerificationViewConverter() required final  List<VerificationView> verifications, @GrantErrorConverter() required final  List<GrantError> failedVerifications, final  Map<String, dynamic>? $unknown}): _verifications = verifications,_failedVerifications = failedVerifications,_$unknown = $unknown;
+  const _VerificationGrantVerificationsOutput({@VerificationViewConverter() required  List<VerificationView> verifications, @GrantErrorConverter() required  List<GrantError> failedVerifications,  Map<String, dynamic>? $unknown}): _verifications = verifications,_failedVerifications = failedVerifications,_$unknown = $unknown;
   factory _VerificationGrantVerificationsOutput.fromJson(Map<String, dynamic> json) => _$VerificationGrantVerificationsOutputFromJson(json);
 
  final  List<VerificationView> _verifications;
@@ -251,16 +257,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerificationGrantVerificationsOutput&&const DeepCollectionEquality().equals(other._verifications, _verifications)&&const DeepCollectionEquality().equals(other._failedVerifications, _failedVerifications)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerificationGrantVerificationsOutput&&const DeepCollectionEquality().equals(other.verifications, _verifications)&&const DeepCollectionEquality().equals(other.failedVerifications, _failedVerifications)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_verifications),const DeepCollectionEquality().hash(_failedVerifications),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_verifications),const DeepCollectionEquality().hash(_failedVerifications),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'VerificationGrantVerificationsOutput(verifications: $verifications, failedVerifications: $failedVerifications, \$unknown: ${$unknown})';
+    return 'VerificationGrantVerificationsOutput(verifications: $verifications, failedVerifications: $failedVerifications, \$unknown: ${$unknown})';
 }
 
 

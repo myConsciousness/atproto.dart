@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_post_view_embed.dart';
@@ -9,6 +9,7 @@ part of 'union_post_view_embed.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UPostViewEmbed {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbed&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UPostViewEmbed;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbed&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UPostViewEmbed;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UPostViewEmbed(data: $data)';
+  final _this = this as UPostViewEmbed;
+  return 'UPostViewEmbed(data: ${_this.data})';
 }
 
 
@@ -220,16 +226,18 @@ $UPostViewEmbedEmbedImagesViewCopyWith<UPostViewEmbedEmbedImagesView> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbedEmbedImagesView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbedEmbedImagesView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPostViewEmbed.embedImagesView(data: $data)';
+    return 'UPostViewEmbed.embedImagesView(data: $data)';
 }
 
 
@@ -295,16 +303,18 @@ $UPostViewEmbedEmbedVideoViewCopyWith<UPostViewEmbedEmbedVideoView> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbedEmbedVideoView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbedEmbedVideoView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPostViewEmbed.embedVideoView(data: $data)';
+    return 'UPostViewEmbed.embedVideoView(data: $data)';
 }
 
 
@@ -370,16 +380,18 @@ $UPostViewEmbedEmbedGalleryViewCopyWith<UPostViewEmbedEmbedGalleryView> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbedEmbedGalleryView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbedEmbedGalleryView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPostViewEmbed.embedGalleryView(data: $data)';
+    return 'UPostViewEmbed.embedGalleryView(data: $data)';
 }
 
 
@@ -445,16 +457,18 @@ $UPostViewEmbedEmbedExternalViewCopyWith<UPostViewEmbedEmbedExternalView> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbedEmbedExternalView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbedEmbedExternalView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPostViewEmbed.embedExternalView(data: $data)';
+    return 'UPostViewEmbed.embedExternalView(data: $data)';
 }
 
 
@@ -520,16 +534,18 @@ $UPostViewEmbedEmbedRecordViewCopyWith<UPostViewEmbedEmbedRecordView> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbedEmbedRecordView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbedEmbedRecordView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPostViewEmbed.embedRecordView(data: $data)';
+    return 'UPostViewEmbed.embedRecordView(data: $data)';
 }
 
 
@@ -595,16 +611,18 @@ $UPostViewEmbedEmbedRecordWithMediaViewCopyWith<UPostViewEmbedEmbedRecordWithMed
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbedEmbedRecordWithMediaView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbedEmbedRecordWithMediaView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPostViewEmbed.embedRecordWithMediaView(data: $data)';
+    return 'UPostViewEmbed.embedRecordWithMediaView(data: $data)';
 }
 
 
@@ -655,7 +673,7 @@ $EmbedRecordWithMediaViewCopyWith<$Res> get data {
 
 
 class UPostViewEmbedUnknown extends UPostViewEmbed {
-  const UPostViewEmbedUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UPostViewEmbedUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -676,16 +694,18 @@ $UPostViewEmbedUnknownCopyWith<UPostViewEmbedUnknown> get copyWith => _$UPostVie
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbedUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostViewEmbedUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UPostViewEmbed.unknown(data: $data)';
+    return 'UPostViewEmbed.unknown(data: $data)';
 }
 
 

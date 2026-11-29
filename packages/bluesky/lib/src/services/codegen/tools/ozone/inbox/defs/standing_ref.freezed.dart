@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'standing_ref.dart';
@@ -9,6 +9,7 @@ part of 'standing_ref.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $StandingRefCopyWith<StandingRef> get copyWith => _$StandingRefCopyWithImpl<Stan
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is StandingRef&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.standing, standing) || other.standing == standing)&&(identical(other.previousStanding, previousStanding) || other.previousStanding == previousStanding)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as StandingRef;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is StandingRef&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.standing, _this.standing) || other.standing == _this.standing)&&(identical(other.previousStanding, _this.previousStanding) || other.previousStanding == _this.previousStanding)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,standing,previousStanding,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as StandingRef;
+  return Object.hash(runtimeType,_this.$type,_this.standing,_this.previousStanding,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'StandingRef(\$type: ${$type}, standing: $standing, previousStanding: $previousStanding, \$unknown: ${$unknown})';
+  final _this = this as StandingRef;
+  return 'StandingRef(\$type: ${_this.$type}, standing: ${_this.standing}, previousStanding: ${_this.previousStanding}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$StandingRefCopyWithImpl<$Res>
 /// Create a copy of StandingRef
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? standing = null,Object? previousStanding = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(StandingRef(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,standing: null == standing ? _self.standing : standing // ignore: cast_nullable_to_non_nullable
 as StandingRefStanding,previousStanding: freezed == previousStanding ? _self.previousStanding : previousStanding // ignore: cast_nullable_to_non_nullable
@@ -233,7 +239,7 @@ return $default(_that.$type,_that.standing,_that.previousStanding,_that.$unknown
 
 @JsonSerializable(includeIfNull: false)
 class _StandingRef implements StandingRef {
-  const _StandingRef({this.$type = 'tools.ozone.inbox.defs#standingRef', @StandingRefStandingConverter() required this.standing, @StandingRefPreviousStandingConverter() this.previousStanding, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _StandingRef({this.$type = 'tools.ozone.inbox.defs#standingRef', @StandingRefStandingConverter() required this.standing, @StandingRefPreviousStandingConverter() this.previousStanding,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _StandingRef.fromJson(Map<String, dynamic> json) => _$StandingRefFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -262,16 +268,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _StandingRef&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.standing, standing) || other.standing == standing)&&(identical(other.previousStanding, previousStanding) || other.previousStanding == previousStanding)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _StandingRef&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.standing, standing) || other.standing == standing)&&(identical(other.previousStanding, previousStanding) || other.previousStanding == previousStanding)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,standing,previousStanding,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,standing,previousStanding,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'StandingRef(\$type: ${$type}, standing: $standing, previousStanding: $previousStanding, \$unknown: ${$unknown})';
+    return 'StandingRef(\$type: ${$type}, standing: $standing, previousStanding: $previousStanding, \$unknown: ${$unknown})';
 }
 
 

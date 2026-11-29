@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'age_assurance_state.dart';
@@ -9,6 +9,7 @@ part of 'age_assurance_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $AgeAssuranceStateCopyWith<AgeAssuranceState> get copyWith => _$AgeAssuranceStat
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AgeAssuranceState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.lastInitiatedAt, lastInitiatedAt) || other.lastInitiatedAt == lastInitiatedAt)&&(identical(other.status, status) || other.status == status)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AgeAssuranceState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AgeAssuranceState&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.lastInitiatedAt, _this.lastInitiatedAt) || other.lastInitiatedAt == _this.lastInitiatedAt)&&(identical(other.status, _this.status) || other.status == _this.status)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,lastInitiatedAt,status,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AgeAssuranceState;
+  return Object.hash(runtimeType,_this.$type,_this.lastInitiatedAt,_this.status,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AgeAssuranceState(\$type: ${$type}, lastInitiatedAt: $lastInitiatedAt, status: $status, \$unknown: ${$unknown})';
+  final _this = this as AgeAssuranceState;
+  return 'AgeAssuranceState(\$type: ${_this.$type}, lastInitiatedAt: ${_this.lastInitiatedAt}, status: ${_this.status}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$AgeAssuranceStateCopyWithImpl<$Res>
 /// Create a copy of AgeAssuranceState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? lastInitiatedAt = freezed,Object? status = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AgeAssuranceState(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,lastInitiatedAt: freezed == lastInitiatedAt ? _self.lastInitiatedAt : lastInitiatedAt // ignore: cast_nullable_to_non_nullable
 as DateTime?,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.$type,_that.lastInitiatedAt,_that.status,_that.$unknown);c
 
 @JsonSerializable(includeIfNull: false)
 class _AgeAssuranceState implements AgeAssuranceState {
-  const _AgeAssuranceState({this.$type = 'app.bsky.unspecced.defs#ageAssuranceState', @JsonKey(toJson: iso8601) this.lastInitiatedAt, @AgeAssuranceStateStatusConverter() required this.status, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AgeAssuranceState({this.$type = 'app.bsky.unspecced.defs#ageAssuranceState', @JsonKey(toJson: iso8601) this.lastInitiatedAt, @AgeAssuranceStateStatusConverter() required this.status,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AgeAssuranceState.fromJson(Map<String, dynamic> json) => _$AgeAssuranceStateFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -254,16 +260,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AgeAssuranceState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.lastInitiatedAt, lastInitiatedAt) || other.lastInitiatedAt == lastInitiatedAt)&&(identical(other.status, status) || other.status == status)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AgeAssuranceState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.lastInitiatedAt, lastInitiatedAt) || other.lastInitiatedAt == lastInitiatedAt)&&(identical(other.status, status) || other.status == status)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,lastInitiatedAt,status,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,lastInitiatedAt,status,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AgeAssuranceState(\$type: ${$type}, lastInitiatedAt: $lastInitiatedAt, status: $status, \$unknown: ${$unknown})';
+    return 'AgeAssuranceState(\$type: ${$type}, lastInitiatedAt: $lastInitiatedAt, status: $status, \$unknown: ${$unknown})';
 }
 
 

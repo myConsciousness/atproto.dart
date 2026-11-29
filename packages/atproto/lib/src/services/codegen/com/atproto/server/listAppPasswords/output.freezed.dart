@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ServerListAppPasswordsOutputCopyWith<ServerListAppPasswordsOutput> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerListAppPasswordsOutput&&const DeepCollectionEquality().equals(other.passwords, passwords)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ServerListAppPasswordsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerListAppPasswordsOutput&&const DeepCollectionEquality().equals(other.passwords, _this.passwords)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(passwords),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ServerListAppPasswordsOutput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.passwords),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerListAppPasswordsOutput(passwords: $passwords, \$unknown: ${$unknown})';
+  final _this = this as ServerListAppPasswordsOutput;
+  return 'ServerListAppPasswordsOutput(passwords: ${_this.passwords}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ServerListAppPasswordsOutputCopyWithImpl<$Res>
 /// Create a copy of ServerListAppPasswordsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? passwords = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ServerListAppPasswordsOutput(
 passwords: null == passwords ? _self.passwords : passwords // ignore: cast_nullable_to_non_nullable
 as List<AppPassword>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -210,7 +216,7 @@ return $default(_that.passwords,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ServerListAppPasswordsOutput implements ServerListAppPasswordsOutput {
-  const _ServerListAppPasswordsOutput({@AppPasswordConverter() required final  List<AppPassword> passwords, final  Map<String, dynamic>? $unknown}): _passwords = passwords,_$unknown = $unknown;
+  const _ServerListAppPasswordsOutput({@AppPasswordConverter() required  List<AppPassword> passwords,  Map<String, dynamic>? $unknown}): _passwords = passwords,_$unknown = $unknown;
   factory _ServerListAppPasswordsOutput.fromJson(Map<String, dynamic> json) => _$ServerListAppPasswordsOutputFromJson(json);
 
  final  List<AppPassword> _passwords;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerListAppPasswordsOutput&&const DeepCollectionEquality().equals(other._passwords, _passwords)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerListAppPasswordsOutput&&const DeepCollectionEquality().equals(other.passwords, _passwords)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_passwords),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_passwords),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerListAppPasswordsOutput(passwords: $passwords, \$unknown: ${$unknown})';
+    return 'ServerListAppPasswordsOutput(passwords: $passwords, \$unknown: ${$unknown})';
 }
 
 

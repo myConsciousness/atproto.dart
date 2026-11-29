@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'resolution_view.dart';
@@ -9,6 +9,7 @@ part of 'resolution_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ResolutionViewCopyWith<ResolutionView> get copyWith => _$ResolutionViewCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ResolutionView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.outcome, outcome) || other.outcome == outcome)&&(identical(other.actionTaken, actionTaken) || other.actionTaken == actionTaken)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.resolvedAt, resolvedAt) || other.resolvedAt == resolvedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ResolutionView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ResolutionView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.outcome, _this.outcome) || other.outcome == _this.outcome)&&(identical(other.actionTaken, _this.actionTaken) || other.actionTaken == _this.actionTaken)&&(identical(other.scope, _this.scope) || other.scope == _this.scope)&&(identical(other.resolvedAt, _this.resolvedAt) || other.resolvedAt == _this.resolvedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,outcome,actionTaken,scope,resolvedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ResolutionView;
+  return Object.hash(runtimeType,_this.$type,_this.outcome,_this.actionTaken,_this.scope,_this.resolvedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ResolutionView(\$type: ${$type}, outcome: $outcome, actionTaken: $actionTaken, scope: $scope, resolvedAt: $resolvedAt, \$unknown: ${$unknown})';
+  final _this = this as ResolutionView;
+  return 'ResolutionView(\$type: ${_this.$type}, outcome: ${_this.outcome}, actionTaken: ${_this.actionTaken}, scope: ${_this.scope}, resolvedAt: ${_this.resolvedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ResolutionViewCopyWithImpl<$Res>
 /// Create a copy of ResolutionView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? outcome = null,Object? actionTaken = freezed,Object? scope = freezed,Object? resolvedAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ResolutionView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,outcome: null == outcome ? _self.outcome : outcome // ignore: cast_nullable_to_non_nullable
 as ResolutionViewOutcome,actionTaken: freezed == actionTaken ? _self.actionTaken : actionTaken // ignore: cast_nullable_to_non_nullable
@@ -236,7 +242,7 @@ return $default(_that.$type,_that.outcome,_that.actionTaken,_that.scope,_that.re
 
 @JsonSerializable(includeIfNull: false)
 class _ResolutionView implements ResolutionView {
-  const _ResolutionView({this.$type = 'tools.ozone.inbox.getReport#resolutionView', @ResolutionViewOutcomeConverter() required this.outcome, this.actionTaken, @ResolutionViewScopeConverter() this.scope, @JsonKey(toJson: iso8601) required this.resolvedAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ResolutionView({this.$type = 'tools.ozone.inbox.getReport#resolutionView', @ResolutionViewOutcomeConverter() required this.outcome, this.actionTaken, @ResolutionViewScopeConverter() this.scope, @JsonKey(toJson: iso8601) required this.resolvedAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ResolutionView.fromJson(Map<String, dynamic> json) => _$ResolutionViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -268,16 +274,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ResolutionView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.outcome, outcome) || other.outcome == outcome)&&(identical(other.actionTaken, actionTaken) || other.actionTaken == actionTaken)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.resolvedAt, resolvedAt) || other.resolvedAt == resolvedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ResolutionView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.outcome, outcome) || other.outcome == outcome)&&(identical(other.actionTaken, actionTaken) || other.actionTaken == actionTaken)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.resolvedAt, resolvedAt) || other.resolvedAt == resolvedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,outcome,actionTaken,scope,resolvedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,outcome,actionTaken,scope,resolvedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ResolutionView(\$type: ${$type}, outcome: $outcome, actionTaken: $actionTaken, scope: $scope, resolvedAt: $resolvedAt, \$unknown: ${$unknown})';
+    return 'ResolutionView(\$type: ${$type}, outcome: $outcome, actionTaken: $actionTaken, scope: $scope, resolvedAt: $resolvedAt, \$unknown: ${$unknown})';
 }
 
 

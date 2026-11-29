@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'viewer_state.dart';
@@ -9,6 +9,7 @@ part of 'viewer_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ViewerStateCopyWith<ViewerState> get copyWith => _$ViewerStateCopyWithImpl<View
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subscribed, subscribed) || other.subscribed == subscribed)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ViewerState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ViewerState&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.subscribed, _this.subscribed) || other.subscribed == _this.subscribed)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,subscribed,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ViewerState;
+  return Object.hash(runtimeType,_this.$type,_this.subscribed,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ViewerState(\$type: ${$type}, subscribed: $subscribed, \$unknown: ${$unknown})';
+  final _this = this as ViewerState;
+  return 'ViewerState(\$type: ${_this.$type}, subscribed: ${_this.subscribed}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ViewerStateCopyWithImpl<$Res>
 /// Create a copy of ViewerState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? subscribed = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ViewerState(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,subscribed: null == subscribed ? _self.subscribed : subscribed // ignore: cast_nullable_to_non_nullable
 as bool,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.$type,_that.subscribed,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ViewerState implements ViewerState {
-  const _ViewerState({this.$type = 'app.bsky.unspecced.getAtmosphereTimeline#viewerState', required this.subscribed, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ViewerState({this.$type = 'app.bsky.unspecced.getAtmosphereTimeline#viewerState', required this.subscribed,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ViewerState.fromJson(Map<String, dynamic> json) => _$ViewerStateFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -239,16 +245,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subscribed, subscribed) || other.subscribed == subscribed)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subscribed, subscribed) || other.subscribed == subscribed)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,subscribed,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,subscribed,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ViewerState(\$type: ${$type}, subscribed: $subscribed, \$unknown: ${$unknown})';
+    return 'ViewerState(\$type: ${$type}, subscribed: $subscribed, \$unknown: ${$unknown})';
 }
 
 

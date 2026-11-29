@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'record_event.dart';
@@ -9,6 +9,7 @@ part of 'record_event.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $RecordEventCopyWith<RecordEvent> get copyWith => _$RecordEventCopyWithImpl<Reco
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RecordEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.op, op) || other.op == op)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.timestamp, timestamp) || other.timestamp == timestamp)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as RecordEvent;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RecordEvent&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&(identical(other.op, _this.op) || other.op == _this.op)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.timestamp, _this.timestamp) || other.timestamp == _this.timestamp)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,op,cid,timestamp,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as RecordEvent;
+  return Object.hash(runtimeType,_this.$type,_this.comment,_this.op,_this.cid,_this.timestamp,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'RecordEvent(\$type: ${$type}, comment: $comment, op: $op, cid: $cid, timestamp: $timestamp, \$unknown: ${$unknown})';
+  final _this = this as RecordEvent;
+  return 'RecordEvent(\$type: ${_this.$type}, comment: ${_this.comment}, op: ${_this.op}, cid: ${_this.cid}, timestamp: ${_this.timestamp}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$RecordEventCopyWithImpl<$Res>
 /// Create a copy of RecordEvent
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? comment = freezed,Object? op = null,Object? cid = freezed,Object? timestamp = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(RecordEvent(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,comment: freezed == comment ? _self.comment : comment // ignore: cast_nullable_to_non_nullable
 as String?,op: null == op ? _self.op : op // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.$type,_that.comment,_that.op,_that.cid,_that.timestamp,_th
 
 @JsonSerializable(includeIfNull: false)
 class _RecordEvent implements RecordEvent {
-  const _RecordEvent({this.$type = 'tools.ozone.moderation.defs#recordEvent', this.comment, @RecordEventOpConverter() required this.op, this.cid, @JsonKey(toJson: iso8601) required this.timestamp, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _RecordEvent({this.$type = 'tools.ozone.moderation.defs#recordEvent', this.comment, @RecordEventOpConverter() required this.op, this.cid, @JsonKey(toJson: iso8601) required this.timestamp,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _RecordEvent.fromJson(Map<String, dynamic> json) => _$RecordEventFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -254,16 +260,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RecordEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.op, op) || other.op == op)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.timestamp, timestamp) || other.timestamp == timestamp)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RecordEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.op, op) || other.op == op)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.timestamp, timestamp) || other.timestamp == timestamp)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,op,cid,timestamp,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,comment,op,cid,timestamp,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'RecordEvent(\$type: ${$type}, comment: $comment, op: $op, cid: $cid, timestamp: $timestamp, \$unknown: ${$unknown})';
+    return 'RecordEvent(\$type: ${$type}, comment: $comment, op: $op, cid: $cid, timestamp: $timestamp, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'moderation_prefs.dart';
@@ -9,6 +9,7 @@ part of 'moderation_prefs.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $ModerationPrefsCopyWith<ModerationPrefs> get copyWith => _$ModerationPrefsCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationPrefs&&(identical(other.adultContentEnabled, adultContentEnabled) || other.adultContentEnabled == adultContentEnabled)&&const DeepCollectionEquality().equals(other.labels, labels)&&const DeepCollectionEquality().equals(other.labelers, labelers)&&const DeepCollectionEquality().equals(other.mutedWords, mutedWords)&&const DeepCollectionEquality().equals(other.hiddenPosts, hiddenPosts));
+  final _this = this as ModerationPrefs;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationPrefs&&(identical(other.adultContentEnabled, _this.adultContentEnabled) || other.adultContentEnabled == _this.adultContentEnabled)&&const DeepCollectionEquality().equals(other.labels, _this.labels)&&const DeepCollectionEquality().equals(other.labelers, _this.labelers)&&const DeepCollectionEquality().equals(other.mutedWords, _this.mutedWords)&&const DeepCollectionEquality().equals(other.hiddenPosts, _this.hiddenPosts));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,adultContentEnabled,const DeepCollectionEquality().hash(labels),const DeepCollectionEquality().hash(labelers),const DeepCollectionEquality().hash(mutedWords),const DeepCollectionEquality().hash(hiddenPosts));
+int get hashCode {
+  final _this = this as ModerationPrefs;
+  return Object.hash(runtimeType,_this.adultContentEnabled,const DeepCollectionEquality().hash(_this.labels),const DeepCollectionEquality().hash(_this.labelers),const DeepCollectionEquality().hash(_this.mutedWords),const DeepCollectionEquality().hash(_this.hiddenPosts));
+}
 
 @override
 String toString() {
-  return 'ModerationPrefs(adultContentEnabled: $adultContentEnabled, labels: $labels, labelers: $labelers, mutedWords: $mutedWords, hiddenPosts: $hiddenPosts)';
+  final _this = this as ModerationPrefs;
+  return 'ModerationPrefs(adultContentEnabled: ${_this.adultContentEnabled}, labels: ${_this.labels}, labelers: ${_this.labelers}, mutedWords: ${_this.mutedWords}, hiddenPosts: ${_this.hiddenPosts})';
 }
 
 
@@ -63,7 +69,7 @@ class _$ModerationPrefsCopyWithImpl<$Res>
 /// Create a copy of ModerationPrefs
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? adultContentEnabled = null,Object? labels = null,Object? labelers = null,Object? mutedWords = null,Object? hiddenPosts = null,}) {
-  return _then(_self.copyWith(
+  return _then(ModerationPrefs(
 adultContentEnabled: null == adultContentEnabled ? _self.adultContentEnabled : adultContentEnabled // ignore: cast_nullable_to_non_nullable
 as bool,labels: null == labels ? _self.labels : labels // ignore: cast_nullable_to_non_nullable
 as Map<String, LabelPreference>,labelers: null == labelers ? _self.labelers : labelers // ignore: cast_nullable_to_non_nullable
@@ -210,7 +216,7 @@ return $default(_that.adultContentEnabled,_that.labels,_that.labelers,_that.mute
 
 
 class _ModerationPrefs implements ModerationPrefs {
-  const _ModerationPrefs({this.adultContentEnabled = false, required final  Map<String, LabelPreference> labels, required final  List<ModerationPrefsLabeler> labelers, required final  List<MutedWord> mutedWords, required final  List<String> hiddenPosts}): _labels = labels,_labelers = labelers,_mutedWords = mutedWords,_hiddenPosts = hiddenPosts;
+  const _ModerationPrefs({this.adultContentEnabled = false, required  Map<String, LabelPreference> labels, required  List<ModerationPrefsLabeler> labelers, required  List<MutedWord> mutedWords, required  List<String> hiddenPosts}): _labels = labels,_labelers = labelers,_mutedWords = mutedWords,_hiddenPosts = hiddenPosts;
   
 
 @override@JsonKey() final  bool adultContentEnabled;
@@ -253,16 +259,18 @@ _$ModerationPrefsCopyWith<_ModerationPrefs> get copyWith => __$ModerationPrefsCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationPrefs&&(identical(other.adultContentEnabled, adultContentEnabled) || other.adultContentEnabled == adultContentEnabled)&&const DeepCollectionEquality().equals(other._labels, _labels)&&const DeepCollectionEquality().equals(other._labelers, _labelers)&&const DeepCollectionEquality().equals(other._mutedWords, _mutedWords)&&const DeepCollectionEquality().equals(other._hiddenPosts, _hiddenPosts));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationPrefs&&(identical(other.adultContentEnabled, adultContentEnabled) || other.adultContentEnabled == adultContentEnabled)&&const DeepCollectionEquality().equals(other.labels, _labels)&&const DeepCollectionEquality().equals(other.labelers, _labelers)&&const DeepCollectionEquality().equals(other.mutedWords, _mutedWords)&&const DeepCollectionEquality().equals(other.hiddenPosts, _hiddenPosts));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,adultContentEnabled,const DeepCollectionEquality().hash(_labels),const DeepCollectionEquality().hash(_labelers),const DeepCollectionEquality().hash(_mutedWords),const DeepCollectionEquality().hash(_hiddenPosts));
+int get hashCode {
+    return Object.hash(runtimeType,adultContentEnabled,const DeepCollectionEquality().hash(_labels),const DeepCollectionEquality().hash(_labelers),const DeepCollectionEquality().hash(_mutedWords),const DeepCollectionEquality().hash(_hiddenPosts));
+}
 
 @override
 String toString() {
-  return 'ModerationPrefs(adultContentEnabled: $adultContentEnabled, labels: $labels, labelers: $labelers, mutedWords: $mutedWords, hiddenPosts: $hiddenPosts)';
+    return 'ModerationPrefs(adultContentEnabled: $adultContentEnabled, labels: $labels, labelers: $labelers, mutedWords: $mutedWords, hiddenPosts: $hiddenPosts)';
 }
 
 

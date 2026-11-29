@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'cache_policy.dart';
@@ -9,6 +9,7 @@ part of 'cache_policy.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,7 +21,7 @@ mixin _$CachePolicy {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CachePolicy);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is CachePolicy);
 }
 
 
@@ -29,7 +30,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString() {
-  return 'CachePolicy()';
+    return 'CachePolicy()';
 }
 
 
@@ -205,16 +206,18 @@ _$CachePolicyCopyWith<_CachePolicy> get copyWith => __$CachePolicyCopyWithImpl<_
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CachePolicy&&(identical(other.enabled, enabled) || other.enabled == enabled)&&(identical(other.ttl, ttl) || other.ttl == ttl)&&(identical(other.maxSize, maxSize) || other.maxSize == maxSize)&&(identical(other.enableLru, enableLru) || other.enableLru == enableLru));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CachePolicy&&(identical(other.enabled, enabled) || other.enabled == enabled)&&(identical(other.ttl, ttl) || other.ttl == ttl)&&(identical(other.maxSize, maxSize) || other.maxSize == maxSize)&&(identical(other.enableLru, enableLru) || other.enableLru == enableLru));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,enabled,ttl,maxSize,enableLru);
+int get hashCode {
+    return Object.hash(runtimeType,enabled,ttl,maxSize,enableLru);
+}
 
 @override
 String toString() {
-  return 'CachePolicy(enabled: $enabled, ttl: $ttl, maxSize: $maxSize, enableLru: $enableLru)';
+    return 'CachePolicy(enabled: $enabled, ttl: $ttl, maxSize: $maxSize, enableLru: $enableLru)';
 }
 
 
@@ -269,7 +272,7 @@ class _CachePolicyDisabled implements CachePolicy {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CachePolicyDisabled);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CachePolicyDisabled);
 }
 
 
@@ -278,7 +281,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString() {
-  return 'CachePolicy.disabled()';
+    return 'CachePolicy.disabled()';
 }
 
 
@@ -307,16 +310,18 @@ _$CachePolicyAggressiveCopyWith<_CachePolicyAggressive> get copyWith => __$Cache
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CachePolicyAggressive&&(identical(other.ttl, ttl) || other.ttl == ttl)&&(identical(other.maxSize, maxSize) || other.maxSize == maxSize));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CachePolicyAggressive&&(identical(other.ttl, ttl) || other.ttl == ttl)&&(identical(other.maxSize, maxSize) || other.maxSize == maxSize));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,ttl,maxSize);
+int get hashCode {
+    return Object.hash(runtimeType,ttl,maxSize);
+}
 
 @override
 String toString() {
-  return 'CachePolicy.aggressive(ttl: $ttl, maxSize: $maxSize)';
+    return 'CachePolicy.aggressive(ttl: $ttl, maxSize: $maxSize)';
 }
 
 
@@ -375,16 +380,18 @@ _$CachePolicyMinimalCopyWith<_CachePolicyMinimal> get copyWith => __$CachePolicy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CachePolicyMinimal&&(identical(other.ttl, ttl) || other.ttl == ttl)&&(identical(other.maxSize, maxSize) || other.maxSize == maxSize));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CachePolicyMinimal&&(identical(other.ttl, ttl) || other.ttl == ttl)&&(identical(other.maxSize, maxSize) || other.maxSize == maxSize));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,ttl,maxSize);
+int get hashCode {
+    return Object.hash(runtimeType,ttl,maxSize);
+}
 
 @override
 String toString() {
-  return 'CachePolicy.minimal(ttl: $ttl, maxSize: $maxSize)';
+    return 'CachePolicy.minimal(ttl: $ttl, maxSize: $maxSize)';
 }
 
 

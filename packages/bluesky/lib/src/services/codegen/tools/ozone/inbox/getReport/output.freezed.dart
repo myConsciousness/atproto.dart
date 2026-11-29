@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $InboxGetReportOutputCopyWith<InboxGetReportOutput> get copyWith => _$InboxGetRe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is InboxGetReportOutput&&(identical(other.report, report) || other.report == report)&&(identical(other.resolution, resolution) || other.resolution == resolution)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as InboxGetReportOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is InboxGetReportOutput&&(identical(other.report, _this.report) || other.report == _this.report)&&(identical(other.resolution, _this.resolution) || other.resolution == _this.resolution)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,report,resolution,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as InboxGetReportOutput;
+  return Object.hash(runtimeType,_this.report,_this.resolution,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'InboxGetReportOutput(report: $report, resolution: $resolution, \$unknown: ${$unknown})';
+  final _this = this as InboxGetReportOutput;
+  return 'InboxGetReportOutput(report: ${_this.report}, resolution: ${_this.resolution}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$InboxGetReportOutputCopyWithImpl<$Res>
 /// Create a copy of InboxGetReportOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? report = null,Object? resolution = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(InboxGetReportOutput(
 report: null == report ? _self.report : report // ignore: cast_nullable_to_non_nullable
 as ReportView,resolution: freezed == resolution ? _self.resolution : resolution // ignore: cast_nullable_to_non_nullable
 as ResolutionView?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -233,7 +239,7 @@ return $default(_that.report,_that.resolution,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _InboxGetReportOutput implements InboxGetReportOutput {
-  const _InboxGetReportOutput({@ReportViewConverter() required this.report, @ResolutionViewConverter() this.resolution, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _InboxGetReportOutput({@ReportViewConverter() required this.report, @ResolutionViewConverter() this.resolution,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _InboxGetReportOutput.fromJson(Map<String, dynamic> json) => _$InboxGetReportOutputFromJson(json);
 
 @override@ReportViewConverter() final  ReportView report;
@@ -262,16 +268,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InboxGetReportOutput&&(identical(other.report, report) || other.report == report)&&(identical(other.resolution, resolution) || other.resolution == resolution)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _InboxGetReportOutput&&(identical(other.report, report) || other.report == report)&&(identical(other.resolution, resolution) || other.resolution == resolution)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,report,resolution,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,report,resolution,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'InboxGetReportOutput(report: $report, resolution: $resolution, \$unknown: ${$unknown})';
+    return 'InboxGetReportOutput(report: $report, resolution: $resolution, \$unknown: ${$unknown})';
 }
 
 

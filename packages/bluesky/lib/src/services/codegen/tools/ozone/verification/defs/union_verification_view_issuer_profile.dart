@@ -17,7 +17,7 @@ part 'union_verification_view_issuer_profile.freezed.dart';
 // LexGenerator
 // **************************************************************************
 
-@freezed
+@Freezed(copyWith: false)
 sealed class UVerificationViewIssuerProfile
     with _$UVerificationViewIssuerProfile {
   const UVerificationViewIssuerProfile._();

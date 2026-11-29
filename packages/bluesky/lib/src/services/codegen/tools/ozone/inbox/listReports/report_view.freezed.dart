@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'report_view.dart';
@@ -9,6 +9,7 @@ part of 'report_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $ReportViewCopyWith<ReportView> get copyWith => _$ReportViewCopyWithImpl<ReportV
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.src, src) || other.src == src)&&(identical(other.id, id) || other.id == id)&&(identical(other.isRead, isRead) || other.isRead == isRead)&&(identical(other.reasonType, reasonType) || other.reasonType == reasonType)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.lastActionTaken, lastActionTaken) || other.lastActionTaken == lastActionTaken)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.status, status) || other.status == status)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.src, _this.src) || other.src == _this.src)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.isRead, _this.isRead) || other.isRead == _this.isRead)&&(identical(other.reasonType, _this.reasonType) || other.reasonType == _this.reasonType)&&(identical(other.reason, _this.reason) || other.reason == _this.reason)&&(identical(other.lastActionTaken, _this.lastActionTaken) || other.lastActionTaken == _this.lastActionTaken)&&(identical(other.scope, _this.scope) || other.scope == _this.scope)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,src,id,isRead,reasonType,reason,lastActionTaken,scope,subject,status,createdAt,updatedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportView;
+  return Object.hash(runtimeType,_this.$type,_this.src,_this.id,_this.isRead,_this.reasonType,_this.reason,_this.lastActionTaken,_this.scope,_this.subject,_this.status,_this.createdAt,_this.updatedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportView(\$type: ${$type}, src: $src, id: $id, isRead: $isRead, reasonType: $reasonType, reason: $reason, lastActionTaken: $lastActionTaken, scope: $scope, subject: $subject, status: $status, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
+  final _this = this as ReportView;
+  return 'ReportView(\$type: ${_this.$type}, src: ${_this.src}, id: ${_this.id}, isRead: ${_this.isRead}, reasonType: ${_this.reasonType}, reason: ${_this.reason}, lastActionTaken: ${_this.lastActionTaken}, scope: ${_this.scope}, subject: ${_this.subject}, status: ${_this.status}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$ReportViewCopyWithImpl<$Res>
 /// Create a copy of ReportView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? src = null,Object? id = null,Object? isRead = null,Object? reasonType = null,Object? reason = freezed,Object? lastActionTaken = freezed,Object? scope = freezed,Object? subject = null,Object? status = null,Object? createdAt = null,Object? updatedAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,src: null == src ? _self.src : src // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
@@ -255,7 +261,7 @@ return $default(_that.$type,_that.src,_that.id,_that.isRead,_that.reasonType,_th
 
 @JsonSerializable(includeIfNull: false)
 class _ReportView implements ReportView {
-  const _ReportView({this.$type = 'tools.ozone.inbox.listReports#reportView', required this.src, required this.id, required this.isRead, required this.reasonType, this.reason, this.lastActionTaken, @ReportViewScopeConverter() this.scope, @UReportViewSubjectConverter() required this.subject, @ReportViewStatusConverter() required this.status, @JsonKey(toJson: iso8601) required this.createdAt, @JsonKey(toJson: iso8601) required this.updatedAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ReportView({this.$type = 'tools.ozone.inbox.listReports#reportView', required this.src, required this.id, required this.isRead, required this.reasonType, this.reason, this.lastActionTaken, @ReportViewScopeConverter() this.scope, @UReportViewSubjectConverter() required this.subject, @ReportViewStatusConverter() required this.status, @JsonKey(toJson: iso8601) required this.createdAt, @JsonKey(toJson: iso8601) required this.updatedAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ReportView.fromJson(Map<String, dynamic> json) => _$ReportViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -297,16 +303,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.src, src) || other.src == src)&&(identical(other.id, id) || other.id == id)&&(identical(other.isRead, isRead) || other.isRead == isRead)&&(identical(other.reasonType, reasonType) || other.reasonType == reasonType)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.lastActionTaken, lastActionTaken) || other.lastActionTaken == lastActionTaken)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.status, status) || other.status == status)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.src, src) || other.src == src)&&(identical(other.id, id) || other.id == id)&&(identical(other.isRead, isRead) || other.isRead == isRead)&&(identical(other.reasonType, reasonType) || other.reasonType == reasonType)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.lastActionTaken, lastActionTaken) || other.lastActionTaken == lastActionTaken)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.status, status) || other.status == status)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,src,id,isRead,reasonType,reason,lastActionTaken,scope,subject,status,createdAt,updatedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,src,id,isRead,reasonType,reason,lastActionTaken,scope,subject,status,createdAt,updatedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportView(\$type: ${$type}, src: $src, id: $id, isRead: $isRead, reasonType: $reasonType, reason: $reason, lastActionTaken: $lastActionTaken, scope: $scope, subject: $subject, status: $status, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
+    return 'ReportView(\$type: ${$type}, src: $src, id: $id, isRead: $isRead, reasonType: $reasonType, reason: $reason, lastActionTaken: $lastActionTaken, scope: $scope, subject: $subject, status: $status, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
 }
 
 

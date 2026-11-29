@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'config_region_rule_if_account_older_than.dart';
@@ -9,6 +9,7 @@ part of 'config_region_rule_if_account_older_than.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ConfigRegionRuleIfAccountOlderThanCopyWith<ConfigRegionRuleIfAccountOlderThan> 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConfigRegionRuleIfAccountOlderThan&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.date, date) || other.date == date)&&(identical(other.access, access) || other.access == access)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ConfigRegionRuleIfAccountOlderThan;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConfigRegionRuleIfAccountOlderThan&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.date, _this.date) || other.date == _this.date)&&(identical(other.access, _this.access) || other.access == _this.access)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,date,access,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ConfigRegionRuleIfAccountOlderThan;
+  return Object.hash(runtimeType,_this.$type,_this.date,_this.access,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ConfigRegionRuleIfAccountOlderThan(\$type: ${$type}, date: $date, access: $access, \$unknown: ${$unknown})';
+  final _this = this as ConfigRegionRuleIfAccountOlderThan;
+  return 'ConfigRegionRuleIfAccountOlderThan(\$type: ${_this.$type}, date: ${_this.date}, access: ${_this.access}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ConfigRegionRuleIfAccountOlderThanCopyWithImpl<$Res>
 /// Create a copy of ConfigRegionRuleIfAccountOlderThan
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? date = null,Object? access = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ConfigRegionRuleIfAccountOlderThan(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,date: null == date ? _self.date : date // ignore: cast_nullable_to_non_nullable
 as DateTime,access: null == access ? _self.access : access // ignore: cast_nullable_to_non_nullable
@@ -222,7 +228,7 @@ return $default(_that.$type,_that.date,_that.access,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ConfigRegionRuleIfAccountOlderThan implements ConfigRegionRuleIfAccountOlderThan {
-  const _ConfigRegionRuleIfAccountOlderThan({this.$type = 'app.bsky.ageassurance.defs#configRegionRuleIfAccountOlderThan', @JsonKey(toJson: iso8601) required this.date, @AccessConverter() required this.access, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ConfigRegionRuleIfAccountOlderThan({this.$type = 'app.bsky.ageassurance.defs#configRegionRuleIfAccountOlderThan', @JsonKey(toJson: iso8601) required this.date, @AccessConverter() required this.access,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ConfigRegionRuleIfAccountOlderThan.fromJson(Map<String, dynamic> json) => _$ConfigRegionRuleIfAccountOlderThanFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -252,16 +258,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConfigRegionRuleIfAccountOlderThan&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.date, date) || other.date == date)&&(identical(other.access, access) || other.access == access)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConfigRegionRuleIfAccountOlderThan&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.date, date) || other.date == date)&&(identical(other.access, access) || other.access == access)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,date,access,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,date,access,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ConfigRegionRuleIfAccountOlderThan(\$type: ${$type}, date: $date, access: $access, \$unknown: ${$unknown})';
+    return 'ConfigRegionRuleIfAccountOlderThan(\$type: ${$type}, date: $date, access: $access, \$unknown: ${$unknown})';
 }
 
 

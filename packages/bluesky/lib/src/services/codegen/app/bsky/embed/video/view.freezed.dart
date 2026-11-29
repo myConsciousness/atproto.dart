@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'view.dart';
@@ -9,6 +9,7 @@ part of 'view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $EmbedVideoViewCopyWith<EmbedVideoView> get copyWith => _$EmbedVideoViewCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedVideoView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.playlist, playlist) || other.playlist == playlist)&&(identical(other.thumbnail, thumbnail) || other.thumbnail == thumbnail)&&(identical(other.alt, alt) || other.alt == alt)&&(identical(other.aspectRatio, aspectRatio) || other.aspectRatio == aspectRatio)&&(identical(other.presentation, presentation) || other.presentation == presentation)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EmbedVideoView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedVideoView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.playlist, _this.playlist) || other.playlist == _this.playlist)&&(identical(other.thumbnail, _this.thumbnail) || other.thumbnail == _this.thumbnail)&&(identical(other.alt, _this.alt) || other.alt == _this.alt)&&(identical(other.aspectRatio, _this.aspectRatio) || other.aspectRatio == _this.aspectRatio)&&(identical(other.presentation, _this.presentation) || other.presentation == _this.presentation)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,cid,playlist,thumbnail,alt,aspectRatio,presentation,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EmbedVideoView;
+  return Object.hash(runtimeType,_this.$type,_this.cid,_this.playlist,_this.thumbnail,_this.alt,_this.aspectRatio,_this.presentation,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedVideoView(\$type: ${$type}, cid: $cid, playlist: $playlist, thumbnail: $thumbnail, alt: $alt, aspectRatio: $aspectRatio, presentation: $presentation, \$unknown: ${$unknown})';
+  final _this = this as EmbedVideoView;
+  return 'EmbedVideoView(\$type: ${_this.$type}, cid: ${_this.cid}, playlist: ${_this.playlist}, thumbnail: ${_this.thumbnail}, alt: ${_this.alt}, aspectRatio: ${_this.aspectRatio}, presentation: ${_this.presentation}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$EmbedVideoViewCopyWithImpl<$Res>
 /// Create a copy of EmbedVideoView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? cid = null,Object? playlist = null,Object? thumbnail = freezed,Object? alt = freezed,Object? aspectRatio = freezed,Object? presentation = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EmbedVideoView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,cid: null == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
 as String,playlist: null == playlist ? _self.playlist : playlist // ignore: cast_nullable_to_non_nullable
@@ -241,7 +247,7 @@ return $default(_that.$type,_that.cid,_that.playlist,_that.thumbnail,_that.alt,_
 
 @JsonSerializable(includeIfNull: false)
 class _EmbedVideoView implements EmbedVideoView {
-  const _EmbedVideoView({this.$type = 'app.bsky.embed.video#view', required this.cid, required this.playlist, this.thumbnail, this.alt, @AspectRatioConverter() this.aspectRatio, @EmbedVideoViewPresentationConverter() this.presentation, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _EmbedVideoView({this.$type = 'app.bsky.embed.video#view', required this.cid, required this.playlist, this.thumbnail, this.alt, @AspectRatioConverter() this.aspectRatio, @EmbedVideoViewPresentationConverter() this.presentation,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _EmbedVideoView.fromJson(Map<String, dynamic> json) => _$EmbedVideoViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -275,16 +281,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedVideoView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.playlist, playlist) || other.playlist == playlist)&&(identical(other.thumbnail, thumbnail) || other.thumbnail == thumbnail)&&(identical(other.alt, alt) || other.alt == alt)&&(identical(other.aspectRatio, aspectRatio) || other.aspectRatio == aspectRatio)&&(identical(other.presentation, presentation) || other.presentation == presentation)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedVideoView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.playlist, playlist) || other.playlist == playlist)&&(identical(other.thumbnail, thumbnail) || other.thumbnail == thumbnail)&&(identical(other.alt, alt) || other.alt == alt)&&(identical(other.aspectRatio, aspectRatio) || other.aspectRatio == aspectRatio)&&(identical(other.presentation, presentation) || other.presentation == presentation)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,cid,playlist,thumbnail,alt,aspectRatio,presentation,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,cid,playlist,thumbnail,alt,aspectRatio,presentation,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedVideoView(\$type: ${$type}, cid: $cid, playlist: $playlist, thumbnail: $thumbnail, alt: $alt, aspectRatio: $aspectRatio, presentation: $presentation, \$unknown: ${$unknown})';
+    return 'EmbedVideoView(\$type: ${$type}, cid: $cid, playlist: $playlist, thumbnail: $thumbnail, alt: $alt, aspectRatio: $aspectRatio, presentation: $presentation, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'session.dart';
@@ -9,6 +9,7 @@ part of 'session.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -35,12 +36,16 @@ $SessionCopyWith<Session> get copyWith => _$SessionCopyWithImpl<Session>(this as
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Session&&(identical(other.did, did) || other.did == did)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.email, email) || other.email == email)&&(identical(other.emailConfirmed, emailConfirmed) || other.emailConfirmed == emailConfirmed)&&(identical(other.emailAuthFactor, emailAuthFactor) || other.emailAuthFactor == emailAuthFactor)&&(identical(other.accessJwt, accessJwt) || other.accessJwt == accessJwt)&&(identical(other.refreshJwt, refreshJwt) || other.refreshJwt == refreshJwt)&&const DeepCollectionEquality().equals(other.didDoc, didDoc)&&(identical(other.active, active) || other.active == active)&&(identical(other.status, status) || other.status == status));
+  final _this = this as Session;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Session&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.handle, _this.handle) || other.handle == _this.handle)&&(identical(other.email, _this.email) || other.email == _this.email)&&(identical(other.emailConfirmed, _this.emailConfirmed) || other.emailConfirmed == _this.emailConfirmed)&&(identical(other.emailAuthFactor, _this.emailAuthFactor) || other.emailAuthFactor == _this.emailAuthFactor)&&(identical(other.accessJwt, _this.accessJwt) || other.accessJwt == _this.accessJwt)&&(identical(other.refreshJwt, _this.refreshJwt) || other.refreshJwt == _this.refreshJwt)&&const DeepCollectionEquality().equals(other.didDoc, _this.didDoc)&&(identical(other.active, _this.active) || other.active == _this.active)&&(identical(other.status, _this.status) || other.status == _this.status));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,did,handle,email,emailConfirmed,emailAuthFactor,accessJwt,refreshJwt,const DeepCollectionEquality().hash(didDoc),active,status);
+int get hashCode {
+  final _this = this as Session;
+  return Object.hash(runtimeType,_this.did,_this.handle,_this.email,_this.emailConfirmed,_this.emailAuthFactor,_this.accessJwt,_this.refreshJwt,const DeepCollectionEquality().hash(_this.didDoc),_this.active,_this.status);
+}
 
 
 
@@ -69,7 +74,7 @@ class _$SessionCopyWithImpl<$Res>
 /// Create a copy of Session
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? did = null,Object? handle = null,Object? email = freezed,Object? emailConfirmed = null,Object? emailAuthFactor = null,Object? accessJwt = null,Object? refreshJwt = null,Object? didDoc = freezed,Object? active = null,Object? status = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Session(
 did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
 as String,handle: null == handle ? _self.handle : handle // ignore: cast_nullable_to_non_nullable
 as String,email: freezed == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
@@ -221,7 +226,7 @@ return $default(_that.did,_that.handle,_that.email,_that.emailConfirmed,_that.em
 
 @JsonSerializable(includeIfNull: false)
 class _Session extends Session {
-  const _Session({required this.did, required this.handle, this.email, this.emailConfirmed = false, this.emailAuthFactor = false, required this.accessJwt, required this.refreshJwt, final  Map<String, dynamic>? didDoc, this.active = true, this.status}): _didDoc = didDoc,super._();
+  const _Session({required this.did, required this.handle, this.email, this.emailConfirmed = false, this.emailAuthFactor = false, required this.accessJwt, required this.refreshJwt,  Map<String, dynamic>? didDoc, this.active = true, this.status}): _didDoc = didDoc,super._();
   factory _Session.fromJson(Map<String, dynamic> json) => _$SessionFromJson(json);
 
 /// Decentralized Identifier for the user.
@@ -264,12 +269,14 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Session&&(identical(other.did, did) || other.did == did)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.email, email) || other.email == email)&&(identical(other.emailConfirmed, emailConfirmed) || other.emailConfirmed == emailConfirmed)&&(identical(other.emailAuthFactor, emailAuthFactor) || other.emailAuthFactor == emailAuthFactor)&&(identical(other.accessJwt, accessJwt) || other.accessJwt == accessJwt)&&(identical(other.refreshJwt, refreshJwt) || other.refreshJwt == refreshJwt)&&const DeepCollectionEquality().equals(other._didDoc, _didDoc)&&(identical(other.active, active) || other.active == active)&&(identical(other.status, status) || other.status == status));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Session&&(identical(other.did, did) || other.did == did)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.email, email) || other.email == email)&&(identical(other.emailConfirmed, emailConfirmed) || other.emailConfirmed == emailConfirmed)&&(identical(other.emailAuthFactor, emailAuthFactor) || other.emailAuthFactor == emailAuthFactor)&&(identical(other.accessJwt, accessJwt) || other.accessJwt == accessJwt)&&(identical(other.refreshJwt, refreshJwt) || other.refreshJwt == refreshJwt)&&const DeepCollectionEquality().equals(other.didDoc, _didDoc)&&(identical(other.active, active) || other.active == active)&&(identical(other.status, status) || other.status == status));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,did,handle,email,emailConfirmed,emailAuthFactor,accessJwt,refreshJwt,const DeepCollectionEquality().hash(_didDoc),active,status);
+int get hashCode {
+    return Object.hash(runtimeType,did,handle,email,emailConfirmed,emailAuthFactor,accessJwt,refreshJwt,const DeepCollectionEquality().hash(_didDoc),active,status);
+}
 
 
 

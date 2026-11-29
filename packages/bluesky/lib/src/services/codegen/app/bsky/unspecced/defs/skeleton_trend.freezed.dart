@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'skeleton_trend.dart';
@@ -9,6 +9,7 @@ part of 'skeleton_trend.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $SkeletonTrendCopyWith<SkeletonTrend> get copyWith => _$SkeletonTrendCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SkeletonTrend&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.topic, topic) || other.topic == topic)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.description, description) || other.description == description)&&(identical(other.link, link) || other.link == link)&&(identical(other.startedAt, startedAt) || other.startedAt == startedAt)&&(identical(other.postCount, postCount) || other.postCount == postCount)&&(identical(other.status, status) || other.status == status)&&(identical(other.category, category) || other.category == category)&&const DeepCollectionEquality().equals(other.dids, dids)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SkeletonTrend;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SkeletonTrend&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.topic, _this.topic) || other.topic == _this.topic)&&(identical(other.displayName, _this.displayName) || other.displayName == _this.displayName)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.link, _this.link) || other.link == _this.link)&&(identical(other.startedAt, _this.startedAt) || other.startedAt == _this.startedAt)&&(identical(other.postCount, _this.postCount) || other.postCount == _this.postCount)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.category, _this.category) || other.category == _this.category)&&const DeepCollectionEquality().equals(other.dids, _this.dids)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,topic,displayName,description,link,startedAt,postCount,status,category,const DeepCollectionEquality().hash(dids),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SkeletonTrend;
+  return Object.hash(runtimeType,_this.$type,_this.topic,_this.displayName,_this.description,_this.link,_this.startedAt,_this.postCount,_this.status,_this.category,const DeepCollectionEquality().hash(_this.dids),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SkeletonTrend(\$type: ${$type}, topic: $topic, displayName: $displayName, description: $description, link: $link, startedAt: $startedAt, postCount: $postCount, status: $status, category: $category, dids: $dids, \$unknown: ${$unknown})';
+  final _this = this as SkeletonTrend;
+  return 'SkeletonTrend(\$type: ${_this.$type}, topic: ${_this.topic}, displayName: ${_this.displayName}, description: ${_this.description}, link: ${_this.link}, startedAt: ${_this.startedAt}, postCount: ${_this.postCount}, status: ${_this.status}, category: ${_this.category}, dids: ${_this.dids}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$SkeletonTrendCopyWithImpl<$Res>
 /// Create a copy of SkeletonTrend
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? topic = null,Object? displayName = null,Object? description = freezed,Object? link = null,Object? startedAt = null,Object? postCount = null,Object? status = freezed,Object? category = freezed,Object? dids = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SkeletonTrend(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,topic: null == topic ? _self.topic : topic // ignore: cast_nullable_to_non_nullable
 as String,displayName: null == displayName ? _self.displayName : displayName // ignore: cast_nullable_to_non_nullable
@@ -231,7 +237,7 @@ return $default(_that.$type,_that.topic,_that.displayName,_that.description,_tha
 
 @JsonSerializable(includeIfNull: false)
 class _SkeletonTrend implements SkeletonTrend {
-  const _SkeletonTrend({this.$type = 'app.bsky.unspecced.defs#skeletonTrend', required this.topic, required this.displayName, this.description, required this.link, @JsonKey(toJson: iso8601) required this.startedAt, required this.postCount, @SkeletonTrendStatusConverter() this.status, this.category, required final  List<String> dids, final  Map<String, dynamic>? $unknown}): _dids = dids,_$unknown = $unknown;
+  const _SkeletonTrend({this.$type = 'app.bsky.unspecced.defs#skeletonTrend', required this.topic, required this.displayName, this.description, required this.link, @JsonKey(toJson: iso8601) required this.startedAt, required this.postCount, @SkeletonTrendStatusConverter() this.status, this.category, required  List<String> dids,  Map<String, dynamic>? $unknown}): _dids = dids,_$unknown = $unknown;
   factory _SkeletonTrend.fromJson(Map<String, dynamic> json) => _$SkeletonTrendFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -273,16 +279,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SkeletonTrend&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.topic, topic) || other.topic == topic)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.description, description) || other.description == description)&&(identical(other.link, link) || other.link == link)&&(identical(other.startedAt, startedAt) || other.startedAt == startedAt)&&(identical(other.postCount, postCount) || other.postCount == postCount)&&(identical(other.status, status) || other.status == status)&&(identical(other.category, category) || other.category == category)&&const DeepCollectionEquality().equals(other._dids, _dids)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SkeletonTrend&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.topic, topic) || other.topic == topic)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.description, description) || other.description == description)&&(identical(other.link, link) || other.link == link)&&(identical(other.startedAt, startedAt) || other.startedAt == startedAt)&&(identical(other.postCount, postCount) || other.postCount == postCount)&&(identical(other.status, status) || other.status == status)&&(identical(other.category, category) || other.category == category)&&const DeepCollectionEquality().equals(other.dids, _dids)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,topic,displayName,description,link,startedAt,postCount,status,category,const DeepCollectionEquality().hash(_dids),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,topic,displayName,description,link,startedAt,postCount,status,category,const DeepCollectionEquality().hash(_dids),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SkeletonTrend(\$type: ${$type}, topic: $topic, displayName: $displayName, description: $description, link: $link, startedAt: $startedAt, postCount: $postCount, status: $status, category: $category, dids: $dids, \$unknown: ${$unknown})';
+    return 'SkeletonTrend(\$type: ${$type}, topic: $topic, displayName: $displayName, description: $description, link: $link, startedAt: $startedAt, postCount: $postCount, status: $status, category: $category, dids: $dids, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ReportCloseReportsOutputCopyWith<ReportCloseReportsOutput> get copyWith => _$Re
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportCloseReportsOutput&&(identical(other.closedCount, closedCount) || other.closedCount == closedCount)&&const DeepCollectionEquality().equals(other.reportIds, reportIds)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportCloseReportsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportCloseReportsOutput&&(identical(other.closedCount, _this.closedCount) || other.closedCount == _this.closedCount)&&const DeepCollectionEquality().equals(other.reportIds, _this.reportIds)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,closedCount,const DeepCollectionEquality().hash(reportIds),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportCloseReportsOutput;
+  return Object.hash(runtimeType,_this.closedCount,const DeepCollectionEquality().hash(_this.reportIds),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportCloseReportsOutput(closedCount: $closedCount, reportIds: $reportIds, \$unknown: ${$unknown})';
+  final _this = this as ReportCloseReportsOutput;
+  return 'ReportCloseReportsOutput(closedCount: ${_this.closedCount}, reportIds: ${_this.reportIds}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ReportCloseReportsOutputCopyWithImpl<$Res>
 /// Create a copy of ReportCloseReportsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? closedCount = null,Object? reportIds = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportCloseReportsOutput(
 closedCount: null == closedCount ? _self.closedCount : closedCount // ignore: cast_nullable_to_non_nullable
 as int,reportIds: null == reportIds ? _self.reportIds : reportIds // ignore: cast_nullable_to_non_nullable
 as List<int>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.closedCount,_that.reportIds,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ReportCloseReportsOutput implements ReportCloseReportsOutput {
-  const _ReportCloseReportsOutput({required this.closedCount, required final  List<int> reportIds, final  Map<String, dynamic>? $unknown}): _reportIds = reportIds,_$unknown = $unknown;
+  const _ReportCloseReportsOutput({required this.closedCount, required  List<int> reportIds,  Map<String, dynamic>? $unknown}): _reportIds = reportIds,_$unknown = $unknown;
   factory _ReportCloseReportsOutput.fromJson(Map<String, dynamic> json) => _$ReportCloseReportsOutputFromJson(json);
 
 /// Number of reports that were transitioned to closed.
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportCloseReportsOutput&&(identical(other.closedCount, closedCount) || other.closedCount == closedCount)&&const DeepCollectionEquality().equals(other._reportIds, _reportIds)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportCloseReportsOutput&&(identical(other.closedCount, closedCount) || other.closedCount == closedCount)&&const DeepCollectionEquality().equals(other.reportIds, _reportIds)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,closedCount,const DeepCollectionEquality().hash(_reportIds),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,closedCount,const DeepCollectionEquality().hash(_reportIds),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportCloseReportsOutput(closedCount: $closedCount, reportIds: $reportIds, \$unknown: ${$unknown})';
+    return 'ReportCloseReportsOutput(closedCount: $closedCount, reportIds: $reportIds, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'takedown.dart';
@@ -9,6 +9,7 @@ part of 'takedown.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -35,16 +36,21 @@ $TakedownCopyWith<Takedown> get copyWith => _$TakedownCopyWithImpl<Takedown>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Takedown&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.durationInHours, durationInHours) || other.durationInHours == durationInHours)&&(identical(other.acknowledgeAccountSubjects, acknowledgeAccountSubjects) || other.acknowledgeAccountSubjects == acknowledgeAccountSubjects)&&const DeepCollectionEquality().equals(other.policies, policies)&&(identical(other.severityLevel, severityLevel) || other.severityLevel == severityLevel)&&(identical(other.strikeCount, strikeCount) || other.strikeCount == strikeCount)&&(identical(other.strikeExpiresAt, strikeExpiresAt) || other.strikeExpiresAt == strikeExpiresAt)&&(identical(other.emailContent, emailContent) || other.emailContent == emailContent)&&(identical(other.emailSubject, emailSubject) || other.emailSubject == emailSubject)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Takedown;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Takedown&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&(identical(other.durationInHours, _this.durationInHours) || other.durationInHours == _this.durationInHours)&&(identical(other.acknowledgeAccountSubjects, _this.acknowledgeAccountSubjects) || other.acknowledgeAccountSubjects == _this.acknowledgeAccountSubjects)&&const DeepCollectionEquality().equals(other.policies, _this.policies)&&(identical(other.severityLevel, _this.severityLevel) || other.severityLevel == _this.severityLevel)&&(identical(other.strikeCount, _this.strikeCount) || other.strikeCount == _this.strikeCount)&&(identical(other.strikeExpiresAt, _this.strikeExpiresAt) || other.strikeExpiresAt == _this.strikeExpiresAt)&&(identical(other.emailContent, _this.emailContent) || other.emailContent == _this.emailContent)&&(identical(other.emailSubject, _this.emailSubject) || other.emailSubject == _this.emailSubject)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,durationInHours,acknowledgeAccountSubjects,const DeepCollectionEquality().hash(policies),severityLevel,strikeCount,strikeExpiresAt,emailContent,emailSubject,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Takedown;
+  return Object.hash(runtimeType,_this.$type,_this.comment,_this.durationInHours,_this.acknowledgeAccountSubjects,const DeepCollectionEquality().hash(_this.policies),_this.severityLevel,_this.strikeCount,_this.strikeExpiresAt,_this.emailContent,_this.emailSubject,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Takedown(\$type: ${$type}, comment: $comment, durationInHours: $durationInHours, acknowledgeAccountSubjects: $acknowledgeAccountSubjects, policies: $policies, severityLevel: $severityLevel, strikeCount: $strikeCount, strikeExpiresAt: $strikeExpiresAt, emailContent: $emailContent, emailSubject: $emailSubject, \$unknown: ${$unknown})';
+  final _this = this as Takedown;
+  return 'Takedown(\$type: ${_this.$type}, comment: ${_this.comment}, durationInHours: ${_this.durationInHours}, acknowledgeAccountSubjects: ${_this.acknowledgeAccountSubjects}, policies: ${_this.policies}, severityLevel: ${_this.severityLevel}, strikeCount: ${_this.strikeCount}, strikeExpiresAt: ${_this.strikeExpiresAt}, emailContent: ${_this.emailContent}, emailSubject: ${_this.emailSubject}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -73,7 +79,7 @@ class _$TakedownCopyWithImpl<$Res>
 /// Create a copy of Takedown
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? comment = freezed,Object? durationInHours = freezed,Object? acknowledgeAccountSubjects = freezed,Object? policies = freezed,Object? severityLevel = freezed,Object? strikeCount = freezed,Object? strikeExpiresAt = freezed,Object? emailContent = freezed,Object? emailSubject = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Takedown(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,comment: freezed == comment ? _self.comment : comment // ignore: cast_nullable_to_non_nullable
 as String?,durationInHours: freezed == durationInHours ? _self.durationInHours : durationInHours // ignore: cast_nullable_to_non_nullable
@@ -226,7 +232,7 @@ return $default(_that.$type,_that.comment,_that.durationInHours,_that.acknowledg
 
 @JsonSerializable(includeIfNull: false)
 class _Takedown implements Takedown {
-  const _Takedown({this.$type = 'tools.ozone.moderation.scheduleAction#takedown', this.comment, this.durationInHours, this.acknowledgeAccountSubjects, final  List<String>? policies, this.severityLevel, this.strikeCount, @JsonKey(toJson: iso8601) this.strikeExpiresAt, this.emailContent, this.emailSubject, final  Map<String, dynamic>? $unknown}): _policies = policies,_$unknown = $unknown;
+  const _Takedown({this.$type = 'tools.ozone.moderation.scheduleAction#takedown', this.comment, this.durationInHours, this.acknowledgeAccountSubjects,  List<String>? policies, this.severityLevel, this.strikeCount, @JsonKey(toJson: iso8601) this.strikeExpiresAt, this.emailContent, this.emailSubject,  Map<String, dynamic>? $unknown}): _policies = policies,_$unknown = $unknown;
   factory _Takedown.fromJson(Map<String, dynamic> json) => _$TakedownFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -277,16 +283,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Takedown&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.durationInHours, durationInHours) || other.durationInHours == durationInHours)&&(identical(other.acknowledgeAccountSubjects, acknowledgeAccountSubjects) || other.acknowledgeAccountSubjects == acknowledgeAccountSubjects)&&const DeepCollectionEquality().equals(other._policies, _policies)&&(identical(other.severityLevel, severityLevel) || other.severityLevel == severityLevel)&&(identical(other.strikeCount, strikeCount) || other.strikeCount == strikeCount)&&(identical(other.strikeExpiresAt, strikeExpiresAt) || other.strikeExpiresAt == strikeExpiresAt)&&(identical(other.emailContent, emailContent) || other.emailContent == emailContent)&&(identical(other.emailSubject, emailSubject) || other.emailSubject == emailSubject)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Takedown&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.durationInHours, durationInHours) || other.durationInHours == durationInHours)&&(identical(other.acknowledgeAccountSubjects, acknowledgeAccountSubjects) || other.acknowledgeAccountSubjects == acknowledgeAccountSubjects)&&const DeepCollectionEquality().equals(other.policies, _policies)&&(identical(other.severityLevel, severityLevel) || other.severityLevel == severityLevel)&&(identical(other.strikeCount, strikeCount) || other.strikeCount == strikeCount)&&(identical(other.strikeExpiresAt, strikeExpiresAt) || other.strikeExpiresAt == strikeExpiresAt)&&(identical(other.emailContent, emailContent) || other.emailContent == emailContent)&&(identical(other.emailSubject, emailSubject) || other.emailSubject == emailSubject)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,durationInHours,acknowledgeAccountSubjects,const DeepCollectionEquality().hash(_policies),severityLevel,strikeCount,strikeExpiresAt,emailContent,emailSubject,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,comment,durationInHours,acknowledgeAccountSubjects,const DeepCollectionEquality().hash(_policies),severityLevel,strikeCount,strikeExpiresAt,emailContent,emailSubject,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Takedown(\$type: ${$type}, comment: $comment, durationInHours: $durationInHours, acknowledgeAccountSubjects: $acknowledgeAccountSubjects, policies: $policies, severityLevel: $severityLevel, strikeCount: $strikeCount, strikeExpiresAt: $strikeExpiresAt, emailContent: $emailContent, emailSubject: $emailSubject, \$unknown: ${$unknown})';
+    return 'Takedown(\$type: ${$type}, comment: $comment, durationInHours: $durationInHours, acknowledgeAccountSubjects: $acknowledgeAccountSubjects, policies: $policies, severityLevel: $severityLevel, strikeCount: $strikeCount, strikeExpiresAt: $strikeExpiresAt, emailContent: $emailContent, emailSubject: $emailSubject, \$unknown: ${$unknown})';
 }
 
 

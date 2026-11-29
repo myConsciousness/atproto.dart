@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'report_action.dart';
@@ -9,6 +9,7 @@ part of 'report_action.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $ReportActionCopyWith<ReportAction> get copyWith => _$ReportActionCopyWithImpl<R
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportAction&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.ids, ids)&&const DeepCollectionEquality().equals(other.types, types)&&(identical(other.all, all) || other.all == all)&&(identical(other.allOwned, allOwned) || other.allOwned == allOwned)&&const DeepCollectionEquality().equals(other.subjects, subjects)&&const DeepCollectionEquality().equals(other.subjectTypes, subjectTypes)&&(identical(other.note, note) || other.note == note)&&(identical(other.isAutomated, isAutomated) || other.isAutomated == isAutomated)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportAction;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportAction&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&const DeepCollectionEquality().equals(other.ids, _this.ids)&&const DeepCollectionEquality().equals(other.types, _this.types)&&(identical(other.all, _this.all) || other.all == _this.all)&&(identical(other.allOwned, _this.allOwned) || other.allOwned == _this.allOwned)&&const DeepCollectionEquality().equals(other.subjects, _this.subjects)&&const DeepCollectionEquality().equals(other.subjectTypes, _this.subjectTypes)&&(identical(other.note, _this.note) || other.note == _this.note)&&(identical(other.isAutomated, _this.isAutomated) || other.isAutomated == _this.isAutomated)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(ids),const DeepCollectionEquality().hash(types),all,allOwned,const DeepCollectionEquality().hash(subjects),const DeepCollectionEquality().hash(subjectTypes),note,isAutomated,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportAction;
+  return Object.hash(runtimeType,_this.$type,const DeepCollectionEquality().hash(_this.ids),const DeepCollectionEquality().hash(_this.types),_this.all,_this.allOwned,const DeepCollectionEquality().hash(_this.subjects),const DeepCollectionEquality().hash(_this.subjectTypes),_this.note,_this.isAutomated,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportAction(\$type: ${$type}, ids: $ids, types: $types, all: $all, allOwned: $allOwned, subjects: $subjects, subjectTypes: $subjectTypes, note: $note, isAutomated: $isAutomated, \$unknown: ${$unknown})';
+  final _this = this as ReportAction;
+  return 'ReportAction(\$type: ${_this.$type}, ids: ${_this.ids}, types: ${_this.types}, all: ${_this.all}, allOwned: ${_this.allOwned}, subjects: ${_this.subjects}, subjectTypes: ${_this.subjectTypes}, note: ${_this.note}, isAutomated: ${_this.isAutomated}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$ReportActionCopyWithImpl<$Res>
 /// Create a copy of ReportAction
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? ids = freezed,Object? types = freezed,Object? all = freezed,Object? allOwned = freezed,Object? subjects = freezed,Object? subjectTypes = freezed,Object? note = freezed,Object? isAutomated = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportAction(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,ids: freezed == ids ? _self.ids : ids // ignore: cast_nullable_to_non_nullable
 as List<int>?,types: freezed == types ? _self.types : types // ignore: cast_nullable_to_non_nullable
@@ -222,7 +228,7 @@ return $default(_that.$type,_that.ids,_that.types,_that.all,_that.allOwned,_that
 
 @JsonSerializable(includeIfNull: false)
 class _ReportAction implements ReportAction {
-  const _ReportAction({this.$type = 'tools.ozone.moderation.emitEvent#reportAction', final  List<int>? ids, final  List<String>? types, this.all, this.allOwned, @UReportActionSubjectsConverter() final  List<UReportActionSubjects>? subjects, final  List<String>? subjectTypes, this.note, this.isAutomated, final  Map<String, dynamic>? $unknown}): _ids = ids,_types = types,_subjects = subjects,_subjectTypes = subjectTypes,_$unknown = $unknown;
+  const _ReportAction({this.$type = 'tools.ozone.moderation.emitEvent#reportAction',  List<int>? ids,  List<String>? types, this.all, this.allOwned, @UReportActionSubjectsConverter()  List<UReportActionSubjects>? subjects,  List<String>? subjectTypes, this.note, this.isAutomated,  Map<String, dynamic>? $unknown}): _ids = ids,_types = types,_subjects = subjects,_subjectTypes = subjectTypes,_$unknown = $unknown;
   factory _ReportAction.fromJson(Map<String, dynamic> json) => _$ReportActionFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -293,16 +299,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportAction&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other._ids, _ids)&&const DeepCollectionEquality().equals(other._types, _types)&&(identical(other.all, all) || other.all == all)&&(identical(other.allOwned, allOwned) || other.allOwned == allOwned)&&const DeepCollectionEquality().equals(other._subjects, _subjects)&&const DeepCollectionEquality().equals(other._subjectTypes, _subjectTypes)&&(identical(other.note, note) || other.note == note)&&(identical(other.isAutomated, isAutomated) || other.isAutomated == isAutomated)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportAction&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.ids, _ids)&&const DeepCollectionEquality().equals(other.types, _types)&&(identical(other.all, all) || other.all == all)&&(identical(other.allOwned, allOwned) || other.allOwned == allOwned)&&const DeepCollectionEquality().equals(other.subjects, _subjects)&&const DeepCollectionEquality().equals(other.subjectTypes, _subjectTypes)&&(identical(other.note, note) || other.note == note)&&(identical(other.isAutomated, isAutomated) || other.isAutomated == isAutomated)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_ids),const DeepCollectionEquality().hash(_types),all,allOwned,const DeepCollectionEquality().hash(_subjects),const DeepCollectionEquality().hash(_subjectTypes),note,isAutomated,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_ids),const DeepCollectionEquality().hash(_types),all,allOwned,const DeepCollectionEquality().hash(_subjects),const DeepCollectionEquality().hash(_subjectTypes),note,isAutomated,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportAction(\$type: ${$type}, ids: $ids, types: $types, all: $all, allOwned: $allOwned, subjects: $subjects, subjectTypes: $subjectTypes, note: $note, isAutomated: $isAutomated, \$unknown: ${$unknown})';
+    return 'ReportAction(\$type: ${$type}, ids: $ids, types: $types, all: $all, allOwned: $allOwned, subjects: $subjects, subjectTypes: $subjectTypes, note: $note, isAutomated: $isAutomated, \$unknown: ${$unknown})';
 }
 
 

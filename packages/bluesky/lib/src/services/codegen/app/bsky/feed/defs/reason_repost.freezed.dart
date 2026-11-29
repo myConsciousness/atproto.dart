@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'reason_repost.dart';
@@ -9,6 +9,7 @@ part of 'reason_repost.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ReasonRepostCopyWith<ReasonRepost> get copyWith => _$ReasonRepostCopyWithImpl<R
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReasonRepost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.by, by) || other.by == by)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReasonRepost;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReasonRepost&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.by, _this.by) || other.by == _this.by)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.indexedAt, _this.indexedAt) || other.indexedAt == _this.indexedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,by,uri,cid,indexedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReasonRepost;
+  return Object.hash(runtimeType,_this.$type,_this.by,_this.uri,_this.cid,_this.indexedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReasonRepost(\$type: ${$type}, by: $by, uri: $uri, cid: $cid, indexedAt: $indexedAt, \$unknown: ${$unknown})';
+  final _this = this as ReasonRepost;
+  return 'ReasonRepost(\$type: ${_this.$type}, by: ${_this.by}, uri: ${_this.uri}, cid: ${_this.cid}, indexedAt: ${_this.indexedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ReasonRepostCopyWithImpl<$Res>
 /// Create a copy of ReasonRepost
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? by = null,Object? uri = freezed,Object? cid = freezed,Object? indexedAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReasonRepost(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,by: null == by ? _self.by : by // ignore: cast_nullable_to_non_nullable
 as ProfileViewBasic,uri: freezed == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.$type,_that.by,_that.uri,_that.cid,_that.indexedAt,_that.$
 
 @JsonSerializable(includeIfNull: false)
 class _ReasonRepost implements ReasonRepost {
-  const _ReasonRepost({this.$type = 'app.bsky.feed.defs#reasonRepost', @ProfileViewBasicConverter() required this.by, @AtUriConverter() this.uri, this.cid, @JsonKey(toJson: iso8601) required this.indexedAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ReasonRepost({this.$type = 'app.bsky.feed.defs#reasonRepost', @ProfileViewBasicConverter() required this.by, @AtUriConverter() this.uri, this.cid, @JsonKey(toJson: iso8601) required this.indexedAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ReasonRepost.fromJson(Map<String, dynamic> json) => _$ReasonRepostFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -254,16 +260,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReasonRepost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.by, by) || other.by == by)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReasonRepost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.by, by) || other.by == by)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,by,uri,cid,indexedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,by,uri,cid,indexedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReasonRepost(\$type: ${$type}, by: $by, uri: $uri, cid: $cid, indexedAt: $indexedAt, \$unknown: ${$unknown})';
+    return 'ReasonRepost(\$type: ${$type}, by: $by, uri: $uri, cid: $cid, indexedAt: $indexedAt, \$unknown: ${$unknown})';
 }
 
 

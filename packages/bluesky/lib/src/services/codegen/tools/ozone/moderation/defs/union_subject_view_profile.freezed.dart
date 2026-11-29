@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_subject_view_profile.dart';
@@ -9,67 +9,39 @@ part of 'union_subject_view_profile.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$USubjectViewProfile {
 
  Map<String, dynamic> get data;
-/// Create a copy of USubjectViewProfile
-/// with the given fields replaced by the non-null parameter values.
-@JsonKey(includeFromJson: false, includeToJson: false)
-@pragma('vm:prefer-inline')
-$USubjectViewProfileCopyWith<USubjectViewProfile> get copyWith => _$USubjectViewProfileCopyWithImpl<USubjectViewProfile>(this as USubjectViewProfile, _$identity);
 
 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectViewProfile&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as USubjectViewProfile;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectViewProfile&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as USubjectViewProfile;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'USubjectViewProfile(data: $data)';
+  final _this = this as USubjectViewProfile;
+  return 'USubjectViewProfile(data: ${_this.data})';
 }
 
 
 }
 
-/// @nodoc
-abstract mixin class $USubjectViewProfileCopyWith<$Res>  {
-  factory $USubjectViewProfileCopyWith(USubjectViewProfile value, $Res Function(USubjectViewProfile) _then) = _$USubjectViewProfileCopyWithImpl;
-@useResult
-$Res call({
- Map<String, dynamic> data
-});
 
-
-
-
-}
-/// @nodoc
-class _$USubjectViewProfileCopyWithImpl<$Res>
-    implements $USubjectViewProfileCopyWith<$Res> {
-  _$USubjectViewProfileCopyWithImpl(this._self, this._then);
-
-  final USubjectViewProfile _self;
-  final $Res Function(USubjectViewProfile) _then;
-
-/// Create a copy of USubjectViewProfile
-/// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? data = null,}) {
-  return _then(_self.copyWith(
-data: null == data ? _self.data : data // ignore: cast_nullable_to_non_nullable
-as Map<String, dynamic>,
-  ));
-}
-
-}
 
 
 /// Adds pattern-matching-related methods to [USubjectViewProfile].
@@ -200,7 +172,7 @@ return unknown(_that.data);case _:
 
 
 class USubjectViewProfileUnknown extends USubjectViewProfile {
-  const USubjectViewProfileUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const USubjectViewProfileUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -211,61 +183,29 @@ class USubjectViewProfileUnknown extends USubjectViewProfile {
 }
 
 
-/// Create a copy of USubjectViewProfile
-/// with the given fields replaced by the non-null parameter values.
-@override @JsonKey(includeFromJson: false, includeToJson: false)
-@pragma('vm:prefer-inline')
-$USubjectViewProfileUnknownCopyWith<USubjectViewProfileUnknown> get copyWith => _$USubjectViewProfileUnknownCopyWithImpl<USubjectViewProfileUnknown>(this, _$identity);
 
 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectViewProfileUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USubjectViewProfileUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'USubjectViewProfile.unknown(data: $data)';
+    return 'USubjectViewProfile.unknown(data: $data)';
 }
 
 
 }
 
-/// @nodoc
-abstract mixin class $USubjectViewProfileUnknownCopyWith<$Res> implements $USubjectViewProfileCopyWith<$Res> {
-  factory $USubjectViewProfileUnknownCopyWith(USubjectViewProfileUnknown value, $Res Function(USubjectViewProfileUnknown) _then) = _$USubjectViewProfileUnknownCopyWithImpl;
-@override @useResult
-$Res call({
- Map<String, dynamic> data
-});
 
 
-
-
-}
-/// @nodoc
-class _$USubjectViewProfileUnknownCopyWithImpl<$Res>
-    implements $USubjectViewProfileUnknownCopyWith<$Res> {
-  _$USubjectViewProfileUnknownCopyWithImpl(this._self, this._then);
-
-  final USubjectViewProfileUnknown _self;
-  final $Res Function(USubjectViewProfileUnknown) _then;
-
-/// Create a copy of USubjectViewProfile
-/// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? data = null,}) {
-  return _then(USubjectViewProfileUnknown(
-data: null == data ? _self._data : data // ignore: cast_nullable_to_non_nullable
-as Map<String, dynamic>,
-  ));
-}
-
-
-}
 
 // dart format on

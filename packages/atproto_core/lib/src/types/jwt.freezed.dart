@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'jwt.dart';
@@ -9,6 +9,7 @@ part of 'jwt.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $JwtCopyWith<Jwt> get copyWith => _$JwtCopyWithImpl<Jwt>(this as Jwt, _$identity
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Jwt&&(identical(other.aud, aud) || other.aud == aud)&&(identical(other.sub, sub) || other.sub == sub)&&(identical(other.jti, jti) || other.jti == jti)&&const DeepCollectionEquality().equals(other.cnf, cnf)&&(identical(other.clientId, clientId) || other.clientId == clientId)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.iss, iss) || other.iss == iss)&&(identical(other.exp, exp) || other.exp == exp)&&(identical(other.iat, iat) || other.iat == iat));
+  final _this = this as Jwt;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Jwt&&(identical(other.aud, _this.aud) || other.aud == _this.aud)&&(identical(other.sub, _this.sub) || other.sub == _this.sub)&&(identical(other.jti, _this.jti) || other.jti == _this.jti)&&const DeepCollectionEquality().equals(other.cnf, _this.cnf)&&(identical(other.clientId, _this.clientId) || other.clientId == _this.clientId)&&(identical(other.scope, _this.scope) || other.scope == _this.scope)&&(identical(other.iss, _this.iss) || other.iss == _this.iss)&&(identical(other.exp, _this.exp) || other.exp == _this.exp)&&(identical(other.iat, _this.iat) || other.iat == _this.iat));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,aud,sub,jti,const DeepCollectionEquality().hash(cnf),clientId,scope,iss,exp,iat);
+int get hashCode {
+  final _this = this as Jwt;
+  return Object.hash(runtimeType,_this.aud,_this.sub,_this.jti,const DeepCollectionEquality().hash(_this.cnf),_this.clientId,_this.scope,_this.iss,_this.exp,_this.iat);
+}
 
 @override
 String toString() {
-  return 'Jwt(aud: $aud, sub: $sub, jti: $jti, cnf: $cnf, clientId: $clientId, scope: $scope, iss: $iss, exp: $exp, iat: $iat)';
+  final _this = this as Jwt;
+  return 'Jwt(aud: ${_this.aud}, sub: ${_this.sub}, jti: ${_this.jti}, cnf: ${_this.cnf}, clientId: ${_this.clientId}, scope: ${_this.scope}, iss: ${_this.iss}, exp: ${_this.exp}, iat: ${_this.iat})';
 }
 
 
@@ -66,7 +72,7 @@ class _$JwtCopyWithImpl<$Res>
 /// Create a copy of Jwt
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? aud = freezed,Object? sub = null,Object? jti = freezed,Object? cnf = freezed,Object? clientId = freezed,Object? scope = freezed,Object? iss = freezed,Object? exp = null,Object? iat = null,}) {
-  return _then(_self.copyWith(
+  return _then(Jwt(
 aud: freezed == aud ? _self.aud : aud // ignore: cast_nullable_to_non_nullable
 as String?,sub: null == sub ? _self.sub : sub // ignore: cast_nullable_to_non_nullable
 as String,jti: freezed == jti ? _self.jti : jti // ignore: cast_nullable_to_non_nullable
@@ -217,7 +223,7 @@ return $default(_that.aud,_that.sub,_that.jti,_that.cnf,_that.clientId,_that.sco
 
 @JsonSerializable(includeIfNull: false, fieldRename: FieldRename.snake)
 class _Jwt implements Jwt {
-  const _Jwt({this.aud, required this.sub, this.jti, final  Map<String, dynamic>? cnf, this.clientId, this.scope, this.iss, @dateTimeConverter required this.exp, @dateTimeConverter required this.iat}): _cnf = cnf;
+  const _Jwt({this.aud, required this.sub, this.jti,  Map<String, dynamic>? cnf, this.clientId, this.scope, this.iss, @dateTimeConverter required this.exp, @dateTimeConverter required this.iat}): _cnf = cnf;
   factory _Jwt.fromJson(Map<String, dynamic> json) => _$JwtFromJson(json);
 
 @override final  String? aud;
@@ -251,16 +257,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Jwt&&(identical(other.aud, aud) || other.aud == aud)&&(identical(other.sub, sub) || other.sub == sub)&&(identical(other.jti, jti) || other.jti == jti)&&const DeepCollectionEquality().equals(other._cnf, _cnf)&&(identical(other.clientId, clientId) || other.clientId == clientId)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.iss, iss) || other.iss == iss)&&(identical(other.exp, exp) || other.exp == exp)&&(identical(other.iat, iat) || other.iat == iat));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Jwt&&(identical(other.aud, aud) || other.aud == aud)&&(identical(other.sub, sub) || other.sub == sub)&&(identical(other.jti, jti) || other.jti == jti)&&const DeepCollectionEquality().equals(other.cnf, _cnf)&&(identical(other.clientId, clientId) || other.clientId == clientId)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.iss, iss) || other.iss == iss)&&(identical(other.exp, exp) || other.exp == exp)&&(identical(other.iat, iat) || other.iat == iat));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,aud,sub,jti,const DeepCollectionEquality().hash(_cnf),clientId,scope,iss,exp,iat);
+int get hashCode {
+    return Object.hash(runtimeType,aud,sub,jti,const DeepCollectionEquality().hash(_cnf),clientId,scope,iss,exp,iat);
+}
 
 @override
 String toString() {
-  return 'Jwt(aud: $aud, sub: $sub, jti: $jti, cnf: $cnf, clientId: $clientId, scope: $scope, iss: $iss, exp: $exp, iat: $iat)';
+    return 'Jwt(aud: $aud, sub: $sub, jti: $jti, cnf: $cnf, clientId: $clientId, scope: $scope, iss: $iss, exp: $exp, iat: $iat)';
 }
 
 

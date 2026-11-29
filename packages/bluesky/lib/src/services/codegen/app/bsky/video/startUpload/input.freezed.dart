@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -34,16 +35,21 @@ $VideoStartUploadInputCopyWith<VideoStartUploadInput> get copyWith => _$VideoSta
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VideoStartUploadInput&&(identical(other.sizeBytes, sizeBytes) || other.sizeBytes == sizeBytes)&&(identical(other.mimeType, mimeType) || other.mimeType == mimeType)&&(identical(other.name, name) || other.name == name)&&(identical(other.durationMs, durationMs) || other.durationMs == durationMs)&&(identical(other.width, width) || other.width == width)&&(identical(other.height, height) || other.height == height)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as VideoStartUploadInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is VideoStartUploadInput&&(identical(other.sizeBytes, _this.sizeBytes) || other.sizeBytes == _this.sizeBytes)&&(identical(other.mimeType, _this.mimeType) || other.mimeType == _this.mimeType)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.durationMs, _this.durationMs) || other.durationMs == _this.durationMs)&&(identical(other.width, _this.width) || other.width == _this.width)&&(identical(other.height, _this.height) || other.height == _this.height)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,sizeBytes,mimeType,name,durationMs,width,height,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as VideoStartUploadInput;
+  return Object.hash(runtimeType,_this.sizeBytes,_this.mimeType,_this.name,_this.durationMs,_this.width,_this.height,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'VideoStartUploadInput(sizeBytes: $sizeBytes, mimeType: $mimeType, name: $name, durationMs: $durationMs, width: $width, height: $height, \$unknown: ${$unknown})';
+  final _this = this as VideoStartUploadInput;
+  return 'VideoStartUploadInput(sizeBytes: ${_this.sizeBytes}, mimeType: ${_this.mimeType}, name: ${_this.name}, durationMs: ${_this.durationMs}, width: ${_this.width}, height: ${_this.height}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -72,7 +78,7 @@ class _$VideoStartUploadInputCopyWithImpl<$Res>
 /// Create a copy of VideoStartUploadInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? sizeBytes = null,Object? mimeType = null,Object? name = freezed,Object? durationMs = freezed,Object? width = freezed,Object? height = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(VideoStartUploadInput(
 sizeBytes: null == sizeBytes ? _self.sizeBytes : sizeBytes // ignore: cast_nullable_to_non_nullable
 as int,mimeType: null == mimeType ? _self.mimeType : mimeType // ignore: cast_nullable_to_non_nullable
 as String,name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
@@ -221,7 +227,7 @@ return $default(_that.sizeBytes,_that.mimeType,_that.name,_that.durationMs,_that
 
 @JsonSerializable(includeIfNull: false)
 class _VideoStartUploadInput implements VideoStartUploadInput {
-  const _VideoStartUploadInput({required this.sizeBytes, required this.mimeType, this.name, this.durationMs, this.width, this.height, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _VideoStartUploadInput({required this.sizeBytes, required this.mimeType, this.name, this.durationMs, this.width, this.height,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _VideoStartUploadInput.fromJson(Map<String, dynamic> json) => _$VideoStartUploadInputFromJson(json);
 
 /// Exact byte size of the complete upload-ready video file before it is split into parts.
@@ -259,16 +265,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _VideoStartUploadInput&&(identical(other.sizeBytes, sizeBytes) || other.sizeBytes == sizeBytes)&&(identical(other.mimeType, mimeType) || other.mimeType == mimeType)&&(identical(other.name, name) || other.name == name)&&(identical(other.durationMs, durationMs) || other.durationMs == durationMs)&&(identical(other.width, width) || other.width == width)&&(identical(other.height, height) || other.height == height)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _VideoStartUploadInput&&(identical(other.sizeBytes, sizeBytes) || other.sizeBytes == sizeBytes)&&(identical(other.mimeType, mimeType) || other.mimeType == mimeType)&&(identical(other.name, name) || other.name == name)&&(identical(other.durationMs, durationMs) || other.durationMs == durationMs)&&(identical(other.width, width) || other.width == width)&&(identical(other.height, height) || other.height == height)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,sizeBytes,mimeType,name,durationMs,width,height,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,sizeBytes,mimeType,name,durationMs,width,height,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'VideoStartUploadInput(sizeBytes: $sizeBytes, mimeType: $mimeType, name: $name, durationMs: $durationMs, width: $width, height: $height, \$unknown: ${$unknown})';
+    return 'VideoStartUploadInput(sizeBytes: $sizeBytes, mimeType: $mimeType, name: $name, durationMs: $durationMs, width: $width, height: $height, \$unknown: ${$unknown})';
 }
 
 

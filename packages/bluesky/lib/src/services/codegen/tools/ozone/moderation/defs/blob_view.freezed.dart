@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'blob_view.dart';
@@ -9,6 +9,7 @@ part of 'blob_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $BlobViewCopyWith<BlobView> get copyWith => _$BlobViewCopyWithImpl<BlobView>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BlobView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.mimeType, mimeType) || other.mimeType == mimeType)&&(identical(other.size, size) || other.size == size)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.details, details) || other.details == details)&&(identical(other.moderation, moderation) || other.moderation == moderation)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as BlobView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is BlobView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.mimeType, _this.mimeType) || other.mimeType == _this.mimeType)&&(identical(other.size, _this.size) || other.size == _this.size)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.details, _this.details) || other.details == _this.details)&&(identical(other.moderation, _this.moderation) || other.moderation == _this.moderation)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,cid,mimeType,size,createdAt,details,moderation,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as BlobView;
+  return Object.hash(runtimeType,_this.$type,_this.cid,_this.mimeType,_this.size,_this.createdAt,_this.details,_this.moderation,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'BlobView(\$type: ${$type}, cid: $cid, mimeType: $mimeType, size: $size, createdAt: $createdAt, details: $details, moderation: $moderation, \$unknown: ${$unknown})';
+  final _this = this as BlobView;
+  return 'BlobView(\$type: ${_this.$type}, cid: ${_this.cid}, mimeType: ${_this.mimeType}, size: ${_this.size}, createdAt: ${_this.createdAt}, details: ${_this.details}, moderation: ${_this.moderation}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$BlobViewCopyWithImpl<$Res>
 /// Create a copy of BlobView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? cid = null,Object? mimeType = null,Object? size = null,Object? createdAt = null,Object? details = freezed,Object? moderation = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(BlobView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,cid: null == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
 as String,mimeType: null == mimeType ? _self.mimeType : mimeType // ignore: cast_nullable_to_non_nullable
@@ -240,7 +246,7 @@ return $default(_that.$type,_that.cid,_that.mimeType,_that.size,_that.createdAt,
 
 @JsonSerializable(includeIfNull: false)
 class _BlobView implements BlobView {
-  const _BlobView({this.$type = 'tools.ozone.moderation.defs#blobView', required this.cid, required this.mimeType, required this.size, @JsonKey(toJson: iso8601) required this.createdAt, @UBlobViewDetailsConverter() this.details, @ModerationConverter() this.moderation, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _BlobView({this.$type = 'tools.ozone.moderation.defs#blobView', required this.cid, required this.mimeType, required this.size, @JsonKey(toJson: iso8601) required this.createdAt, @UBlobViewDetailsConverter() this.details, @ModerationConverter() this.moderation,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _BlobView.fromJson(Map<String, dynamic> json) => _$BlobViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -273,16 +279,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _BlobView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.mimeType, mimeType) || other.mimeType == mimeType)&&(identical(other.size, size) || other.size == size)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.details, details) || other.details == details)&&(identical(other.moderation, moderation) || other.moderation == moderation)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _BlobView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.mimeType, mimeType) || other.mimeType == mimeType)&&(identical(other.size, size) || other.size == size)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.details, details) || other.details == details)&&(identical(other.moderation, moderation) || other.moderation == moderation)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,cid,mimeType,size,createdAt,details,moderation,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,cid,mimeType,size,createdAt,details,moderation,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'BlobView(\$type: ${$type}, cid: $cid, mimeType: $mimeType, size: $size, createdAt: $createdAt, details: $details, moderation: $moderation, \$unknown: ${$unknown})';
+    return 'BlobView(\$type: ${$type}, cid: $cid, mimeType: $mimeType, size: $size, createdAt: $createdAt, details: $details, moderation: $moderation, \$unknown: ${$unknown})';
 }
 
 

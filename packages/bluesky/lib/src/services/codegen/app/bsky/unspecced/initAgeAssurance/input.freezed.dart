@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $UnspeccedInitAgeAssuranceInputCopyWith<UnspeccedInitAgeAssuranceInput> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedInitAgeAssuranceInput&&(identical(other.email, email) || other.email == email)&&(identical(other.language, language) || other.language == language)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as UnspeccedInitAgeAssuranceInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedInitAgeAssuranceInput&&(identical(other.email, _this.email) || other.email == _this.email)&&(identical(other.language, _this.language) || other.language == _this.language)&&(identical(other.countryCode, _this.countryCode) || other.countryCode == _this.countryCode)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,email,language,countryCode,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as UnspeccedInitAgeAssuranceInput;
+  return Object.hash(runtimeType,_this.email,_this.language,_this.countryCode,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedInitAgeAssuranceInput(email: $email, language: $language, countryCode: $countryCode, \$unknown: ${$unknown})';
+  final _this = this as UnspeccedInitAgeAssuranceInput;
+  return 'UnspeccedInitAgeAssuranceInput(email: ${_this.email}, language: ${_this.language}, countryCode: ${_this.countryCode}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$UnspeccedInitAgeAssuranceInputCopyWithImpl<$Res>
 /// Create a copy of UnspeccedInitAgeAssuranceInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? email = null,Object? language = null,Object? countryCode = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UnspeccedInitAgeAssuranceInput(
 email: null == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
 as String,language: null == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
 as String,countryCode: null == countryCode ? _self.countryCode : countryCode // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.email,_that.language,_that.countryCode,_that.$unknown);cas
 
 @JsonSerializable(includeIfNull: false)
 class _UnspeccedInitAgeAssuranceInput implements UnspeccedInitAgeAssuranceInput {
-  const _UnspeccedInitAgeAssuranceInput({required this.email, required this.language, required this.countryCode, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _UnspeccedInitAgeAssuranceInput({required this.email, required this.language, required this.countryCode,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _UnspeccedInitAgeAssuranceInput.fromJson(Map<String, dynamic> json) => _$UnspeccedInitAgeAssuranceInputFromJson(json);
 
 /// The user's email address to receive assurance instructions.
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedInitAgeAssuranceInput&&(identical(other.email, email) || other.email == email)&&(identical(other.language, language) || other.language == language)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedInitAgeAssuranceInput&&(identical(other.email, email) || other.email == email)&&(identical(other.language, language) || other.language == language)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,email,language,countryCode,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,email,language,countryCode,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedInitAgeAssuranceInput(email: $email, language: $language, countryCode: $countryCode, \$unknown: ${$unknown})';
+    return 'UnspeccedInitAgeAssuranceInput(email: $email, language: $language, countryCode: $countryCode, \$unknown: ${$unknown})';
 }
 
 

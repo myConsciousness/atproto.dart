@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $QueueListQueuesInputCopyWith<QueueListQueuesInput> get copyWith => _$QueueListQ
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is QueueListQueuesInput&&(identical(other.enabled, enabled) || other.enabled == enabled)&&(identical(other.subjectType, subjectType) || other.subjectType == subjectType)&&(identical(other.collection, collection) || other.collection == collection)&&const DeepCollectionEquality().equals(other.reportTypes, reportTypes)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as QueueListQueuesInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is QueueListQueuesInput&&(identical(other.enabled, _this.enabled) || other.enabled == _this.enabled)&&(identical(other.subjectType, _this.subjectType) || other.subjectType == _this.subjectType)&&(identical(other.collection, _this.collection) || other.collection == _this.collection)&&const DeepCollectionEquality().equals(other.reportTypes, _this.reportTypes)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,enabled,subjectType,collection,const DeepCollectionEquality().hash(reportTypes),limit,cursor,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as QueueListQueuesInput;
+  return Object.hash(runtimeType,_this.enabled,_this.subjectType,_this.collection,const DeepCollectionEquality().hash(_this.reportTypes),_this.limit,_this.cursor,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'QueueListQueuesInput(enabled: $enabled, subjectType: $subjectType, collection: $collection, reportTypes: $reportTypes, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+  final _this = this as QueueListQueuesInput;
+  return 'QueueListQueuesInput(enabled: ${_this.enabled}, subjectType: ${_this.subjectType}, collection: ${_this.collection}, reportTypes: ${_this.reportTypes}, limit: ${_this.limit}, cursor: ${_this.cursor}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$QueueListQueuesInputCopyWithImpl<$Res>
 /// Create a copy of QueueListQueuesInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? enabled = freezed,Object? subjectType = freezed,Object? collection = freezed,Object? reportTypes = freezed,Object? limit = null,Object? cursor = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(QueueListQueuesInput(
 enabled: freezed == enabled ? _self.enabled : enabled // ignore: cast_nullable_to_non_nullable
 as bool?,subjectType: freezed == subjectType ? _self.subjectType : subjectType // ignore: cast_nullable_to_non_nullable
 as String?,collection: freezed == collection ? _self.collection : collection // ignore: cast_nullable_to_non_nullable
@@ -218,7 +224,7 @@ return $default(_that.enabled,_that.subjectType,_that.collection,_that.reportTyp
 
 @JsonSerializable(includeIfNull: false)
 class _QueueListQueuesInput implements QueueListQueuesInput {
-  const _QueueListQueuesInput({this.enabled, this.subjectType, this.collection, final  List<String>? reportTypes, this.limit = 50, this.cursor, final  Map<String, dynamic>? $unknown}): _reportTypes = reportTypes,_$unknown = $unknown;
+  const _QueueListQueuesInput({this.enabled, this.subjectType, this.collection,  List<String>? reportTypes, this.limit = 50, this.cursor,  Map<String, dynamic>? $unknown}): _reportTypes = reportTypes,_$unknown = $unknown;
   factory _QueueListQueuesInput.fromJson(Map<String, dynamic> json) => _$QueueListQueuesInputFromJson(json);
 
 /// Filter by enabled status. If not specified, returns all queues.
@@ -261,16 +267,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _QueueListQueuesInput&&(identical(other.enabled, enabled) || other.enabled == enabled)&&(identical(other.subjectType, subjectType) || other.subjectType == subjectType)&&(identical(other.collection, collection) || other.collection == collection)&&const DeepCollectionEquality().equals(other._reportTypes, _reportTypes)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _QueueListQueuesInput&&(identical(other.enabled, enabled) || other.enabled == enabled)&&(identical(other.subjectType, subjectType) || other.subjectType == subjectType)&&(identical(other.collection, collection) || other.collection == collection)&&const DeepCollectionEquality().equals(other.reportTypes, _reportTypes)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,enabled,subjectType,collection,const DeepCollectionEquality().hash(_reportTypes),limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,enabled,subjectType,collection,const DeepCollectionEquality().hash(_reportTypes),limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'QueueListQueuesInput(enabled: $enabled, subjectType: $subjectType, collection: $collection, reportTypes: $reportTypes, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+    return 'QueueListQueuesInput(enabled: $enabled, subjectType: $subjectType, collection: $collection, reportTypes: $reportTypes, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $EmbedGetEmbedExternalViewOutputCopyWith<EmbedGetEmbedExternalViewOutput> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedGetEmbedExternalViewOutput&&(identical(other.view, view) || other.view == view)&&(identical(other.data, data) || other.data == data)&&const DeepCollectionEquality().equals(other.associatedRefs, associatedRefs)&&const DeepCollectionEquality().equals(other.associatedRecords, associatedRecords)&&const DeepCollectionEquality().equals(other.unverifiedAssociatedRefs, unverifiedAssociatedRefs)&&const DeepCollectionEquality().equals(other.unverifiedAssociatedRecords, unverifiedAssociatedRecords)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EmbedGetEmbedExternalViewOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedGetEmbedExternalViewOutput&&(identical(other.view, _this.view) || other.view == _this.view)&&(identical(other.data, _this.data) || other.data == _this.data)&&const DeepCollectionEquality().equals(other.associatedRefs, _this.associatedRefs)&&const DeepCollectionEquality().equals(other.associatedRecords, _this.associatedRecords)&&const DeepCollectionEquality().equals(other.unverifiedAssociatedRefs, _this.unverifiedAssociatedRefs)&&const DeepCollectionEquality().equals(other.unverifiedAssociatedRecords, _this.unverifiedAssociatedRecords)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,view,data,const DeepCollectionEquality().hash(associatedRefs),const DeepCollectionEquality().hash(associatedRecords),const DeepCollectionEquality().hash(unverifiedAssociatedRefs),const DeepCollectionEquality().hash(unverifiedAssociatedRecords),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EmbedGetEmbedExternalViewOutput;
+  return Object.hash(runtimeType,_this.view,_this.data,const DeepCollectionEquality().hash(_this.associatedRefs),const DeepCollectionEquality().hash(_this.associatedRecords),const DeepCollectionEquality().hash(_this.unverifiedAssociatedRefs),const DeepCollectionEquality().hash(_this.unverifiedAssociatedRecords),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedGetEmbedExternalViewOutput(view: $view, data: $data, associatedRefs: $associatedRefs, associatedRecords: $associatedRecords, unverifiedAssociatedRefs: $unverifiedAssociatedRefs, unverifiedAssociatedRecords: $unverifiedAssociatedRecords, \$unknown: ${$unknown})';
+  final _this = this as EmbedGetEmbedExternalViewOutput;
+  return 'EmbedGetEmbedExternalViewOutput(view: ${_this.view}, data: ${_this.data}, associatedRefs: ${_this.associatedRefs}, associatedRecords: ${_this.associatedRecords}, unverifiedAssociatedRefs: ${_this.unverifiedAssociatedRefs}, unverifiedAssociatedRecords: ${_this.unverifiedAssociatedRecords}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$EmbedGetEmbedExternalViewOutputCopyWithImpl<$Res>
 /// Create a copy of EmbedGetEmbedExternalViewOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? view = freezed,Object? data = freezed,Object? associatedRefs = freezed,Object? associatedRecords = freezed,Object? unverifiedAssociatedRefs = freezed,Object? unverifiedAssociatedRecords = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EmbedGetEmbedExternalViewOutput(
 view: freezed == view ? _self.view : view // ignore: cast_nullable_to_non_nullable
 as EmbedExternalView?,data: freezed == data ? _self.data : data // ignore: cast_nullable_to_non_nullable
 as UEmbedGetEmbedExternalViewData?,associatedRefs: freezed == associatedRefs ? _self.associatedRefs : associatedRefs // ignore: cast_nullable_to_non_nullable
@@ -240,7 +246,7 @@ return $default(_that.view,_that.data,_that.associatedRefs,_that.associatedRecor
 
 @JsonSerializable(includeIfNull: false)
 class _EmbedGetEmbedExternalViewOutput implements EmbedGetEmbedExternalViewOutput {
-  const _EmbedGetEmbedExternalViewOutput({@EmbedExternalViewConverter() this.view, @UEmbedGetEmbedExternalViewDataConverter() this.data, @RepoStrongRefConverter() final  List<RepoStrongRef>? associatedRefs, final  List<Map<String, dynamic>>? associatedRecords, @RepoStrongRefConverter() final  List<RepoStrongRef>? unverifiedAssociatedRefs, final  List<Map<String, dynamic>>? unverifiedAssociatedRecords, final  Map<String, dynamic>? $unknown}): _associatedRefs = associatedRefs,_associatedRecords = associatedRecords,_unverifiedAssociatedRefs = unverifiedAssociatedRefs,_unverifiedAssociatedRecords = unverifiedAssociatedRecords,_$unknown = $unknown;
+  const _EmbedGetEmbedExternalViewOutput({@EmbedExternalViewConverter() this.view, @UEmbedGetEmbedExternalViewDataConverter() this.data, @RepoStrongRefConverter()  List<RepoStrongRef>? associatedRefs,  List<Map<String, dynamic>>? associatedRecords, @RepoStrongRefConverter()  List<RepoStrongRef>? unverifiedAssociatedRefs,  List<Map<String, dynamic>>? unverifiedAssociatedRecords,  Map<String, dynamic>? $unknown}): _associatedRefs = associatedRefs,_associatedRecords = associatedRecords,_unverifiedAssociatedRefs = unverifiedAssociatedRefs,_unverifiedAssociatedRecords = unverifiedAssociatedRecords,_$unknown = $unknown;
   factory _EmbedGetEmbedExternalViewOutput.fromJson(Map<String, dynamic> json) => _$EmbedGetEmbedExternalViewOutputFromJson(json);
 
 /// Legacy hydrated view of the embed, returned for Standard.site records only. Present only when validation passed and the records supply enough information to populate the required `viewExternal` fields.
@@ -305,16 +311,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedGetEmbedExternalViewOutput&&(identical(other.view, view) || other.view == view)&&(identical(other.data, data) || other.data == data)&&const DeepCollectionEquality().equals(other._associatedRefs, _associatedRefs)&&const DeepCollectionEquality().equals(other._associatedRecords, _associatedRecords)&&const DeepCollectionEquality().equals(other._unverifiedAssociatedRefs, _unverifiedAssociatedRefs)&&const DeepCollectionEquality().equals(other._unverifiedAssociatedRecords, _unverifiedAssociatedRecords)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedGetEmbedExternalViewOutput&&(identical(other.view, view) || other.view == view)&&(identical(other.data, data) || other.data == data)&&const DeepCollectionEquality().equals(other.associatedRefs, _associatedRefs)&&const DeepCollectionEquality().equals(other.associatedRecords, _associatedRecords)&&const DeepCollectionEquality().equals(other.unverifiedAssociatedRefs, _unverifiedAssociatedRefs)&&const DeepCollectionEquality().equals(other.unverifiedAssociatedRecords, _unverifiedAssociatedRecords)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,view,data,const DeepCollectionEquality().hash(_associatedRefs),const DeepCollectionEquality().hash(_associatedRecords),const DeepCollectionEquality().hash(_unverifiedAssociatedRefs),const DeepCollectionEquality().hash(_unverifiedAssociatedRecords),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,view,data,const DeepCollectionEquality().hash(_associatedRefs),const DeepCollectionEquality().hash(_associatedRecords),const DeepCollectionEquality().hash(_unverifiedAssociatedRefs),const DeepCollectionEquality().hash(_unverifiedAssociatedRecords),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedGetEmbedExternalViewOutput(view: $view, data: $data, associatedRefs: $associatedRefs, associatedRecords: $associatedRecords, unverifiedAssociatedRefs: $unverifiedAssociatedRefs, unverifiedAssociatedRecords: $unverifiedAssociatedRecords, \$unknown: ${$unknown})';
+    return 'EmbedGetEmbedExternalViewOutput(view: $view, data: $data, associatedRefs: $associatedRefs, associatedRecords: $associatedRecords, unverifiedAssociatedRefs: $unverifiedAssociatedRefs, unverifiedAssociatedRecords: $unverifiedAssociatedRecords, \$unknown: ${$unknown})';
 }
 
 

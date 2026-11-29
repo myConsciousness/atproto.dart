@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'account_hosting.dart';
@@ -9,6 +9,7 @@ part of 'account_hosting.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $AccountHostingCopyWith<AccountHosting> get copyWith => _$AccountHostingCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountHosting&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.status, status) || other.status == status)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.deletedAt, deletedAt) || other.deletedAt == deletedAt)&&(identical(other.deactivatedAt, deactivatedAt) || other.deactivatedAt == deactivatedAt)&&(identical(other.reactivatedAt, reactivatedAt) || other.reactivatedAt == reactivatedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AccountHosting;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountHosting&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.deletedAt, _this.deletedAt) || other.deletedAt == _this.deletedAt)&&(identical(other.deactivatedAt, _this.deactivatedAt) || other.deactivatedAt == _this.deactivatedAt)&&(identical(other.reactivatedAt, _this.reactivatedAt) || other.reactivatedAt == _this.reactivatedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,status,updatedAt,createdAt,deletedAt,deactivatedAt,reactivatedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AccountHosting;
+  return Object.hash(runtimeType,_this.$type,_this.status,_this.updatedAt,_this.createdAt,_this.deletedAt,_this.deactivatedAt,_this.reactivatedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AccountHosting(\$type: ${$type}, status: $status, updatedAt: $updatedAt, createdAt: $createdAt, deletedAt: $deletedAt, deactivatedAt: $deactivatedAt, reactivatedAt: $reactivatedAt, \$unknown: ${$unknown})';
+  final _this = this as AccountHosting;
+  return 'AccountHosting(\$type: ${_this.$type}, status: ${_this.status}, updatedAt: ${_this.updatedAt}, createdAt: ${_this.createdAt}, deletedAt: ${_this.deletedAt}, deactivatedAt: ${_this.deactivatedAt}, reactivatedAt: ${_this.reactivatedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$AccountHostingCopyWithImpl<$Res>
 /// Create a copy of AccountHosting
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? status = null,Object? updatedAt = freezed,Object? createdAt = freezed,Object? deletedAt = freezed,Object? deactivatedAt = freezed,Object? reactivatedAt = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AccountHosting(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
 as AccountHostingStatus,updatedAt: freezed == updatedAt ? _self.updatedAt : updatedAt // ignore: cast_nullable_to_non_nullable
@@ -225,7 +231,7 @@ return $default(_that.$type,_that.status,_that.updatedAt,_that.createdAt,_that.d
 
 @JsonSerializable(includeIfNull: false)
 class _AccountHosting implements AccountHosting {
-  const _AccountHosting({this.$type = 'tools.ozone.moderation.defs#accountHosting', @AccountHostingStatusConverter() required this.status, @JsonKey(toJson: iso8601) this.updatedAt, @JsonKey(toJson: iso8601) this.createdAt, @JsonKey(toJson: iso8601) this.deletedAt, @JsonKey(toJson: iso8601) this.deactivatedAt, @JsonKey(toJson: iso8601) this.reactivatedAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AccountHosting({this.$type = 'tools.ozone.moderation.defs#accountHosting', @AccountHostingStatusConverter() required this.status, @JsonKey(toJson: iso8601) this.updatedAt, @JsonKey(toJson: iso8601) this.createdAt, @JsonKey(toJson: iso8601) this.deletedAt, @JsonKey(toJson: iso8601) this.deactivatedAt, @JsonKey(toJson: iso8601) this.reactivatedAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AccountHosting.fromJson(Map<String, dynamic> json) => _$AccountHostingFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -258,16 +264,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AccountHosting&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.status, status) || other.status == status)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.deletedAt, deletedAt) || other.deletedAt == deletedAt)&&(identical(other.deactivatedAt, deactivatedAt) || other.deactivatedAt == deactivatedAt)&&(identical(other.reactivatedAt, reactivatedAt) || other.reactivatedAt == reactivatedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AccountHosting&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.status, status) || other.status == status)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.deletedAt, deletedAt) || other.deletedAt == deletedAt)&&(identical(other.deactivatedAt, deactivatedAt) || other.deactivatedAt == deactivatedAt)&&(identical(other.reactivatedAt, reactivatedAt) || other.reactivatedAt == reactivatedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,status,updatedAt,createdAt,deletedAt,deactivatedAt,reactivatedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,status,updatedAt,createdAt,deletedAt,deactivatedAt,reactivatedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AccountHosting(\$type: ${$type}, status: $status, updatedAt: $updatedAt, createdAt: $createdAt, deletedAt: $deletedAt, deactivatedAt: $deactivatedAt, reactivatedAt: $reactivatedAt, \$unknown: ${$unknown})';
+    return 'AccountHosting(\$type: ${$type}, status: $status, updatedAt: $updatedAt, createdAt: $createdAt, deletedAt: $deletedAt, deactivatedAt: $deactivatedAt, reactivatedAt: $reactivatedAt, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'system_message_data_unlock_convo.dart';
@@ -9,6 +9,7 @@ part of 'system_message_data_unlock_convo.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $SystemMessageDataUnlockConvoCopyWith<SystemMessageDataUnlockConvo> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SystemMessageDataUnlockConvo&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.unlockedBy, unlockedBy) || other.unlockedBy == unlockedBy)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SystemMessageDataUnlockConvo;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SystemMessageDataUnlockConvo&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.unlockedBy, _this.unlockedBy) || other.unlockedBy == _this.unlockedBy)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,unlockedBy,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SystemMessageDataUnlockConvo;
+  return Object.hash(runtimeType,_this.$type,_this.unlockedBy,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SystemMessageDataUnlockConvo(\$type: ${$type}, unlockedBy: $unlockedBy, \$unknown: ${$unknown})';
+  final _this = this as SystemMessageDataUnlockConvo;
+  return 'SystemMessageDataUnlockConvo(\$type: ${_this.$type}, unlockedBy: ${_this.unlockedBy}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$SystemMessageDataUnlockConvoCopyWithImpl<$Res>
 /// Create a copy of SystemMessageDataUnlockConvo
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? unlockedBy = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SystemMessageDataUnlockConvo(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,unlockedBy: null == unlockedBy ? _self.unlockedBy : unlockedBy // ignore: cast_nullable_to_non_nullable
 as SystemMessageReferredUser,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -221,7 +227,7 @@ return $default(_that.$type,_that.unlockedBy,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _SystemMessageDataUnlockConvo implements SystemMessageDataUnlockConvo {
-  const _SystemMessageDataUnlockConvo({this.$type = 'chat.bsky.convo.defs#systemMessageDataUnlockConvo', @SystemMessageReferredUserConverter() required this.unlockedBy, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SystemMessageDataUnlockConvo({this.$type = 'chat.bsky.convo.defs#systemMessageDataUnlockConvo', @SystemMessageReferredUserConverter() required this.unlockedBy,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SystemMessageDataUnlockConvo.fromJson(Map<String, dynamic> json) => _$SystemMessageDataUnlockConvoFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -250,16 +256,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SystemMessageDataUnlockConvo&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.unlockedBy, unlockedBy) || other.unlockedBy == unlockedBy)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SystemMessageDataUnlockConvo&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.unlockedBy, unlockedBy) || other.unlockedBy == unlockedBy)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,unlockedBy,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,unlockedBy,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SystemMessageDataUnlockConvo(\$type: ${$type}, unlockedBy: $unlockedBy, \$unknown: ${$unknown})';
+    return 'SystemMessageDataUnlockConvo(\$type: ${$type}, unlockedBy: $unlockedBy, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_object_property.dart';
@@ -9,6 +9,7 @@ part of 'lex_object_property.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$LexObjectProperty {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexObjectProperty&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as LexObjectProperty;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexObjectProperty&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as LexObjectProperty;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'LexObjectProperty(data: $data)';
+  final _this = this as LexObjectProperty;
+  return 'LexObjectProperty(data: ${_this.data})';
 }
 
 
@@ -208,16 +214,18 @@ $ULexObjectPropertyRefVariantCopyWith<ULexObjectPropertyRefVariant> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexObjectPropertyRefVariant&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexObjectPropertyRefVariant&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexObjectProperty.refVariant(data: $data)';
+    return 'LexObjectProperty.refVariant(data: $data)';
 }
 
 
@@ -283,16 +291,18 @@ $ULexObjectPropertyIpldCopyWith<ULexObjectPropertyIpld> get copyWith => _$ULexOb
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexObjectPropertyIpld&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexObjectPropertyIpld&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexObjectProperty.ipld(data: $data)';
+    return 'LexObjectProperty.ipld(data: $data)';
 }
 
 
@@ -358,16 +368,18 @@ $ULexObjectPropertyArrayCopyWith<ULexObjectPropertyArray> get copyWith => _$ULex
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexObjectPropertyArray&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexObjectPropertyArray&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexObjectProperty.array(data: $data)';
+    return 'LexObjectProperty.array(data: $data)';
 }
 
 
@@ -433,16 +445,18 @@ $ULexObjectPropertyBlobCopyWith<ULexObjectPropertyBlob> get copyWith => _$ULexOb
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexObjectPropertyBlob&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexObjectPropertyBlob&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexObjectProperty.blob(data: $data)';
+    return 'LexObjectProperty.blob(data: $data)';
 }
 
 
@@ -508,16 +522,18 @@ $ULexObjectPropertyPrimitiveCopyWith<ULexObjectPropertyPrimitive> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexObjectPropertyPrimitive&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexObjectPropertyPrimitive&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexObjectProperty.primitive(data: $data)';
+    return 'LexObjectProperty.primitive(data: $data)';
 }
 
 

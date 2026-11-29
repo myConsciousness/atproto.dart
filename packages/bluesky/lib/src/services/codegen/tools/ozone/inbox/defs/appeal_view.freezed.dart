@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'appeal_view.dart';
@@ -9,6 +9,7 @@ part of 'appeal_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $AppealViewCopyWith<AppealView> get copyWith => _$AppealViewCopyWithImpl<AppealV
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AppealView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.state, state) || other.state == state)&&(identical(other.appealedAt, appealedAt) || other.appealedAt == appealedAt)&&(identical(other.resolvedAt, resolvedAt) || other.resolvedAt == resolvedAt)&&(identical(other.outcome, outcome) || other.outcome == outcome)&&(identical(other.appealableUntil, appealableUntil) || other.appealableUntil == appealableUntil)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AppealView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AppealView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.state, _this.state) || other.state == _this.state)&&(identical(other.appealedAt, _this.appealedAt) || other.appealedAt == _this.appealedAt)&&(identical(other.resolvedAt, _this.resolvedAt) || other.resolvedAt == _this.resolvedAt)&&(identical(other.outcome, _this.outcome) || other.outcome == _this.outcome)&&(identical(other.appealableUntil, _this.appealableUntil) || other.appealableUntil == _this.appealableUntil)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,state,appealedAt,resolvedAt,outcome,appealableUntil,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AppealView;
+  return Object.hash(runtimeType,_this.$type,_this.state,_this.appealedAt,_this.resolvedAt,_this.outcome,_this.appealableUntil,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AppealView(\$type: ${$type}, state: $state, appealedAt: $appealedAt, resolvedAt: $resolvedAt, outcome: $outcome, appealableUntil: $appealableUntil, \$unknown: ${$unknown})';
+  final _this = this as AppealView;
+  return 'AppealView(\$type: ${_this.$type}, state: ${_this.state}, appealedAt: ${_this.appealedAt}, resolvedAt: ${_this.resolvedAt}, outcome: ${_this.outcome}, appealableUntil: ${_this.appealableUntil}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$AppealViewCopyWithImpl<$Res>
 /// Create a copy of AppealView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? state = null,Object? appealedAt = freezed,Object? resolvedAt = freezed,Object? outcome = freezed,Object? appealableUntil = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AppealView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,state: null == state ? _self.state : state // ignore: cast_nullable_to_non_nullable
 as AppealViewState,appealedAt: freezed == appealedAt ? _self.appealedAt : appealedAt // ignore: cast_nullable_to_non_nullable
@@ -238,7 +244,7 @@ return $default(_that.$type,_that.state,_that.appealedAt,_that.resolvedAt,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _AppealView implements AppealView {
-  const _AppealView({this.$type = 'tools.ozone.inbox.defs#appealView', @AppealViewStateConverter() required this.state, @JsonKey(toJson: iso8601) this.appealedAt, @JsonKey(toJson: iso8601) this.resolvedAt, @AppealViewOutcomeConverter() this.outcome, @JsonKey(toJson: iso8601) this.appealableUntil, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AppealView({this.$type = 'tools.ozone.inbox.defs#appealView', @AppealViewStateConverter() required this.state, @JsonKey(toJson: iso8601) this.appealedAt, @JsonKey(toJson: iso8601) this.resolvedAt, @AppealViewOutcomeConverter() this.outcome, @JsonKey(toJson: iso8601) this.appealableUntil,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AppealView.fromJson(Map<String, dynamic> json) => _$AppealViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -272,16 +278,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AppealView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.state, state) || other.state == state)&&(identical(other.appealedAt, appealedAt) || other.appealedAt == appealedAt)&&(identical(other.resolvedAt, resolvedAt) || other.resolvedAt == resolvedAt)&&(identical(other.outcome, outcome) || other.outcome == outcome)&&(identical(other.appealableUntil, appealableUntil) || other.appealableUntil == appealableUntil)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AppealView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.state, state) || other.state == state)&&(identical(other.appealedAt, appealedAt) || other.appealedAt == appealedAt)&&(identical(other.resolvedAt, resolvedAt) || other.resolvedAt == resolvedAt)&&(identical(other.outcome, outcome) || other.outcome == outcome)&&(identical(other.appealableUntil, appealableUntil) || other.appealableUntil == appealableUntil)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,state,appealedAt,resolvedAt,outcome,appealableUntil,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,state,appealedAt,resolvedAt,outcome,appealableUntil,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AppealView(\$type: ${$type}, state: $state, appealedAt: $appealedAt, resolvedAt: $resolvedAt, outcome: $outcome, appealableUntil: $appealableUntil, \$unknown: ${$unknown})';
+    return 'AppealView(\$type: ${$type}, state: $state, appealedAt: $appealedAt, resolvedAt: $resolvedAt, outcome: $outcome, appealableUntil: $appealableUntil, \$unknown: ${$unknown})';
 }
 
 

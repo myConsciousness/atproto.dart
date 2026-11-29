@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_string.dart';
@@ -9,6 +9,7 @@ part of 'lex_string.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LexStringCopyWith<LexString> get copyWith => _$LexStringCopyWithImpl<LexString>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexString&&(identical(other.type, type) || other.type == type)&&(identical(other.format, format) || other.format == format)&&(identical(other.description, description) || other.description == description)&&(identical(other.defaultValue, defaultValue) || other.defaultValue == defaultValue)&&(identical(other.minLength, minLength) || other.minLength == minLength)&&(identical(other.maxLength, maxLength) || other.maxLength == maxLength)&&(identical(other.minGraphemes, minGraphemes) || other.minGraphemes == minGraphemes)&&(identical(other.maxGraphemes, maxGraphemes) || other.maxGraphemes == maxGraphemes)&&const DeepCollectionEquality().equals(other.enumValues, enumValues)&&(identical(other.constValue, constValue) || other.constValue == constValue)&&const DeepCollectionEquality().equals(other.knownValues, knownValues));
+  final _this = this as LexString;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexString&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.format, _this.format) || other.format == _this.format)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.defaultValue, _this.defaultValue) || other.defaultValue == _this.defaultValue)&&(identical(other.minLength, _this.minLength) || other.minLength == _this.minLength)&&(identical(other.maxLength, _this.maxLength) || other.maxLength == _this.maxLength)&&(identical(other.minGraphemes, _this.minGraphemes) || other.minGraphemes == _this.minGraphemes)&&(identical(other.maxGraphemes, _this.maxGraphemes) || other.maxGraphemes == _this.maxGraphemes)&&const DeepCollectionEquality().equals(other.enumValues, _this.enumValues)&&(identical(other.constValue, _this.constValue) || other.constValue == _this.constValue)&&const DeepCollectionEquality().equals(other.knownValues, _this.knownValues));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,format,description,defaultValue,minLength,maxLength,minGraphemes,maxGraphemes,const DeepCollectionEquality().hash(enumValues),constValue,const DeepCollectionEquality().hash(knownValues));
+int get hashCode {
+  final _this = this as LexString;
+  return Object.hash(runtimeType,_this.type,_this.format,_this.description,_this.defaultValue,_this.minLength,_this.maxLength,_this.minGraphemes,_this.maxGraphemes,const DeepCollectionEquality().hash(_this.enumValues),_this.constValue,const DeepCollectionEquality().hash(_this.knownValues));
+}
 
 @override
 String toString() {
-  return 'LexString(type: $type, format: $format, description: $description, defaultValue: $defaultValue, minLength: $minLength, maxLength: $maxLength, minGraphemes: $minGraphemes, maxGraphemes: $maxGraphemes, enumValues: $enumValues, constValue: $constValue, knownValues: $knownValues)';
+  final _this = this as LexString;
+  return 'LexString(type: ${_this.type}, format: ${_this.format}, description: ${_this.description}, defaultValue: ${_this.defaultValue}, minLength: ${_this.minLength}, maxLength: ${_this.maxLength}, minGraphemes: ${_this.minGraphemes}, maxGraphemes: ${_this.maxGraphemes}, enumValues: ${_this.enumValues}, constValue: ${_this.constValue}, knownValues: ${_this.knownValues})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LexStringCopyWithImpl<$Res>
 /// Create a copy of LexString
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? type = null,Object? format = freezed,Object? description = freezed,Object? defaultValue = freezed,Object? minLength = freezed,Object? maxLength = freezed,Object? minGraphemes = freezed,Object? maxGraphemes = freezed,Object? enumValues = freezed,Object? constValue = freezed,Object? knownValues = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LexString(
 type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as String,format: freezed == format ? _self.format : format // ignore: cast_nullable_to_non_nullable
 as LexStringFormat?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
@@ -219,7 +225,7 @@ return $default(_that.type,_that.format,_that.description,_that.defaultValue,_th
 
 @JsonSerializable(includeIfNull: false)
 class _LexString implements LexString {
-  const _LexString({this.type = 'string', @JsonKey(unknownEnumValue: LexStringFormat.unknown) this.format, this.description, @JsonKey(name: 'default') this.defaultValue, this.minLength, this.maxLength, this.minGraphemes, this.maxGraphemes, @JsonKey(name: 'enum') final  List<String>? enumValues, @JsonKey(name: 'const') this.constValue, final  List<String>? knownValues}): _enumValues = enumValues,_knownValues = knownValues;
+  const _LexString({this.type = 'string', @JsonKey(unknownEnumValue: LexStringFormat.unknown) this.format, this.description, @JsonKey(name: 'default') this.defaultValue, this.minLength, this.maxLength, this.minGraphemes, this.maxGraphemes, @JsonKey(name: 'enum')  List<String>? enumValues, @JsonKey(name: 'const') this.constValue,  List<String>? knownValues}): _enumValues = enumValues,_knownValues = knownValues;
   factory _LexString.fromJson(Map<String, dynamic> json) => _$LexStringFromJson(json);
 
 @override@JsonKey() final  String type;
@@ -263,16 +269,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexString&&(identical(other.type, type) || other.type == type)&&(identical(other.format, format) || other.format == format)&&(identical(other.description, description) || other.description == description)&&(identical(other.defaultValue, defaultValue) || other.defaultValue == defaultValue)&&(identical(other.minLength, minLength) || other.minLength == minLength)&&(identical(other.maxLength, maxLength) || other.maxLength == maxLength)&&(identical(other.minGraphemes, minGraphemes) || other.minGraphemes == minGraphemes)&&(identical(other.maxGraphemes, maxGraphemes) || other.maxGraphemes == maxGraphemes)&&const DeepCollectionEquality().equals(other._enumValues, _enumValues)&&(identical(other.constValue, constValue) || other.constValue == constValue)&&const DeepCollectionEquality().equals(other._knownValues, _knownValues));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexString&&(identical(other.type, type) || other.type == type)&&(identical(other.format, format) || other.format == format)&&(identical(other.description, description) || other.description == description)&&(identical(other.defaultValue, defaultValue) || other.defaultValue == defaultValue)&&(identical(other.minLength, minLength) || other.minLength == minLength)&&(identical(other.maxLength, maxLength) || other.maxLength == maxLength)&&(identical(other.minGraphemes, minGraphemes) || other.minGraphemes == minGraphemes)&&(identical(other.maxGraphemes, maxGraphemes) || other.maxGraphemes == maxGraphemes)&&const DeepCollectionEquality().equals(other.enumValues, _enumValues)&&(identical(other.constValue, constValue) || other.constValue == constValue)&&const DeepCollectionEquality().equals(other.knownValues, _knownValues));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,format,description,defaultValue,minLength,maxLength,minGraphemes,maxGraphemes,const DeepCollectionEquality().hash(_enumValues),constValue,const DeepCollectionEquality().hash(_knownValues));
+int get hashCode {
+    return Object.hash(runtimeType,type,format,description,defaultValue,minLength,maxLength,minGraphemes,maxGraphemes,const DeepCollectionEquality().hash(_enumValues),constValue,const DeepCollectionEquality().hash(_knownValues));
+}
 
 @override
 String toString() {
-  return 'LexString(type: $type, format: $format, description: $description, defaultValue: $defaultValue, minLength: $minLength, maxLength: $maxLength, minGraphemes: $minGraphemes, maxGraphemes: $maxGraphemes, enumValues: $enumValues, constValue: $constValue, knownValues: $knownValues)';
+    return 'LexString(type: $type, format: $format, description: $description, defaultValue: $defaultValue, minLength: $minLength, maxLength: $maxLength, minGraphemes: $minGraphemes, maxGraphemes: $maxGraphemes, enumValues: $enumValues, constValue: $constValue, knownValues: $knownValues)';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'multi_post_like_via_repost_group.dart';
@@ -9,6 +9,7 @@ part of 'multi_post_like_via_repost_group.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $MultiPostLikeViaRepostGroupCopyWith<MultiPostLikeViaRepostGroup> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MultiPostLikeViaRepostGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other.items, items)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as MultiPostLikeViaRepostGroup;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MultiPostLikeViaRepostGroup&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.actor, _this.actor) || other.actor == _this.actor)&&const DeepCollectionEquality().equals(other.items, _this.items)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,actor,const DeepCollectionEquality().hash(items),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as MultiPostLikeViaRepostGroup;
+  return Object.hash(runtimeType,_this.$type,_this.actor,const DeepCollectionEquality().hash(_this.items),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'MultiPostLikeViaRepostGroup(\$type: ${$type}, actor: $actor, items: $items, \$unknown: ${$unknown})';
+  final _this = this as MultiPostLikeViaRepostGroup;
+  return 'MultiPostLikeViaRepostGroup(\$type: ${_this.$type}, actor: ${_this.actor}, items: ${_this.items}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$MultiPostLikeViaRepostGroupCopyWithImpl<$Res>
 /// Create a copy of MultiPostLikeViaRepostGroup
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? actor = null,Object? items = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(MultiPostLikeViaRepostGroup(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,actor: null == actor ? _self.actor : actor // ignore: cast_nullable_to_non_nullable
 as String,items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.actor,_that.items,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _MultiPostLikeViaRepostGroup implements MultiPostLikeViaRepostGroup {
-  const _MultiPostLikeViaRepostGroup({this.$type = 'app.bsky.notification.getGroupedNotifications#multiPostLikeViaRepostGroup', required this.actor, @MultiPostLikeViaRepostItemConverter() required final  List<MultiPostLikeViaRepostItem> items, final  Map<String, dynamic>? $unknown}): _items = items,_$unknown = $unknown;
+  const _MultiPostLikeViaRepostGroup({this.$type = 'app.bsky.notification.getGroupedNotifications#multiPostLikeViaRepostGroup', required this.actor, @MultiPostLikeViaRepostItemConverter() required  List<MultiPostLikeViaRepostItem> items,  Map<String, dynamic>? $unknown}): _items = items,_$unknown = $unknown;
   factory _MultiPostLikeViaRepostGroup.fromJson(Map<String, dynamic> json) => _$MultiPostLikeViaRepostGroupFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MultiPostLikeViaRepostGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other._items, _items)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MultiPostLikeViaRepostGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other.items, _items)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,actor,const DeepCollectionEquality().hash(_items),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,actor,const DeepCollectionEquality().hash(_items),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'MultiPostLikeViaRepostGroup(\$type: ${$type}, actor: $actor, items: $items, \$unknown: ${$unknown})';
+    return 'MultiPostLikeViaRepostGroup(\$type: ${$type}, actor: $actor, items: $items, \$unknown: ${$unknown})';
 }
 
 

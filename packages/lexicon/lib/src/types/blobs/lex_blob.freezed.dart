@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_blob.dart';
@@ -9,6 +9,7 @@ part of 'lex_blob.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LexBlobCopyWith<LexBlob> get copyWith => _$LexBlobCopyWithImpl<LexBlob>(this as
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexBlob&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.accept, accept)&&(identical(other.maxSize, maxSize) || other.maxSize == maxSize));
+  final _this = this as LexBlob;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexBlob&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.description, _this.description) || other.description == _this.description)&&const DeepCollectionEquality().equals(other.accept, _this.accept)&&(identical(other.maxSize, _this.maxSize) || other.maxSize == _this.maxSize));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,const DeepCollectionEquality().hash(accept),maxSize);
+int get hashCode {
+  final _this = this as LexBlob;
+  return Object.hash(runtimeType,_this.type,_this.description,const DeepCollectionEquality().hash(_this.accept),_this.maxSize);
+}
 
 @override
 String toString() {
-  return 'LexBlob(type: $type, description: $description, accept: $accept, maxSize: $maxSize)';
+  final _this = this as LexBlob;
+  return 'LexBlob(type: ${_this.type}, description: ${_this.description}, accept: ${_this.accept}, maxSize: ${_this.maxSize})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LexBlobCopyWithImpl<$Res>
 /// Create a copy of LexBlob
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? type = null,Object? description = freezed,Object? accept = freezed,Object? maxSize = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LexBlob(
 type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as String,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String?,accept: freezed == accept ? _self.accept : accept // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.type,_that.description,_that.accept,_that.maxSize);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _LexBlob implements LexBlob {
-  const _LexBlob({this.type = 'blob', this.description, final  List<String>? accept, this.maxSize}): _accept = accept;
+  const _LexBlob({this.type = 'blob', this.description,  List<String>? accept, this.maxSize}): _accept = accept;
   factory _LexBlob.fromJson(Map<String, dynamic> json) => _$LexBlobFromJson(json);
 
 @override@JsonKey() final  String type;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexBlob&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other._accept, _accept)&&(identical(other.maxSize, maxSize) || other.maxSize == maxSize));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexBlob&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.accept, _accept)&&(identical(other.maxSize, maxSize) || other.maxSize == maxSize));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,const DeepCollectionEquality().hash(_accept),maxSize);
+int get hashCode {
+    return Object.hash(runtimeType,type,description,const DeepCollectionEquality().hash(_accept),maxSize);
+}
 
 @override
 String toString() {
-  return 'LexBlob(type: $type, description: $description, accept: $accept, maxSize: $maxSize)';
+    return 'LexBlob(type: $type, description: $description, accept: $accept, maxSize: $maxSize)';
 }
 
 

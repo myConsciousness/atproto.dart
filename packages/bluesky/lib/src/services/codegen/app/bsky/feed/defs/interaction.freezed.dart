@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'interaction.dart';
@@ -9,6 +9,7 @@ part of 'interaction.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $InteractionCopyWith<Interaction> get copyWith => _$InteractionCopyWithImpl<Inte
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Interaction&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.item, item) || other.item == item)&&(identical(other.event, event) || other.event == event)&&(identical(other.viewContext, viewContext) || other.viewContext == viewContext)&&const DeepCollectionEquality().equals(other.payload, payload)&&(identical(other.feedContext, feedContext) || other.feedContext == feedContext)&&(identical(other.reqId, reqId) || other.reqId == reqId)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Interaction;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Interaction&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.item, _this.item) || other.item == _this.item)&&(identical(other.event, _this.event) || other.event == _this.event)&&(identical(other.viewContext, _this.viewContext) || other.viewContext == _this.viewContext)&&const DeepCollectionEquality().equals(other.payload, _this.payload)&&(identical(other.feedContext, _this.feedContext) || other.feedContext == _this.feedContext)&&(identical(other.reqId, _this.reqId) || other.reqId == _this.reqId)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,item,event,viewContext,const DeepCollectionEquality().hash(payload),feedContext,reqId,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Interaction;
+  return Object.hash(runtimeType,_this.$type,_this.item,_this.event,_this.viewContext,const DeepCollectionEquality().hash(_this.payload),_this.feedContext,_this.reqId,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Interaction(\$type: ${$type}, item: $item, event: $event, viewContext: $viewContext, payload: $payload, feedContext: $feedContext, reqId: $reqId, \$unknown: ${$unknown})';
+  final _this = this as Interaction;
+  return 'Interaction(\$type: ${_this.$type}, item: ${_this.item}, event: ${_this.event}, viewContext: ${_this.viewContext}, payload: ${_this.payload}, feedContext: ${_this.feedContext}, reqId: ${_this.reqId}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$InteractionCopyWithImpl<$Res>
 /// Create a copy of Interaction
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? item = freezed,Object? event = freezed,Object? viewContext = freezed,Object? payload = freezed,Object? feedContext = freezed,Object? reqId = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Interaction(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,item: freezed == item ? _self.item : item // ignore: cast_nullable_to_non_nullable
 as AtUri?,event: freezed == event ? _self.event : event // ignore: cast_nullable_to_non_nullable
@@ -243,7 +249,7 @@ return $default(_that.$type,_that.item,_that.event,_that.viewContext,_that.paylo
 
 @JsonSerializable(includeIfNull: false)
 class _Interaction implements Interaction {
-  const _Interaction({this.$type = 'app.bsky.feed.defs#interaction', @AtUriConverter() this.item, @InteractionEventConverter() this.event, @InteractionViewContextConverter() this.viewContext, final  Map<String, dynamic>? payload, this.feedContext, this.reqId, final  Map<String, dynamic>? $unknown}): _payload = payload,_$unknown = $unknown;
+  const _Interaction({this.$type = 'app.bsky.feed.defs#interaction', @AtUriConverter() this.item, @InteractionEventConverter() this.event, @InteractionViewContextConverter() this.viewContext,  Map<String, dynamic>? payload, this.feedContext, this.reqId,  Map<String, dynamic>? $unknown}): _payload = payload,_$unknown = $unknown;
   factory _Interaction.fromJson(Map<String, dynamic> json) => _$InteractionFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -287,16 +293,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Interaction&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.item, item) || other.item == item)&&(identical(other.event, event) || other.event == event)&&(identical(other.viewContext, viewContext) || other.viewContext == viewContext)&&const DeepCollectionEquality().equals(other._payload, _payload)&&(identical(other.feedContext, feedContext) || other.feedContext == feedContext)&&(identical(other.reqId, reqId) || other.reqId == reqId)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Interaction&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.item, item) || other.item == item)&&(identical(other.event, event) || other.event == event)&&(identical(other.viewContext, viewContext) || other.viewContext == viewContext)&&const DeepCollectionEquality().equals(other.payload, _payload)&&(identical(other.feedContext, feedContext) || other.feedContext == feedContext)&&(identical(other.reqId, reqId) || other.reqId == reqId)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,item,event,viewContext,const DeepCollectionEquality().hash(_payload),feedContext,reqId,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,item,event,viewContext,const DeepCollectionEquality().hash(_payload),feedContext,reqId,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Interaction(\$type: ${$type}, item: $item, event: $event, viewContext: $viewContext, payload: $payload, feedContext: $feedContext, reqId: $reqId, \$unknown: ${$unknown})';
+    return 'Interaction(\$type: ${$type}, item: $item, event: $event, viewContext: $viewContext, payload: $payload, feedContext: $feedContext, reqId: $reqId, \$unknown: ${$unknown})';
 }
 
 

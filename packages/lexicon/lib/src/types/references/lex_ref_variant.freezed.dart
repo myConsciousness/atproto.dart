@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_ref_variant.dart';
@@ -9,6 +9,7 @@ part of 'lex_ref_variant.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$LexRefVariant {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexRefVariant&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as LexRefVariant;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexRefVariant&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as LexRefVariant;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'LexRefVariant(data: $data)';
+  final _this = this as LexRefVariant;
+  return 'LexRefVariant(data: ${_this.data})';
 }
 
 
@@ -190,16 +196,18 @@ $ULexRefVariantRefCopyWith<ULexRefVariantRef> get copyWith => _$ULexRefVariantRe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexRefVariantRef&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexRefVariantRef&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexRefVariant.ref(data: $data)';
+    return 'LexRefVariant.ref(data: $data)';
 }
 
 
@@ -265,16 +273,18 @@ $ULexRefVariantRefUnionCopyWith<ULexRefVariantRefUnion> get copyWith => _$ULexRe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexRefVariantRefUnion&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexRefVariantRefUnion&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexRefVariant.refUnion(data: $data)';
+    return 'LexRefVariant.refUnion(data: $data)';
 }
 
 

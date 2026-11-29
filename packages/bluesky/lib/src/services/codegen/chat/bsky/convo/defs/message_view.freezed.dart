@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'message_view.dart';
@@ -9,6 +9,7 @@ part of 'message_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $MessageViewCopyWith<MessageView> get copyWith => _$MessageViewCopyWithImpl<Mess
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MessageView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other.facets, facets)&&(identical(other.embed, embed) || other.embed == embed)&&const DeepCollectionEquality().equals(other.reactions, reactions)&&(identical(other.replyTo, replyTo) || other.replyTo == replyTo)&&(identical(other.sender, sender) || other.sender == sender)&&(identical(other.sentAt, sentAt) || other.sentAt == sentAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as MessageView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MessageView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.rev, _this.rev) || other.rev == _this.rev)&&(identical(other.text, _this.text) || other.text == _this.text)&&const DeepCollectionEquality().equals(other.facets, _this.facets)&&(identical(other.embed, _this.embed) || other.embed == _this.embed)&&const DeepCollectionEquality().equals(other.reactions, _this.reactions)&&(identical(other.replyTo, _this.replyTo) || other.replyTo == _this.replyTo)&&(identical(other.sender, _this.sender) || other.sender == _this.sender)&&(identical(other.sentAt, _this.sentAt) || other.sentAt == _this.sentAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,rev,text,const DeepCollectionEquality().hash(facets),embed,const DeepCollectionEquality().hash(reactions),replyTo,sender,sentAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as MessageView;
+  return Object.hash(runtimeType,_this.$type,_this.id,_this.rev,_this.text,const DeepCollectionEquality().hash(_this.facets),_this.embed,const DeepCollectionEquality().hash(_this.reactions),_this.replyTo,_this.sender,_this.sentAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'MessageView(\$type: ${$type}, id: $id, rev: $rev, text: $text, facets: $facets, embed: $embed, reactions: $reactions, replyTo: $replyTo, sender: $sender, sentAt: $sentAt, \$unknown: ${$unknown})';
+  final _this = this as MessageView;
+  return 'MessageView(\$type: ${_this.$type}, id: ${_this.id}, rev: ${_this.rev}, text: ${_this.text}, facets: ${_this.facets}, embed: ${_this.embed}, reactions: ${_this.reactions}, replyTo: ${_this.replyTo}, sender: ${_this.sender}, sentAt: ${_this.sentAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$MessageViewCopyWithImpl<$Res>
 /// Create a copy of MessageView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = null,Object? rev = null,Object? text = null,Object? facets = freezed,Object? embed = freezed,Object? reactions = freezed,Object? replyTo = freezed,Object? sender = null,Object? sentAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(MessageView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,rev: null == rev ? _self.rev : rev // ignore: cast_nullable_to_non_nullable
@@ -252,7 +258,7 @@ return $default(_that.$type,_that.id,_that.rev,_that.text,_that.facets,_that.emb
 
 @JsonSerializable(includeIfNull: false)
 class _MessageView implements MessageView {
-  const _MessageView({this.$type = 'chat.bsky.convo.defs#messageView', required this.id, required this.rev, required this.text, @RichtextFacetConverter() final  List<RichtextFacet>? facets, @UMessageViewEmbedConverter() this.embed, @ReactionViewConverter() final  List<ReactionView>? reactions, @UMessageViewReplyToConverter() this.replyTo, @MessageViewSenderConverter() required this.sender, @JsonKey(toJson: iso8601) required this.sentAt, final  Map<String, dynamic>? $unknown}): _facets = facets,_reactions = reactions,_$unknown = $unknown;
+  const _MessageView({this.$type = 'chat.bsky.convo.defs#messageView', required this.id, required this.rev, required this.text, @RichtextFacetConverter()  List<RichtextFacet>? facets, @UMessageViewEmbedConverter() this.embed, @ReactionViewConverter()  List<ReactionView>? reactions, @UMessageViewReplyToConverter() this.replyTo, @MessageViewSenderConverter() required this.sender, @JsonKey(toJson: iso8601) required this.sentAt,  Map<String, dynamic>? $unknown}): _facets = facets,_reactions = reactions,_$unknown = $unknown;
   factory _MessageView.fromJson(Map<String, dynamic> json) => _$MessageViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -304,16 +310,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MessageView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other._facets, _facets)&&(identical(other.embed, embed) || other.embed == embed)&&const DeepCollectionEquality().equals(other._reactions, _reactions)&&(identical(other.replyTo, replyTo) || other.replyTo == replyTo)&&(identical(other.sender, sender) || other.sender == sender)&&(identical(other.sentAt, sentAt) || other.sentAt == sentAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MessageView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other.facets, _facets)&&(identical(other.embed, embed) || other.embed == embed)&&const DeepCollectionEquality().equals(other.reactions, _reactions)&&(identical(other.replyTo, replyTo) || other.replyTo == replyTo)&&(identical(other.sender, sender) || other.sender == sender)&&(identical(other.sentAt, sentAt) || other.sentAt == sentAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,rev,text,const DeepCollectionEquality().hash(_facets),embed,const DeepCollectionEquality().hash(_reactions),replyTo,sender,sentAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,id,rev,text,const DeepCollectionEquality().hash(_facets),embed,const DeepCollectionEquality().hash(_reactions),replyTo,sender,sentAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'MessageView(\$type: ${$type}, id: $id, rev: $rev, text: $text, facets: $facets, embed: $embed, reactions: $reactions, replyTo: $replyTo, sender: $sender, sentAt: $sentAt, \$unknown: ${$unknown})';
+    return 'MessageView(\$type: ${$type}, id: $id, rev: $rev, text: $text, facets: $facets, embed: $embed, reactions: $reactions, replyTo: $replyTo, sender: $sender, sentAt: $sentAt, \$unknown: ${$unknown})';
 }
 
 

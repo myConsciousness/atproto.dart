@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'notification_preferences.dart';
@@ -9,6 +9,7 @@ part of 'notification_preferences.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $NotificationPreferencesCopyWith<NotificationPreferences> get copyWith => _$Noti
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationPreferences&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.reports, reports) || other.reports == reports)&&(identical(other.account, account) || other.account == account)&&(identical(other.labels, labels) || other.labels == labels)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as NotificationPreferences;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationPreferences&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.reports, _this.reports) || other.reports == _this.reports)&&(identical(other.account, _this.account) || other.account == _this.account)&&(identical(other.labels, _this.labels) || other.labels == _this.labels)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,reports,account,labels,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as NotificationPreferences;
+  return Object.hash(runtimeType,_this.$type,_this.reports,_this.account,_this.labels,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'NotificationPreferences(\$type: ${$type}, reports: $reports, account: $account, labels: $labels, \$unknown: ${$unknown})';
+  final _this = this as NotificationPreferences;
+  return 'NotificationPreferences(\$type: ${_this.$type}, reports: ${_this.reports}, account: ${_this.account}, labels: ${_this.labels}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$NotificationPreferencesCopyWithImpl<$Res>
 /// Create a copy of NotificationPreferences
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? reports = null,Object? account = null,Object? labels = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(NotificationPreferences(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,reports: null == reports ? _self.reports : reports // ignore: cast_nullable_to_non_nullable
 as bool,account: null == account ? _self.account : account // ignore: cast_nullable_to_non_nullable
@@ -216,7 +222,7 @@ return $default(_that.$type,_that.reports,_that.account,_that.labels,_that.$unkn
 
 @JsonSerializable(includeIfNull: false)
 class _NotificationPreferences implements NotificationPreferences {
-  const _NotificationPreferences({this.$type = 'tools.ozone.inbox.defs#notificationPreferences', required this.reports, required this.account, required this.labels, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _NotificationPreferences({this.$type = 'tools.ozone.inbox.defs#notificationPreferences', required this.reports, required this.account, required this.labels,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _NotificationPreferences.fromJson(Map<String, dynamic> json) => _$NotificationPreferencesFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -249,16 +255,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotificationPreferences&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.reports, reports) || other.reports == reports)&&(identical(other.account, account) || other.account == account)&&(identical(other.labels, labels) || other.labels == labels)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotificationPreferences&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.reports, reports) || other.reports == reports)&&(identical(other.account, account) || other.account == account)&&(identical(other.labels, labels) || other.labels == labels)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,reports,account,labels,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,reports,account,labels,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'NotificationPreferences(\$type: ${$type}, reports: $reports, account: $account, labels: $labels, \$unknown: ${$unknown})';
+    return 'NotificationPreferences(\$type: ${$type}, reports: $reports, account: $account, labels: $labels, \$unknown: ${$unknown})';
 }
 
 

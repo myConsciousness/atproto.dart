@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'relationship.dart';
@@ -9,6 +9,7 @@ part of 'relationship.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -34,16 +35,21 @@ $RelationshipCopyWith<Relationship> get copyWith => _$RelationshipCopyWithImpl<R
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Relationship&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.following, following) || other.following == following)&&(identical(other.followedBy, followedBy) || other.followedBy == followedBy)&&(identical(other.blocking, blocking) || other.blocking == blocking)&&(identical(other.blockedBy, blockedBy) || other.blockedBy == blockedBy)&&(identical(other.blockingByList, blockingByList) || other.blockingByList == blockingByList)&&(identical(other.blockedByList, blockedByList) || other.blockedByList == blockedByList)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Relationship;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Relationship&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.following, _this.following) || other.following == _this.following)&&(identical(other.followedBy, _this.followedBy) || other.followedBy == _this.followedBy)&&(identical(other.blocking, _this.blocking) || other.blocking == _this.blocking)&&(identical(other.blockedBy, _this.blockedBy) || other.blockedBy == _this.blockedBy)&&(identical(other.blockingByList, _this.blockingByList) || other.blockingByList == _this.blockingByList)&&(identical(other.blockedByList, _this.blockedByList) || other.blockedByList == _this.blockedByList)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,did,following,followedBy,blocking,blockedBy,blockingByList,blockedByList,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Relationship;
+  return Object.hash(runtimeType,_this.$type,_this.did,_this.following,_this.followedBy,_this.blocking,_this.blockedBy,_this.blockingByList,_this.blockedByList,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Relationship(\$type: ${$type}, did: $did, following: $following, followedBy: $followedBy, blocking: $blocking, blockedBy: $blockedBy, blockingByList: $blockingByList, blockedByList: $blockedByList, \$unknown: ${$unknown})';
+  final _this = this as Relationship;
+  return 'Relationship(\$type: ${_this.$type}, did: ${_this.did}, following: ${_this.following}, followedBy: ${_this.followedBy}, blocking: ${_this.blocking}, blockedBy: ${_this.blockedBy}, blockingByList: ${_this.blockingByList}, blockedByList: ${_this.blockedByList}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -72,7 +78,7 @@ class _$RelationshipCopyWithImpl<$Res>
 /// Create a copy of Relationship
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? did = null,Object? following = freezed,Object? followedBy = freezed,Object? blocking = freezed,Object? blockedBy = freezed,Object? blockingByList = freezed,Object? blockedByList = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Relationship(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
 as String,following: freezed == following ? _self.following : following // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.$type,_that.did,_that.following,_that.followedBy,_that.blo
 
 @JsonSerializable(includeIfNull: false)
 class _Relationship implements Relationship {
-  const _Relationship({this.$type = 'app.bsky.graph.defs#relationship', required this.did, @AtUriConverter() this.following, @AtUriConverter() this.followedBy, @AtUriConverter() this.blocking, @AtUriConverter() this.blockedBy, @AtUriConverter() this.blockingByList, @AtUriConverter() this.blockedByList, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _Relationship({this.$type = 'app.bsky.graph.defs#relationship', required this.did, @AtUriConverter() this.following, @AtUriConverter() this.followedBy, @AtUriConverter() this.blocking, @AtUriConverter() this.blockedBy, @AtUriConverter() this.blockingByList, @AtUriConverter() this.blockedByList,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _Relationship.fromJson(Map<String, dynamic> json) => _$RelationshipFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -263,16 +269,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Relationship&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.following, following) || other.following == following)&&(identical(other.followedBy, followedBy) || other.followedBy == followedBy)&&(identical(other.blocking, blocking) || other.blocking == blocking)&&(identical(other.blockedBy, blockedBy) || other.blockedBy == blockedBy)&&(identical(other.blockingByList, blockingByList) || other.blockingByList == blockingByList)&&(identical(other.blockedByList, blockedByList) || other.blockedByList == blockedByList)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Relationship&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.following, following) || other.following == following)&&(identical(other.followedBy, followedBy) || other.followedBy == followedBy)&&(identical(other.blocking, blocking) || other.blocking == blocking)&&(identical(other.blockedBy, blockedBy) || other.blockedBy == blockedBy)&&(identical(other.blockingByList, blockingByList) || other.blockingByList == blockingByList)&&(identical(other.blockedByList, blockedByList) || other.blockedByList == blockedByList)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,did,following,followedBy,blocking,blockedBy,blockingByList,blockedByList,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,did,following,followedBy,blocking,blockedBy,blockingByList,blockedByList,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Relationship(\$type: ${$type}, did: $did, following: $following, followedBy: $followedBy, blocking: $blocking, blockedBy: $blockedBy, blockingByList: $blockingByList, blockedByList: $blockedByList, \$unknown: ${$unknown})';
+    return 'Relationship(\$type: ${$type}, did: $did, following: $following, followedBy: $followedBy, blocking: $blocking, blockedBy: $blockedBy, blockingByList: $blockingByList, blockedByList: $blockedByList, \$unknown: ${$unknown})';
 }
 
 

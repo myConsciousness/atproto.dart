@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'view_article_publication_viewer_state.dart';
@@ -9,6 +9,7 @@ part of 'view_article_publication_viewer_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $EmbedExternalViewArticlePublicationViewerStateCopyWith<EmbedExternalViewArticle
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedExternalViewArticlePublicationViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subscription, subscription) || other.subscription == subscription)&&const DeepCollectionEquality().equals(other.knownSubscribers, knownSubscribers)&&(identical(other.knownSubscriberCount, knownSubscriberCount) || other.knownSubscriberCount == knownSubscriberCount)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EmbedExternalViewArticlePublicationViewerState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedExternalViewArticlePublicationViewerState&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.subscription, _this.subscription) || other.subscription == _this.subscription)&&const DeepCollectionEquality().equals(other.knownSubscribers, _this.knownSubscribers)&&(identical(other.knownSubscriberCount, _this.knownSubscriberCount) || other.knownSubscriberCount == _this.knownSubscriberCount)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,subscription,const DeepCollectionEquality().hash(knownSubscribers),knownSubscriberCount,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EmbedExternalViewArticlePublicationViewerState;
+  return Object.hash(runtimeType,_this.$type,_this.subscription,const DeepCollectionEquality().hash(_this.knownSubscribers),_this.knownSubscriberCount,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedExternalViewArticlePublicationViewerState(\$type: ${$type}, subscription: $subscription, knownSubscribers: $knownSubscribers, knownSubscriberCount: $knownSubscriberCount, \$unknown: ${$unknown})';
+  final _this = this as EmbedExternalViewArticlePublicationViewerState;
+  return 'EmbedExternalViewArticlePublicationViewerState(\$type: ${_this.$type}, subscription: ${_this.subscription}, knownSubscribers: ${_this.knownSubscribers}, knownSubscriberCount: ${_this.knownSubscriberCount}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$EmbedExternalViewArticlePublicationViewerStateCopyWithImpl<$Res>
 /// Create a copy of EmbedExternalViewArticlePublicationViewerState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? subscription = freezed,Object? knownSubscribers = freezed,Object? knownSubscriberCount = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EmbedExternalViewArticlePublicationViewerState(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,subscription: freezed == subscription ? _self.subscription : subscription // ignore: cast_nullable_to_non_nullable
 as AtUri?,knownSubscribers: freezed == knownSubscribers ? _self.knownSubscribers : knownSubscribers // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.$type,_that.subscription,_that.knownSubscribers,_that.know
 
 @JsonSerializable(includeIfNull: false)
 class _EmbedExternalViewArticlePublicationViewerState implements EmbedExternalViewArticlePublicationViewerState {
-  const _EmbedExternalViewArticlePublicationViewerState({this.$type = 'app.bsky.embed.external#viewArticlePublicationViewerState', @AtUriConverter() this.subscription, @ProfileViewBasicConverter() final  List<ProfileViewBasic>? knownSubscribers, this.knownSubscriberCount, final  Map<String, dynamic>? $unknown}): _knownSubscribers = knownSubscribers,_$unknown = $unknown;
+  const _EmbedExternalViewArticlePublicationViewerState({this.$type = 'app.bsky.embed.external#viewArticlePublicationViewerState', @AtUriConverter() this.subscription, @ProfileViewBasicConverter()  List<ProfileViewBasic>? knownSubscribers, this.knownSubscriberCount,  Map<String, dynamic>? $unknown}): _knownSubscribers = knownSubscribers,_$unknown = $unknown;
   factory _EmbedExternalViewArticlePublicationViewerState.fromJson(Map<String, dynamic> json) => _$EmbedExternalViewArticlePublicationViewerStateFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -255,16 +261,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedExternalViewArticlePublicationViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subscription, subscription) || other.subscription == subscription)&&const DeepCollectionEquality().equals(other._knownSubscribers, _knownSubscribers)&&(identical(other.knownSubscriberCount, knownSubscriberCount) || other.knownSubscriberCount == knownSubscriberCount)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedExternalViewArticlePublicationViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subscription, subscription) || other.subscription == subscription)&&const DeepCollectionEquality().equals(other.knownSubscribers, _knownSubscribers)&&(identical(other.knownSubscriberCount, knownSubscriberCount) || other.knownSubscriberCount == knownSubscriberCount)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,subscription,const DeepCollectionEquality().hash(_knownSubscribers),knownSubscriberCount,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,subscription,const DeepCollectionEquality().hash(_knownSubscribers),knownSubscriberCount,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedExternalViewArticlePublicationViewerState(\$type: ${$type}, subscription: $subscription, knownSubscribers: $knownSubscribers, knownSubscriberCount: $knownSubscriberCount, \$unknown: ${$unknown})';
+    return 'EmbedExternalViewArticlePublicationViewerState(\$type: ${$type}, subscription: $subscription, knownSubscribers: $knownSubscribers, knownSubscriberCount: $knownSubscriberCount, \$unknown: ${$unknown})';
 }
 
 

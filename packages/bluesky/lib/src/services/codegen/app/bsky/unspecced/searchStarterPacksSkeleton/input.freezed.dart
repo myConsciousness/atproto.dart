@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $UnspeccedSearchStarterPacksSkeletonInputCopyWith<UnspeccedSearchStarterPacksSke
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedSearchStarterPacksSkeletonInput&&(identical(other.q, q) || other.q == q)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as UnspeccedSearchStarterPacksSkeletonInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedSearchStarterPacksSkeletonInput&&(identical(other.q, _this.q) || other.q == _this.q)&&(identical(other.viewer, _this.viewer) || other.viewer == _this.viewer)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,q,viewer,limit,cursor,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as UnspeccedSearchStarterPacksSkeletonInput;
+  return Object.hash(runtimeType,_this.q,_this.viewer,_this.limit,_this.cursor,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedSearchStarterPacksSkeletonInput(q: $q, viewer: $viewer, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+  final _this = this as UnspeccedSearchStarterPacksSkeletonInput;
+  return 'UnspeccedSearchStarterPacksSkeletonInput(q: ${_this.q}, viewer: ${_this.viewer}, limit: ${_this.limit}, cursor: ${_this.cursor}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$UnspeccedSearchStarterPacksSkeletonInputCopyWithImpl<$Res>
 /// Create a copy of UnspeccedSearchStarterPacksSkeletonInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? q = null,Object? viewer = freezed,Object? limit = null,Object? cursor = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UnspeccedSearchStarterPacksSkeletonInput(
 q: null == q ? _self.q : q // ignore: cast_nullable_to_non_nullable
 as String,viewer: freezed == viewer ? _self.viewer : viewer // ignore: cast_nullable_to_non_nullable
 as String?,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
@@ -216,7 +222,7 @@ return $default(_that.q,_that.viewer,_that.limit,_that.cursor,_that.$unknown);ca
 
 @JsonSerializable(includeIfNull: false)
 class _UnspeccedSearchStarterPacksSkeletonInput implements UnspeccedSearchStarterPacksSkeletonInput {
-  const _UnspeccedSearchStarterPacksSkeletonInput({required this.q, this.viewer, this.limit = 25, this.cursor, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _UnspeccedSearchStarterPacksSkeletonInput({required this.q, this.viewer, this.limit = 25, this.cursor,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _UnspeccedSearchStarterPacksSkeletonInput.fromJson(Map<String, dynamic> json) => _$UnspeccedSearchStarterPacksSkeletonInputFromJson(json);
 
 /// Search query string; syntax, phrase, boolean, and faceting is unspecified, but Lucene query syntax is recommended.
@@ -249,16 +255,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedSearchStarterPacksSkeletonInput&&(identical(other.q, q) || other.q == q)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedSearchStarterPacksSkeletonInput&&(identical(other.q, q) || other.q == q)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,q,viewer,limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,q,viewer,limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedSearchStarterPacksSkeletonInput(q: $q, viewer: $viewer, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+    return 'UnspeccedSearchStarterPacksSkeletonInput(q: $q, viewer: $viewer, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'assignment_view.dart';
@@ -9,6 +9,7 @@ part of 'assignment_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $AssignmentViewCopyWith<AssignmentView> get copyWith => _$AssignmentViewCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AssignmentView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.did, did) || other.did == did)&&(identical(other.moderator, moderator) || other.moderator == moderator)&&(identical(other.queue, queue) || other.queue == queue)&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.startAt, startAt) || other.startAt == startAt)&&(identical(other.endAt, endAt) || other.endAt == endAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AssignmentView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AssignmentView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.moderator, _this.moderator) || other.moderator == _this.moderator)&&(identical(other.queue, _this.queue) || other.queue == _this.queue)&&(identical(other.reportId, _this.reportId) || other.reportId == _this.reportId)&&(identical(other.startAt, _this.startAt) || other.startAt == _this.startAt)&&(identical(other.endAt, _this.endAt) || other.endAt == _this.endAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,did,moderator,queue,reportId,startAt,endAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AssignmentView;
+  return Object.hash(runtimeType,_this.$type,_this.id,_this.did,_this.moderator,_this.queue,_this.reportId,_this.startAt,_this.endAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AssignmentView(\$type: ${$type}, id: $id, did: $did, moderator: $moderator, queue: $queue, reportId: $reportId, startAt: $startAt, endAt: $endAt, \$unknown: ${$unknown})';
+  final _this = this as AssignmentView;
+  return 'AssignmentView(\$type: ${_this.$type}, id: ${_this.id}, did: ${_this.did}, moderator: ${_this.moderator}, queue: ${_this.queue}, reportId: ${_this.reportId}, startAt: ${_this.startAt}, endAt: ${_this.endAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$AssignmentViewCopyWithImpl<$Res>
 /// Create a copy of AssignmentView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = null,Object? did = null,Object? moderator = freezed,Object? queue = freezed,Object? reportId = null,Object? startAt = null,Object? endAt = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AssignmentView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as int,did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
@@ -242,7 +248,7 @@ return $default(_that.$type,_that.id,_that.did,_that.moderator,_that.queue,_that
 
 @JsonSerializable(includeIfNull: false)
 class _AssignmentView implements AssignmentView {
-  const _AssignmentView({this.$type = 'tools.ozone.report.defs#assignmentView', required this.id, required this.did, @MemberConverter() this.moderator, @QueueViewConverter() this.queue, required this.reportId, @JsonKey(toJson: iso8601) required this.startAt, @JsonKey(toJson: iso8601) this.endAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AssignmentView({this.$type = 'tools.ozone.report.defs#assignmentView', required this.id, required this.did, @MemberConverter() this.moderator, @QueueViewConverter() this.queue, required this.reportId, @JsonKey(toJson: iso8601) required this.startAt, @JsonKey(toJson: iso8601) this.endAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AssignmentView.fromJson(Map<String, dynamic> json) => _$AssignmentViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -277,16 +283,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AssignmentView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.did, did) || other.did == did)&&(identical(other.moderator, moderator) || other.moderator == moderator)&&(identical(other.queue, queue) || other.queue == queue)&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.startAt, startAt) || other.startAt == startAt)&&(identical(other.endAt, endAt) || other.endAt == endAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AssignmentView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.did, did) || other.did == did)&&(identical(other.moderator, moderator) || other.moderator == moderator)&&(identical(other.queue, queue) || other.queue == queue)&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.startAt, startAt) || other.startAt == startAt)&&(identical(other.endAt, endAt) || other.endAt == endAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,did,moderator,queue,reportId,startAt,endAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,id,did,moderator,queue,reportId,startAt,endAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AssignmentView(\$type: ${$type}, id: $id, did: $did, moderator: $moderator, queue: $queue, reportId: $reportId, startAt: $startAt, endAt: $endAt, \$unknown: ${$unknown})';
+    return 'AssignmentView(\$type: ${$type}, id: $id, did: $did, moderator: $moderator, queue: $queue, reportId: $reportId, startAt: $startAt, endAt: $endAt, \$unknown: ${$unknown})';
 }
 
 

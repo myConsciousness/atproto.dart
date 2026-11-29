@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'thread_item_post.dart';
@@ -9,6 +9,7 @@ part of 'thread_item_post.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -35,16 +36,21 @@ $ThreadItemPostCopyWith<ThreadItemPost> get copyWith => _$ThreadItemPostCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ThreadItemPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.moreParents, moreParents) || other.moreParents == moreParents)&&(identical(other.moreReplies, moreReplies) || other.moreReplies == moreReplies)&&(identical(other.opThread, opThread) || other.opThread == opThread)&&(identical(other.opThreadPostIndex, opThreadPostIndex) || other.opThreadPostIndex == opThreadPostIndex)&&(identical(other.opThreadPostCount, opThreadPostCount) || other.opThreadPostCount == opThreadPostCount)&&(identical(other.hiddenByThreadgate, hiddenByThreadgate) || other.hiddenByThreadgate == hiddenByThreadgate)&&(identical(other.mutedByViewer, mutedByViewer) || other.mutedByViewer == mutedByViewer)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ThreadItemPost;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ThreadItemPost&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.post, _this.post) || other.post == _this.post)&&(identical(other.moreParents, _this.moreParents) || other.moreParents == _this.moreParents)&&(identical(other.moreReplies, _this.moreReplies) || other.moreReplies == _this.moreReplies)&&(identical(other.opThread, _this.opThread) || other.opThread == _this.opThread)&&(identical(other.opThreadPostIndex, _this.opThreadPostIndex) || other.opThreadPostIndex == _this.opThreadPostIndex)&&(identical(other.opThreadPostCount, _this.opThreadPostCount) || other.opThreadPostCount == _this.opThreadPostCount)&&(identical(other.hiddenByThreadgate, _this.hiddenByThreadgate) || other.hiddenByThreadgate == _this.hiddenByThreadgate)&&(identical(other.mutedByViewer, _this.mutedByViewer) || other.mutedByViewer == _this.mutedByViewer)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,post,moreParents,moreReplies,opThread,opThreadPostIndex,opThreadPostCount,hiddenByThreadgate,mutedByViewer,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ThreadItemPost;
+  return Object.hash(runtimeType,_this.$type,_this.post,_this.moreParents,_this.moreReplies,_this.opThread,_this.opThreadPostIndex,_this.opThreadPostCount,_this.hiddenByThreadgate,_this.mutedByViewer,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ThreadItemPost(\$type: ${$type}, post: $post, moreParents: $moreParents, moreReplies: $moreReplies, opThread: $opThread, opThreadPostIndex: $opThreadPostIndex, opThreadPostCount: $opThreadPostCount, hiddenByThreadgate: $hiddenByThreadgate, mutedByViewer: $mutedByViewer, \$unknown: ${$unknown})';
+  final _this = this as ThreadItemPost;
+  return 'ThreadItemPost(\$type: ${_this.$type}, post: ${_this.post}, moreParents: ${_this.moreParents}, moreReplies: ${_this.moreReplies}, opThread: ${_this.opThread}, opThreadPostIndex: ${_this.opThreadPostIndex}, opThreadPostCount: ${_this.opThreadPostCount}, hiddenByThreadgate: ${_this.hiddenByThreadgate}, mutedByViewer: ${_this.mutedByViewer}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -73,7 +79,7 @@ class _$ThreadItemPostCopyWithImpl<$Res>
 /// Create a copy of ThreadItemPost
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? post = null,Object? moreParents = null,Object? moreReplies = null,Object? opThread = null,Object? opThreadPostIndex = freezed,Object? opThreadPostCount = freezed,Object? hiddenByThreadgate = null,Object? mutedByViewer = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ThreadItemPost(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,post: null == post ? _self.post : post // ignore: cast_nullable_to_non_nullable
 as PostView,moreParents: null == moreParents ? _self.moreParents : moreParents // ignore: cast_nullable_to_non_nullable
@@ -234,7 +240,7 @@ return $default(_that.$type,_that.post,_that.moreParents,_that.moreReplies,_that
 
 @JsonSerializable(includeIfNull: false)
 class _ThreadItemPost implements ThreadItemPost {
-  const _ThreadItemPost({this.$type = 'app.bsky.unspecced.defs#threadItemPost', @PostViewConverter() required this.post, required this.moreParents, required this.moreReplies, required this.opThread, this.opThreadPostIndex, this.opThreadPostCount, required this.hiddenByThreadgate, required this.mutedByViewer, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ThreadItemPost({this.$type = 'app.bsky.unspecced.defs#threadItemPost', @PostViewConverter() required this.post, required this.moreParents, required this.moreReplies, required this.opThread, this.opThreadPostIndex, this.opThreadPostCount, required this.hiddenByThreadgate, required this.mutedByViewer,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ThreadItemPost.fromJson(Map<String, dynamic> json) => _$ThreadItemPostFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -276,16 +282,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ThreadItemPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.moreParents, moreParents) || other.moreParents == moreParents)&&(identical(other.moreReplies, moreReplies) || other.moreReplies == moreReplies)&&(identical(other.opThread, opThread) || other.opThread == opThread)&&(identical(other.opThreadPostIndex, opThreadPostIndex) || other.opThreadPostIndex == opThreadPostIndex)&&(identical(other.opThreadPostCount, opThreadPostCount) || other.opThreadPostCount == opThreadPostCount)&&(identical(other.hiddenByThreadgate, hiddenByThreadgate) || other.hiddenByThreadgate == hiddenByThreadgate)&&(identical(other.mutedByViewer, mutedByViewer) || other.mutedByViewer == mutedByViewer)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ThreadItemPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.moreParents, moreParents) || other.moreParents == moreParents)&&(identical(other.moreReplies, moreReplies) || other.moreReplies == moreReplies)&&(identical(other.opThread, opThread) || other.opThread == opThread)&&(identical(other.opThreadPostIndex, opThreadPostIndex) || other.opThreadPostIndex == opThreadPostIndex)&&(identical(other.opThreadPostCount, opThreadPostCount) || other.opThreadPostCount == opThreadPostCount)&&(identical(other.hiddenByThreadgate, hiddenByThreadgate) || other.hiddenByThreadgate == hiddenByThreadgate)&&(identical(other.mutedByViewer, mutedByViewer) || other.mutedByViewer == mutedByViewer)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,post,moreParents,moreReplies,opThread,opThreadPostIndex,opThreadPostCount,hiddenByThreadgate,mutedByViewer,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,post,moreParents,moreReplies,opThread,opThreadPostIndex,opThreadPostCount,hiddenByThreadgate,mutedByViewer,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ThreadItemPost(\$type: ${$type}, post: $post, moreParents: $moreParents, moreReplies: $moreReplies, opThread: $opThread, opThreadPostIndex: $opThreadPostIndex, opThreadPostCount: $opThreadPostCount, hiddenByThreadgate: $hiddenByThreadgate, mutedByViewer: $mutedByViewer, \$unknown: ${$unknown})';
+    return 'ThreadItemPost(\$type: ${$type}, post: $post, moreParents: $moreParents, moreReplies: $moreReplies, opThread: $opThread, opThreadPostIndex: $opThreadPostIndex, opThreadPostCount: $opThreadPostCount, hiddenByThreadgate: $hiddenByThreadgate, mutedByViewer: $mutedByViewer, \$unknown: ${$unknown})';
 }
 
 

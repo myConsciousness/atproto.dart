@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'filterable_preference.dart';
@@ -9,6 +9,7 @@ part of 'filterable_preference.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $FilterablePreferenceCopyWith<FilterablePreference> get copyWith => _$Filterable
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FilterablePreference&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.include, include) || other.include == include)&&(identical(other.list, list) || other.list == list)&&(identical(other.push, push) || other.push == push)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FilterablePreference;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FilterablePreference&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.include, _this.include) || other.include == _this.include)&&(identical(other.list, _this.list) || other.list == _this.list)&&(identical(other.push, _this.push) || other.push == _this.push)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,include,list,push,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FilterablePreference;
+  return Object.hash(runtimeType,_this.$type,_this.include,_this.list,_this.push,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FilterablePreference(\$type: ${$type}, include: $include, list: $list, push: $push, \$unknown: ${$unknown})';
+  final _this = this as FilterablePreference;
+  return 'FilterablePreference(\$type: ${_this.$type}, include: ${_this.include}, list: ${_this.list}, push: ${_this.push}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$FilterablePreferenceCopyWithImpl<$Res>
 /// Create a copy of FilterablePreference
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? include = null,Object? list = null,Object? push = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FilterablePreference(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,include: null == include ? _self.include : include // ignore: cast_nullable_to_non_nullable
 as FilterablePreferenceInclude,list: null == list ? _self.list : list // ignore: cast_nullable_to_non_nullable
@@ -222,7 +228,7 @@ return $default(_that.$type,_that.include,_that.list,_that.push,_that.$unknown);
 
 @JsonSerializable(includeIfNull: false)
 class _FilterablePreference implements FilterablePreference {
-  const _FilterablePreference({this.$type = 'app.bsky.notification.defs#filterablePreference', @FilterablePreferenceIncludeConverter() required this.include, required this.list, required this.push, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _FilterablePreference({this.$type = 'app.bsky.notification.defs#filterablePreference', @FilterablePreferenceIncludeConverter() required this.include, required this.list, required this.push,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _FilterablePreference.fromJson(Map<String, dynamic> json) => _$FilterablePreferenceFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -252,16 +258,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FilterablePreference&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.include, include) || other.include == include)&&(identical(other.list, list) || other.list == list)&&(identical(other.push, push) || other.push == push)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FilterablePreference&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.include, include) || other.include == include)&&(identical(other.list, list) || other.list == list)&&(identical(other.push, push) || other.push == push)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,include,list,push,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,include,list,push,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FilterablePreference(\$type: ${$type}, include: $include, list: $list, push: $push, \$unknown: ${$unknown})';
+    return 'FilterablePreference(\$type: ${$type}, include: $include, list: $list, push: $push, \$unknown: ${$unknown})';
 }
 
 

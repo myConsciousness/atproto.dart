@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'exported_operation.dart';
@@ -9,6 +9,7 @@ part of 'exported_operation.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ExportedOperationCopyWith<ExportedOperation> get copyWith => _$ExportedOperatio
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ExportedOperation&&(identical(other.did, did) || other.did == did)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.operation, operation) || other.operation == operation)&&(identical(other.isNullified, isNullified) || other.isNullified == isNullified)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
+  final _this = this as ExportedOperation;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ExportedOperation&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.operation, _this.operation) || other.operation == _this.operation)&&(identical(other.isNullified, _this.isNullified) || other.isNullified == _this.isNullified)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,did,cid,operation,isNullified,createdAt);
+int get hashCode {
+  final _this = this as ExportedOperation;
+  return Object.hash(runtimeType,_this.did,_this.cid,_this.operation,_this.isNullified,_this.createdAt);
+}
 
 @override
 String toString() {
-  return 'ExportedOperation(did: $did, cid: $cid, operation: $operation, isNullified: $isNullified, createdAt: $createdAt)';
+  final _this = this as ExportedOperation;
+  return 'ExportedOperation(did: ${_this.did}, cid: ${_this.cid}, operation: ${_this.operation}, isNullified: ${_this.isNullified}, createdAt: ${_this.createdAt})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ExportedOperationCopyWithImpl<$Res>
 /// Create a copy of ExportedOperation
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? did = null,Object? cid = null,Object? operation = null,Object? isNullified = null,Object? createdAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(ExportedOperation(
 did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
 as String,cid: null == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
 as String,operation: null == operation ? _self.operation : operation // ignore: cast_nullable_to_non_nullable
@@ -244,16 +250,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ExportedOperation&&(identical(other.did, did) || other.did == did)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.operation, operation) || other.operation == operation)&&(identical(other.isNullified, isNullified) || other.isNullified == isNullified)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ExportedOperation&&(identical(other.did, did) || other.did == did)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.operation, operation) || other.operation == operation)&&(identical(other.isNullified, isNullified) || other.isNullified == isNullified)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,did,cid,operation,isNullified,createdAt);
+int get hashCode {
+    return Object.hash(runtimeType,did,cid,operation,isNullified,createdAt);
+}
 
 @override
 String toString() {
-  return 'ExportedOperation(did: $did, cid: $cid, operation: $operation, isNullified: $isNullified, createdAt: $createdAt)';
+    return 'ExportedOperation(did: $did, cid: $cid, operation: $operation, isNullified: $isNullified, createdAt: $createdAt)';
 }
 
 

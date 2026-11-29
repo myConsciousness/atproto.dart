@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ModerationGetAccountTimelineOutputCopyWith<ModerationGetAccountTimelineOutput> 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationGetAccountTimelineOutput&&const DeepCollectionEquality().equals(other.timeline, timeline)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModerationGetAccountTimelineOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationGetAccountTimelineOutput&&const DeepCollectionEquality().equals(other.timeline, _this.timeline)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(timeline),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModerationGetAccountTimelineOutput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.timeline),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModerationGetAccountTimelineOutput(timeline: $timeline, \$unknown: ${$unknown})';
+  final _this = this as ModerationGetAccountTimelineOutput;
+  return 'ModerationGetAccountTimelineOutput(timeline: ${_this.timeline}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ModerationGetAccountTimelineOutputCopyWithImpl<$Res>
 /// Create a copy of ModerationGetAccountTimelineOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? timeline = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModerationGetAccountTimelineOutput(
 timeline: null == timeline ? _self.timeline : timeline // ignore: cast_nullable_to_non_nullable
 as List<TimelineItem>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -210,7 +216,7 @@ return $default(_that.timeline,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ModerationGetAccountTimelineOutput implements ModerationGetAccountTimelineOutput {
-  const _ModerationGetAccountTimelineOutput({@TimelineItemConverter() required final  List<TimelineItem> timeline, final  Map<String, dynamic>? $unknown}): _timeline = timeline,_$unknown = $unknown;
+  const _ModerationGetAccountTimelineOutput({@TimelineItemConverter() required  List<TimelineItem> timeline,  Map<String, dynamic>? $unknown}): _timeline = timeline,_$unknown = $unknown;
   factory _ModerationGetAccountTimelineOutput.fromJson(Map<String, dynamic> json) => _$ModerationGetAccountTimelineOutputFromJson(json);
 
  final  List<TimelineItem> _timeline;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationGetAccountTimelineOutput&&const DeepCollectionEquality().equals(other._timeline, _timeline)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationGetAccountTimelineOutput&&const DeepCollectionEquality().equals(other.timeline, _timeline)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_timeline),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_timeline),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModerationGetAccountTimelineOutput(timeline: $timeline, \$unknown: ${$unknown})';
+    return 'ModerationGetAccountTimelineOutput(timeline: $timeline, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'saved_feed.dart';
@@ -9,6 +9,7 @@ part of 'saved_feed.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $SavedFeedCopyWith<SavedFeed> get copyWith => _$SavedFeedCopyWithImpl<SavedFeed>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SavedFeed&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.type, type) || other.type == type)&&(identical(other.value, value) || other.value == value)&&(identical(other.pinned, pinned) || other.pinned == pinned)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SavedFeed;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SavedFeed&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.value, _this.value) || other.value == _this.value)&&(identical(other.pinned, _this.pinned) || other.pinned == _this.pinned)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,type,value,pinned,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SavedFeed;
+  return Object.hash(runtimeType,_this.$type,_this.id,_this.type,_this.value,_this.pinned,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SavedFeed(\$type: ${$type}, id: $id, type: $type, value: $value, pinned: $pinned, \$unknown: ${$unknown})';
+  final _this = this as SavedFeed;
+  return 'SavedFeed(\$type: ${_this.$type}, id: ${_this.id}, type: ${_this.type}, value: ${_this.value}, pinned: ${_this.pinned}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$SavedFeedCopyWithImpl<$Res>
 /// Create a copy of SavedFeed
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = null,Object? type = null,Object? value = null,Object? pinned = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SavedFeed(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.$type,_that.id,_that.type,_that.value,_that.pinned,_that.$
 
 @JsonSerializable(includeIfNull: false)
 class _SavedFeed implements SavedFeed {
-  const _SavedFeed({this.$type = 'app.bsky.actor.defs#savedFeed', required this.id, @SavedFeedTypeConverter() required this.type, required this.value, required this.pinned, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SavedFeed({this.$type = 'app.bsky.actor.defs#savedFeed', required this.id, @SavedFeedTypeConverter() required this.type, required this.value, required this.pinned,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SavedFeed.fromJson(Map<String, dynamic> json) => _$SavedFeedFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -254,16 +260,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SavedFeed&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.type, type) || other.type == type)&&(identical(other.value, value) || other.value == value)&&(identical(other.pinned, pinned) || other.pinned == pinned)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SavedFeed&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.type, type) || other.type == type)&&(identical(other.value, value) || other.value == value)&&(identical(other.pinned, pinned) || other.pinned == pinned)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,type,value,pinned,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,id,type,value,pinned,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SavedFeed(\$type: ${$type}, id: $id, type: $type, value: $value, pinned: $pinned, \$unknown: ${$unknown})';
+    return 'SavedFeed(\$type: ${$type}, id: $id, type: $type, value: $value, pinned: $pinned, \$unknown: ${$unknown})';
 }
 
 

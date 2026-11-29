@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'label.dart';
@@ -9,6 +9,7 @@ part of 'label.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -37,16 +38,21 @@ $LabelCopyWith<Label> get copyWith => _$LabelCopyWithImpl<Label>(this as Label, 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Label&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.ver, ver) || other.ver == ver)&&(identical(other.src, src) || other.src == src)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.val, val) || other.val == val)&&(identical(other.neg, neg) || other.neg == neg)&&(identical(other.cts, cts) || other.cts == cts)&&(identical(other.exp, exp) || other.exp == exp)&&const DeepCollectionEquality().equals(other.sig, sig)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Label;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Label&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.ver, _this.ver) || other.ver == _this.ver)&&(identical(other.src, _this.src) || other.src == _this.src)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.val, _this.val) || other.val == _this.val)&&(identical(other.neg, _this.neg) || other.neg == _this.neg)&&(identical(other.cts, _this.cts) || other.cts == _this.cts)&&(identical(other.exp, _this.exp) || other.exp == _this.exp)&&const DeepCollectionEquality().equals(other.sig, _this.sig)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,ver,src,uri,cid,val,neg,cts,exp,const DeepCollectionEquality().hash(sig),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Label;
+  return Object.hash(runtimeType,_this.$type,_this.ver,_this.src,_this.uri,_this.cid,_this.val,_this.neg,_this.cts,_this.exp,const DeepCollectionEquality().hash(_this.sig),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Label(\$type: ${$type}, ver: $ver, src: $src, uri: $uri, cid: $cid, val: $val, neg: $neg, cts: $cts, exp: $exp, sig: $sig, \$unknown: ${$unknown})';
+  final _this = this as Label;
+  return 'Label(\$type: ${_this.$type}, ver: ${_this.ver}, src: ${_this.src}, uri: ${_this.uri}, cid: ${_this.cid}, val: ${_this.val}, neg: ${_this.neg}, cts: ${_this.cts}, exp: ${_this.exp}, sig: ${_this.sig}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -75,7 +81,7 @@ class _$LabelCopyWithImpl<$Res>
 /// Create a copy of Label
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? ver = freezed,Object? src = null,Object? uri = null,Object? cid = freezed,Object? val = null,Object? neg = freezed,Object? cts = null,Object? exp = freezed,Object? sig = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Label(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,ver: freezed == ver ? _self.ver : ver // ignore: cast_nullable_to_non_nullable
 as int?,src: null == src ? _self.src : src // ignore: cast_nullable_to_non_nullable
@@ -228,7 +234,7 @@ return $default(_that.$type,_that.ver,_that.src,_that.uri,_that.cid,_that.val,_t
 
 @JsonSerializable(includeIfNull: false)
 class _Label implements Label {
-  const _Label({this.$type = 'com.atproto.label.defs#label', this.ver, required this.src, required this.uri, this.cid, required this.val, this.neg, @JsonKey(toJson: iso8601) required this.cts, @JsonKey(toJson: iso8601) this.exp, final  Map<String, dynamic>? sig, final  Map<String, dynamic>? $unknown}): _sig = sig,_$unknown = $unknown;
+  const _Label({this.$type = 'com.atproto.label.defs#label', this.ver, required this.src, required this.uri, this.cid, required this.val, this.neg, @JsonKey(toJson: iso8601) required this.cts, @JsonKey(toJson: iso8601) this.exp,  Map<String, dynamic>? sig,  Map<String, dynamic>? $unknown}): _sig = sig,_$unknown = $unknown;
   factory _Label.fromJson(Map<String, dynamic> json) => _$LabelFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -282,16 +288,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Label&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.ver, ver) || other.ver == ver)&&(identical(other.src, src) || other.src == src)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.val, val) || other.val == val)&&(identical(other.neg, neg) || other.neg == neg)&&(identical(other.cts, cts) || other.cts == cts)&&(identical(other.exp, exp) || other.exp == exp)&&const DeepCollectionEquality().equals(other._sig, _sig)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Label&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.ver, ver) || other.ver == ver)&&(identical(other.src, src) || other.src == src)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.val, val) || other.val == val)&&(identical(other.neg, neg) || other.neg == neg)&&(identical(other.cts, cts) || other.cts == cts)&&(identical(other.exp, exp) || other.exp == exp)&&const DeepCollectionEquality().equals(other.sig, _sig)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,ver,src,uri,cid,val,neg,cts,exp,const DeepCollectionEquality().hash(_sig),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,ver,src,uri,cid,val,neg,cts,exp,const DeepCollectionEquality().hash(_sig),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Label(\$type: ${$type}, ver: $ver, src: $src, uri: $uri, cid: $cid, val: $val, neg: $neg, cts: $cts, exp: $exp, sig: $sig, \$unknown: ${$unknown})';
+    return 'Label(\$type: ${$type}, ver: $ver, src: $src, uri: $uri, cid: $cid, val: $val, neg: $neg, cts: $cts, exp: $exp, sig: $sig, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'scheduled_action_results.dart';
@@ -9,6 +9,7 @@ part of 'scheduled_action_results.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ScheduledActionResultsCopyWith<ScheduledActionResults> get copyWith => _$Schedu
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ScheduledActionResults&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.succeeded, succeeded)&&const DeepCollectionEquality().equals(other.failed, failed)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ScheduledActionResults;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ScheduledActionResults&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&const DeepCollectionEquality().equals(other.succeeded, _this.succeeded)&&const DeepCollectionEquality().equals(other.failed, _this.failed)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(succeeded),const DeepCollectionEquality().hash(failed),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ScheduledActionResults;
+  return Object.hash(runtimeType,_this.$type,const DeepCollectionEquality().hash(_this.succeeded),const DeepCollectionEquality().hash(_this.failed),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ScheduledActionResults(\$type: ${$type}, succeeded: $succeeded, failed: $failed, \$unknown: ${$unknown})';
+  final _this = this as ScheduledActionResults;
+  return 'ScheduledActionResults(\$type: ${_this.$type}, succeeded: ${_this.succeeded}, failed: ${_this.failed}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ScheduledActionResultsCopyWithImpl<$Res>
 /// Create a copy of ScheduledActionResults
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? succeeded = null,Object? failed = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ScheduledActionResults(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,succeeded: null == succeeded ? _self.succeeded : succeeded // ignore: cast_nullable_to_non_nullable
 as List<String>,failed: null == failed ? _self.failed : failed // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.succeeded,_that.failed,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ScheduledActionResults implements ScheduledActionResults {
-  const _ScheduledActionResults({this.$type = 'tools.ozone.moderation.scheduleAction#scheduledActionResults', required final  List<String> succeeded, @FailedSchedulingConverter() required final  List<FailedScheduling> failed, final  Map<String, dynamic>? $unknown}): _succeeded = succeeded,_failed = failed,_$unknown = $unknown;
+  const _ScheduledActionResults({this.$type = 'tools.ozone.moderation.scheduleAction#scheduledActionResults', required  List<String> succeeded, @FailedSchedulingConverter() required  List<FailedScheduling> failed,  Map<String, dynamic>? $unknown}): _succeeded = succeeded,_failed = failed,_$unknown = $unknown;
   factory _ScheduledActionResults.fromJson(Map<String, dynamic> json) => _$ScheduledActionResultsFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -253,16 +259,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ScheduledActionResults&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other._succeeded, _succeeded)&&const DeepCollectionEquality().equals(other._failed, _failed)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ScheduledActionResults&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.succeeded, _succeeded)&&const DeepCollectionEquality().equals(other.failed, _failed)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_succeeded),const DeepCollectionEquality().hash(_failed),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_succeeded),const DeepCollectionEquality().hash(_failed),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ScheduledActionResults(\$type: ${$type}, succeeded: $succeeded, failed: $failed, \$unknown: ${$unknown})';
+    return 'ScheduledActionResults(\$type: ${$type}, succeeded: $succeeded, failed: $failed, \$unknown: ${$unknown})';
 }
 
 

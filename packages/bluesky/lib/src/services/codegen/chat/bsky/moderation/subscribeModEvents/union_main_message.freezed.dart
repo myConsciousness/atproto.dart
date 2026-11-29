@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_main_message.dart';
@@ -9,6 +9,7 @@ part of 'union_main_message.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UModerationSubscribeModEventsMessage {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessage&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UModerationSubscribeModEventsMessage;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessage&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UModerationSubscribeModEventsMessage;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UModerationSubscribeModEventsMessage(data: $data)';
+  final _this = this as UModerationSubscribeModEventsMessage;
+  return 'UModerationSubscribeModEventsMessage(data: ${_this.data})';
 }
 
 
@@ -250,16 +256,18 @@ $UModerationSubscribeModEventsMessageEventConvoFirstMessageCopyWith<UModerationS
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventConvoFirstMessage&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventConvoFirstMessage&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationSubscribeModEventsMessage.eventConvoFirstMessage(data: $data)';
+    return 'UModerationSubscribeModEventsMessage.eventConvoFirstMessage(data: $data)';
 }
 
 
@@ -325,16 +333,18 @@ $UModerationSubscribeModEventsMessageEventGroupChatCreatedCopyWith<UModerationSu
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatCreated&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatCreated&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationSubscribeModEventsMessage.eventGroupChatCreated(data: $data)';
+    return 'UModerationSubscribeModEventsMessage.eventGroupChatCreated(data: $data)';
 }
 
 
@@ -400,16 +410,18 @@ $UModerationSubscribeModEventsMessageEventGroupChatMemberAddedCopyWith<UModerati
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatMemberAdded&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatMemberAdded&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationSubscribeModEventsMessage.eventGroupChatMemberAdded(data: $data)';
+    return 'UModerationSubscribeModEventsMessage.eventGroupChatMemberAdded(data: $data)';
 }
 
 
@@ -475,16 +487,18 @@ $UModerationSubscribeModEventsMessageEventGroupChatMemberJoinedCopyWith<UModerat
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatMemberJoined&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatMemberJoined&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationSubscribeModEventsMessage.eventGroupChatMemberJoined(data: $data)';
+    return 'UModerationSubscribeModEventsMessage.eventGroupChatMemberJoined(data: $data)';
 }
 
 
@@ -550,16 +564,18 @@ $UModerationSubscribeModEventsMessageEventGroupChatJoinRequestCopyWith<UModerati
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatJoinRequest&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatJoinRequest&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationSubscribeModEventsMessage.eventGroupChatJoinRequest(data: $data)';
+    return 'UModerationSubscribeModEventsMessage.eventGroupChatJoinRequest(data: $data)';
 }
 
 
@@ -625,16 +641,18 @@ $UModerationSubscribeModEventsMessageEventGroupChatJoinRequestApprovedCopyWith<U
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatJoinRequestApproved&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatJoinRequestApproved&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationSubscribeModEventsMessage.eventGroupChatJoinRequestApproved(data: $data)';
+    return 'UModerationSubscribeModEventsMessage.eventGroupChatJoinRequestApproved(data: $data)';
 }
 
 
@@ -700,16 +718,18 @@ $UModerationSubscribeModEventsMessageEventGroupChatJoinRequestRejectedCopyWith<U
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatJoinRequestRejected&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatJoinRequestRejected&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationSubscribeModEventsMessage.eventGroupChatJoinRequestRejected(data: $data)';
+    return 'UModerationSubscribeModEventsMessage.eventGroupChatJoinRequestRejected(data: $data)';
 }
 
 
@@ -775,16 +795,18 @@ $UModerationSubscribeModEventsMessageEventChatAcceptedCopyWith<UModerationSubscr
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventChatAccepted&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventChatAccepted&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationSubscribeModEventsMessage.eventChatAccepted(data: $data)';
+    return 'UModerationSubscribeModEventsMessage.eventChatAccepted(data: $data)';
 }
 
 
@@ -850,16 +872,18 @@ $UModerationSubscribeModEventsMessageEventGroupChatMemberLeftCopyWith<UModeratio
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatMemberLeft&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatMemberLeft&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationSubscribeModEventsMessage.eventGroupChatMemberLeft(data: $data)';
+    return 'UModerationSubscribeModEventsMessage.eventGroupChatMemberLeft(data: $data)';
 }
 
 
@@ -925,16 +949,18 @@ $UModerationSubscribeModEventsMessageEventGroupChatUpdatedCopyWith<UModerationSu
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatUpdated&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventGroupChatUpdated&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationSubscribeModEventsMessage.eventGroupChatUpdated(data: $data)';
+    return 'UModerationSubscribeModEventsMessage.eventGroupChatUpdated(data: $data)';
 }
 
 
@@ -1000,16 +1026,18 @@ $UModerationSubscribeModEventsMessageEventRateLimitExceededCopyWith<UModerationS
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventRateLimitExceeded&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageEventRateLimitExceeded&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationSubscribeModEventsMessage.eventRateLimitExceeded(data: $data)';
+    return 'UModerationSubscribeModEventsMessage.eventRateLimitExceeded(data: $data)';
 }
 
 
@@ -1060,7 +1088,7 @@ $EventRateLimitExceededCopyWith<$Res> get data {
 
 
 class UModerationSubscribeModEventsMessageUnknown extends UModerationSubscribeModEventsMessage {
-  const UModerationSubscribeModEventsMessageUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UModerationSubscribeModEventsMessageUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -1081,16 +1109,18 @@ $UModerationSubscribeModEventsMessageUnknownCopyWith<UModerationSubscribeModEven
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubscribeModEventsMessageUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UModerationSubscribeModEventsMessage.unknown(data: $data)';
+    return 'UModerationSubscribeModEventsMessage.unknown(data: $data)';
 }
 
 

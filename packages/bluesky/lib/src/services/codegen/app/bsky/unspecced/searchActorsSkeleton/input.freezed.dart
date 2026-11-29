@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $UnspeccedSearchActorsSkeletonInputCopyWith<UnspeccedSearchActorsSkeletonInput> 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedSearchActorsSkeletonInput&&(identical(other.q, q) || other.q == q)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.typeahead, typeahead) || other.typeahead == typeahead)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as UnspeccedSearchActorsSkeletonInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedSearchActorsSkeletonInput&&(identical(other.q, _this.q) || other.q == _this.q)&&(identical(other.viewer, _this.viewer) || other.viewer == _this.viewer)&&(identical(other.typeahead, _this.typeahead) || other.typeahead == _this.typeahead)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,q,viewer,typeahead,limit,cursor,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as UnspeccedSearchActorsSkeletonInput;
+  return Object.hash(runtimeType,_this.q,_this.viewer,_this.typeahead,_this.limit,_this.cursor,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedSearchActorsSkeletonInput(q: $q, viewer: $viewer, typeahead: $typeahead, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+  final _this = this as UnspeccedSearchActorsSkeletonInput;
+  return 'UnspeccedSearchActorsSkeletonInput(q: ${_this.q}, viewer: ${_this.viewer}, typeahead: ${_this.typeahead}, limit: ${_this.limit}, cursor: ${_this.cursor}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$UnspeccedSearchActorsSkeletonInputCopyWithImpl<$Res>
 /// Create a copy of UnspeccedSearchActorsSkeletonInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? q = null,Object? viewer = freezed,Object? typeahead = freezed,Object? limit = null,Object? cursor = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UnspeccedSearchActorsSkeletonInput(
 q: null == q ? _self.q : q // ignore: cast_nullable_to_non_nullable
 as String,viewer: freezed == viewer ? _self.viewer : viewer // ignore: cast_nullable_to_non_nullable
 as String?,typeahead: freezed == typeahead ? _self.typeahead : typeahead // ignore: cast_nullable_to_non_nullable
@@ -218,7 +224,7 @@ return $default(_that.q,_that.viewer,_that.typeahead,_that.limit,_that.cursor,_t
 
 @JsonSerializable(includeIfNull: false)
 class _UnspeccedSearchActorsSkeletonInput implements UnspeccedSearchActorsSkeletonInput {
-  const _UnspeccedSearchActorsSkeletonInput({required this.q, this.viewer, this.typeahead, this.limit = 25, this.cursor, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _UnspeccedSearchActorsSkeletonInput({required this.q, this.viewer, this.typeahead, this.limit = 25, this.cursor,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _UnspeccedSearchActorsSkeletonInput.fromJson(Map<String, dynamic> json) => _$UnspeccedSearchActorsSkeletonInputFromJson(json);
 
 /// Search query string; syntax, phrase, boolean, and faceting is unspecified, but Lucene query syntax is recommended. For typeahead search, only simple term match is supported, not full syntax.
@@ -253,16 +259,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedSearchActorsSkeletonInput&&(identical(other.q, q) || other.q == q)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.typeahead, typeahead) || other.typeahead == typeahead)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedSearchActorsSkeletonInput&&(identical(other.q, q) || other.q == q)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.typeahead, typeahead) || other.typeahead == typeahead)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,q,viewer,typeahead,limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,q,viewer,typeahead,limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedSearchActorsSkeletonInput(q: $q, viewer: $viewer, typeahead: $typeahead, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+    return 'UnspeccedSearchActorsSkeletonInput(q: $q, viewer: $viewer, typeahead: $typeahead, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
 }
 
 

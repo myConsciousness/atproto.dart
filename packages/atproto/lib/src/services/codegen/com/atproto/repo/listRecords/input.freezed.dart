@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $RepoListRecordsInputCopyWith<RepoListRecordsInput> get copyWith => _$RepoListRe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepoListRecordsInput&&(identical(other.repo, repo) || other.repo == repo)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.reverse, reverse) || other.reverse == reverse)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as RepoListRecordsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepoListRecordsInput&&(identical(other.repo, _this.repo) || other.repo == _this.repo)&&(identical(other.collection, _this.collection) || other.collection == _this.collection)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&(identical(other.reverse, _this.reverse) || other.reverse == _this.reverse)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,repo,collection,limit,cursor,reverse,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as RepoListRecordsInput;
+  return Object.hash(runtimeType,_this.repo,_this.collection,_this.limit,_this.cursor,_this.reverse,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'RepoListRecordsInput(repo: $repo, collection: $collection, limit: $limit, cursor: $cursor, reverse: $reverse, \$unknown: ${$unknown})';
+  final _this = this as RepoListRecordsInput;
+  return 'RepoListRecordsInput(repo: ${_this.repo}, collection: ${_this.collection}, limit: ${_this.limit}, cursor: ${_this.cursor}, reverse: ${_this.reverse}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$RepoListRecordsInputCopyWithImpl<$Res>
 /// Create a copy of RepoListRecordsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? repo = null,Object? collection = null,Object? limit = null,Object? cursor = freezed,Object? reverse = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(RepoListRecordsInput(
 repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,collection: null == collection ? _self.collection : collection // ignore: cast_nullable_to_non_nullable
 as String,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
@@ -218,7 +224,7 @@ return $default(_that.repo,_that.collection,_that.limit,_that.cursor,_that.rever
 
 @JsonSerializable(includeIfNull: false)
 class _RepoListRecordsInput implements RepoListRecordsInput {
-  const _RepoListRecordsInput({required this.repo, required this.collection, this.limit = 50, this.cursor, this.reverse, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _RepoListRecordsInput({required this.repo, required this.collection, this.limit = 50, this.cursor, this.reverse,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _RepoListRecordsInput.fromJson(Map<String, dynamic> json) => _$RepoListRecordsInputFromJson(json);
 
 /// The handle or DID of the repo.
@@ -253,16 +259,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepoListRecordsInput&&(identical(other.repo, repo) || other.repo == repo)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.reverse, reverse) || other.reverse == reverse)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepoListRecordsInput&&(identical(other.repo, repo) || other.repo == repo)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.reverse, reverse) || other.reverse == reverse)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,repo,collection,limit,cursor,reverse,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,repo,collection,limit,cursor,reverse,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'RepoListRecordsInput(repo: $repo, collection: $collection, limit: $limit, cursor: $cursor, reverse: $reverse, \$unknown: ${$unknown})';
+    return 'RepoListRecordsInput(repo: $repo, collection: $collection, limit: $limit, cursor: $cursor, reverse: $reverse, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'state_metadata.dart';
@@ -9,6 +9,7 @@ part of 'state_metadata.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $StateMetadataCopyWith<StateMetadata> get copyWith => _$StateMetadataCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is StateMetadata&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.accountCreatedAt, accountCreatedAt) || other.accountCreatedAt == accountCreatedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as StateMetadata;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is StateMetadata&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.accountCreatedAt, _this.accountCreatedAt) || other.accountCreatedAt == _this.accountCreatedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,accountCreatedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as StateMetadata;
+  return Object.hash(runtimeType,_this.$type,_this.accountCreatedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'StateMetadata(\$type: ${$type}, accountCreatedAt: $accountCreatedAt, \$unknown: ${$unknown})';
+  final _this = this as StateMetadata;
+  return 'StateMetadata(\$type: ${_this.$type}, accountCreatedAt: ${_this.accountCreatedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$StateMetadataCopyWithImpl<$Res>
 /// Create a copy of StateMetadata
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? accountCreatedAt = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(StateMetadata(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,accountCreatedAt: freezed == accountCreatedAt ? _self.accountCreatedAt : accountCreatedAt // ignore: cast_nullable_to_non_nullable
 as DateTime?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.accountCreatedAt,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _StateMetadata implements StateMetadata {
-  const _StateMetadata({this.$type = 'app.bsky.ageassurance.defs#stateMetadata', @JsonKey(toJson: iso8601) this.accountCreatedAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _StateMetadata({this.$type = 'app.bsky.ageassurance.defs#stateMetadata', @JsonKey(toJson: iso8601) this.accountCreatedAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _StateMetadata.fromJson(Map<String, dynamic> json) => _$StateMetadataFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _StateMetadata&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.accountCreatedAt, accountCreatedAt) || other.accountCreatedAt == accountCreatedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _StateMetadata&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.accountCreatedAt, accountCreatedAt) || other.accountCreatedAt == accountCreatedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,accountCreatedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,accountCreatedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'StateMetadata(\$type: ${$type}, accountCreatedAt: $accountCreatedAt, \$unknown: ${$unknown})';
+    return 'StateMetadata(\$type: ${$type}, accountCreatedAt: $accountCreatedAt, \$unknown: ${$unknown})';
 }
 
 

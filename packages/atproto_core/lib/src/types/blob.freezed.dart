@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'blob.dart';
@@ -9,6 +9,7 @@ part of 'blob.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $BlobCopyWith<Blob> get copyWith => _$BlobCopyWithImpl<Blob>(this as Blob, _$ide
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Blob&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.mimeType, mimeType) || other.mimeType == mimeType)&&(identical(other.size, size) || other.size == size)&&(identical(other.ref, ref) || other.ref == ref));
+  final _this = this as Blob;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Blob&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.mimeType, _this.mimeType) || other.mimeType == _this.mimeType)&&(identical(other.size, _this.size) || other.size == _this.size)&&(identical(other.ref, _this.ref) || other.ref == _this.ref));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,mimeType,size,ref);
+int get hashCode {
+  final _this = this as Blob;
+  return Object.hash(runtimeType,_this.$type,_this.mimeType,_this.size,_this.ref);
+}
 
 @override
 String toString() {
-  return 'Blob(\$type: ${$type}, mimeType: $mimeType, size: $size, ref: $ref)';
+  final _this = this as Blob;
+  return 'Blob(\$type: ${_this.$type}, mimeType: ${_this.mimeType}, size: ${_this.size}, ref: ${_this.ref})';
 }
 
 
@@ -66,7 +72,7 @@ class _$BlobCopyWithImpl<$Res>
 /// Create a copy of Blob
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? mimeType = null,Object? size = null,Object? ref = null,}) {
-  return _then(_self.copyWith(
+  return _then(Blob(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,mimeType: null == mimeType ? _self.mimeType : mimeType // ignore: cast_nullable_to_non_nullable
 as String,size: null == size ? _self.size : size // ignore: cast_nullable_to_non_nullable
@@ -242,16 +248,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Blob&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.mimeType, mimeType) || other.mimeType == mimeType)&&(identical(other.size, size) || other.size == size)&&(identical(other.ref, ref) || other.ref == ref));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Blob&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.mimeType, mimeType) || other.mimeType == mimeType)&&(identical(other.size, size) || other.size == size)&&(identical(other.ref, ref) || other.ref == ref));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,mimeType,size,ref);
+int get hashCode {
+    return Object.hash(runtimeType,$type,mimeType,size,ref);
+}
 
 @override
 String toString() {
-  return 'Blob(\$type: ${$type}, mimeType: $mimeType, size: $size, ref: $ref)';
+    return 'Blob(\$type: ${$type}, mimeType: $mimeType, size: $size, ref: $ref)';
 }
 
 

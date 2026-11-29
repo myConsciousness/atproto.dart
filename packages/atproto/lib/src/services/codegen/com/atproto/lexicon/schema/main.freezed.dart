@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $LexiconSchemaRecordCopyWith<LexiconSchemaRecord> get copyWith => _$LexiconSchem
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexiconSchemaRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.lexicon, lexicon) || other.lexicon == lexicon)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as LexiconSchemaRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexiconSchemaRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.lexicon, _this.lexicon) || other.lexicon == _this.lexicon)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,lexicon,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as LexiconSchemaRecord;
+  return Object.hash(runtimeType,_this.$type,_this.lexicon,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'LexiconSchemaRecord(\$type: ${$type}, lexicon: $lexicon, \$unknown: ${$unknown})';
+  final _this = this as LexiconSchemaRecord;
+  return 'LexiconSchemaRecord(\$type: ${_this.$type}, lexicon: ${_this.lexicon}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$LexiconSchemaRecordCopyWithImpl<$Res>
 /// Create a copy of LexiconSchemaRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? lexicon = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LexiconSchemaRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,lexicon: null == lexicon ? _self.lexicon : lexicon // ignore: cast_nullable_to_non_nullable
 as int,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.lexicon,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _LexiconSchemaRecord implements LexiconSchemaRecord {
-  const _LexiconSchemaRecord({this.$type = 'com.atproto.lexicon.schema', required this.lexicon, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _LexiconSchemaRecord({this.$type = 'com.atproto.lexicon.schema', required this.lexicon,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _LexiconSchemaRecord.fromJson(Map<String, dynamic> json) => _$LexiconSchemaRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexiconSchemaRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.lexicon, lexicon) || other.lexicon == lexicon)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexiconSchemaRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.lexicon, lexicon) || other.lexicon == lexicon)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,lexicon,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,lexicon,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'LexiconSchemaRecord(\$type: ${$type}, lexicon: $lexicon, \$unknown: ${$unknown})';
+    return 'LexiconSchemaRecord(\$type: ${$type}, lexicon: $lexicon, \$unknown: ${$unknown})';
 }
 
 

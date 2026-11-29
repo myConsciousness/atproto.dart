@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $FeedSendInteractionsInputCopyWith<FeedSendInteractionsInput> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedSendInteractionsInput&&(identical(other.feed, feed) || other.feed == feed)&&const DeepCollectionEquality().equals(other.interactions, interactions)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FeedSendInteractionsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedSendInteractionsInput&&(identical(other.feed, _this.feed) || other.feed == _this.feed)&&const DeepCollectionEquality().equals(other.interactions, _this.interactions)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,feed,const DeepCollectionEquality().hash(interactions),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FeedSendInteractionsInput;
+  return Object.hash(runtimeType,_this.feed,const DeepCollectionEquality().hash(_this.interactions),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedSendInteractionsInput(feed: $feed, interactions: $interactions, \$unknown: ${$unknown})';
+  final _this = this as FeedSendInteractionsInput;
+  return 'FeedSendInteractionsInput(feed: ${_this.feed}, interactions: ${_this.interactions}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$FeedSendInteractionsInputCopyWithImpl<$Res>
 /// Create a copy of FeedSendInteractionsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? feed = freezed,Object? interactions = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FeedSendInteractionsInput(
 feed: freezed == feed ? _self.feed : feed // ignore: cast_nullable_to_non_nullable
 as AtUri?,interactions: null == interactions ? _self.interactions : interactions // ignore: cast_nullable_to_non_nullable
 as List<Interaction>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.feed,_that.interactions,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _FeedSendInteractionsInput implements FeedSendInteractionsInput {
-  const _FeedSendInteractionsInput({@AtUriConverter() this.feed, @InteractionConverter() required final  List<Interaction> interactions, final  Map<String, dynamic>? $unknown}): _interactions = interactions,_$unknown = $unknown;
+  const _FeedSendInteractionsInput({@AtUriConverter() this.feed, @InteractionConverter() required  List<Interaction> interactions,  Map<String, dynamic>? $unknown}): _interactions = interactions,_$unknown = $unknown;
   factory _FeedSendInteractionsInput.fromJson(Map<String, dynamic> json) => _$FeedSendInteractionsInputFromJson(json);
 
 @override@AtUriConverter() final  AtUri? feed;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedSendInteractionsInput&&(identical(other.feed, feed) || other.feed == feed)&&const DeepCollectionEquality().equals(other._interactions, _interactions)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedSendInteractionsInput&&(identical(other.feed, feed) || other.feed == feed)&&const DeepCollectionEquality().equals(other.interactions, _interactions)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,feed,const DeepCollectionEquality().hash(_interactions),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,feed,const DeepCollectionEquality().hash(_interactions),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedSendInteractionsInput(feed: $feed, interactions: $interactions, \$unknown: ${$unknown})';
+    return 'FeedSendInteractionsInput(feed: $feed, interactions: $interactions, \$unknown: ${$unknown})';
 }
 
 
