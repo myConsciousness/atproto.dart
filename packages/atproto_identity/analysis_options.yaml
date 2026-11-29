@@ -4,9 +4,11 @@
 include: package:lints/recommended.yaml
 
 analyzer:
-  exclude:
-    - "**/*.freezed.dart"
-    - "**/*.g.dart"
+  # Generated parts (*.freezed.dart / *.g.dart) are deliberately NOT excluded.
+  # Excluding them hid compile errors in generated code from `dart analyze`:
+  # a freezed upgrade once produced parts that did not compile, and only
+  # `dart test` noticed, because a test happened to import those libraries.
+  # The generators already add `ignore_for_file` headers for their lints.
   errors:
     # Allow invalid annotation targets (common in generated code)
     invalid_annotation_target: ignore
