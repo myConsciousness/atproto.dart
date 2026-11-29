@@ -78,7 +78,7 @@ final class LexUnion extends GeneratableType {
   }
 
   String _unionClass(final List<String> objectNames) =>
-      '''@freezed
+      '''${_freezedAnnotation(objectNames)}
 sealed class $name with _\$$name {
   const $name._();
 
@@ -90,6 +90,15 @@ sealed class $name with _\$$name {
 
   Map<String, dynamic> toJson() => const ${name}Converter().toJson(this);
 }''';
+
+  /// A union whose lexicon declares no refs (`"refs": []`) has a single
+  /// `unknown` factory next to the private `const X._()` constructor.
+  /// freezed 4.0.x generates a `copyWith` for that shape that instantiates the
+  /// abstract base via `X._()`, which does not compile
+  /// (rrousselGit/freezed#1376). Such a union only ever wraps raw JSON, so its
+  /// `copyWith` is dropped; the output then compiles with freezed 3 and 4.
+  String _freezedAnnotation(final List<String> objectNames) =>
+      objectNames.isEmpty ? '@Freezed(copyWith: false)' : '@freezed';
 
   String _extensionBlock(final List<String> objectNames) =>
       '''extension ${name}Extension on $name {

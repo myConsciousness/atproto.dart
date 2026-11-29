@@ -1,5 +1,10 @@
 # Release Note
 
+## v0.4.51
+
+- fix: generate unions with no refs as `@Freezed(copyWith: false)` so the output compiles with freezed 4 (rrousselGit/freezed#1376)
+  - Regenerating with this version removes `copyWith` from such unions, and the nested `copyWith.<field>` that points at them, in your generated code
+
 ## v0.4.50
 
 - chore: bump `lexicon` to `^1.2.47`

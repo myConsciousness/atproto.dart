@@ -42,5 +42,44 @@ void main() {
       expect(output, contains('if (PostView.validate(json)) {'));
       expect(output, contains('if (NotFoundPost.validate(json)) {'));
     });
+
+    test('a union with refs keeps the default freezed copyWith', () {
+      final output = union.format(buildTestGenContext());
+      expect(output, contains('@freezed\nsealed class UFeedPostReply'));
+      expect(output, isNot(contains('copyWith: false')));
+    });
+  });
+
+  group('LexUnion.format with no refs', () {
+    final union = const LexUnion(
+      lexiconId: 'tools.ozone.moderation.defs',
+      defName: 'subjectView',
+      name: 'USubjectViewProfile',
+      fieldName: 'profile',
+      refs: [],
+      mainVariants: [],
+    );
+
+    test('disables copyWith so freezed 4 output compiles', () {
+      // freezed 4.0.x emits `_then(X._())` for a single named factory next to
+      // `const X._()`, instantiating the abstract base (freezed#1376).
+      expect(
+        union.format(buildTestGenContext()),
+        contains('@Freezed(copyWith: false)\nsealed class USubjectViewProfile'),
+      );
+    });
+
+    test('still exposes the unknown variant and its JSON round trip', () {
+      final output = union.format(buildTestGenContext());
+      expect(output, contains('const factory USubjectViewProfile.unknown({'));
+      expect(
+        output,
+        contains('USubjectViewProfileUnknown(:final data) => data,'),
+      );
+      expect(
+        output,
+        contains('return USubjectViewProfile.unknown(data: json);'),
+      );
+    });
   });
 }
