@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ReportGetAssignmentsOutputCopyWith<ReportGetAssignmentsOutput> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportGetAssignmentsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.assignments, assignments)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportGetAssignmentsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportGetAssignmentsOutput&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.assignments, _this.assignments)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(assignments),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportGetAssignmentsOutput;
+  return Object.hash(runtimeType,_this.cursor,const DeepCollectionEquality().hash(_this.assignments),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportGetAssignmentsOutput(cursor: $cursor, assignments: $assignments, \$unknown: ${$unknown})';
+  final _this = this as ReportGetAssignmentsOutput;
+  return 'ReportGetAssignmentsOutput(cursor: ${_this.cursor}, assignments: ${_this.assignments}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ReportGetAssignmentsOutputCopyWithImpl<$Res>
 /// Create a copy of ReportGetAssignmentsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? cursor = freezed,Object? assignments = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportGetAssignmentsOutput(
 cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,assignments: null == assignments ? _self.assignments : assignments // ignore: cast_nullable_to_non_nullable
 as List<AssignmentView>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.cursor,_that.assignments,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ReportGetAssignmentsOutput implements ReportGetAssignmentsOutput {
-  const _ReportGetAssignmentsOutput({this.cursor, @AssignmentViewConverter() required final  List<AssignmentView> assignments, final  Map<String, dynamic>? $unknown}): _assignments = assignments,_$unknown = $unknown;
+  const _ReportGetAssignmentsOutput({this.cursor, @AssignmentViewConverter() required  List<AssignmentView> assignments,  Map<String, dynamic>? $unknown}): _assignments = assignments,_$unknown = $unknown;
   factory _ReportGetAssignmentsOutput.fromJson(Map<String, dynamic> json) => _$ReportGetAssignmentsOutputFromJson(json);
 
 @override final  String? cursor;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportGetAssignmentsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._assignments, _assignments)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportGetAssignmentsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.assignments, _assignments)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(_assignments),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(_assignments),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportGetAssignmentsOutput(cursor: $cursor, assignments: $assignments, \$unknown: ${$unknown})';
+    return 'ReportGetAssignmentsOutput(cursor: $cursor, assignments: $assignments, \$unknown: ${$unknown})';
 }
 
 

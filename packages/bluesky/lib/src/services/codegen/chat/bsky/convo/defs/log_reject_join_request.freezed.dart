@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'log_reject_join_request.dart';
@@ -9,6 +9,7 @@ part of 'log_reject_join_request.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $LogRejectJoinRequestCopyWith<LogRejectJoinRequest> get copyWith => _$LogRejectJ
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LogRejectJoinRequest&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.member, member) || other.member == member)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as LogRejectJoinRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LogRejectJoinRequest&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.rev, _this.rev) || other.rev == _this.rev)&&(identical(other.convoId, _this.convoId) || other.convoId == _this.convoId)&&(identical(other.member, _this.member) || other.member == _this.member)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,rev,convoId,member,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as LogRejectJoinRequest;
+  return Object.hash(runtimeType,_this.$type,_this.rev,_this.convoId,_this.member,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'LogRejectJoinRequest(\$type: ${$type}, rev: $rev, convoId: $convoId, member: $member, \$unknown: ${$unknown})';
+  final _this = this as LogRejectJoinRequest;
+  return 'LogRejectJoinRequest(\$type: ${_this.$type}, rev: ${_this.rev}, convoId: ${_this.convoId}, member: ${_this.member}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$LogRejectJoinRequestCopyWithImpl<$Res>
 /// Create a copy of LogRejectJoinRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? rev = null,Object? convoId = null,Object? member = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LogRejectJoinRequest(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,rev: null == rev ? _self.rev : rev // ignore: cast_nullable_to_non_nullable
 as String,convoId: null == convoId ? _self.convoId : convoId // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.$type,_that.rev,_that.convoId,_that.member,_that.$unknown)
 
 @JsonSerializable(includeIfNull: false)
 class _LogRejectJoinRequest implements LogRejectJoinRequest {
-  const _LogRejectJoinRequest({this.$type = 'chat.bsky.convo.defs#logRejectJoinRequest', required this.rev, required this.convoId, @ProfileViewBasicConverter() required this.member, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _LogRejectJoinRequest({this.$type = 'chat.bsky.convo.defs#logRejectJoinRequest', required this.rev, required this.convoId, @ProfileViewBasicConverter() required this.member,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _LogRejectJoinRequest.fromJson(Map<String, dynamic> json) => _$LogRejectJoinRequestFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -254,16 +260,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LogRejectJoinRequest&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.member, member) || other.member == member)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LogRejectJoinRequest&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.member, member) || other.member == member)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,rev,convoId,member,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,rev,convoId,member,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'LogRejectJoinRequest(\$type: ${$type}, rev: $rev, convoId: $convoId, member: $member, \$unknown: ${$unknown})';
+    return 'LogRejectJoinRequest(\$type: ${$type}, rev: $rev, convoId: $convoId, member: $member, \$unknown: ${$unknown})';
 }
 
 

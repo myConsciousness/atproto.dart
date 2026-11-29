@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'view_article_publication.dart';
@@ -9,6 +9,7 @@ part of 'view_article_publication.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $EmbedExternalViewArticlePublicationCopyWith<EmbedExternalViewArticlePublication
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedExternalViewArticlePublication&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.providerId, providerId) || other.providerId == providerId)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.title, title) || other.title == title)&&(identical(other.description, description) || other.description == description)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.labels, labels)&&const DeepCollectionEquality().equals(other.associatedRefs, associatedRefs)&&const DeepCollectionEquality().equals(other.associatedProfiles, associatedProfiles)&&(identical(other.logo, logo) || other.logo == logo)&&(identical(other.image, image) || other.image == image)&&(identical(other.theme, theme) || other.theme == theme)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.subscriptionCount, subscriptionCount) || other.subscriptionCount == subscriptionCount)&&const DeepCollectionEquality().equals(other.subscribers, subscribers)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EmbedExternalViewArticlePublication;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedExternalViewArticlePublication&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.providerId, _this.providerId) || other.providerId == _this.providerId)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt)&&const DeepCollectionEquality().equals(other.labels, _this.labels)&&const DeepCollectionEquality().equals(other.associatedRefs, _this.associatedRefs)&&const DeepCollectionEquality().equals(other.associatedProfiles, _this.associatedProfiles)&&(identical(other.logo, _this.logo) || other.logo == _this.logo)&&(identical(other.image, _this.image) || other.image == _this.image)&&(identical(other.theme, _this.theme) || other.theme == _this.theme)&&(identical(other.viewer, _this.viewer) || other.viewer == _this.viewer)&&(identical(other.subscriptionCount, _this.subscriptionCount) || other.subscriptionCount == _this.subscriptionCount)&&const DeepCollectionEquality().equals(other.subscribers, _this.subscribers)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,providerId,uri,title,description,createdAt,updatedAt,const DeepCollectionEquality().hash(labels),const DeepCollectionEquality().hash(associatedRefs),const DeepCollectionEquality().hash(associatedProfiles),logo,image,theme,viewer,subscriptionCount,const DeepCollectionEquality().hash(subscribers),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EmbedExternalViewArticlePublication;
+  return Object.hash(runtimeType,_this.$type,_this.providerId,_this.uri,_this.title,_this.description,_this.createdAt,_this.updatedAt,const DeepCollectionEquality().hash(_this.labels),const DeepCollectionEquality().hash(_this.associatedRefs),const DeepCollectionEquality().hash(_this.associatedProfiles),_this.logo,_this.image,_this.theme,_this.viewer,_this.subscriptionCount,const DeepCollectionEquality().hash(_this.subscribers),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedExternalViewArticlePublication(\$type: ${$type}, providerId: $providerId, uri: $uri, title: $title, description: $description, createdAt: $createdAt, updatedAt: $updatedAt, labels: $labels, associatedRefs: $associatedRefs, associatedProfiles: $associatedProfiles, logo: $logo, image: $image, theme: $theme, viewer: $viewer, subscriptionCount: $subscriptionCount, subscribers: $subscribers, \$unknown: ${$unknown})';
+  final _this = this as EmbedExternalViewArticlePublication;
+  return 'EmbedExternalViewArticlePublication(\$type: ${_this.$type}, providerId: ${_this.providerId}, uri: ${_this.uri}, title: ${_this.title}, description: ${_this.description}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt}, labels: ${_this.labels}, associatedRefs: ${_this.associatedRefs}, associatedProfiles: ${_this.associatedProfiles}, logo: ${_this.logo}, image: ${_this.image}, theme: ${_this.theme}, viewer: ${_this.viewer}, subscriptionCount: ${_this.subscriptionCount}, subscribers: ${_this.subscribers}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$EmbedExternalViewArticlePublicationCopyWithImpl<$Res>
 /// Create a copy of EmbedExternalViewArticlePublication
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? providerId = freezed,Object? uri = null,Object? title = null,Object? description = null,Object? createdAt = freezed,Object? updatedAt = freezed,Object? labels = freezed,Object? associatedRefs = freezed,Object? associatedProfiles = freezed,Object? logo = freezed,Object? image = freezed,Object? theme = freezed,Object? viewer = freezed,Object? subscriptionCount = freezed,Object? subscribers = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EmbedExternalViewArticlePublication(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,providerId: freezed == providerId ? _self.providerId : providerId // ignore: cast_nullable_to_non_nullable
 as String?,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
@@ -250,7 +256,7 @@ return $default(_that.$type,_that.providerId,_that.uri,_that.title,_that.descrip
 
 @JsonSerializable(includeIfNull: false)
 class _EmbedExternalViewArticlePublication implements EmbedExternalViewArticlePublication {
-  const _EmbedExternalViewArticlePublication({this.$type = 'app.bsky.embed.external#viewArticlePublication', this.providerId, required this.uri, required this.title, required this.description, @JsonKey(toJson: iso8601) this.createdAt, @JsonKey(toJson: iso8601) this.updatedAt, @LabelConverter() final  List<Label>? labels, @RepoStrongRefConverter() final  List<RepoStrongRef>? associatedRefs, @ProfileViewBasicConverter() final  List<ProfileViewBasic>? associatedProfiles, this.logo, this.image, @EmbedExternalViewArticlePublicationThemeConverter() this.theme, @EmbedExternalViewArticlePublicationViewerStateConverter() this.viewer, this.subscriptionCount, @ProfileViewBasicConverter() final  List<ProfileViewBasic>? subscribers, final  Map<String, dynamic>? $unknown}): _labels = labels,_associatedRefs = associatedRefs,_associatedProfiles = associatedProfiles,_subscribers = subscribers,_$unknown = $unknown;
+  const _EmbedExternalViewArticlePublication({this.$type = 'app.bsky.embed.external#viewArticlePublication', this.providerId, required this.uri, required this.title, required this.description, @JsonKey(toJson: iso8601) this.createdAt, @JsonKey(toJson: iso8601) this.updatedAt, @LabelConverter()  List<Label>? labels, @RepoStrongRefConverter()  List<RepoStrongRef>? associatedRefs, @ProfileViewBasicConverter()  List<ProfileViewBasic>? associatedProfiles, this.logo, this.image, @EmbedExternalViewArticlePublicationThemeConverter() this.theme, @EmbedExternalViewArticlePublicationViewerStateConverter() this.viewer, this.subscriptionCount, @ProfileViewBasicConverter()  List<ProfileViewBasic>? subscribers,  Map<String, dynamic>? $unknown}): _labels = labels,_associatedRefs = associatedRefs,_associatedProfiles = associatedProfiles,_subscribers = subscribers,_$unknown = $unknown;
   factory _EmbedExternalViewArticlePublication.fromJson(Map<String, dynamic> json) => _$EmbedExternalViewArticlePublicationFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -325,16 +331,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedExternalViewArticlePublication&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.providerId, providerId) || other.providerId == providerId)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.title, title) || other.title == title)&&(identical(other.description, description) || other.description == description)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other._labels, _labels)&&const DeepCollectionEquality().equals(other._associatedRefs, _associatedRefs)&&const DeepCollectionEquality().equals(other._associatedProfiles, _associatedProfiles)&&(identical(other.logo, logo) || other.logo == logo)&&(identical(other.image, image) || other.image == image)&&(identical(other.theme, theme) || other.theme == theme)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.subscriptionCount, subscriptionCount) || other.subscriptionCount == subscriptionCount)&&const DeepCollectionEquality().equals(other._subscribers, _subscribers)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedExternalViewArticlePublication&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.providerId, providerId) || other.providerId == providerId)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.title, title) || other.title == title)&&(identical(other.description, description) || other.description == description)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.labels, _labels)&&const DeepCollectionEquality().equals(other.associatedRefs, _associatedRefs)&&const DeepCollectionEquality().equals(other.associatedProfiles, _associatedProfiles)&&(identical(other.logo, logo) || other.logo == logo)&&(identical(other.image, image) || other.image == image)&&(identical(other.theme, theme) || other.theme == theme)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.subscriptionCount, subscriptionCount) || other.subscriptionCount == subscriptionCount)&&const DeepCollectionEquality().equals(other.subscribers, _subscribers)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,providerId,uri,title,description,createdAt,updatedAt,const DeepCollectionEquality().hash(_labels),const DeepCollectionEquality().hash(_associatedRefs),const DeepCollectionEquality().hash(_associatedProfiles),logo,image,theme,viewer,subscriptionCount,const DeepCollectionEquality().hash(_subscribers),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,providerId,uri,title,description,createdAt,updatedAt,const DeepCollectionEquality().hash(_labels),const DeepCollectionEquality().hash(_associatedRefs),const DeepCollectionEquality().hash(_associatedProfiles),logo,image,theme,viewer,subscriptionCount,const DeepCollectionEquality().hash(_subscribers),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedExternalViewArticlePublication(\$type: ${$type}, providerId: $providerId, uri: $uri, title: $title, description: $description, createdAt: $createdAt, updatedAt: $updatedAt, labels: $labels, associatedRefs: $associatedRefs, associatedProfiles: $associatedProfiles, logo: $logo, image: $image, theme: $theme, viewer: $viewer, subscriptionCount: $subscriptionCount, subscribers: $subscribers, \$unknown: ${$unknown})';
+    return 'EmbedExternalViewArticlePublication(\$type: ${$type}, providerId: $providerId, uri: $uri, title: $title, description: $description, createdAt: $createdAt, updatedAt: $updatedAt, labels: $labels, associatedRefs: $associatedRefs, associatedProfiles: $associatedProfiles, logo: $logo, image: $image, theme: $theme, viewer: $viewer, subscriptionCount: $subscriptionCount, subscribers: $subscribers, \$unknown: ${$unknown})';
 }
 
 

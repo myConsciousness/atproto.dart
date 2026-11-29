@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $GroupAddMembersOutputCopyWith<GroupAddMembersOutput> get copyWith => _$GroupAdd
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GroupAddMembersOutput&&(identical(other.convo, convo) || other.convo == convo)&&const DeepCollectionEquality().equals(other.addedMembers, addedMembers)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GroupAddMembersOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GroupAddMembersOutput&&(identical(other.convo, _this.convo) || other.convo == _this.convo)&&const DeepCollectionEquality().equals(other.addedMembers, _this.addedMembers)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,convo,const DeepCollectionEquality().hash(addedMembers),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GroupAddMembersOutput;
+  return Object.hash(runtimeType,_this.convo,const DeepCollectionEquality().hash(_this.addedMembers),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GroupAddMembersOutput(convo: $convo, addedMembers: $addedMembers, \$unknown: ${$unknown})';
+  final _this = this as GroupAddMembersOutput;
+  return 'GroupAddMembersOutput(convo: ${_this.convo}, addedMembers: ${_this.addedMembers}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$GroupAddMembersOutputCopyWithImpl<$Res>
 /// Create a copy of GroupAddMembersOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? convo = null,Object? addedMembers = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GroupAddMembersOutput(
 convo: null == convo ? _self.convo : convo // ignore: cast_nullable_to_non_nullable
 as ConvoView,addedMembers: freezed == addedMembers ? _self.addedMembers : addedMembers // ignore: cast_nullable_to_non_nullable
 as List<ProfileViewBasic>?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -220,7 +226,7 @@ return $default(_that.convo,_that.addedMembers,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _GroupAddMembersOutput implements GroupAddMembersOutput {
-  const _GroupAddMembersOutput({@ConvoViewConverter() required this.convo, @ProfileViewBasicConverter() final  List<ProfileViewBasic>? addedMembers, final  Map<String, dynamic>? $unknown}): _addedMembers = addedMembers,_$unknown = $unknown;
+  const _GroupAddMembersOutput({@ConvoViewConverter() required this.convo, @ProfileViewBasicConverter()  List<ProfileViewBasic>? addedMembers,  Map<String, dynamic>? $unknown}): _addedMembers = addedMembers,_$unknown = $unknown;
   factory _GroupAddMembersOutput.fromJson(Map<String, dynamic> json) => _$GroupAddMembersOutputFromJson(json);
 
 @override@ConvoViewConverter() final  ConvoView convo;
@@ -256,16 +262,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GroupAddMembersOutput&&(identical(other.convo, convo) || other.convo == convo)&&const DeepCollectionEquality().equals(other._addedMembers, _addedMembers)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GroupAddMembersOutput&&(identical(other.convo, convo) || other.convo == convo)&&const DeepCollectionEquality().equals(other.addedMembers, _addedMembers)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,convo,const DeepCollectionEquality().hash(_addedMembers),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,convo,const DeepCollectionEquality().hash(_addedMembers),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GroupAddMembersOutput(convo: $convo, addedMembers: $addedMembers, \$unknown: ${$unknown})';
+    return 'GroupAddMembersOutput(convo: $convo, addedMembers: $addedMembers, \$unknown: ${$unknown})';
 }
 
 

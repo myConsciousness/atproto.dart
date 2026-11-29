@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -34,16 +35,21 @@ $CommunicationUpdateTemplateInputCopyWith<CommunicationUpdateTemplateInput> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CommunicationUpdateTemplateInput&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.lang, lang) || other.lang == lang)&&(identical(other.contentMarkdown, contentMarkdown) || other.contentMarkdown == contentMarkdown)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.updatedBy, updatedBy) || other.updatedBy == updatedBy)&&(identical(other.disabled, disabled) || other.disabled == disabled)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as CommunicationUpdateTemplateInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CommunicationUpdateTemplateInput&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.lang, _this.lang) || other.lang == _this.lang)&&(identical(other.contentMarkdown, _this.contentMarkdown) || other.contentMarkdown == _this.contentMarkdown)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.updatedBy, _this.updatedBy) || other.updatedBy == _this.updatedBy)&&(identical(other.disabled, _this.disabled) || other.disabled == _this.disabled)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,name,lang,contentMarkdown,subject,updatedBy,disabled,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as CommunicationUpdateTemplateInput;
+  return Object.hash(runtimeType,_this.id,_this.name,_this.lang,_this.contentMarkdown,_this.subject,_this.updatedBy,_this.disabled,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'CommunicationUpdateTemplateInput(id: $id, name: $name, lang: $lang, contentMarkdown: $contentMarkdown, subject: $subject, updatedBy: $updatedBy, disabled: $disabled, \$unknown: ${$unknown})';
+  final _this = this as CommunicationUpdateTemplateInput;
+  return 'CommunicationUpdateTemplateInput(id: ${_this.id}, name: ${_this.name}, lang: ${_this.lang}, contentMarkdown: ${_this.contentMarkdown}, subject: ${_this.subject}, updatedBy: ${_this.updatedBy}, disabled: ${_this.disabled}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -72,7 +78,7 @@ class _$CommunicationUpdateTemplateInputCopyWithImpl<$Res>
 /// Create a copy of CommunicationUpdateTemplateInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? name = freezed,Object? lang = freezed,Object? contentMarkdown = freezed,Object? subject = freezed,Object? updatedBy = freezed,Object? disabled = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(CommunicationUpdateTemplateInput(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String?,lang: freezed == lang ? _self.lang : lang // ignore: cast_nullable_to_non_nullable
@@ -222,7 +228,7 @@ return $default(_that.id,_that.name,_that.lang,_that.contentMarkdown,_that.subje
 
 @JsonSerializable(includeIfNull: false)
 class _CommunicationUpdateTemplateInput implements CommunicationUpdateTemplateInput {
-  const _CommunicationUpdateTemplateInput({required this.id, this.name, this.lang, this.contentMarkdown, this.subject, this.updatedBy, this.disabled, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _CommunicationUpdateTemplateInput({required this.id, this.name, this.lang, this.contentMarkdown, this.subject, this.updatedBy, this.disabled,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _CommunicationUpdateTemplateInput.fromJson(Map<String, dynamic> json) => _$CommunicationUpdateTemplateInputFromJson(json);
 
 /// ID of the template to be updated.
@@ -261,16 +267,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CommunicationUpdateTemplateInput&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.lang, lang) || other.lang == lang)&&(identical(other.contentMarkdown, contentMarkdown) || other.contentMarkdown == contentMarkdown)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.updatedBy, updatedBy) || other.updatedBy == updatedBy)&&(identical(other.disabled, disabled) || other.disabled == disabled)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CommunicationUpdateTemplateInput&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.lang, lang) || other.lang == lang)&&(identical(other.contentMarkdown, contentMarkdown) || other.contentMarkdown == contentMarkdown)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.updatedBy, updatedBy) || other.updatedBy == updatedBy)&&(identical(other.disabled, disabled) || other.disabled == disabled)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,name,lang,contentMarkdown,subject,updatedBy,disabled,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,id,name,lang,contentMarkdown,subject,updatedBy,disabled,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'CommunicationUpdateTemplateInput(id: $id, name: $name, lang: $lang, contentMarkdown: $contentMarkdown, subject: $subject, updatedBy: $updatedBy, disabled: $disabled, \$unknown: ${$unknown})';
+    return 'CommunicationUpdateTemplateInput(id: $id, name: $name, lang: $lang, contentMarkdown: $contentMarkdown, subject: $subject, updatedBy: $updatedBy, disabled: $disabled, \$unknown: ${$unknown})';
 }
 
 

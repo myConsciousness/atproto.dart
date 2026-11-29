@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $QueueGetAssignmentsInputCopyWith<QueueGetAssignmentsInput> get copyWith => _$Qu
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is QueueGetAssignmentsInput&&(identical(other.onlyActive, onlyActive) || other.onlyActive == onlyActive)&&const DeepCollectionEquality().equals(other.queueIds, queueIds)&&const DeepCollectionEquality().equals(other.dids, dids)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as QueueGetAssignmentsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is QueueGetAssignmentsInput&&(identical(other.onlyActive, _this.onlyActive) || other.onlyActive == _this.onlyActive)&&const DeepCollectionEquality().equals(other.queueIds, _this.queueIds)&&const DeepCollectionEquality().equals(other.dids, _this.dids)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,onlyActive,const DeepCollectionEquality().hash(queueIds),const DeepCollectionEquality().hash(dids),limit,cursor,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as QueueGetAssignmentsInput;
+  return Object.hash(runtimeType,_this.onlyActive,const DeepCollectionEquality().hash(_this.queueIds),const DeepCollectionEquality().hash(_this.dids),_this.limit,_this.cursor,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'QueueGetAssignmentsInput(onlyActive: $onlyActive, queueIds: $queueIds, dids: $dids, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+  final _this = this as QueueGetAssignmentsInput;
+  return 'QueueGetAssignmentsInput(onlyActive: ${_this.onlyActive}, queueIds: ${_this.queueIds}, dids: ${_this.dids}, limit: ${_this.limit}, cursor: ${_this.cursor}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$QueueGetAssignmentsInputCopyWithImpl<$Res>
 /// Create a copy of QueueGetAssignmentsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? onlyActive = null,Object? queueIds = freezed,Object? dids = freezed,Object? limit = null,Object? cursor = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(QueueGetAssignmentsInput(
 onlyActive: null == onlyActive ? _self.onlyActive : onlyActive // ignore: cast_nullable_to_non_nullable
 as bool,queueIds: freezed == queueIds ? _self.queueIds : queueIds // ignore: cast_nullable_to_non_nullable
 as List<int>?,dids: freezed == dids ? _self.dids : dids // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.onlyActive,_that.queueIds,_that.dids,_that.limit,_that.cur
 
 @JsonSerializable(includeIfNull: false)
 class _QueueGetAssignmentsInput implements QueueGetAssignmentsInput {
-  const _QueueGetAssignmentsInput({this.onlyActive = true, final  List<int>? queueIds, final  List<String>? dids, this.limit = 50, this.cursor, final  Map<String, dynamic>? $unknown}): _queueIds = queueIds,_dids = dids,_$unknown = $unknown;
+  const _QueueGetAssignmentsInput({this.onlyActive = true,  List<int>? queueIds,  List<String>? dids, this.limit = 50, this.cursor,  Map<String, dynamic>? $unknown}): _queueIds = queueIds,_dids = dids,_$unknown = $unknown;
   factory _QueueGetAssignmentsInput.fromJson(Map<String, dynamic> json) => _$QueueGetAssignmentsInputFromJson(json);
 
 /// When true, only returns active assignments.
@@ -263,16 +269,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _QueueGetAssignmentsInput&&(identical(other.onlyActive, onlyActive) || other.onlyActive == onlyActive)&&const DeepCollectionEquality().equals(other._queueIds, _queueIds)&&const DeepCollectionEquality().equals(other._dids, _dids)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _QueueGetAssignmentsInput&&(identical(other.onlyActive, onlyActive) || other.onlyActive == onlyActive)&&const DeepCollectionEquality().equals(other.queueIds, _queueIds)&&const DeepCollectionEquality().equals(other.dids, _dids)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,onlyActive,const DeepCollectionEquality().hash(_queueIds),const DeepCollectionEquality().hash(_dids),limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,onlyActive,const DeepCollectionEquality().hash(_queueIds),const DeepCollectionEquality().hash(_dids),limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'QueueGetAssignmentsInput(onlyActive: $onlyActive, queueIds: $queueIds, dids: $dids, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+    return 'QueueGetAssignmentsInput(onlyActive: $onlyActive, queueIds: $queueIds, dids: $dids, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
 }
 
 

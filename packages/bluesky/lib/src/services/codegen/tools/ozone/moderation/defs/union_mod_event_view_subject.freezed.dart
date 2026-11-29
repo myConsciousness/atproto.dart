@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_mod_event_view_subject.dart';
@@ -9,6 +9,7 @@ part of 'union_mod_event_view_subject.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UModEventViewSubject {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModEventViewSubject&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UModEventViewSubject;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModEventViewSubject&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UModEventViewSubject;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UModEventViewSubject(data: $data)';
+  final _this = this as UModEventViewSubject;
+  return 'UModEventViewSubject(data: ${_this.data})';
 }
 
 
@@ -208,16 +214,18 @@ $UModEventViewSubjectRepoRefCopyWith<UModEventViewSubjectRepoRef> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModEventViewSubjectRepoRef&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModEventViewSubjectRepoRef&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModEventViewSubject.repoRef(data: $data)';
+    return 'UModEventViewSubject.repoRef(data: $data)';
 }
 
 
@@ -283,16 +291,18 @@ $UModEventViewSubjectRepoStrongRefCopyWith<UModEventViewSubjectRepoStrongRef> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModEventViewSubjectRepoStrongRef&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModEventViewSubjectRepoStrongRef&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModEventViewSubject.repoStrongRef(data: $data)';
+    return 'UModEventViewSubject.repoStrongRef(data: $data)';
 }
 
 
@@ -358,16 +368,18 @@ $UModEventViewSubjectMessageRefCopyWith<UModEventViewSubjectMessageRef> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModEventViewSubjectMessageRef&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModEventViewSubjectMessageRef&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModEventViewSubject.messageRef(data: $data)';
+    return 'UModEventViewSubject.messageRef(data: $data)';
 }
 
 
@@ -433,16 +445,18 @@ $UModEventViewSubjectConvoRefCopyWith<UModEventViewSubjectConvoRef> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModEventViewSubjectConvoRef&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModEventViewSubjectConvoRef&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModEventViewSubject.convoRef(data: $data)';
+    return 'UModEventViewSubject.convoRef(data: $data)';
 }
 
 
@@ -493,7 +507,7 @@ $ConvoRefCopyWith<$Res> get data {
 
 
 class UModEventViewSubjectUnknown extends UModEventViewSubject {
-  const UModEventViewSubjectUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UModEventViewSubjectUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -514,16 +528,18 @@ $UModEventViewSubjectUnknownCopyWith<UModEventViewSubjectUnknown> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModEventViewSubjectUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModEventViewSubjectUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UModEventViewSubject.unknown(data: $data)';
+    return 'UModEventViewSubject.unknown(data: $data)';
 }
 
 

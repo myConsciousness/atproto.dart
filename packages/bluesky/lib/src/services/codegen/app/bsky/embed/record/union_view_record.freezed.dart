@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_view_record.dart';
@@ -9,6 +9,7 @@ part of 'union_view_record.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UEmbedRecordViewRecord {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecord&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UEmbedRecordViewRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecord&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UEmbedRecordViewRecord;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecord(data: $data)';
+  final _this = this as UEmbedRecordViewRecord;
+  return 'UEmbedRecordViewRecord(data: ${_this.data})';
 }
 
 
@@ -232,16 +238,18 @@ $UEmbedRecordViewRecordEmbedRecordViewRecordCopyWith<UEmbedRecordViewRecordEmbed
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedRecordViewRecord&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedRecordViewRecord&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecord.embedRecordViewRecord(data: $data)';
+    return 'UEmbedRecordViewRecord.embedRecordViewRecord(data: $data)';
 }
 
 
@@ -307,16 +315,18 @@ $UEmbedRecordViewRecordEmbedRecordViewNotFoundCopyWith<UEmbedRecordViewRecordEmb
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedRecordViewNotFound&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedRecordViewNotFound&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecord.embedRecordViewNotFound(data: $data)';
+    return 'UEmbedRecordViewRecord.embedRecordViewNotFound(data: $data)';
 }
 
 
@@ -382,16 +392,18 @@ $UEmbedRecordViewRecordEmbedRecordViewBlockedCopyWith<UEmbedRecordViewRecordEmbe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedRecordViewBlocked&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedRecordViewBlocked&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecord.embedRecordViewBlocked(data: $data)';
+    return 'UEmbedRecordViewRecord.embedRecordViewBlocked(data: $data)';
 }
 
 
@@ -457,16 +469,18 @@ $UEmbedRecordViewRecordEmbedRecordViewDetachedCopyWith<UEmbedRecordViewRecordEmb
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedRecordViewDetached&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedRecordViewDetached&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecord.embedRecordViewDetached(data: $data)';
+    return 'UEmbedRecordViewRecord.embedRecordViewDetached(data: $data)';
 }
 
 
@@ -532,16 +546,18 @@ $UEmbedRecordViewRecordGeneratorViewCopyWith<UEmbedRecordViewRecordGeneratorView
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordGeneratorView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordGeneratorView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecord.generatorView(data: $data)';
+    return 'UEmbedRecordViewRecord.generatorView(data: $data)';
 }
 
 
@@ -607,16 +623,18 @@ $UEmbedRecordViewRecordListViewCopyWith<UEmbedRecordViewRecordListView> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordListView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordListView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecord.listView(data: $data)';
+    return 'UEmbedRecordViewRecord.listView(data: $data)';
 }
 
 
@@ -682,16 +700,18 @@ $UEmbedRecordViewRecordLabelerViewCopyWith<UEmbedRecordViewRecordLabelerView> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordLabelerView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordLabelerView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecord.labelerView(data: $data)';
+    return 'UEmbedRecordViewRecord.labelerView(data: $data)';
 }
 
 
@@ -757,16 +777,18 @@ $UEmbedRecordViewRecordStarterPackViewBasicCopyWith<UEmbedRecordViewRecordStarte
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordStarterPackViewBasic&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordStarterPackViewBasic&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecord.starterPackViewBasic(data: $data)';
+    return 'UEmbedRecordViewRecord.starterPackViewBasic(data: $data)';
 }
 
 
@@ -817,7 +839,7 @@ $StarterPackViewBasicCopyWith<$Res> get data {
 
 
 class UEmbedRecordViewRecordUnknown extends UEmbedRecordViewRecord {
-  const UEmbedRecordViewRecordUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UEmbedRecordViewRecordUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -838,16 +860,18 @@ $UEmbedRecordViewRecordUnknownCopyWith<UEmbedRecordViewRecordUnknown> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecord.unknown(data: $data)';
+    return 'UEmbedRecordViewRecord.unknown(data: $data)';
 }
 
 

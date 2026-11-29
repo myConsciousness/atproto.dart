@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_verification_view_issuer_profile.dart';
@@ -9,67 +9,39 @@ part of 'union_verification_view_issuer_profile.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$UVerificationViewIssuerProfile {
 
  Map<String, dynamic> get data;
-/// Create a copy of UVerificationViewIssuerProfile
-/// with the given fields replaced by the non-null parameter values.
-@JsonKey(includeFromJson: false, includeToJson: false)
-@pragma('vm:prefer-inline')
-$UVerificationViewIssuerProfileCopyWith<UVerificationViewIssuerProfile> get copyWith => _$UVerificationViewIssuerProfileCopyWithImpl<UVerificationViewIssuerProfile>(this as UVerificationViewIssuerProfile, _$identity);
 
 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UVerificationViewIssuerProfile&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UVerificationViewIssuerProfile;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UVerificationViewIssuerProfile&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UVerificationViewIssuerProfile;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UVerificationViewIssuerProfile(data: $data)';
+  final _this = this as UVerificationViewIssuerProfile;
+  return 'UVerificationViewIssuerProfile(data: ${_this.data})';
 }
 
 
 }
 
-/// @nodoc
-abstract mixin class $UVerificationViewIssuerProfileCopyWith<$Res>  {
-  factory $UVerificationViewIssuerProfileCopyWith(UVerificationViewIssuerProfile value, $Res Function(UVerificationViewIssuerProfile) _then) = _$UVerificationViewIssuerProfileCopyWithImpl;
-@useResult
-$Res call({
- Map<String, dynamic> data
-});
 
-
-
-
-}
-/// @nodoc
-class _$UVerificationViewIssuerProfileCopyWithImpl<$Res>
-    implements $UVerificationViewIssuerProfileCopyWith<$Res> {
-  _$UVerificationViewIssuerProfileCopyWithImpl(this._self, this._then);
-
-  final UVerificationViewIssuerProfile _self;
-  final $Res Function(UVerificationViewIssuerProfile) _then;
-
-/// Create a copy of UVerificationViewIssuerProfile
-/// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? data = null,}) {
-  return _then(_self.copyWith(
-data: null == data ? _self.data : data // ignore: cast_nullable_to_non_nullable
-as Map<String, dynamic>,
-  ));
-}
-
-}
 
 
 /// Adds pattern-matching-related methods to [UVerificationViewIssuerProfile].
@@ -200,7 +172,7 @@ return unknown(_that.data);case _:
 
 
 class UVerificationViewIssuerProfileUnknown extends UVerificationViewIssuerProfile {
-  const UVerificationViewIssuerProfileUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UVerificationViewIssuerProfileUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -211,61 +183,29 @@ class UVerificationViewIssuerProfileUnknown extends UVerificationViewIssuerProfi
 }
 
 
-/// Create a copy of UVerificationViewIssuerProfile
-/// with the given fields replaced by the non-null parameter values.
-@override @JsonKey(includeFromJson: false, includeToJson: false)
-@pragma('vm:prefer-inline')
-$UVerificationViewIssuerProfileUnknownCopyWith<UVerificationViewIssuerProfileUnknown> get copyWith => _$UVerificationViewIssuerProfileUnknownCopyWithImpl<UVerificationViewIssuerProfileUnknown>(this, _$identity);
 
 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UVerificationViewIssuerProfileUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UVerificationViewIssuerProfileUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UVerificationViewIssuerProfile.unknown(data: $data)';
+    return 'UVerificationViewIssuerProfile.unknown(data: $data)';
 }
 
 
 }
 
-/// @nodoc
-abstract mixin class $UVerificationViewIssuerProfileUnknownCopyWith<$Res> implements $UVerificationViewIssuerProfileCopyWith<$Res> {
-  factory $UVerificationViewIssuerProfileUnknownCopyWith(UVerificationViewIssuerProfileUnknown value, $Res Function(UVerificationViewIssuerProfileUnknown) _then) = _$UVerificationViewIssuerProfileUnknownCopyWithImpl;
-@override @useResult
-$Res call({
- Map<String, dynamic> data
-});
 
 
-
-
-}
-/// @nodoc
-class _$UVerificationViewIssuerProfileUnknownCopyWithImpl<$Res>
-    implements $UVerificationViewIssuerProfileUnknownCopyWith<$Res> {
-  _$UVerificationViewIssuerProfileUnknownCopyWithImpl(this._self, this._then);
-
-  final UVerificationViewIssuerProfileUnknown _self;
-  final $Res Function(UVerificationViewIssuerProfileUnknown) _then;
-
-/// Create a copy of UVerificationViewIssuerProfile
-/// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? data = null,}) {
-  return _then(UVerificationViewIssuerProfileUnknown(
-data: null == data ? _self._data : data // ignore: cast_nullable_to_non_nullable
-as Map<String, dynamic>,
-  ));
-}
-
-
-}
 
 // dart format on

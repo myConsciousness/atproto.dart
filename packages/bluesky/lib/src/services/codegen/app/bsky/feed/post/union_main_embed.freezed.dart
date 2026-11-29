@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_main_embed.dart';
@@ -9,6 +9,7 @@ part of 'union_main_embed.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UFeedPostEmbed {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbed&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UFeedPostEmbed;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbed&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UFeedPostEmbed;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UFeedPostEmbed(data: $data)';
+  final _this = this as UFeedPostEmbed;
+  return 'UFeedPostEmbed(data: ${_this.data})';
 }
 
 
@@ -220,16 +226,18 @@ $UFeedPostEmbedEmbedImagesCopyWith<UFeedPostEmbedEmbedImages> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbedEmbedImages&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbedEmbedImages&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UFeedPostEmbed.embedImages(data: $data)';
+    return 'UFeedPostEmbed.embedImages(data: $data)';
 }
 
 
@@ -295,16 +303,18 @@ $UFeedPostEmbedEmbedVideoCopyWith<UFeedPostEmbedEmbedVideo> get copyWith => _$UF
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbedEmbedVideo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbedEmbedVideo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UFeedPostEmbed.embedVideo(data: $data)';
+    return 'UFeedPostEmbed.embedVideo(data: $data)';
 }
 
 
@@ -370,16 +380,18 @@ $UFeedPostEmbedEmbedGalleryCopyWith<UFeedPostEmbedEmbedGallery> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbedEmbedGallery&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbedEmbedGallery&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UFeedPostEmbed.embedGallery(data: $data)';
+    return 'UFeedPostEmbed.embedGallery(data: $data)';
 }
 
 
@@ -445,16 +457,18 @@ $UFeedPostEmbedEmbedExternalCopyWith<UFeedPostEmbedEmbedExternal> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbedEmbedExternal&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbedEmbedExternal&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UFeedPostEmbed.embedExternal(data: $data)';
+    return 'UFeedPostEmbed.embedExternal(data: $data)';
 }
 
 
@@ -520,16 +534,18 @@ $UFeedPostEmbedEmbedRecordCopyWith<UFeedPostEmbedEmbedRecord> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbedEmbedRecord&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbedEmbedRecord&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UFeedPostEmbed.embedRecord(data: $data)';
+    return 'UFeedPostEmbed.embedRecord(data: $data)';
 }
 
 
@@ -595,16 +611,18 @@ $UFeedPostEmbedEmbedRecordWithMediaCopyWith<UFeedPostEmbedEmbedRecordWithMedia> 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbedEmbedRecordWithMedia&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbedEmbedRecordWithMedia&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UFeedPostEmbed.embedRecordWithMedia(data: $data)';
+    return 'UFeedPostEmbed.embedRecordWithMedia(data: $data)';
 }
 
 
@@ -655,7 +673,7 @@ $EmbedRecordWithMediaCopyWith<$Res> get data {
 
 
 class UFeedPostEmbedUnknown extends UFeedPostEmbed {
-  const UFeedPostEmbedUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UFeedPostEmbedUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -676,16 +694,18 @@ $UFeedPostEmbedUnknownCopyWith<UFeedPostEmbedUnknown> get copyWith => _$UFeedPos
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbedUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostEmbedUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UFeedPostEmbed.unknown(data: $data)';
+    return 'UFeedPostEmbed.unknown(data: $data)';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $EmbedGetEmbedExternalViewInputCopyWith<EmbedGetEmbedExternalViewInput> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedGetEmbedExternalViewInput&&(identical(other.url, url) || other.url == url)&&(identical(other.canonicalUri, canonicalUri) || other.canonicalUri == canonicalUri)&&const DeepCollectionEquality().equals(other.uris, uris)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EmbedGetEmbedExternalViewInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedGetEmbedExternalViewInput&&(identical(other.url, _this.url) || other.url == _this.url)&&(identical(other.canonicalUri, _this.canonicalUri) || other.canonicalUri == _this.canonicalUri)&&const DeepCollectionEquality().equals(other.uris, _this.uris)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,url,canonicalUri,const DeepCollectionEquality().hash(uris),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EmbedGetEmbedExternalViewInput;
+  return Object.hash(runtimeType,_this.url,_this.canonicalUri,const DeepCollectionEquality().hash(_this.uris),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedGetEmbedExternalViewInput(url: $url, canonicalUri: $canonicalUri, uris: $uris, \$unknown: ${$unknown})';
+  final _this = this as EmbedGetEmbedExternalViewInput;
+  return 'EmbedGetEmbedExternalViewInput(url: ${_this.url}, canonicalUri: ${_this.canonicalUri}, uris: ${_this.uris}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$EmbedGetEmbedExternalViewInputCopyWithImpl<$Res>
 /// Create a copy of EmbedGetEmbedExternalViewInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? url = null,Object? canonicalUri = freezed,Object? uris = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EmbedGetEmbedExternalViewInput(
 url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
 as String,canonicalUri: freezed == canonicalUri ? _self.canonicalUri : canonicalUri // ignore: cast_nullable_to_non_nullable
 as AtUri?,uris: freezed == uris ? _self.uris : uris // ignore: cast_nullable_to_non_nullable
@@ -214,7 +220,7 @@ return $default(_that.url,_that.canonicalUri,_that.uris,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _EmbedGetEmbedExternalViewInput implements EmbedGetEmbedExternalViewInput {
-  const _EmbedGetEmbedExternalViewInput({required this.url, @AtUriConverter() this.canonicalUri, @AtUriConverter() final  List<AtUri>? uris, final  Map<String, dynamic>? $unknown}): _uris = uris,_$unknown = $unknown;
+  const _EmbedGetEmbedExternalViewInput({required this.url, @AtUriConverter() this.canonicalUri, @AtUriConverter()  List<AtUri>? uris,  Map<String, dynamic>? $unknown}): _uris = uris,_$unknown = $unknown;
   factory _EmbedGetEmbedExternalViewInput.fromJson(Map<String, dynamic> json) => _$EmbedGetEmbedExternalViewInputFromJson(json);
 
 /// The canonical web URL the embed represents (typically the URL the user pasted into the composer). Used as the returned view's `uri`, and validated against the resolved records.
@@ -253,16 +259,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedGetEmbedExternalViewInput&&(identical(other.url, url) || other.url == url)&&(identical(other.canonicalUri, canonicalUri) || other.canonicalUri == canonicalUri)&&const DeepCollectionEquality().equals(other._uris, _uris)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedGetEmbedExternalViewInput&&(identical(other.url, url) || other.url == url)&&(identical(other.canonicalUri, canonicalUri) || other.canonicalUri == canonicalUri)&&const DeepCollectionEquality().equals(other.uris, _uris)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,url,canonicalUri,const DeepCollectionEquality().hash(_uris),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,url,canonicalUri,const DeepCollectionEquality().hash(_uris),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedGetEmbedExternalViewInput(url: $url, canonicalUri: $canonicalUri, uris: $uris, \$unknown: ${$unknown})';
+    return 'EmbedGetEmbedExternalViewInput(url: $url, canonicalUri: $canonicalUri, uris: $uris, \$unknown: ${$unknown})';
 }
 
 

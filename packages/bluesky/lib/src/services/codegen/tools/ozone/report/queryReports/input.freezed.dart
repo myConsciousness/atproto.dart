@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -37,16 +38,21 @@ $ReportQueryReportsInputCopyWith<ReportQueryReportsInput> get copyWith => _$Repo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportQueryReportsInput&&(identical(other.queueId, queueId) || other.queueId == queueId)&&const DeepCollectionEquality().equals(other.reportTypes, reportTypes)&&(identical(other.status, status) || other.status == status)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.did, did) || other.did == did)&&(identical(other.subjectType, subjectType) || other.subjectType == subjectType)&&const DeepCollectionEquality().equals(other.collections, collections)&&(identical(other.reportedAfter, reportedAfter) || other.reportedAfter == reportedAfter)&&(identical(other.reportedBefore, reportedBefore) || other.reportedBefore == reportedBefore)&&(identical(other.isMuted, isMuted) || other.isMuted == isMuted)&&(identical(other.assignedTo, assignedTo) || other.assignedTo == assignedTo)&&(identical(other.sortField, sortField) || other.sortField == sortField)&&(identical(other.sortDirection, sortDirection) || other.sortDirection == sortDirection)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportQueryReportsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportQueryReportsInput&&(identical(other.queueId, _this.queueId) || other.queueId == _this.queueId)&&const DeepCollectionEquality().equals(other.reportTypes, _this.reportTypes)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.subjectType, _this.subjectType) || other.subjectType == _this.subjectType)&&const DeepCollectionEquality().equals(other.collections, _this.collections)&&(identical(other.reportedAfter, _this.reportedAfter) || other.reportedAfter == _this.reportedAfter)&&(identical(other.reportedBefore, _this.reportedBefore) || other.reportedBefore == _this.reportedBefore)&&(identical(other.isMuted, _this.isMuted) || other.isMuted == _this.isMuted)&&(identical(other.assignedTo, _this.assignedTo) || other.assignedTo == _this.assignedTo)&&(identical(other.sortField, _this.sortField) || other.sortField == _this.sortField)&&(identical(other.sortDirection, _this.sortDirection) || other.sortDirection == _this.sortDirection)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,queueId,const DeepCollectionEquality().hash(reportTypes),status,subject,did,subjectType,const DeepCollectionEquality().hash(collections),reportedAfter,reportedBefore,isMuted,assignedTo,sortField,sortDirection,limit,cursor,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportQueryReportsInput;
+  return Object.hash(runtimeType,_this.queueId,const DeepCollectionEquality().hash(_this.reportTypes),_this.status,_this.subject,_this.did,_this.subjectType,const DeepCollectionEquality().hash(_this.collections),_this.reportedAfter,_this.reportedBefore,_this.isMuted,_this.assignedTo,_this.sortField,_this.sortDirection,_this.limit,_this.cursor,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportQueryReportsInput(queueId: $queueId, reportTypes: $reportTypes, status: $status, subject: $subject, did: $did, subjectType: $subjectType, collections: $collections, reportedAfter: $reportedAfter, reportedBefore: $reportedBefore, isMuted: $isMuted, assignedTo: $assignedTo, sortField: $sortField, sortDirection: $sortDirection, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+  final _this = this as ReportQueryReportsInput;
+  return 'ReportQueryReportsInput(queueId: ${_this.queueId}, reportTypes: ${_this.reportTypes}, status: ${_this.status}, subject: ${_this.subject}, did: ${_this.did}, subjectType: ${_this.subjectType}, collections: ${_this.collections}, reportedAfter: ${_this.reportedAfter}, reportedBefore: ${_this.reportedBefore}, isMuted: ${_this.isMuted}, assignedTo: ${_this.assignedTo}, sortField: ${_this.sortField}, sortDirection: ${_this.sortDirection}, limit: ${_this.limit}, cursor: ${_this.cursor}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -75,7 +81,7 @@ class _$ReportQueryReportsInputCopyWithImpl<$Res>
 /// Create a copy of ReportQueryReportsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? queueId = freezed,Object? reportTypes = freezed,Object? status = null,Object? subject = freezed,Object? did = freezed,Object? subjectType = freezed,Object? collections = freezed,Object? reportedAfter = freezed,Object? reportedBefore = freezed,Object? isMuted = null,Object? assignedTo = freezed,Object? sortField = null,Object? sortDirection = null,Object? limit = null,Object? cursor = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportQueryReportsInput(
 queueId: freezed == queueId ? _self.queueId : queueId // ignore: cast_nullable_to_non_nullable
 as int?,reportTypes: freezed == reportTypes ? _self.reportTypes : reportTypes // ignore: cast_nullable_to_non_nullable
 as List<String>?,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
@@ -254,7 +260,7 @@ return $default(_that.queueId,_that.reportTypes,_that.status,_that.subject,_that
 
 @JsonSerializable(includeIfNull: false)
 class _ReportQueryReportsInput implements ReportQueryReportsInput {
-  const _ReportQueryReportsInput({this.queueId, final  List<String>? reportTypes, @ReportQueryReportsStatusConverter() required this.status, this.subject, this.did, @ReportQueryReportsSubjectTypeConverter() this.subjectType, final  List<String>? collections, @JsonKey(toJson: iso8601) this.reportedAfter, @JsonKey(toJson: iso8601) this.reportedBefore, this.isMuted = false, this.assignedTo, this.sortField = 'createdAt', this.sortDirection = 'desc', this.limit = 50, this.cursor, final  Map<String, dynamic>? $unknown}): _reportTypes = reportTypes,_collections = collections,_$unknown = $unknown;
+  const _ReportQueryReportsInput({this.queueId,  List<String>? reportTypes, @ReportQueryReportsStatusConverter() required this.status, this.subject, this.did, @ReportQueryReportsSubjectTypeConverter() this.subjectType,  List<String>? collections, @JsonKey(toJson: iso8601) this.reportedAfter, @JsonKey(toJson: iso8601) this.reportedBefore, this.isMuted = false, this.assignedTo, this.sortField = 'createdAt', this.sortDirection = 'desc', this.limit = 50, this.cursor,  Map<String, dynamic>? $unknown}): _reportTypes = reportTypes,_collections = collections,_$unknown = $unknown;
   factory _ReportQueryReportsInput.fromJson(Map<String, dynamic> json) => _$ReportQueryReportsInputFromJson(json);
 
 /// Filter by queue ID. Use -1 for unassigned reports.
@@ -320,16 +326,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportQueryReportsInput&&(identical(other.queueId, queueId) || other.queueId == queueId)&&const DeepCollectionEquality().equals(other._reportTypes, _reportTypes)&&(identical(other.status, status) || other.status == status)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.did, did) || other.did == did)&&(identical(other.subjectType, subjectType) || other.subjectType == subjectType)&&const DeepCollectionEquality().equals(other._collections, _collections)&&(identical(other.reportedAfter, reportedAfter) || other.reportedAfter == reportedAfter)&&(identical(other.reportedBefore, reportedBefore) || other.reportedBefore == reportedBefore)&&(identical(other.isMuted, isMuted) || other.isMuted == isMuted)&&(identical(other.assignedTo, assignedTo) || other.assignedTo == assignedTo)&&(identical(other.sortField, sortField) || other.sortField == sortField)&&(identical(other.sortDirection, sortDirection) || other.sortDirection == sortDirection)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportQueryReportsInput&&(identical(other.queueId, queueId) || other.queueId == queueId)&&const DeepCollectionEquality().equals(other.reportTypes, _reportTypes)&&(identical(other.status, status) || other.status == status)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.did, did) || other.did == did)&&(identical(other.subjectType, subjectType) || other.subjectType == subjectType)&&const DeepCollectionEquality().equals(other.collections, _collections)&&(identical(other.reportedAfter, reportedAfter) || other.reportedAfter == reportedAfter)&&(identical(other.reportedBefore, reportedBefore) || other.reportedBefore == reportedBefore)&&(identical(other.isMuted, isMuted) || other.isMuted == isMuted)&&(identical(other.assignedTo, assignedTo) || other.assignedTo == assignedTo)&&(identical(other.sortField, sortField) || other.sortField == sortField)&&(identical(other.sortDirection, sortDirection) || other.sortDirection == sortDirection)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,queueId,const DeepCollectionEquality().hash(_reportTypes),status,subject,did,subjectType,const DeepCollectionEquality().hash(_collections),reportedAfter,reportedBefore,isMuted,assignedTo,sortField,sortDirection,limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,queueId,const DeepCollectionEquality().hash(_reportTypes),status,subject,did,subjectType,const DeepCollectionEquality().hash(_collections),reportedAfter,reportedBefore,isMuted,assignedTo,sortField,sortDirection,limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportQueryReportsInput(queueId: $queueId, reportTypes: $reportTypes, status: $status, subject: $subject, did: $did, subjectType: $subjectType, collections: $collections, reportedAfter: $reportedAfter, reportedBefore: $reportedBefore, isMuted: $isMuted, assignedTo: $assignedTo, sortField: $sortField, sortDirection: $sortDirection, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+    return 'ReportQueryReportsInput(queueId: $queueId, reportTypes: $reportTypes, status: $status, subject: $subject, did: $did, subjectType: $subjectType, collections: $collections, reportedAfter: $reportedAfter, reportedBefore: $reportedBefore, isMuted: $isMuted, assignedTo: $assignedTo, sortField: $sortField, sortDirection: $sortDirection, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
 }
 
 

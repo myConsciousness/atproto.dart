@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'content_label_pref.dart';
@@ -9,6 +9,7 @@ part of 'content_label_pref.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ContentLabelPrefCopyWith<ContentLabelPref> get copyWith => _$ContentLabelPrefCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ContentLabelPref&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.labelerDid, labelerDid) || other.labelerDid == labelerDid)&&(identical(other.label, label) || other.label == label)&&(identical(other.visibility, visibility) || other.visibility == visibility)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ContentLabelPref;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ContentLabelPref&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.labelerDid, _this.labelerDid) || other.labelerDid == _this.labelerDid)&&(identical(other.label, _this.label) || other.label == _this.label)&&(identical(other.visibility, _this.visibility) || other.visibility == _this.visibility)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,labelerDid,label,visibility,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ContentLabelPref;
+  return Object.hash(runtimeType,_this.$type,_this.labelerDid,_this.label,_this.visibility,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ContentLabelPref(\$type: ${$type}, labelerDid: $labelerDid, label: $label, visibility: $visibility, \$unknown: ${$unknown})';
+  final _this = this as ContentLabelPref;
+  return 'ContentLabelPref(\$type: ${_this.$type}, labelerDid: ${_this.labelerDid}, label: ${_this.label}, visibility: ${_this.visibility}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ContentLabelPrefCopyWithImpl<$Res>
 /// Create a copy of ContentLabelPref
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? labelerDid = freezed,Object? label = null,Object? visibility = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ContentLabelPref(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,labelerDid: freezed == labelerDid ? _self.labelerDid : labelerDid // ignore: cast_nullable_to_non_nullable
 as String?,label: null == label ? _self.label : label // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.$type,_that.labelerDid,_that.label,_that.visibility,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _ContentLabelPref implements ContentLabelPref {
-  const _ContentLabelPref({this.$type = 'app.bsky.actor.defs#contentLabelPref', this.labelerDid, required this.label, @ContentLabelPrefVisibilityConverter() required this.visibility, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ContentLabelPref({this.$type = 'app.bsky.actor.defs#contentLabelPref', this.labelerDid, required this.label, @ContentLabelPrefVisibilityConverter() required this.visibility,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ContentLabelPref.fromJson(Map<String, dynamic> json) => _$ContentLabelPrefFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -254,16 +260,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ContentLabelPref&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.labelerDid, labelerDid) || other.labelerDid == labelerDid)&&(identical(other.label, label) || other.label == label)&&(identical(other.visibility, visibility) || other.visibility == visibility)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ContentLabelPref&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.labelerDid, labelerDid) || other.labelerDid == labelerDid)&&(identical(other.label, label) || other.label == label)&&(identical(other.visibility, visibility) || other.visibility == visibility)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,labelerDid,label,visibility,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,labelerDid,label,visibility,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ContentLabelPref(\$type: ${$type}, labelerDid: $labelerDid, label: $label, visibility: $visibility, \$unknown: ${$unknown})';
+    return 'ContentLabelPref(\$type: ${$type}, labelerDid: $labelerDid, label: $label, visibility: $visibility, \$unknown: ${$unknown})';
 }
 
 

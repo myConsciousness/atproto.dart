@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'text_slice.dart';
@@ -9,6 +9,7 @@ part of 'text_slice.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $TextSliceCopyWith<TextSlice> get copyWith => _$TextSliceCopyWithImpl<TextSlice>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is TextSlice&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.start, start) || other.start == start)&&(identical(other.end, end) || other.end == end)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as TextSlice;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TextSlice&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.start, _this.start) || other.start == _this.start)&&(identical(other.end, _this.end) || other.end == _this.end)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,start,end,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as TextSlice;
+  return Object.hash(runtimeType,_this.$type,_this.start,_this.end,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'TextSlice(\$type: ${$type}, start: $start, end: $end, \$unknown: ${$unknown})';
+  final _this = this as TextSlice;
+  return 'TextSlice(\$type: ${_this.$type}, start: ${_this.start}, end: ${_this.end}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$TextSliceCopyWithImpl<$Res>
 /// Create a copy of TextSlice
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? start = null,Object? end = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(TextSlice(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,start: null == start ? _self.start : start // ignore: cast_nullable_to_non_nullable
 as int,end: null == end ? _self.end : end // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.start,_that.end,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _TextSlice implements TextSlice {
-  const _TextSlice({this.$type = 'app.bsky.feed.post#textSlice', required this.start, required this.end, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _TextSlice({this.$type = 'app.bsky.feed.post#textSlice', required this.start, required this.end,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _TextSlice.fromJson(Map<String, dynamic> json) => _$TextSliceFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TextSlice&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.start, start) || other.start == start)&&(identical(other.end, end) || other.end == end)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _TextSlice&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.start, start) || other.start == start)&&(identical(other.end, end) || other.end == end)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,start,end,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,start,end,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'TextSlice(\$type: ${$type}, start: $start, end: $end, \$unknown: ${$unknown})';
+    return 'TextSlice(\$type: ${$type}, start: $start, end: $end, \$unknown: ${$unknown})';
 }
 
 

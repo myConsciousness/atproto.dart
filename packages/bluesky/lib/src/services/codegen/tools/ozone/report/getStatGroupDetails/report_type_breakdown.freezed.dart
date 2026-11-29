@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'report_type_breakdown.dart';
@@ -9,6 +9,7 @@ part of 'report_type_breakdown.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ReportTypeBreakdownCopyWith<ReportTypeBreakdown> get copyWith => _$ReportTypeBr
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportTypeBreakdown&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.totalCount, totalCount) || other.totalCount == totalCount)&&const DeepCollectionEquality().equals(other.stats, stats)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportTypeBreakdown;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportTypeBreakdown&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.totalCount, _this.totalCount) || other.totalCount == _this.totalCount)&&const DeepCollectionEquality().equals(other.stats, _this.stats)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,totalCount,const DeepCollectionEquality().hash(stats),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportTypeBreakdown;
+  return Object.hash(runtimeType,_this.$type,_this.totalCount,const DeepCollectionEquality().hash(_this.stats),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportTypeBreakdown(\$type: ${$type}, totalCount: $totalCount, stats: $stats, \$unknown: ${$unknown})';
+  final _this = this as ReportTypeBreakdown;
+  return 'ReportTypeBreakdown(\$type: ${_this.$type}, totalCount: ${_this.totalCount}, stats: ${_this.stats}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ReportTypeBreakdownCopyWithImpl<$Res>
 /// Create a copy of ReportTypeBreakdown
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? totalCount = null,Object? stats = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportTypeBreakdown(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,totalCount: null == totalCount ? _self.totalCount : totalCount // ignore: cast_nullable_to_non_nullable
 as int,stats: null == stats ? _self.stats : stats // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.$type,_that.totalCount,_that.stats,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ReportTypeBreakdown implements ReportTypeBreakdown {
-  const _ReportTypeBreakdown({this.$type = 'tools.ozone.report.getStatGroupDetails#reportTypeBreakdown', required this.totalCount, @ReportTypeStatsConverter() required final  List<ReportTypeStats> stats, final  Map<String, dynamic>? $unknown}): _stats = stats,_$unknown = $unknown;
+  const _ReportTypeBreakdown({this.$type = 'tools.ozone.report.getStatGroupDetails#reportTypeBreakdown', required this.totalCount, @ReportTypeStatsConverter() required  List<ReportTypeStats> stats,  Map<String, dynamic>? $unknown}): _stats = stats,_$unknown = $unknown;
   factory _ReportTypeBreakdown.fromJson(Map<String, dynamic> json) => _$ReportTypeBreakdownFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -249,16 +255,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportTypeBreakdown&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.totalCount, totalCount) || other.totalCount == totalCount)&&const DeepCollectionEquality().equals(other._stats, _stats)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportTypeBreakdown&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.totalCount, totalCount) || other.totalCount == totalCount)&&const DeepCollectionEquality().equals(other.stats, _stats)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,totalCount,const DeepCollectionEquality().hash(_stats),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,totalCount,const DeepCollectionEquality().hash(_stats),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportTypeBreakdown(\$type: ${$type}, totalCount: $totalCount, stats: $stats, \$unknown: ${$unknown})';
+    return 'ReportTypeBreakdown(\$type: ${$type}, totalCount: $totalCount, stats: $stats, \$unknown: ${$unknown})';
 }
 
 

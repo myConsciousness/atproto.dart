@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'join_request_convo_view.dart';
@@ -9,6 +9,7 @@ part of 'join_request_convo_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $JoinRequestConvoViewCopyWith<JoinRequestConvoView> get copyWith => _$JoinReques
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is JoinRequestConvoView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.name, name) || other.name == name)&&(identical(other.owner, owner) || other.owner == owner)&&(identical(other.memberCount, memberCount) || other.memberCount == memberCount)&&(identical(other.memberLimit, memberLimit) || other.memberLimit == memberLimit)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as JoinRequestConvoView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is JoinRequestConvoView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.convoId, _this.convoId) || other.convoId == _this.convoId)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.owner, _this.owner) || other.owner == _this.owner)&&(identical(other.memberCount, _this.memberCount) || other.memberCount == _this.memberCount)&&(identical(other.memberLimit, _this.memberLimit) || other.memberLimit == _this.memberLimit)&&(identical(other.viewer, _this.viewer) || other.viewer == _this.viewer)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,convoId,name,owner,memberCount,memberLimit,viewer,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as JoinRequestConvoView;
+  return Object.hash(runtimeType,_this.$type,_this.convoId,_this.name,_this.owner,_this.memberCount,_this.memberLimit,_this.viewer,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'JoinRequestConvoView(\$type: ${$type}, convoId: $convoId, name: $name, owner: $owner, memberCount: $memberCount, memberLimit: $memberLimit, viewer: $viewer, \$unknown: ${$unknown})';
+  final _this = this as JoinRequestConvoView;
+  return 'JoinRequestConvoView(\$type: ${_this.$type}, convoId: ${_this.convoId}, name: ${_this.name}, owner: ${_this.owner}, memberCount: ${_this.memberCount}, memberLimit: ${_this.memberLimit}, viewer: ${_this.viewer}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$JoinRequestConvoViewCopyWithImpl<$Res>
 /// Create a copy of JoinRequestConvoView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? convoId = null,Object? name = null,Object? owner = null,Object? memberCount = null,Object? memberLimit = null,Object? viewer = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(JoinRequestConvoView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,convoId: null == convoId ? _self.convoId : convoId // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
@@ -234,7 +240,7 @@ return $default(_that.$type,_that.convoId,_that.name,_that.owner,_that.memberCou
 
 @JsonSerializable(includeIfNull: false)
 class _JoinRequestConvoView implements JoinRequestConvoView {
-  const _JoinRequestConvoView({this.$type = 'chat.bsky.group.defs#joinRequestConvoView', required this.convoId, required this.name, @ProfileViewBasicConverter() required this.owner, required this.memberCount, required this.memberLimit, @JoinLinkViewerStateConverter() required this.viewer, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _JoinRequestConvoView({this.$type = 'chat.bsky.group.defs#joinRequestConvoView', required this.convoId, required this.name, @ProfileViewBasicConverter() required this.owner, required this.memberCount, required this.memberLimit, @JoinLinkViewerStateConverter() required this.viewer,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _JoinRequestConvoView.fromJson(Map<String, dynamic> json) => _$JoinRequestConvoViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -267,16 +273,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _JoinRequestConvoView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.name, name) || other.name == name)&&(identical(other.owner, owner) || other.owner == owner)&&(identical(other.memberCount, memberCount) || other.memberCount == memberCount)&&(identical(other.memberLimit, memberLimit) || other.memberLimit == memberLimit)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _JoinRequestConvoView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.name, name) || other.name == name)&&(identical(other.owner, owner) || other.owner == owner)&&(identical(other.memberCount, memberCount) || other.memberCount == memberCount)&&(identical(other.memberLimit, memberLimit) || other.memberLimit == memberLimit)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,convoId,name,owner,memberCount,memberLimit,viewer,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,convoId,name,owner,memberCount,memberLimit,viewer,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'JoinRequestConvoView(\$type: ${$type}, convoId: $convoId, name: $name, owner: $owner, memberCount: $memberCount, memberLimit: $memberLimit, viewer: $viewer, \$unknown: ${$unknown})';
+    return 'JoinRequestConvoView(\$type: ${$type}, convoId: $convoId, name: $name, owner: $owner, memberCount: $memberCount, memberLimit: $memberLimit, viewer: $viewer, \$unknown: ${$unknown})';
 }
 
 

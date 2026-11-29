@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $GroupRemoveMembersInputCopyWith<GroupRemoveMembersInput> get copyWith => _$Grou
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GroupRemoveMembersInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&const DeepCollectionEquality().equals(other.members, members)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GroupRemoveMembersInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GroupRemoveMembersInput&&(identical(other.convoId, _this.convoId) || other.convoId == _this.convoId)&&const DeepCollectionEquality().equals(other.members, _this.members)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,convoId,const DeepCollectionEquality().hash(members),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GroupRemoveMembersInput;
+  return Object.hash(runtimeType,_this.convoId,const DeepCollectionEquality().hash(_this.members),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GroupRemoveMembersInput(convoId: $convoId, members: $members, \$unknown: ${$unknown})';
+  final _this = this as GroupRemoveMembersInput;
+  return 'GroupRemoveMembersInput(convoId: ${_this.convoId}, members: ${_this.members}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$GroupRemoveMembersInputCopyWithImpl<$Res>
 /// Create a copy of GroupRemoveMembersInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? convoId = null,Object? members = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GroupRemoveMembersInput(
 convoId: null == convoId ? _self.convoId : convoId // ignore: cast_nullable_to_non_nullable
 as String,members: null == members ? _self.members : members // ignore: cast_nullable_to_non_nullable
 as List<String>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.convoId,_that.members,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _GroupRemoveMembersInput implements GroupRemoveMembersInput {
-  const _GroupRemoveMembersInput({required this.convoId, required final  List<String> members, final  Map<String, dynamic>? $unknown}): _members = members,_$unknown = $unknown;
+  const _GroupRemoveMembersInput({required this.convoId, required  List<String> members,  Map<String, dynamic>? $unknown}): _members = members,_$unknown = $unknown;
   factory _GroupRemoveMembersInput.fromJson(Map<String, dynamic> json) => _$GroupRemoveMembersInputFromJson(json);
 
 @override final  String convoId;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GroupRemoveMembersInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&const DeepCollectionEquality().equals(other._members, _members)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GroupRemoveMembersInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&const DeepCollectionEquality().equals(other.members, _members)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,convoId,const DeepCollectionEquality().hash(_members),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,convoId,const DeepCollectionEquality().hash(_members),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GroupRemoveMembersInput(convoId: $convoId, members: $members, \$unknown: ${$unknown})';
+    return 'GroupRemoveMembersInput(convoId: $convoId, members: $members, \$unknown: ${$unknown})';
 }
 
 

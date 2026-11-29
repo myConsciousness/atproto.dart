@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'app_card.dart';
@@ -9,6 +9,7 @@ part of 'app_card.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $AppCardCopyWith<AppCard> get copyWith => _$AppCardCopyWithImpl<AppCard>(this as
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AppCard&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.description, description) || other.description == description)&&(identical(other.logo, logo) || other.logo == logo)&&(identical(other.banner, banner) || other.banner == banner)&&(identical(other.url, url) || other.url == url)&&(identical(other.category, category) || other.category == category)&&(identical(other.profile, profile) || other.profile == profile)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AppCard;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AppCard&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.logo, _this.logo) || other.logo == _this.logo)&&(identical(other.banner, _this.banner) || other.banner == _this.banner)&&(identical(other.url, _this.url) || other.url == _this.url)&&(identical(other.category, _this.category) || other.category == _this.category)&&(identical(other.profile, _this.profile) || other.profile == _this.profile)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,title,description,logo,banner,url,category,profile,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AppCard;
+  return Object.hash(runtimeType,_this.$type,_this.id,_this.title,_this.description,_this.logo,_this.banner,_this.url,_this.category,_this.profile,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AppCard(\$type: ${$type}, id: $id, title: $title, description: $description, logo: $logo, banner: $banner, url: $url, category: $category, profile: $profile, \$unknown: ${$unknown})';
+  final _this = this as AppCard;
+  return 'AppCard(\$type: ${_this.$type}, id: ${_this.id}, title: ${_this.title}, description: ${_this.description}, logo: ${_this.logo}, banner: ${_this.banner}, url: ${_this.url}, category: ${_this.category}, profile: ${_this.profile}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$AppCardCopyWithImpl<$Res>
 /// Create a copy of AppCard
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = freezed,Object? title = freezed,Object? description = freezed,Object? logo = freezed,Object? banner = freezed,Object? url = freezed,Object? category = freezed,Object? profile = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AppCard(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: freezed == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String?,title: freezed == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
@@ -233,7 +239,7 @@ return $default(_that.$type,_that.id,_that.title,_that.description,_that.logo,_t
 
 @JsonSerializable(includeIfNull: false)
 class _AppCard implements AppCard {
-  const _AppCard({this.$type = 'app.bsky.unspecced.getAtmosphereApps#appCard', this.id, this.title, this.description, this.logo, this.banner, this.url, this.category, @ProfileViewDetailedConverter() this.profile, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AppCard({this.$type = 'app.bsky.unspecced.getAtmosphereApps#appCard', this.id, this.title, this.description, this.logo, this.banner, this.url, this.category, @ProfileViewDetailedConverter() this.profile,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AppCard.fromJson(Map<String, dynamic> json) => _$AppCardFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -271,16 +277,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AppCard&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.description, description) || other.description == description)&&(identical(other.logo, logo) || other.logo == logo)&&(identical(other.banner, banner) || other.banner == banner)&&(identical(other.url, url) || other.url == url)&&(identical(other.category, category) || other.category == category)&&(identical(other.profile, profile) || other.profile == profile)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AppCard&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.description, description) || other.description == description)&&(identical(other.logo, logo) || other.logo == logo)&&(identical(other.banner, banner) || other.banner == banner)&&(identical(other.url, url) || other.url == url)&&(identical(other.category, category) || other.category == category)&&(identical(other.profile, profile) || other.profile == profile)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,title,description,logo,banner,url,category,profile,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,id,title,description,logo,banner,url,category,profile,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AppCard(\$type: ${$type}, id: $id, title: $title, description: $description, logo: $logo, banner: $banner, url: $url, category: $category, profile: $profile, \$unknown: ${$unknown})';
+    return 'AppCard(\$type: ${$type}, id: $id, title: $title, description: $description, logo: $logo, banner: $banner, url: $url, category: $category, profile: $profile, \$unknown: ${$unknown})';
 }
 
 

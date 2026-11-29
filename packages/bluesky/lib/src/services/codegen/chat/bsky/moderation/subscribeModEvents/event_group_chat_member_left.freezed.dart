@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'event_group_chat_member_left.dart';
@@ -9,6 +9,7 @@ part of 'event_group_chat_member_left.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -34,16 +35,21 @@ $EventGroupChatMemberLeftCopyWith<EventGroupChatMemberLeft> get copyWith => _$Ev
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EventGroupChatMemberLeft&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actorDid, actorDid) || other.actorDid == actorDid)&&(identical(other.convoCreatedAt, convoCreatedAt) || other.convoCreatedAt == convoCreatedAt)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.groupMemberCount, groupMemberCount) || other.groupMemberCount == groupMemberCount)&&(identical(other.groupName, groupName) || other.groupName == groupName)&&(identical(other.leaveMethod, leaveMethod) || other.leaveMethod == leaveMethod)&&(identical(other.ownerDid, ownerDid) || other.ownerDid == ownerDid)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.subjectDid, subjectDid) || other.subjectDid == subjectDid)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EventGroupChatMemberLeft;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EventGroupChatMemberLeft&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.actorDid, _this.actorDid) || other.actorDid == _this.actorDid)&&(identical(other.convoCreatedAt, _this.convoCreatedAt) || other.convoCreatedAt == _this.convoCreatedAt)&&(identical(other.convoId, _this.convoId) || other.convoId == _this.convoId)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.groupMemberCount, _this.groupMemberCount) || other.groupMemberCount == _this.groupMemberCount)&&(identical(other.groupName, _this.groupName) || other.groupName == _this.groupName)&&(identical(other.leaveMethod, _this.leaveMethod) || other.leaveMethod == _this.leaveMethod)&&(identical(other.ownerDid, _this.ownerDid) || other.ownerDid == _this.ownerDid)&&(identical(other.rev, _this.rev) || other.rev == _this.rev)&&(identical(other.subjectDid, _this.subjectDid) || other.subjectDid == _this.subjectDid)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,actorDid,convoCreatedAt,convoId,createdAt,groupMemberCount,groupName,leaveMethod,ownerDid,rev,subjectDid,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EventGroupChatMemberLeft;
+  return Object.hash(runtimeType,_this.$type,_this.actorDid,_this.convoCreatedAt,_this.convoId,_this.createdAt,_this.groupMemberCount,_this.groupName,_this.leaveMethod,_this.ownerDid,_this.rev,_this.subjectDid,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EventGroupChatMemberLeft(\$type: ${$type}, actorDid: $actorDid, convoCreatedAt: $convoCreatedAt, convoId: $convoId, createdAt: $createdAt, groupMemberCount: $groupMemberCount, groupName: $groupName, leaveMethod: $leaveMethod, ownerDid: $ownerDid, rev: $rev, subjectDid: $subjectDid, \$unknown: ${$unknown})';
+  final _this = this as EventGroupChatMemberLeft;
+  return 'EventGroupChatMemberLeft(\$type: ${_this.$type}, actorDid: ${_this.actorDid}, convoCreatedAt: ${_this.convoCreatedAt}, convoId: ${_this.convoId}, createdAt: ${_this.createdAt}, groupMemberCount: ${_this.groupMemberCount}, groupName: ${_this.groupName}, leaveMethod: ${_this.leaveMethod}, ownerDid: ${_this.ownerDid}, rev: ${_this.rev}, subjectDid: ${_this.subjectDid}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -72,7 +78,7 @@ class _$EventGroupChatMemberLeftCopyWithImpl<$Res>
 /// Create a copy of EventGroupChatMemberLeft
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? actorDid = null,Object? convoCreatedAt = null,Object? convoId = null,Object? createdAt = null,Object? groupMemberCount = null,Object? groupName = null,Object? leaveMethod = null,Object? ownerDid = null,Object? rev = null,Object? subjectDid = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EventGroupChatMemberLeft(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,actorDid: null == actorDid ? _self.actorDid : actorDid // ignore: cast_nullable_to_non_nullable
 as String,convoCreatedAt: null == convoCreatedAt ? _self.convoCreatedAt : convoCreatedAt // ignore: cast_nullable_to_non_nullable
@@ -235,7 +241,7 @@ return $default(_that.$type,_that.actorDid,_that.convoCreatedAt,_that.convoId,_t
 
 @JsonSerializable(includeIfNull: false)
 class _EventGroupChatMemberLeft implements EventGroupChatMemberLeft {
-  const _EventGroupChatMemberLeft({this.$type = 'chat.bsky.moderation.subscribeModEvents#eventGroupChatMemberLeft', required this.actorDid, @JsonKey(toJson: iso8601) required this.convoCreatedAt, required this.convoId, @JsonKey(toJson: iso8601) required this.createdAt, required this.groupMemberCount, required this.groupName, @EventGroupChatMemberLeftLeaveMethodConverter() required this.leaveMethod, required this.ownerDid, required this.rev, required this.subjectDid, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _EventGroupChatMemberLeft({this.$type = 'chat.bsky.moderation.subscribeModEvents#eventGroupChatMemberLeft', required this.actorDid, @JsonKey(toJson: iso8601) required this.convoCreatedAt, required this.convoId, @JsonKey(toJson: iso8601) required this.createdAt, required this.groupMemberCount, required this.groupName, @EventGroupChatMemberLeftLeaveMethodConverter() required this.leaveMethod, required this.ownerDid, required this.rev, required this.subjectDid,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _EventGroupChatMemberLeft.fromJson(Map<String, dynamic> json) => _$EventGroupChatMemberLeftFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -278,16 +284,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventGroupChatMemberLeft&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actorDid, actorDid) || other.actorDid == actorDid)&&(identical(other.convoCreatedAt, convoCreatedAt) || other.convoCreatedAt == convoCreatedAt)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.groupMemberCount, groupMemberCount) || other.groupMemberCount == groupMemberCount)&&(identical(other.groupName, groupName) || other.groupName == groupName)&&(identical(other.leaveMethod, leaveMethod) || other.leaveMethod == leaveMethod)&&(identical(other.ownerDid, ownerDid) || other.ownerDid == ownerDid)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.subjectDid, subjectDid) || other.subjectDid == subjectDid)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventGroupChatMemberLeft&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actorDid, actorDid) || other.actorDid == actorDid)&&(identical(other.convoCreatedAt, convoCreatedAt) || other.convoCreatedAt == convoCreatedAt)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.groupMemberCount, groupMemberCount) || other.groupMemberCount == groupMemberCount)&&(identical(other.groupName, groupName) || other.groupName == groupName)&&(identical(other.leaveMethod, leaveMethod) || other.leaveMethod == leaveMethod)&&(identical(other.ownerDid, ownerDid) || other.ownerDid == ownerDid)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.subjectDid, subjectDid) || other.subjectDid == subjectDid)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,actorDid,convoCreatedAt,convoId,createdAt,groupMemberCount,groupName,leaveMethod,ownerDid,rev,subjectDid,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,actorDid,convoCreatedAt,convoId,createdAt,groupMemberCount,groupName,leaveMethod,ownerDid,rev,subjectDid,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EventGroupChatMemberLeft(\$type: ${$type}, actorDid: $actorDid, convoCreatedAt: $convoCreatedAt, convoId: $convoId, createdAt: $createdAt, groupMemberCount: $groupMemberCount, groupName: $groupName, leaveMethod: $leaveMethod, ownerDid: $ownerDid, rev: $rev, subjectDid: $subjectDid, \$unknown: ${$unknown})';
+    return 'EventGroupChatMemberLeft(\$type: ${$type}, actorDid: $actorDid, convoCreatedAt: $convoCreatedAt, convoId: $convoId, createdAt: $createdAt, groupMemberCount: $groupMemberCount, groupName: $groupName, leaveMethod: $leaveMethod, ownerDid: $ownerDid, rev: $rev, subjectDid: $subjectDid, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $ActorLinkRecordCopyWith<ActorLinkRecord> get copyWith => _$ActorLinkRecordCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActorLinkRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.url, url) || other.url == url)&&(identical(other.title, title) || other.title == title)&&(identical(other.icon, icon) || other.icon == icon)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.labels, labels) || other.labels == labels)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ActorLinkRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActorLinkRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.url, _this.url) || other.url == _this.url)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.icon, _this.icon) || other.icon == _this.icon)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.labels, _this.labels) || other.labels == _this.labels)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,url,title,icon,createdAt,labels,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ActorLinkRecord;
+  return Object.hash(runtimeType,_this.$type,_this.url,_this.title,_this.icon,_this.createdAt,_this.labels,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ActorLinkRecord(\$type: ${$type}, url: $url, title: $title, icon: $icon, createdAt: $createdAt, labels: $labels, \$unknown: ${$unknown})';
+  final _this = this as ActorLinkRecord;
+  return 'ActorLinkRecord(\$type: ${_this.$type}, url: ${_this.url}, title: ${_this.title}, icon: ${_this.icon}, createdAt: ${_this.createdAt}, labels: ${_this.labels}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$ActorLinkRecordCopyWithImpl<$Res>
 /// Create a copy of ActorLinkRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? url = null,Object? title = freezed,Object? icon = freezed,Object? createdAt = null,Object? labels = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ActorLinkRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
 as String,title: freezed == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
@@ -242,7 +248,7 @@ return $default(_that.$type,_that.url,_that.title,_that.icon,_that.createdAt,_th
 
 @JsonSerializable(includeIfNull: false)
 class _ActorLinkRecord implements ActorLinkRecord {
-  const _ActorLinkRecord({this.$type = 'app.bsky.actor.link', required this.url, this.title, @BlobConverter() this.icon, @JsonKey(toJson: iso8601) required this.createdAt, @UActorLinkLabelsConverter() this.labels, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ActorLinkRecord({this.$type = 'app.bsky.actor.link', required this.url, this.title, @BlobConverter() this.icon, @JsonKey(toJson: iso8601) required this.createdAt, @UActorLinkLabelsConverter() this.labels,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ActorLinkRecord.fromJson(Map<String, dynamic> json) => _$ActorLinkRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -277,16 +283,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActorLinkRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.url, url) || other.url == url)&&(identical(other.title, title) || other.title == title)&&(identical(other.icon, icon) || other.icon == icon)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.labels, labels) || other.labels == labels)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActorLinkRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.url, url) || other.url == url)&&(identical(other.title, title) || other.title == title)&&(identical(other.icon, icon) || other.icon == icon)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.labels, labels) || other.labels == labels)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,url,title,icon,createdAt,labels,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,url,title,icon,createdAt,labels,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ActorLinkRecord(\$type: ${$type}, url: $url, title: $title, icon: $icon, createdAt: $createdAt, labels: $labels, \$unknown: ${$unknown})';
+    return 'ActorLinkRecord(\$type: ${$type}, url: $url, title: $title, icon: $icon, createdAt: $createdAt, labels: $labels, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_xrpc_query.dart';
@@ -9,6 +9,7 @@ part of 'lex_xrpc_query.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LexXrpcQueryCopyWith<LexXrpcQuery> get copyWith => _$LexXrpcQueryCopyWithImpl<L
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexXrpcQuery&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.parameters, parameters) || other.parameters == parameters)&&(identical(other.output, output) || other.output == output)&&const DeepCollectionEquality().equals(other.errors, errors));
+  final _this = this as LexXrpcQuery;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexXrpcQuery&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.parameters, _this.parameters) || other.parameters == _this.parameters)&&(identical(other.output, _this.output) || other.output == _this.output)&&const DeepCollectionEquality().equals(other.errors, _this.errors));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,parameters,output,const DeepCollectionEquality().hash(errors));
+int get hashCode {
+  final _this = this as LexXrpcQuery;
+  return Object.hash(runtimeType,_this.type,_this.description,_this.parameters,_this.output,const DeepCollectionEquality().hash(_this.errors));
+}
 
 @override
 String toString() {
-  return 'LexXrpcQuery(type: $type, description: $description, parameters: $parameters, output: $output, errors: $errors)';
+  final _this = this as LexXrpcQuery;
+  return 'LexXrpcQuery(type: ${_this.type}, description: ${_this.description}, parameters: ${_this.parameters}, output: ${_this.output}, errors: ${_this.errors})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LexXrpcQueryCopyWithImpl<$Res>
 /// Create a copy of LexXrpcQuery
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? type = null,Object? description = freezed,Object? parameters = freezed,Object? output = freezed,Object? errors = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LexXrpcQuery(
 type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as String,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String?,parameters: freezed == parameters ? _self.parameters : parameters // ignore: cast_nullable_to_non_nullable
@@ -237,7 +243,7 @@ return $default(_that.type,_that.description,_that.parameters,_that.output,_that
 
 @JsonSerializable(includeIfNull: false)
 class _LexXrpcQuery implements LexXrpcQuery {
-  const _LexXrpcQuery({this.type = 'query', this.description, this.parameters, this.output, final  List<LexXrpcError>? errors}): _errors = errors;
+  const _LexXrpcQuery({this.type = 'query', this.description, this.parameters, this.output,  List<LexXrpcError>? errors}): _errors = errors;
   factory _LexXrpcQuery.fromJson(Map<String, dynamic> json) => _$LexXrpcQueryFromJson(json);
 
 @override@JsonKey() final  String type;
@@ -267,16 +273,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexXrpcQuery&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.parameters, parameters) || other.parameters == parameters)&&(identical(other.output, output) || other.output == output)&&const DeepCollectionEquality().equals(other._errors, _errors));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexXrpcQuery&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.parameters, parameters) || other.parameters == parameters)&&(identical(other.output, output) || other.output == output)&&const DeepCollectionEquality().equals(other.errors, _errors));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,parameters,output,const DeepCollectionEquality().hash(_errors));
+int get hashCode {
+    return Object.hash(runtimeType,type,description,parameters,output,const DeepCollectionEquality().hash(_errors));
+}
 
 @override
 String toString() {
-  return 'LexXrpcQuery(type: $type, description: $description, parameters: $parameters, output: $output, errors: $errors)';
+    return 'LexXrpcQuery(type: $type, description: $description, parameters: $parameters, output: $output, errors: $errors)';
 }
 
 

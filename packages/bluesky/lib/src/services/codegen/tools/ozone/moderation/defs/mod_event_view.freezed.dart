@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'mod_event_view.dart';
@@ -9,6 +9,7 @@ part of 'mod_event_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ModEventViewCopyWith<ModEventView> get copyWith => _$ModEventViewCopyWithImpl<M
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.event, event) || other.event == event)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.subjectBlobCids, subjectBlobCids)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.creatorHandle, creatorHandle) || other.creatorHandle == creatorHandle)&&(identical(other.subjectHandle, subjectHandle) || other.subjectHandle == subjectHandle)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModEventView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.event, _this.event) || other.event == _this.event)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&const DeepCollectionEquality().equals(other.subjectBlobCids, _this.subjectBlobCids)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.creatorHandle, _this.creatorHandle) || other.creatorHandle == _this.creatorHandle)&&(identical(other.subjectHandle, _this.subjectHandle) || other.subjectHandle == _this.subjectHandle)&&(identical(other.modTool, _this.modTool) || other.modTool == _this.modTool)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,event,subject,const DeepCollectionEquality().hash(subjectBlobCids),createdBy,createdAt,creatorHandle,subjectHandle,modTool,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModEventView;
+  return Object.hash(runtimeType,_this.$type,_this.id,_this.event,_this.subject,const DeepCollectionEquality().hash(_this.subjectBlobCids),_this.createdBy,_this.createdAt,_this.creatorHandle,_this.subjectHandle,_this.modTool,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventView(\$type: ${$type}, id: $id, event: $event, subject: $subject, subjectBlobCids: $subjectBlobCids, createdBy: $createdBy, createdAt: $createdAt, creatorHandle: $creatorHandle, subjectHandle: $subjectHandle, modTool: $modTool, \$unknown: ${$unknown})';
+  final _this = this as ModEventView;
+  return 'ModEventView(\$type: ${_this.$type}, id: ${_this.id}, event: ${_this.event}, subject: ${_this.subject}, subjectBlobCids: ${_this.subjectBlobCids}, createdBy: ${_this.createdBy}, createdAt: ${_this.createdAt}, creatorHandle: ${_this.creatorHandle}, subjectHandle: ${_this.subjectHandle}, modTool: ${_this.modTool}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ModEventViewCopyWithImpl<$Res>
 /// Create a copy of ModEventView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = null,Object? event = null,Object? subject = null,Object? subjectBlobCids = null,Object? createdBy = null,Object? createdAt = null,Object? creatorHandle = freezed,Object? subjectHandle = freezed,Object? modTool = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModEventView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as int,event: null == event ? _self.event : event // ignore: cast_nullable_to_non_nullable
@@ -249,7 +255,7 @@ return $default(_that.$type,_that.id,_that.event,_that.subject,_that.subjectBlob
 
 @JsonSerializable(includeIfNull: false)
 class _ModEventView implements ModEventView {
-  const _ModEventView({this.$type = 'tools.ozone.moderation.defs#modEventView', required this.id, @UModEventViewEventConverter() required this.event, @UModEventViewSubjectConverter() required this.subject, required final  List<String> subjectBlobCids, required this.createdBy, @JsonKey(toJson: iso8601) required this.createdAt, this.creatorHandle, this.subjectHandle, @ModToolConverter() this.modTool, final  Map<String, dynamic>? $unknown}): _subjectBlobCids = subjectBlobCids,_$unknown = $unknown;
+  const _ModEventView({this.$type = 'tools.ozone.moderation.defs#modEventView', required this.id, @UModEventViewEventConverter() required this.event, @UModEventViewSubjectConverter() required this.subject, required  List<String> subjectBlobCids, required this.createdBy, @JsonKey(toJson: iso8601) required this.createdAt, this.creatorHandle, this.subjectHandle, @ModToolConverter() this.modTool,  Map<String, dynamic>? $unknown}): _subjectBlobCids = subjectBlobCids,_$unknown = $unknown;
   factory _ModEventView.fromJson(Map<String, dynamic> json) => _$ModEventViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -291,16 +297,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.event, event) || other.event == event)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other._subjectBlobCids, _subjectBlobCids)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.creatorHandle, creatorHandle) || other.creatorHandle == creatorHandle)&&(identical(other.subjectHandle, subjectHandle) || other.subjectHandle == subjectHandle)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.event, event) || other.event == event)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.subjectBlobCids, _subjectBlobCids)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.creatorHandle, creatorHandle) || other.creatorHandle == creatorHandle)&&(identical(other.subjectHandle, subjectHandle) || other.subjectHandle == subjectHandle)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,event,subject,const DeepCollectionEquality().hash(_subjectBlobCids),createdBy,createdAt,creatorHandle,subjectHandle,modTool,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,id,event,subject,const DeepCollectionEquality().hash(_subjectBlobCids),createdBy,createdAt,creatorHandle,subjectHandle,modTool,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventView(\$type: ${$type}, id: $id, event: $event, subject: $subject, subjectBlobCids: $subjectBlobCids, createdBy: $createdBy, createdAt: $createdAt, creatorHandle: $creatorHandle, subjectHandle: $subjectHandle, modTool: $modTool, \$unknown: ${$unknown})';
+    return 'ModEventView(\$type: ${$type}, id: $id, event: $event, subject: $subject, subjectBlobCids: $subjectBlobCids, createdBy: $createdBy, createdAt: $createdAt, creatorHandle: $creatorHandle, subjectHandle: $subjectHandle, modTool: $modTool, \$unknown: ${$unknown})';
 }
 
 

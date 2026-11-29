@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_verification_view_issuer_repo.dart';
@@ -9,6 +9,7 @@ part of 'union_verification_view_issuer_repo.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UVerificationViewIssuerRepo {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UVerificationViewIssuerRepo&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UVerificationViewIssuerRepo;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UVerificationViewIssuerRepo&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UVerificationViewIssuerRepo;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UVerificationViewIssuerRepo(data: $data)';
+  final _this = this as UVerificationViewIssuerRepo;
+  return 'UVerificationViewIssuerRepo(data: ${_this.data})';
 }
 
 
@@ -196,16 +202,18 @@ $UVerificationViewIssuerRepoRepoViewDetailCopyWith<UVerificationViewIssuerRepoRe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UVerificationViewIssuerRepoRepoViewDetail&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UVerificationViewIssuerRepoRepoViewDetail&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UVerificationViewIssuerRepo.repoViewDetail(data: $data)';
+    return 'UVerificationViewIssuerRepo.repoViewDetail(data: $data)';
 }
 
 
@@ -271,16 +279,18 @@ $UVerificationViewIssuerRepoRepoViewNotFoundCopyWith<UVerificationViewIssuerRepo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UVerificationViewIssuerRepoRepoViewNotFound&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UVerificationViewIssuerRepoRepoViewNotFound&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UVerificationViewIssuerRepo.repoViewNotFound(data: $data)';
+    return 'UVerificationViewIssuerRepo.repoViewNotFound(data: $data)';
 }
 
 
@@ -331,7 +341,7 @@ $RepoViewNotFoundCopyWith<$Res> get data {
 
 
 class UVerificationViewIssuerRepoUnknown extends UVerificationViewIssuerRepo {
-  const UVerificationViewIssuerRepoUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UVerificationViewIssuerRepoUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -352,16 +362,18 @@ $UVerificationViewIssuerRepoUnknownCopyWith<UVerificationViewIssuerRepoUnknown> 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UVerificationViewIssuerRepoUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UVerificationViewIssuerRepoUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UVerificationViewIssuerRepo.unknown(data: $data)';
+    return 'UVerificationViewIssuerRepo.unknown(data: $data)';
 }
 
 

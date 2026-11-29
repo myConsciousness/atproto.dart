@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'repo.dart';
@@ -9,6 +9,7 @@ part of 'repo.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $RepoCopyWith<Repo> get copyWith => _$RepoCopyWithImpl<Repo>(this as Repo, _$ide
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Repo&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.head, head) || other.head == head)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.active, active) || other.active == active)&&(identical(other.status, status) || other.status == status)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Repo;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Repo&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.head, _this.head) || other.head == _this.head)&&(identical(other.rev, _this.rev) || other.rev == _this.rev)&&(identical(other.active, _this.active) || other.active == _this.active)&&(identical(other.status, _this.status) || other.status == _this.status)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,did,head,rev,active,status,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Repo;
+  return Object.hash(runtimeType,_this.$type,_this.did,_this.head,_this.rev,_this.active,_this.status,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Repo(\$type: ${$type}, did: $did, head: $head, rev: $rev, active: $active, status: $status, \$unknown: ${$unknown})';
+  final _this = this as Repo;
+  return 'Repo(\$type: ${_this.$type}, did: ${_this.did}, head: ${_this.head}, rev: ${_this.rev}, active: ${_this.active}, status: ${_this.status}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$RepoCopyWithImpl<$Res>
 /// Create a copy of Repo
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? did = null,Object? head = null,Object? rev = null,Object? active = freezed,Object? status = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Repo(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
 as String,head: null == head ? _self.head : head // ignore: cast_nullable_to_non_nullable
@@ -229,7 +235,7 @@ return $default(_that.$type,_that.did,_that.head,_that.rev,_that.active,_that.st
 
 @JsonSerializable(includeIfNull: false)
 class _Repo implements Repo {
-  const _Repo({this.$type = 'com.atproto.sync.listRepos#repo', required this.did, required this.head, required this.rev, this.active, @RepoStatusConverter() this.status, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _Repo({this.$type = 'com.atproto.sync.listRepos#repo', required this.did, required this.head, required this.rev, this.active, @RepoStatusConverter() this.status,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _Repo.fromJson(Map<String, dynamic> json) => _$RepoFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -263,16 +269,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Repo&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.head, head) || other.head == head)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.active, active) || other.active == active)&&(identical(other.status, status) || other.status == status)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Repo&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.head, head) || other.head == head)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.active, active) || other.active == active)&&(identical(other.status, status) || other.status == status)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,did,head,rev,active,status,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,did,head,rev,active,status,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Repo(\$type: ${$type}, did: $did, head: $head, rev: $rev, active: $active, status: $status, \$unknown: ${$unknown})';
+    return 'Repo(\$type: ${$type}, did: $did, head: $head, rev: $rev, active: $active, status: $status, \$unknown: ${$unknown})';
 }
 
 

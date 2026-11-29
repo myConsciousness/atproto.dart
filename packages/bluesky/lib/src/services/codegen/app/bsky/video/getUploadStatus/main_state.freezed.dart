@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main_state.dart';
@@ -9,6 +9,7 @@ part of 'main_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$VideoGetUploadStatusState {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VideoGetUploadStatusState&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as VideoGetUploadStatusState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is VideoGetUploadStatusState&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as VideoGetUploadStatusState;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'VideoGetUploadStatusState(data: $data)';
+  final _this = this as VideoGetUploadStatusState;
+  return 'VideoGetUploadStatusState(data: ${_this.data})';
 }
 
 
@@ -190,16 +196,18 @@ $VideoGetUploadStatusStateKnownValueCopyWith<VideoGetUploadStatusStateKnownValue
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VideoGetUploadStatusStateKnownValue&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is VideoGetUploadStatusStateKnownValue&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'VideoGetUploadStatusState.knownValue(data: $data)';
+    return 'VideoGetUploadStatusState.knownValue(data: $data)';
 }
 
 
@@ -256,16 +264,18 @@ $VideoGetUploadStatusStateUnknownCopyWith<VideoGetUploadStatusStateUnknown> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VideoGetUploadStatusStateUnknown&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is VideoGetUploadStatusStateUnknown&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'VideoGetUploadStatusState.unknown(data: $data)';
+    return 'VideoGetUploadStatusState.unknown(data: $data)';
 }
 
 

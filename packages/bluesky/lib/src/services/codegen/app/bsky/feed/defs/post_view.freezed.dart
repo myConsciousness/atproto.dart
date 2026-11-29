@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'post_view.dart';
@@ -9,6 +9,7 @@ part of 'post_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $PostViewCopyWith<PostView> get copyWith => _$PostViewCopyWithImpl<PostView>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PostView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.author, author) || other.author == author)&&const DeepCollectionEquality().equals(other.record, record)&&(identical(other.embed, embed) || other.embed == embed)&&(identical(other.bookmarkCount, bookmarkCount) || other.bookmarkCount == bookmarkCount)&&(identical(other.replyCount, replyCount) || other.replyCount == replyCount)&&(identical(other.repostCount, repostCount) || other.repostCount == repostCount)&&(identical(other.likeCount, likeCount) || other.likeCount == likeCount)&&(identical(other.quoteCount, quoteCount) || other.quoteCount == quoteCount)&&(identical(other.viewCount, viewCount) || other.viewCount == viewCount)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.editedAt, editedAt) || other.editedAt == editedAt)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&const DeepCollectionEquality().equals(other.labels, labels)&&(identical(other.threadgate, threadgate) || other.threadgate == threadgate)&&const DeepCollectionEquality().equals(other.debug, debug)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as PostView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PostView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.author, _this.author) || other.author == _this.author)&&const DeepCollectionEquality().equals(other.record, _this.record)&&(identical(other.embed, _this.embed) || other.embed == _this.embed)&&(identical(other.bookmarkCount, _this.bookmarkCount) || other.bookmarkCount == _this.bookmarkCount)&&(identical(other.replyCount, _this.replyCount) || other.replyCount == _this.replyCount)&&(identical(other.repostCount, _this.repostCount) || other.repostCount == _this.repostCount)&&(identical(other.likeCount, _this.likeCount) || other.likeCount == _this.likeCount)&&(identical(other.quoteCount, _this.quoteCount) || other.quoteCount == _this.quoteCount)&&(identical(other.viewCount, _this.viewCount) || other.viewCount == _this.viewCount)&&(identical(other.indexedAt, _this.indexedAt) || other.indexedAt == _this.indexedAt)&&(identical(other.editedAt, _this.editedAt) || other.editedAt == _this.editedAt)&&(identical(other.viewer, _this.viewer) || other.viewer == _this.viewer)&&const DeepCollectionEquality().equals(other.labels, _this.labels)&&(identical(other.threadgate, _this.threadgate) || other.threadgate == _this.threadgate)&&const DeepCollectionEquality().equals(other.debug, _this.debug)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hashAll([runtimeType,$type,uri,cid,author,const DeepCollectionEquality().hash(record),embed,bookmarkCount,replyCount,repostCount,likeCount,quoteCount,viewCount,indexedAt,editedAt,viewer,const DeepCollectionEquality().hash(labels),threadgate,const DeepCollectionEquality().hash(debug),const DeepCollectionEquality().hash($unknown)]);
+int get hashCode {
+  final _this = this as PostView;
+  return Object.hashAll([runtimeType,_this.$type,_this.uri,_this.cid,_this.author,const DeepCollectionEquality().hash(_this.record),_this.embed,_this.bookmarkCount,_this.replyCount,_this.repostCount,_this.likeCount,_this.quoteCount,_this.viewCount,_this.indexedAt,_this.editedAt,_this.viewer,const DeepCollectionEquality().hash(_this.labels),_this.threadgate,const DeepCollectionEquality().hash(_this.debug),const DeepCollectionEquality().hash(_this.$unknown)]);
+}
 
 @override
 String toString() {
-  return 'PostView(\$type: ${$type}, uri: $uri, cid: $cid, author: $author, record: $record, embed: $embed, bookmarkCount: $bookmarkCount, replyCount: $replyCount, repostCount: $repostCount, likeCount: $likeCount, quoteCount: $quoteCount, viewCount: $viewCount, indexedAt: $indexedAt, editedAt: $editedAt, viewer: $viewer, labels: $labels, threadgate: $threadgate, debug: $debug, \$unknown: ${$unknown})';
+  final _this = this as PostView;
+  return 'PostView(\$type: ${_this.$type}, uri: ${_this.uri}, cid: ${_this.cid}, author: ${_this.author}, record: ${_this.record}, embed: ${_this.embed}, bookmarkCount: ${_this.bookmarkCount}, replyCount: ${_this.replyCount}, repostCount: ${_this.repostCount}, likeCount: ${_this.likeCount}, quoteCount: ${_this.quoteCount}, viewCount: ${_this.viewCount}, indexedAt: ${_this.indexedAt}, editedAt: ${_this.editedAt}, viewer: ${_this.viewer}, labels: ${_this.labels}, threadgate: ${_this.threadgate}, debug: ${_this.debug}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$PostViewCopyWithImpl<$Res>
 /// Create a copy of PostView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = null,Object? cid = null,Object? author = null,Object? record = null,Object? embed = freezed,Object? bookmarkCount = freezed,Object? replyCount = freezed,Object? repostCount = freezed,Object? likeCount = freezed,Object? quoteCount = freezed,Object? viewCount = freezed,Object? indexedAt = null,Object? editedAt = freezed,Object? viewer = freezed,Object? labels = freezed,Object? threadgate = freezed,Object? debug = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(PostView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as AtUri,cid: null == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
@@ -274,7 +280,7 @@ return $default(_that.$type,_that.uri,_that.cid,_that.author,_that.record,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _PostView implements PostView {
-  const _PostView({this.$type = 'app.bsky.feed.defs#postView', @AtUriConverter() required this.uri, required this.cid, @ProfileViewBasicConverter() required this.author, required final  Map<String, dynamic> record, @UPostViewEmbedConverter() this.embed, this.bookmarkCount, this.replyCount, this.repostCount, this.likeCount, this.quoteCount, this.viewCount, @JsonKey(toJson: iso8601) required this.indexedAt, @JsonKey(toJson: iso8601) this.editedAt, @ViewerStateConverter() this.viewer, @LabelConverter() final  List<Label>? labels, @ThreadgateViewConverter() this.threadgate, final  Map<String, dynamic>? debug, final  Map<String, dynamic>? $unknown}): _record = record,_labels = labels,_debug = debug,_$unknown = $unknown;
+  const _PostView({this.$type = 'app.bsky.feed.defs#postView', @AtUriConverter() required this.uri, required this.cid, @ProfileViewBasicConverter() required this.author, required  Map<String, dynamic> record, @UPostViewEmbedConverter() this.embed, this.bookmarkCount, this.replyCount, this.repostCount, this.likeCount, this.quoteCount, this.viewCount, @JsonKey(toJson: iso8601) required this.indexedAt, @JsonKey(toJson: iso8601) this.editedAt, @ViewerStateConverter() this.viewer, @LabelConverter()  List<Label>? labels, @ThreadgateViewConverter() this.threadgate,  Map<String, dynamic>? debug,  Map<String, dynamic>? $unknown}): _record = record,_labels = labels,_debug = debug,_$unknown = $unknown;
   factory _PostView.fromJson(Map<String, dynamic> json) => _$PostViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -342,16 +348,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PostView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.author, author) || other.author == author)&&const DeepCollectionEquality().equals(other._record, _record)&&(identical(other.embed, embed) || other.embed == embed)&&(identical(other.bookmarkCount, bookmarkCount) || other.bookmarkCount == bookmarkCount)&&(identical(other.replyCount, replyCount) || other.replyCount == replyCount)&&(identical(other.repostCount, repostCount) || other.repostCount == repostCount)&&(identical(other.likeCount, likeCount) || other.likeCount == likeCount)&&(identical(other.quoteCount, quoteCount) || other.quoteCount == quoteCount)&&(identical(other.viewCount, viewCount) || other.viewCount == viewCount)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.editedAt, editedAt) || other.editedAt == editedAt)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&const DeepCollectionEquality().equals(other._labels, _labels)&&(identical(other.threadgate, threadgate) || other.threadgate == threadgate)&&const DeepCollectionEquality().equals(other._debug, _debug)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PostView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.author, author) || other.author == author)&&const DeepCollectionEquality().equals(other.record, _record)&&(identical(other.embed, embed) || other.embed == embed)&&(identical(other.bookmarkCount, bookmarkCount) || other.bookmarkCount == bookmarkCount)&&(identical(other.replyCount, replyCount) || other.replyCount == replyCount)&&(identical(other.repostCount, repostCount) || other.repostCount == repostCount)&&(identical(other.likeCount, likeCount) || other.likeCount == likeCount)&&(identical(other.quoteCount, quoteCount) || other.quoteCount == quoteCount)&&(identical(other.viewCount, viewCount) || other.viewCount == viewCount)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.editedAt, editedAt) || other.editedAt == editedAt)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&const DeepCollectionEquality().equals(other.labels, _labels)&&(identical(other.threadgate, threadgate) || other.threadgate == threadgate)&&const DeepCollectionEquality().equals(other.debug, _debug)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hashAll([runtimeType,$type,uri,cid,author,const DeepCollectionEquality().hash(_record),embed,bookmarkCount,replyCount,repostCount,likeCount,quoteCount,viewCount,indexedAt,editedAt,viewer,const DeepCollectionEquality().hash(_labels),threadgate,const DeepCollectionEquality().hash(_debug),const DeepCollectionEquality().hash(_$unknown)]);
+int get hashCode {
+    return Object.hashAll([runtimeType,$type,uri,cid,author,const DeepCollectionEquality().hash(_record),embed,bookmarkCount,replyCount,repostCount,likeCount,quoteCount,viewCount,indexedAt,editedAt,viewer,const DeepCollectionEquality().hash(_labels),threadgate,const DeepCollectionEquality().hash(_debug),const DeepCollectionEquality().hash(_$unknown)]);
+}
 
 @override
 String toString() {
-  return 'PostView(\$type: ${$type}, uri: $uri, cid: $cid, author: $author, record: $record, embed: $embed, bookmarkCount: $bookmarkCount, replyCount: $replyCount, repostCount: $repostCount, likeCount: $likeCount, quoteCount: $quoteCount, viewCount: $viewCount, indexedAt: $indexedAt, editedAt: $editedAt, viewer: $viewer, labels: $labels, threadgate: $threadgate, debug: $debug, \$unknown: ${$unknown})';
+    return 'PostView(\$type: ${$type}, uri: $uri, cid: $cid, author: $author, record: $record, embed: $embed, bookmarkCount: $bookmarkCount, replyCount: $replyCount, repostCount: $repostCount, likeCount: $likeCount, quoteCount: $quoteCount, viewCount: $viewCount, indexedAt: $indexedAt, editedAt: $editedAt, viewer: $viewer, labels: $labels, threadgate: $threadgate, debug: $debug, \$unknown: ${$unknown})';
 }
 
 

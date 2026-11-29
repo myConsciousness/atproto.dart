@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $VideoStartUploadOutputCopyWith<VideoStartUploadOutput> get copyWith => _$VideoS
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VideoStartUploadOutput&&(identical(other.jobId, jobId) || other.jobId == jobId)&&(identical(other.partSizeBytes, partSizeBytes) || other.partSizeBytes == partSizeBytes)&&(identical(other.partCount, partCount) || other.partCount == partCount)&&(identical(other.expiresAt, expiresAt) || other.expiresAt == expiresAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as VideoStartUploadOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is VideoStartUploadOutput&&(identical(other.jobId, _this.jobId) || other.jobId == _this.jobId)&&(identical(other.partSizeBytes, _this.partSizeBytes) || other.partSizeBytes == _this.partSizeBytes)&&(identical(other.partCount, _this.partCount) || other.partCount == _this.partCount)&&(identical(other.expiresAt, _this.expiresAt) || other.expiresAt == _this.expiresAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,jobId,partSizeBytes,partCount,expiresAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as VideoStartUploadOutput;
+  return Object.hash(runtimeType,_this.jobId,_this.partSizeBytes,_this.partCount,_this.expiresAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'VideoStartUploadOutput(jobId: $jobId, partSizeBytes: $partSizeBytes, partCount: $partCount, expiresAt: $expiresAt, \$unknown: ${$unknown})';
+  final _this = this as VideoStartUploadOutput;
+  return 'VideoStartUploadOutput(jobId: ${_this.jobId}, partSizeBytes: ${_this.partSizeBytes}, partCount: ${_this.partCount}, expiresAt: ${_this.expiresAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$VideoStartUploadOutputCopyWithImpl<$Res>
 /// Create a copy of VideoStartUploadOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? jobId = null,Object? partSizeBytes = null,Object? partCount = null,Object? expiresAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(VideoStartUploadOutput(
 jobId: null == jobId ? _self.jobId : jobId // ignore: cast_nullable_to_non_nullable
 as String,partSizeBytes: null == partSizeBytes ? _self.partSizeBytes : partSizeBytes // ignore: cast_nullable_to_non_nullable
 as int,partCount: null == partCount ? _self.partCount : partCount // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.jobId,_that.partSizeBytes,_that.partCount,_that.expiresAt,
 
 @JsonSerializable(includeIfNull: false)
 class _VideoStartUploadOutput implements VideoStartUploadOutput {
-  const _VideoStartUploadOutput({required this.jobId, required this.partSizeBytes, required this.partCount, @JsonKey(toJson: iso8601) required this.expiresAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _VideoStartUploadOutput({required this.jobId, required this.partSizeBytes, required this.partCount, @JsonKey(toJson: iso8601) required this.expiresAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _VideoStartUploadOutput.fromJson(Map<String, dynamic> json) => _$VideoStartUploadOutputFromJson(json);
 
 @override final  String jobId;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _VideoStartUploadOutput&&(identical(other.jobId, jobId) || other.jobId == jobId)&&(identical(other.partSizeBytes, partSizeBytes) || other.partSizeBytes == partSizeBytes)&&(identical(other.partCount, partCount) || other.partCount == partCount)&&(identical(other.expiresAt, expiresAt) || other.expiresAt == expiresAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _VideoStartUploadOutput&&(identical(other.jobId, jobId) || other.jobId == jobId)&&(identical(other.partSizeBytes, partSizeBytes) || other.partSizeBytes == partSizeBytes)&&(identical(other.partCount, partCount) || other.partCount == partCount)&&(identical(other.expiresAt, expiresAt) || other.expiresAt == expiresAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,jobId,partSizeBytes,partCount,expiresAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,jobId,partSizeBytes,partCount,expiresAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'VideoStartUploadOutput(jobId: $jobId, partSizeBytes: $partSizeBytes, partCount: $partCount, expiresAt: $expiresAt, \$unknown: ${$unknown})';
+    return 'VideoStartUploadOutput(jobId: $jobId, partSizeBytes: $partSizeBytes, partCount: $partCount, expiresAt: $expiresAt, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $EmbedVideoCopyWith<EmbedVideo> get copyWith => _$EmbedVideoCopyWithImpl<EmbedVi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedVideo&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.video, video) || other.video == video)&&const DeepCollectionEquality().equals(other.captions, captions)&&(identical(other.alt, alt) || other.alt == alt)&&(identical(other.aspectRatio, aspectRatio) || other.aspectRatio == aspectRatio)&&(identical(other.presentation, presentation) || other.presentation == presentation)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EmbedVideo;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedVideo&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.video, _this.video) || other.video == _this.video)&&const DeepCollectionEquality().equals(other.captions, _this.captions)&&(identical(other.alt, _this.alt) || other.alt == _this.alt)&&(identical(other.aspectRatio, _this.aspectRatio) || other.aspectRatio == _this.aspectRatio)&&(identical(other.presentation, _this.presentation) || other.presentation == _this.presentation)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,video,const DeepCollectionEquality().hash(captions),alt,aspectRatio,presentation,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EmbedVideo;
+  return Object.hash(runtimeType,_this.$type,_this.video,const DeepCollectionEquality().hash(_this.captions),_this.alt,_this.aspectRatio,_this.presentation,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedVideo(\$type: ${$type}, video: $video, captions: $captions, alt: $alt, aspectRatio: $aspectRatio, presentation: $presentation, \$unknown: ${$unknown})';
+  final _this = this as EmbedVideo;
+  return 'EmbedVideo(\$type: ${_this.$type}, video: ${_this.video}, captions: ${_this.captions}, alt: ${_this.alt}, aspectRatio: ${_this.aspectRatio}, presentation: ${_this.presentation}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$EmbedVideoCopyWithImpl<$Res>
 /// Create a copy of EmbedVideo
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? video = null,Object? captions = freezed,Object? alt = freezed,Object? aspectRatio = freezed,Object? presentation = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EmbedVideo(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,video: null == video ? _self.video : video // ignore: cast_nullable_to_non_nullable
 as Blob,captions: freezed == captions ? _self.captions : captions // ignore: cast_nullable_to_non_nullable
@@ -251,7 +257,7 @@ return $default(_that.$type,_that.video,_that.captions,_that.alt,_that.aspectRat
 
 @JsonSerializable(includeIfNull: false)
 class _EmbedVideo implements EmbedVideo {
-  const _EmbedVideo({this.$type = 'app.bsky.embed.video', @BlobConverter() required this.video, @EmbedVideoCaptionConverter() final  List<EmbedVideoCaption>? captions, this.alt, @AspectRatioConverter() this.aspectRatio, @EmbedVideoPresentationConverter() this.presentation, final  Map<String, dynamic>? $unknown}): _captions = captions,_$unknown = $unknown;
+  const _EmbedVideo({this.$type = 'app.bsky.embed.video', @BlobConverter() required this.video, @EmbedVideoCaptionConverter()  List<EmbedVideoCaption>? captions, this.alt, @AspectRatioConverter() this.aspectRatio, @EmbedVideoPresentationConverter() this.presentation,  Map<String, dynamic>? $unknown}): _captions = captions,_$unknown = $unknown;
   factory _EmbedVideo.fromJson(Map<String, dynamic> json) => _$EmbedVideoFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -294,16 +300,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedVideo&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.video, video) || other.video == video)&&const DeepCollectionEquality().equals(other._captions, _captions)&&(identical(other.alt, alt) || other.alt == alt)&&(identical(other.aspectRatio, aspectRatio) || other.aspectRatio == aspectRatio)&&(identical(other.presentation, presentation) || other.presentation == presentation)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedVideo&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.video, video) || other.video == video)&&const DeepCollectionEquality().equals(other.captions, _captions)&&(identical(other.alt, alt) || other.alt == alt)&&(identical(other.aspectRatio, aspectRatio) || other.aspectRatio == aspectRatio)&&(identical(other.presentation, presentation) || other.presentation == presentation)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,video,const DeepCollectionEquality().hash(_captions),alt,aspectRatio,presentation,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,video,const DeepCollectionEquality().hash(_captions),alt,aspectRatio,presentation,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedVideo(\$type: ${$type}, video: $video, captions: $captions, alt: $alt, aspectRatio: $aspectRatio, presentation: $presentation, \$unknown: ${$unknown})';
+    return 'EmbedVideo(\$type: ${$type}, video: $video, captions: $captions, alt: $alt, aspectRatio: $aspectRatio, presentation: $presentation, \$unknown: ${$unknown})';
 }
 
 

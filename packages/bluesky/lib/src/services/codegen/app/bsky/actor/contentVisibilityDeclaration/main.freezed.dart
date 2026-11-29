@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ActorContentVisibilityDeclarationRecordCopyWith<ActorContentVisibilityDeclarati
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActorContentVisibilityDeclarationRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.hideFromAlgorithmicRecommendations, hideFromAlgorithmicRecommendations) || other.hideFromAlgorithmicRecommendations == hideFromAlgorithmicRecommendations)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ActorContentVisibilityDeclarationRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActorContentVisibilityDeclarationRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.hideFromAlgorithmicRecommendations, _this.hideFromAlgorithmicRecommendations) || other.hideFromAlgorithmicRecommendations == _this.hideFromAlgorithmicRecommendations)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,hideFromAlgorithmicRecommendations,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ActorContentVisibilityDeclarationRecord;
+  return Object.hash(runtimeType,_this.$type,_this.hideFromAlgorithmicRecommendations,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ActorContentVisibilityDeclarationRecord(\$type: ${$type}, hideFromAlgorithmicRecommendations: $hideFromAlgorithmicRecommendations, \$unknown: ${$unknown})';
+  final _this = this as ActorContentVisibilityDeclarationRecord;
+  return 'ActorContentVisibilityDeclarationRecord(\$type: ${_this.$type}, hideFromAlgorithmicRecommendations: ${_this.hideFromAlgorithmicRecommendations}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ActorContentVisibilityDeclarationRecordCopyWithImpl<$Res>
 /// Create a copy of ActorContentVisibilityDeclarationRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? hideFromAlgorithmicRecommendations = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ActorContentVisibilityDeclarationRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,hideFromAlgorithmicRecommendations: null == hideFromAlgorithmicRecommendations ? _self.hideFromAlgorithmicRecommendations : hideFromAlgorithmicRecommendations // ignore: cast_nullable_to_non_nullable
 as bool,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.hideFromAlgorithmicRecommendations,_that.$unkn
 
 @JsonSerializable(includeIfNull: false)
 class _ActorContentVisibilityDeclarationRecord implements ActorContentVisibilityDeclarationRecord {
-  const _ActorContentVisibilityDeclarationRecord({this.$type = 'app.bsky.actor.contentVisibilityDeclaration', required this.hideFromAlgorithmicRecommendations, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ActorContentVisibilityDeclarationRecord({this.$type = 'app.bsky.actor.contentVisibilityDeclaration', required this.hideFromAlgorithmicRecommendations,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ActorContentVisibilityDeclarationRecord.fromJson(Map<String, dynamic> json) => _$ActorContentVisibilityDeclarationRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActorContentVisibilityDeclarationRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.hideFromAlgorithmicRecommendations, hideFromAlgorithmicRecommendations) || other.hideFromAlgorithmicRecommendations == hideFromAlgorithmicRecommendations)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActorContentVisibilityDeclarationRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.hideFromAlgorithmicRecommendations, hideFromAlgorithmicRecommendations) || other.hideFromAlgorithmicRecommendations == hideFromAlgorithmicRecommendations)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,hideFromAlgorithmicRecommendations,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,hideFromAlgorithmicRecommendations,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ActorContentVisibilityDeclarationRecord(\$type: ${$type}, hideFromAlgorithmicRecommendations: $hideFromAlgorithmicRecommendations, \$unknown: ${$unknown})';
+    return 'ActorContentVisibilityDeclarationRecord(\$type: ${$type}, hideFromAlgorithmicRecommendations: $hideFromAlgorithmicRecommendations, \$unknown: ${$unknown})';
 }
 
 

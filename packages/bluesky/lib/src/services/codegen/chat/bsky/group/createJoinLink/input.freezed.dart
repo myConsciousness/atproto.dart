@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $GroupCreateJoinLinkInputCopyWith<GroupCreateJoinLinkInput> get copyWith => _$Gr
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GroupCreateJoinLinkInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.requireApproval, requireApproval) || other.requireApproval == requireApproval)&&(identical(other.joinRule, joinRule) || other.joinRule == joinRule)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GroupCreateJoinLinkInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GroupCreateJoinLinkInput&&(identical(other.convoId, _this.convoId) || other.convoId == _this.convoId)&&(identical(other.requireApproval, _this.requireApproval) || other.requireApproval == _this.requireApproval)&&(identical(other.joinRule, _this.joinRule) || other.joinRule == _this.joinRule)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,convoId,requireApproval,joinRule,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GroupCreateJoinLinkInput;
+  return Object.hash(runtimeType,_this.convoId,_this.requireApproval,_this.joinRule,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GroupCreateJoinLinkInput(convoId: $convoId, requireApproval: $requireApproval, joinRule: $joinRule, \$unknown: ${$unknown})';
+  final _this = this as GroupCreateJoinLinkInput;
+  return 'GroupCreateJoinLinkInput(convoId: ${_this.convoId}, requireApproval: ${_this.requireApproval}, joinRule: ${_this.joinRule}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$GroupCreateJoinLinkInputCopyWithImpl<$Res>
 /// Create a copy of GroupCreateJoinLinkInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? convoId = null,Object? requireApproval = null,Object? joinRule = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GroupCreateJoinLinkInput(
 convoId: null == convoId ? _self.convoId : convoId // ignore: cast_nullable_to_non_nullable
 as String,requireApproval: null == requireApproval ? _self.requireApproval : requireApproval // ignore: cast_nullable_to_non_nullable
 as bool,joinRule: null == joinRule ? _self.joinRule : joinRule // ignore: cast_nullable_to_non_nullable
@@ -221,7 +227,7 @@ return $default(_that.convoId,_that.requireApproval,_that.joinRule,_that.$unknow
 
 @JsonSerializable(includeIfNull: false)
 class _GroupCreateJoinLinkInput implements GroupCreateJoinLinkInput {
-  const _GroupCreateJoinLinkInput({required this.convoId, this.requireApproval = false, @JoinRuleConverter() required this.joinRule, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _GroupCreateJoinLinkInput({required this.convoId, this.requireApproval = false, @JoinRuleConverter() required this.joinRule,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _GroupCreateJoinLinkInput.fromJson(Map<String, dynamic> json) => _$GroupCreateJoinLinkInputFromJson(json);
 
 @override final  String convoId;
@@ -250,16 +256,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GroupCreateJoinLinkInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.requireApproval, requireApproval) || other.requireApproval == requireApproval)&&(identical(other.joinRule, joinRule) || other.joinRule == joinRule)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GroupCreateJoinLinkInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.requireApproval, requireApproval) || other.requireApproval == requireApproval)&&(identical(other.joinRule, joinRule) || other.joinRule == joinRule)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,convoId,requireApproval,joinRule,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,convoId,requireApproval,joinRule,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GroupCreateJoinLinkInput(convoId: $convoId, requireApproval: $requireApproval, joinRule: $joinRule, \$unknown: ${$unknown})';
+    return 'GroupCreateJoinLinkInput(convoId: $convoId, requireApproval: $requireApproval, joinRule: $joinRule, \$unknown: ${$unknown})';
 }
 
 

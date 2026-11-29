@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $ConvoGetUnreadCountsOutputCopyWith<ConvoGetUnreadCountsOutput> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConvoGetUnreadCountsOutput&&(identical(other.unreadAcceptedConvos, unreadAcceptedConvos) || other.unreadAcceptedConvos == unreadAcceptedConvos)&&(identical(other.unreadRequestConvos, unreadRequestConvos) || other.unreadRequestConvos == unreadRequestConvos)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ConvoGetUnreadCountsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConvoGetUnreadCountsOutput&&(identical(other.unreadAcceptedConvos, _this.unreadAcceptedConvos) || other.unreadAcceptedConvos == _this.unreadAcceptedConvos)&&(identical(other.unreadRequestConvos, _this.unreadRequestConvos) || other.unreadRequestConvos == _this.unreadRequestConvos)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,unreadAcceptedConvos,unreadRequestConvos,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ConvoGetUnreadCountsOutput;
+  return Object.hash(runtimeType,_this.unreadAcceptedConvos,_this.unreadRequestConvos,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ConvoGetUnreadCountsOutput(unreadAcceptedConvos: $unreadAcceptedConvos, unreadRequestConvos: $unreadRequestConvos, \$unknown: ${$unknown})';
+  final _this = this as ConvoGetUnreadCountsOutput;
+  return 'ConvoGetUnreadCountsOutput(unreadAcceptedConvos: ${_this.unreadAcceptedConvos}, unreadRequestConvos: ${_this.unreadRequestConvos}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$ConvoGetUnreadCountsOutputCopyWithImpl<$Res>
 /// Create a copy of ConvoGetUnreadCountsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? unreadAcceptedConvos = null,Object? unreadRequestConvos = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ConvoGetUnreadCountsOutput(
 unreadAcceptedConvos: null == unreadAcceptedConvos ? _self.unreadAcceptedConvos : unreadAcceptedConvos // ignore: cast_nullable_to_non_nullable
 as int,unreadRequestConvos: null == unreadRequestConvos ? _self.unreadRequestConvos : unreadRequestConvos // ignore: cast_nullable_to_non_nullable
 as int,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.unreadAcceptedConvos,_that.unreadRequestConvos,_that.$unkn
 
 @JsonSerializable(includeIfNull: false)
 class _ConvoGetUnreadCountsOutput implements ConvoGetUnreadCountsOutput {
-  const _ConvoGetUnreadCountsOutput({required this.unreadAcceptedConvos, required this.unreadRequestConvos, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ConvoGetUnreadCountsOutput({required this.unreadAcceptedConvos, required this.unreadRequestConvos,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ConvoGetUnreadCountsOutput.fromJson(Map<String, dynamic> json) => _$ConvoGetUnreadCountsOutputFromJson(json);
 
 /// Number of unread, unlocked accepted convos. Counts convos with unread messages and unread join requests. Capped at 100, where 100 means more than 99.
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConvoGetUnreadCountsOutput&&(identical(other.unreadAcceptedConvos, unreadAcceptedConvos) || other.unreadAcceptedConvos == unreadAcceptedConvos)&&(identical(other.unreadRequestConvos, unreadRequestConvos) || other.unreadRequestConvos == unreadRequestConvos)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConvoGetUnreadCountsOutput&&(identical(other.unreadAcceptedConvos, unreadAcceptedConvos) || other.unreadAcceptedConvos == unreadAcceptedConvos)&&(identical(other.unreadRequestConvos, unreadRequestConvos) || other.unreadRequestConvos == unreadRequestConvos)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,unreadAcceptedConvos,unreadRequestConvos,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,unreadAcceptedConvos,unreadRequestConvos,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ConvoGetUnreadCountsOutput(unreadAcceptedConvos: $unreadAcceptedConvos, unreadRequestConvos: $unreadRequestConvos, \$unknown: ${$unknown})';
+    return 'ConvoGetUnreadCountsOutput(unreadAcceptedConvos: $unreadAcceptedConvos, unreadRequestConvos: $unreadRequestConvos, \$unknown: ${$unknown})';
 }
 
 

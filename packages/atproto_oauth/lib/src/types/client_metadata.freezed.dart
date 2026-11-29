@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'client_metadata.dart';
@@ -9,6 +9,7 @@ part of 'client_metadata.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $OAuthClientMetadataCopyWith<OAuthClientMetadata> get copyWith => _$OAuthClientM
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is OAuthClientMetadata&&(identical(other.clientId, clientId) || other.clientId == clientId)&&(identical(other.applicationType, applicationType) || other.applicationType == applicationType)&&(identical(other.clientName, clientName) || other.clientName == clientName)&&(identical(other.clientUri, clientUri) || other.clientUri == clientUri)&&(identical(other.dpopBoundAccessTokens, dpopBoundAccessTokens) || other.dpopBoundAccessTokens == dpopBoundAccessTokens)&&const DeepCollectionEquality().equals(other.grantTypes, grantTypes)&&const DeepCollectionEquality().equals(other.redirectUris, redirectUris)&&const DeepCollectionEquality().equals(other.responseTypes, responseTypes)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.tokenEndpointAuthMethod, tokenEndpointAuthMethod) || other.tokenEndpointAuthMethod == tokenEndpointAuthMethod));
+  final _this = this as OAuthClientMetadata;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is OAuthClientMetadata&&(identical(other.clientId, _this.clientId) || other.clientId == _this.clientId)&&(identical(other.applicationType, _this.applicationType) || other.applicationType == _this.applicationType)&&(identical(other.clientName, _this.clientName) || other.clientName == _this.clientName)&&(identical(other.clientUri, _this.clientUri) || other.clientUri == _this.clientUri)&&(identical(other.dpopBoundAccessTokens, _this.dpopBoundAccessTokens) || other.dpopBoundAccessTokens == _this.dpopBoundAccessTokens)&&const DeepCollectionEquality().equals(other.grantTypes, _this.grantTypes)&&const DeepCollectionEquality().equals(other.redirectUris, _this.redirectUris)&&const DeepCollectionEquality().equals(other.responseTypes, _this.responseTypes)&&(identical(other.scope, _this.scope) || other.scope == _this.scope)&&(identical(other.tokenEndpointAuthMethod, _this.tokenEndpointAuthMethod) || other.tokenEndpointAuthMethod == _this.tokenEndpointAuthMethod));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,clientId,applicationType,clientName,clientUri,dpopBoundAccessTokens,const DeepCollectionEquality().hash(grantTypes),const DeepCollectionEquality().hash(redirectUris),const DeepCollectionEquality().hash(responseTypes),scope,tokenEndpointAuthMethod);
+int get hashCode {
+  final _this = this as OAuthClientMetadata;
+  return Object.hash(runtimeType,_this.clientId,_this.applicationType,_this.clientName,_this.clientUri,_this.dpopBoundAccessTokens,const DeepCollectionEquality().hash(_this.grantTypes),const DeepCollectionEquality().hash(_this.redirectUris),const DeepCollectionEquality().hash(_this.responseTypes),_this.scope,_this.tokenEndpointAuthMethod);
+}
 
 @override
 String toString() {
-  return 'OAuthClientMetadata(clientId: $clientId, applicationType: $applicationType, clientName: $clientName, clientUri: $clientUri, dpopBoundAccessTokens: $dpopBoundAccessTokens, grantTypes: $grantTypes, redirectUris: $redirectUris, responseTypes: $responseTypes, scope: $scope, tokenEndpointAuthMethod: $tokenEndpointAuthMethod)';
+  final _this = this as OAuthClientMetadata;
+  return 'OAuthClientMetadata(clientId: ${_this.clientId}, applicationType: ${_this.applicationType}, clientName: ${_this.clientName}, clientUri: ${_this.clientUri}, dpopBoundAccessTokens: ${_this.dpopBoundAccessTokens}, grantTypes: ${_this.grantTypes}, redirectUris: ${_this.redirectUris}, responseTypes: ${_this.responseTypes}, scope: ${_this.scope}, tokenEndpointAuthMethod: ${_this.tokenEndpointAuthMethod})';
 }
 
 
@@ -66,7 +72,7 @@ class _$OAuthClientMetadataCopyWithImpl<$Res>
 /// Create a copy of OAuthClientMetadata
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? clientId = null,Object? applicationType = null,Object? clientName = null,Object? clientUri = null,Object? dpopBoundAccessTokens = null,Object? grantTypes = null,Object? redirectUris = null,Object? responseTypes = null,Object? scope = null,Object? tokenEndpointAuthMethod = null,}) {
-  return _then(_self.copyWith(
+  return _then(OAuthClientMetadata(
 clientId: null == clientId ? _self.clientId : clientId // ignore: cast_nullable_to_non_nullable
 as String,applicationType: null == applicationType ? _self.applicationType : applicationType // ignore: cast_nullable_to_non_nullable
 as String,clientName: null == clientName ? _self.clientName : clientName // ignore: cast_nullable_to_non_nullable
@@ -218,7 +224,7 @@ return $default(_that.clientId,_that.applicationType,_that.clientName,_that.clie
 
 @JsonSerializable(includeIfNull: false, fieldRename: FieldRename.snake)
 class _OAuthClientMetadata implements OAuthClientMetadata {
-  const _OAuthClientMetadata({required this.clientId, required this.applicationType, required this.clientName, required this.clientUri, this.dpopBoundAccessTokens = true, final  List<String> grantTypes = const [], final  List<String> redirectUris = const [], final  List<String> responseTypes = const [], required this.scope, required this.tokenEndpointAuthMethod}): _grantTypes = grantTypes,_redirectUris = redirectUris,_responseTypes = responseTypes;
+  const _OAuthClientMetadata({required this.clientId, required this.applicationType, required this.clientName, required this.clientUri, this.dpopBoundAccessTokens = true,  List<String> grantTypes = const [],  List<String> redirectUris = const [],  List<String> responseTypes = const [], required this.scope, required this.tokenEndpointAuthMethod}): _grantTypes = grantTypes,_redirectUris = redirectUris,_responseTypes = responseTypes;
   factory _OAuthClientMetadata.fromJson(Map<String, dynamic> json) => _$OAuthClientMetadataFromJson(json);
 
 @override final  String clientId;
@@ -263,16 +269,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _OAuthClientMetadata&&(identical(other.clientId, clientId) || other.clientId == clientId)&&(identical(other.applicationType, applicationType) || other.applicationType == applicationType)&&(identical(other.clientName, clientName) || other.clientName == clientName)&&(identical(other.clientUri, clientUri) || other.clientUri == clientUri)&&(identical(other.dpopBoundAccessTokens, dpopBoundAccessTokens) || other.dpopBoundAccessTokens == dpopBoundAccessTokens)&&const DeepCollectionEquality().equals(other._grantTypes, _grantTypes)&&const DeepCollectionEquality().equals(other._redirectUris, _redirectUris)&&const DeepCollectionEquality().equals(other._responseTypes, _responseTypes)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.tokenEndpointAuthMethod, tokenEndpointAuthMethod) || other.tokenEndpointAuthMethod == tokenEndpointAuthMethod));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _OAuthClientMetadata&&(identical(other.clientId, clientId) || other.clientId == clientId)&&(identical(other.applicationType, applicationType) || other.applicationType == applicationType)&&(identical(other.clientName, clientName) || other.clientName == clientName)&&(identical(other.clientUri, clientUri) || other.clientUri == clientUri)&&(identical(other.dpopBoundAccessTokens, dpopBoundAccessTokens) || other.dpopBoundAccessTokens == dpopBoundAccessTokens)&&const DeepCollectionEquality().equals(other.grantTypes, _grantTypes)&&const DeepCollectionEquality().equals(other.redirectUris, _redirectUris)&&const DeepCollectionEquality().equals(other.responseTypes, _responseTypes)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.tokenEndpointAuthMethod, tokenEndpointAuthMethod) || other.tokenEndpointAuthMethod == tokenEndpointAuthMethod));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,clientId,applicationType,clientName,clientUri,dpopBoundAccessTokens,const DeepCollectionEquality().hash(_grantTypes),const DeepCollectionEquality().hash(_redirectUris),const DeepCollectionEquality().hash(_responseTypes),scope,tokenEndpointAuthMethod);
+int get hashCode {
+    return Object.hash(runtimeType,clientId,applicationType,clientName,clientUri,dpopBoundAccessTokens,const DeepCollectionEquality().hash(_grantTypes),const DeepCollectionEquality().hash(_redirectUris),const DeepCollectionEquality().hash(_responseTypes),scope,tokenEndpointAuthMethod);
+}
 
 @override
 String toString() {
-  return 'OAuthClientMetadata(clientId: $clientId, applicationType: $applicationType, clientName: $clientName, clientUri: $clientUri, dpopBoundAccessTokens: $dpopBoundAccessTokens, grantTypes: $grantTypes, redirectUris: $redirectUris, responseTypes: $responseTypes, scope: $scope, tokenEndpointAuthMethod: $tokenEndpointAuthMethod)';
+    return 'OAuthClientMetadata(clientId: $clientId, applicationType: $applicationType, clientName: $clientName, clientUri: $clientUri, dpopBoundAccessTokens: $dpopBoundAccessTokens, grantTypes: $grantTypes, redirectUris: $redirectUris, responseTypes: $responseTypes, scope: $scope, tokenEndpointAuthMethod: $tokenEndpointAuthMethod)';
 }
 
 

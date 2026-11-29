@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $IdentityGetRecommendedDidCredentialsOutputCopyWith<IdentityGetRecommendedDidCre
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is IdentityGetRecommendedDidCredentialsOutput&&const DeepCollectionEquality().equals(other.rotationKeys, rotationKeys)&&const DeepCollectionEquality().equals(other.alsoKnownAs, alsoKnownAs)&&const DeepCollectionEquality().equals(other.verificationMethods, verificationMethods)&&const DeepCollectionEquality().equals(other.services, services)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as IdentityGetRecommendedDidCredentialsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is IdentityGetRecommendedDidCredentialsOutput&&const DeepCollectionEquality().equals(other.rotationKeys, _this.rotationKeys)&&const DeepCollectionEquality().equals(other.alsoKnownAs, _this.alsoKnownAs)&&const DeepCollectionEquality().equals(other.verificationMethods, _this.verificationMethods)&&const DeepCollectionEquality().equals(other.services, _this.services)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(rotationKeys),const DeepCollectionEquality().hash(alsoKnownAs),const DeepCollectionEquality().hash(verificationMethods),const DeepCollectionEquality().hash(services),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as IdentityGetRecommendedDidCredentialsOutput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.rotationKeys),const DeepCollectionEquality().hash(_this.alsoKnownAs),const DeepCollectionEquality().hash(_this.verificationMethods),const DeepCollectionEquality().hash(_this.services),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'IdentityGetRecommendedDidCredentialsOutput(rotationKeys: $rotationKeys, alsoKnownAs: $alsoKnownAs, verificationMethods: $verificationMethods, services: $services, \$unknown: ${$unknown})';
+  final _this = this as IdentityGetRecommendedDidCredentialsOutput;
+  return 'IdentityGetRecommendedDidCredentialsOutput(rotationKeys: ${_this.rotationKeys}, alsoKnownAs: ${_this.alsoKnownAs}, verificationMethods: ${_this.verificationMethods}, services: ${_this.services}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$IdentityGetRecommendedDidCredentialsOutputCopyWithImpl<$Res>
 /// Create a copy of IdentityGetRecommendedDidCredentialsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? rotationKeys = freezed,Object? alsoKnownAs = freezed,Object? verificationMethods = freezed,Object? services = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(IdentityGetRecommendedDidCredentialsOutput(
 rotationKeys: freezed == rotationKeys ? _self.rotationKeys : rotationKeys // ignore: cast_nullable_to_non_nullable
 as List<String>?,alsoKnownAs: freezed == alsoKnownAs ? _self.alsoKnownAs : alsoKnownAs // ignore: cast_nullable_to_non_nullable
 as List<String>?,verificationMethods: freezed == verificationMethods ? _self.verificationMethods : verificationMethods // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.rotationKeys,_that.alsoKnownAs,_that.verificationMethods,_
 
 @JsonSerializable(includeIfNull: false)
 class _IdentityGetRecommendedDidCredentialsOutput implements IdentityGetRecommendedDidCredentialsOutput {
-  const _IdentityGetRecommendedDidCredentialsOutput({final  List<String>? rotationKeys, final  List<String>? alsoKnownAs, final  Map<String, dynamic>? verificationMethods, final  Map<String, dynamic>? services, final  Map<String, dynamic>? $unknown}): _rotationKeys = rotationKeys,_alsoKnownAs = alsoKnownAs,_verificationMethods = verificationMethods,_services = services,_$unknown = $unknown;
+  const _IdentityGetRecommendedDidCredentialsOutput({ List<String>? rotationKeys,  List<String>? alsoKnownAs,  Map<String, dynamic>? verificationMethods,  Map<String, dynamic>? services,  Map<String, dynamic>? $unknown}): _rotationKeys = rotationKeys,_alsoKnownAs = alsoKnownAs,_verificationMethods = verificationMethods,_services = services,_$unknown = $unknown;
   factory _IdentityGetRecommendedDidCredentialsOutput.fromJson(Map<String, dynamic> json) => _$IdentityGetRecommendedDidCredentialsOutputFromJson(json);
 
  final  List<String>? _rotationKeys;
@@ -275,16 +281,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _IdentityGetRecommendedDidCredentialsOutput&&const DeepCollectionEquality().equals(other._rotationKeys, _rotationKeys)&&const DeepCollectionEquality().equals(other._alsoKnownAs, _alsoKnownAs)&&const DeepCollectionEquality().equals(other._verificationMethods, _verificationMethods)&&const DeepCollectionEquality().equals(other._services, _services)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _IdentityGetRecommendedDidCredentialsOutput&&const DeepCollectionEquality().equals(other.rotationKeys, _rotationKeys)&&const DeepCollectionEquality().equals(other.alsoKnownAs, _alsoKnownAs)&&const DeepCollectionEquality().equals(other.verificationMethods, _verificationMethods)&&const DeepCollectionEquality().equals(other.services, _services)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_rotationKeys),const DeepCollectionEquality().hash(_alsoKnownAs),const DeepCollectionEquality().hash(_verificationMethods),const DeepCollectionEquality().hash(_services),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_rotationKeys),const DeepCollectionEquality().hash(_alsoKnownAs),const DeepCollectionEquality().hash(_verificationMethods),const DeepCollectionEquality().hash(_services),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'IdentityGetRecommendedDidCredentialsOutput(rotationKeys: $rotationKeys, alsoKnownAs: $alsoKnownAs, verificationMethods: $verificationMethods, services: $services, \$unknown: ${$unknown})';
+    return 'IdentityGetRecommendedDidCredentialsOutput(rotationKeys: $rotationKeys, alsoKnownAs: $alsoKnownAs, verificationMethods: $verificationMethods, services: $services, \$unknown: ${$unknown})';
 }
 
 

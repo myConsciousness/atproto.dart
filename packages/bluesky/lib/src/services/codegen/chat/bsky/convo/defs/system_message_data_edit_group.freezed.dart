@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'system_message_data_edit_group.dart';
@@ -9,6 +9,7 @@ part of 'system_message_data_edit_group.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $SystemMessageDataEditGroupCopyWith<SystemMessageDataEditGroup> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SystemMessageDataEditGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.oldName, oldName) || other.oldName == oldName)&&(identical(other.newName, newName) || other.newName == newName)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SystemMessageDataEditGroup;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SystemMessageDataEditGroup&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.oldName, _this.oldName) || other.oldName == _this.oldName)&&(identical(other.newName, _this.newName) || other.newName == _this.newName)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,oldName,newName,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SystemMessageDataEditGroup;
+  return Object.hash(runtimeType,_this.$type,_this.oldName,_this.newName,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SystemMessageDataEditGroup(\$type: ${$type}, oldName: $oldName, newName: $newName, \$unknown: ${$unknown})';
+  final _this = this as SystemMessageDataEditGroup;
+  return 'SystemMessageDataEditGroup(\$type: ${_this.$type}, oldName: ${_this.oldName}, newName: ${_this.newName}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$SystemMessageDataEditGroupCopyWithImpl<$Res>
 /// Create a copy of SystemMessageDataEditGroup
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? oldName = freezed,Object? newName = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SystemMessageDataEditGroup(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,oldName: freezed == oldName ? _self.oldName : oldName // ignore: cast_nullable_to_non_nullable
 as String?,newName: freezed == newName ? _self.newName : newName // ignore: cast_nullable_to_non_nullable
@@ -214,7 +220,7 @@ return $default(_that.$type,_that.oldName,_that.newName,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _SystemMessageDataEditGroup implements SystemMessageDataEditGroup {
-  const _SystemMessageDataEditGroup({this.$type = 'chat.bsky.convo.defs#systemMessageDataEditGroup', this.oldName, this.newName, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SystemMessageDataEditGroup({this.$type = 'chat.bsky.convo.defs#systemMessageDataEditGroup', this.oldName, this.newName,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SystemMessageDataEditGroup.fromJson(Map<String, dynamic> json) => _$SystemMessageDataEditGroupFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SystemMessageDataEditGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.oldName, oldName) || other.oldName == oldName)&&(identical(other.newName, newName) || other.newName == newName)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SystemMessageDataEditGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.oldName, oldName) || other.oldName == oldName)&&(identical(other.newName, newName) || other.newName == newName)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,oldName,newName,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,oldName,newName,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SystemMessageDataEditGroup(\$type: ${$type}, oldName: $oldName, newName: $newName, \$unknown: ${$unknown})';
+    return 'SystemMessageDataEditGroup(\$type: ${$type}, oldName: $oldName, newName: $newName, \$unknown: ${$unknown})';
 }
 
 

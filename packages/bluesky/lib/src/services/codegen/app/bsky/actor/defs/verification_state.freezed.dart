@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'verification_state.dart';
@@ -9,6 +9,7 @@ part of 'verification_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $VerificationStateCopyWith<VerificationState> get copyWith => _$VerificationStat
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerificationState&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.verifications, verifications)&&(identical(other.verifiedStatus, verifiedStatus) || other.verifiedStatus == verifiedStatus)&&(identical(other.trustedVerifierStatus, trustedVerifierStatus) || other.trustedVerifierStatus == trustedVerifierStatus)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as VerificationState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerificationState&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&const DeepCollectionEquality().equals(other.verifications, _this.verifications)&&(identical(other.verifiedStatus, _this.verifiedStatus) || other.verifiedStatus == _this.verifiedStatus)&&(identical(other.trustedVerifierStatus, _this.trustedVerifierStatus) || other.trustedVerifierStatus == _this.trustedVerifierStatus)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(verifications),verifiedStatus,trustedVerifierStatus,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as VerificationState;
+  return Object.hash(runtimeType,_this.$type,const DeepCollectionEquality().hash(_this.verifications),_this.verifiedStatus,_this.trustedVerifierStatus,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'VerificationState(\$type: ${$type}, verifications: $verifications, verifiedStatus: $verifiedStatus, trustedVerifierStatus: $trustedVerifierStatus, \$unknown: ${$unknown})';
+  final _this = this as VerificationState;
+  return 'VerificationState(\$type: ${_this.$type}, verifications: ${_this.verifications}, verifiedStatus: ${_this.verifiedStatus}, trustedVerifierStatus: ${_this.trustedVerifierStatus}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$VerificationStateCopyWithImpl<$Res>
 /// Create a copy of VerificationState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? verifications = null,Object? verifiedStatus = null,Object? trustedVerifierStatus = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(VerificationState(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,verifications: null == verifications ? _self.verifications : verifications // ignore: cast_nullable_to_non_nullable
 as List<VerificationView>,verifiedStatus: null == verifiedStatus ? _self.verifiedStatus : verifiedStatus // ignore: cast_nullable_to_non_nullable
@@ -233,7 +239,7 @@ return $default(_that.$type,_that.verifications,_that.verifiedStatus,_that.trust
 
 @JsonSerializable(includeIfNull: false)
 class _VerificationState implements VerificationState {
-  const _VerificationState({this.$type = 'app.bsky.actor.defs#verificationState', @VerificationViewConverter() required final  List<VerificationView> verifications, @VerificationStateVerifiedStatusConverter() required this.verifiedStatus, @VerificationStateTrustedVerifierStatusConverter() required this.trustedVerifierStatus, final  Map<String, dynamic>? $unknown}): _verifications = verifications,_$unknown = $unknown;
+  const _VerificationState({this.$type = 'app.bsky.actor.defs#verificationState', @VerificationViewConverter() required  List<VerificationView> verifications, @VerificationStateVerifiedStatusConverter() required this.verifiedStatus, @VerificationStateTrustedVerifierStatusConverter() required this.trustedVerifierStatus,  Map<String, dynamic>? $unknown}): _verifications = verifications,_$unknown = $unknown;
   factory _VerificationState.fromJson(Map<String, dynamic> json) => _$VerificationStateFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -271,16 +277,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerificationState&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other._verifications, _verifications)&&(identical(other.verifiedStatus, verifiedStatus) || other.verifiedStatus == verifiedStatus)&&(identical(other.trustedVerifierStatus, trustedVerifierStatus) || other.trustedVerifierStatus == trustedVerifierStatus)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerificationState&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.verifications, _verifications)&&(identical(other.verifiedStatus, verifiedStatus) || other.verifiedStatus == verifiedStatus)&&(identical(other.trustedVerifierStatus, trustedVerifierStatus) || other.trustedVerifierStatus == trustedVerifierStatus)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_verifications),verifiedStatus,trustedVerifierStatus,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_verifications),verifiedStatus,trustedVerifierStatus,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'VerificationState(\$type: ${$type}, verifications: $verifications, verifiedStatus: $verifiedStatus, trustedVerifierStatus: $trustedVerifierStatus, \$unknown: ${$unknown})';
+    return 'VerificationState(\$type: ${$type}, verifications: $verifications, verifiedStatus: $verifiedStatus, trustedVerifierStatus: $trustedVerifierStatus, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $InboxUpdateSeenOutputCopyWith<InboxUpdateSeenOutput> get copyWith => _$InboxUpd
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is InboxUpdateSeenOutput&&(identical(other.seenAt, seenAt) || other.seenAt == seenAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as InboxUpdateSeenOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is InboxUpdateSeenOutput&&(identical(other.seenAt, _this.seenAt) || other.seenAt == _this.seenAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,seenAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as InboxUpdateSeenOutput;
+  return Object.hash(runtimeType,_this.seenAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'InboxUpdateSeenOutput(seenAt: $seenAt, \$unknown: ${$unknown})';
+  final _this = this as InboxUpdateSeenOutput;
+  return 'InboxUpdateSeenOutput(seenAt: ${_this.seenAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$InboxUpdateSeenOutputCopyWithImpl<$Res>
 /// Create a copy of InboxUpdateSeenOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? seenAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(InboxUpdateSeenOutput(
 seenAt: null == seenAt ? _self.seenAt : seenAt // ignore: cast_nullable_to_non_nullable
 as DateTime,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -211,7 +217,7 @@ return $default(_that.seenAt,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _InboxUpdateSeenOutput implements InboxUpdateSeenOutput {
-  const _InboxUpdateSeenOutput({@JsonKey(toJson: iso8601) required this.seenAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _InboxUpdateSeenOutput({@JsonKey(toJson: iso8601) required this.seenAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _InboxUpdateSeenOutput.fromJson(Map<String, dynamic> json) => _$InboxUpdateSeenOutputFromJson(json);
 
 /// The earliest resulting watermark across the requested sections, in UTC. Every requested section is read through this instant; individual sections may already have newer watermarks.
@@ -239,16 +245,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InboxUpdateSeenOutput&&(identical(other.seenAt, seenAt) || other.seenAt == seenAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _InboxUpdateSeenOutput&&(identical(other.seenAt, seenAt) || other.seenAt == seenAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,seenAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,seenAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'InboxUpdateSeenOutput(seenAt: $seenAt, \$unknown: ${$unknown})';
+    return 'InboxUpdateSeenOutput(seenAt: $seenAt, \$unknown: ${$unknown})';
 }
 
 

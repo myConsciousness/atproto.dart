@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'subject_activity_subscription.dart';
@@ -9,6 +9,7 @@ part of 'subject_activity_subscription.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $SubjectActivitySubscriptionCopyWith<SubjectActivitySubscription> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SubjectActivitySubscription&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.activitySubscription, activitySubscription) || other.activitySubscription == activitySubscription)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SubjectActivitySubscription;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SubjectActivitySubscription&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.activitySubscription, _this.activitySubscription) || other.activitySubscription == _this.activitySubscription)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,subject,activitySubscription,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SubjectActivitySubscription;
+  return Object.hash(runtimeType,_this.$type,_this.subject,_this.activitySubscription,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SubjectActivitySubscription(\$type: ${$type}, subject: $subject, activitySubscription: $activitySubscription, \$unknown: ${$unknown})';
+  final _this = this as SubjectActivitySubscription;
+  return 'SubjectActivitySubscription(\$type: ${_this.$type}, subject: ${_this.subject}, activitySubscription: ${_this.activitySubscription}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$SubjectActivitySubscriptionCopyWithImpl<$Res>
 /// Create a copy of SubjectActivitySubscription
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? subject = null,Object? activitySubscription = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SubjectActivitySubscription(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,subject: null == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
 as String,activitySubscription: null == activitySubscription ? _self.activitySubscription : activitySubscription // ignore: cast_nullable_to_non_nullable
@@ -221,7 +227,7 @@ return $default(_that.$type,_that.subject,_that.activitySubscription,_that.$unkn
 
 @JsonSerializable(includeIfNull: false)
 class _SubjectActivitySubscription implements SubjectActivitySubscription {
-  const _SubjectActivitySubscription({this.$type = 'app.bsky.notification.defs#subjectActivitySubscription', required this.subject, @ActivitySubscriptionConverter() required this.activitySubscription, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SubjectActivitySubscription({this.$type = 'app.bsky.notification.defs#subjectActivitySubscription', required this.subject, @ActivitySubscriptionConverter() required this.activitySubscription,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SubjectActivitySubscription.fromJson(Map<String, dynamic> json) => _$SubjectActivitySubscriptionFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -250,16 +256,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SubjectActivitySubscription&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.activitySubscription, activitySubscription) || other.activitySubscription == activitySubscription)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SubjectActivitySubscription&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.activitySubscription, activitySubscription) || other.activitySubscription == activitySubscription)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,subject,activitySubscription,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,subject,activitySubscription,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SubjectActivitySubscription(\$type: ${$type}, subject: $subject, activitySubscription: $activitySubscription, \$unknown: ${$unknown})';
+    return 'SubjectActivitySubscription(\$type: ${$type}, subject: $subject, activitySubscription: $activitySubscription, \$unknown: ${$unknown})';
 }
 
 

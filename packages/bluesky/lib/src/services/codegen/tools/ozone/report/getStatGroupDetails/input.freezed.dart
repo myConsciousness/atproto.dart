@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $ReportGetStatGroupDetailsInputCopyWith<ReportGetStatGroupDetailsInput> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportGetStatGroupDetailsInput&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.moderatorDid, moderatorDid) || other.moderatorDid == moderatorDid)&&const DeepCollectionEquality().equals(other.reportTypes, reportTypes)&&(identical(other.startDate, startDate) || other.startDate == startDate)&&(identical(other.endDate, endDate) || other.endDate == endDate)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportGetStatGroupDetailsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportGetStatGroupDetailsInput&&(identical(other.queueId, _this.queueId) || other.queueId == _this.queueId)&&(identical(other.moderatorDid, _this.moderatorDid) || other.moderatorDid == _this.moderatorDid)&&const DeepCollectionEquality().equals(other.reportTypes, _this.reportTypes)&&(identical(other.startDate, _this.startDate) || other.startDate == _this.startDate)&&(identical(other.endDate, _this.endDate) || other.endDate == _this.endDate)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,queueId,moderatorDid,const DeepCollectionEquality().hash(reportTypes),startDate,endDate,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportGetStatGroupDetailsInput;
+  return Object.hash(runtimeType,_this.queueId,_this.moderatorDid,const DeepCollectionEquality().hash(_this.reportTypes),_this.startDate,_this.endDate,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportGetStatGroupDetailsInput(queueId: $queueId, moderatorDid: $moderatorDid, reportTypes: $reportTypes, startDate: $startDate, endDate: $endDate, \$unknown: ${$unknown})';
+  final _this = this as ReportGetStatGroupDetailsInput;
+  return 'ReportGetStatGroupDetailsInput(queueId: ${_this.queueId}, moderatorDid: ${_this.moderatorDid}, reportTypes: ${_this.reportTypes}, startDate: ${_this.startDate}, endDate: ${_this.endDate}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$ReportGetStatGroupDetailsInputCopyWithImpl<$Res>
 /// Create a copy of ReportGetStatGroupDetailsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? queueId = freezed,Object? moderatorDid = freezed,Object? reportTypes = freezed,Object? startDate = freezed,Object? endDate = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportGetStatGroupDetailsInput(
 queueId: freezed == queueId ? _self.queueId : queueId // ignore: cast_nullable_to_non_nullable
 as int?,moderatorDid: freezed == moderatorDid ? _self.moderatorDid : moderatorDid // ignore: cast_nullable_to_non_nullable
 as String?,reportTypes: freezed == reportTypes ? _self.reportTypes : reportTypes // ignore: cast_nullable_to_non_nullable
@@ -218,7 +224,7 @@ return $default(_that.queueId,_that.moderatorDid,_that.reportTypes,_that.startDa
 
 @JsonSerializable(includeIfNull: false)
 class _ReportGetStatGroupDetailsInput implements ReportGetStatGroupDetailsInput {
-  const _ReportGetStatGroupDetailsInput({this.queueId, this.moderatorDid, final  List<String>? reportTypes, @JsonKey(toJson: iso8601) this.startDate, @JsonKey(toJson: iso8601) this.endDate, final  Map<String, dynamic>? $unknown}): _reportTypes = reportTypes,_$unknown = $unknown;
+  const _ReportGetStatGroupDetailsInput({this.queueId, this.moderatorDid,  List<String>? reportTypes, @JsonKey(toJson: iso8601) this.startDate, @JsonKey(toJson: iso8601) this.endDate,  Map<String, dynamic>? $unknown}): _reportTypes = reportTypes,_$unknown = $unknown;
   factory _ReportGetStatGroupDetailsInput.fromJson(Map<String, dynamic> json) => _$ReportGetStatGroupDetailsInputFromJson(json);
 
 /// Queue stat group. Use -1 for unqueued reports; otherwise use a positive queue ID. Requires queue access.
@@ -261,16 +267,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportGetStatGroupDetailsInput&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.moderatorDid, moderatorDid) || other.moderatorDid == moderatorDid)&&const DeepCollectionEquality().equals(other._reportTypes, _reportTypes)&&(identical(other.startDate, startDate) || other.startDate == startDate)&&(identical(other.endDate, endDate) || other.endDate == endDate)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportGetStatGroupDetailsInput&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.moderatorDid, moderatorDid) || other.moderatorDid == moderatorDid)&&const DeepCollectionEquality().equals(other.reportTypes, _reportTypes)&&(identical(other.startDate, startDate) || other.startDate == startDate)&&(identical(other.endDate, endDate) || other.endDate == endDate)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,queueId,moderatorDid,const DeepCollectionEquality().hash(_reportTypes),startDate,endDate,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,queueId,moderatorDid,const DeepCollectionEquality().hash(_reportTypes),startDate,endDate,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportGetStatGroupDetailsInput(queueId: $queueId, moderatorDid: $moderatorDid, reportTypes: $reportTypes, startDate: $startDate, endDate: $endDate, \$unknown: ${$unknown})';
+    return 'ReportGetStatGroupDetailsInput(queueId: $queueId, moderatorDid: $moderatorDid, reportTypes: $reportTypes, startDate: $startDate, endDate: $endDate, \$unknown: ${$unknown})';
 }
 
 

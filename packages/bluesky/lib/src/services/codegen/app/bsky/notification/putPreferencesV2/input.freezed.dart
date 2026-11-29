@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $NotificationPutPreferencesV2InputCopyWith<NotificationPutPreferencesV2Input> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationPutPreferencesV2Input&&(identical(other.follow, follow) || other.follow == follow)&&(identical(other.like, like) || other.like == like)&&(identical(other.likeViaRepost, likeViaRepost) || other.likeViaRepost == likeViaRepost)&&(identical(other.mention, mention) || other.mention == mention)&&(identical(other.quote, quote) || other.quote == quote)&&(identical(other.reply, reply) || other.reply == reply)&&(identical(other.repost, repost) || other.repost == repost)&&(identical(other.repostViaRepost, repostViaRepost) || other.repostViaRepost == repostViaRepost)&&(identical(other.starterpackJoined, starterpackJoined) || other.starterpackJoined == starterpackJoined)&&(identical(other.subscribedPost, subscribedPost) || other.subscribedPost == subscribedPost)&&(identical(other.unverified, unverified) || other.unverified == unverified)&&(identical(other.verified, verified) || other.verified == verified)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as NotificationPutPreferencesV2Input;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationPutPreferencesV2Input&&(identical(other.follow, _this.follow) || other.follow == _this.follow)&&(identical(other.like, _this.like) || other.like == _this.like)&&(identical(other.likeViaRepost, _this.likeViaRepost) || other.likeViaRepost == _this.likeViaRepost)&&(identical(other.mention, _this.mention) || other.mention == _this.mention)&&(identical(other.quote, _this.quote) || other.quote == _this.quote)&&(identical(other.reply, _this.reply) || other.reply == _this.reply)&&(identical(other.repost, _this.repost) || other.repost == _this.repost)&&(identical(other.repostViaRepost, _this.repostViaRepost) || other.repostViaRepost == _this.repostViaRepost)&&(identical(other.starterpackJoined, _this.starterpackJoined) || other.starterpackJoined == _this.starterpackJoined)&&(identical(other.subscribedPost, _this.subscribedPost) || other.subscribedPost == _this.subscribedPost)&&(identical(other.unverified, _this.unverified) || other.unverified == _this.unverified)&&(identical(other.verified, _this.verified) || other.verified == _this.verified)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,follow,like,likeViaRepost,mention,quote,reply,repost,repostViaRepost,starterpackJoined,subscribedPost,unverified,verified,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as NotificationPutPreferencesV2Input;
+  return Object.hash(runtimeType,_this.follow,_this.like,_this.likeViaRepost,_this.mention,_this.quote,_this.reply,_this.repost,_this.repostViaRepost,_this.starterpackJoined,_this.subscribedPost,_this.unverified,_this.verified,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'NotificationPutPreferencesV2Input(follow: $follow, like: $like, likeViaRepost: $likeViaRepost, mention: $mention, quote: $quote, reply: $reply, repost: $repost, repostViaRepost: $repostViaRepost, starterpackJoined: $starterpackJoined, subscribedPost: $subscribedPost, unverified: $unverified, verified: $verified, \$unknown: ${$unknown})';
+  final _this = this as NotificationPutPreferencesV2Input;
+  return 'NotificationPutPreferencesV2Input(follow: ${_this.follow}, like: ${_this.like}, likeViaRepost: ${_this.likeViaRepost}, mention: ${_this.mention}, quote: ${_this.quote}, reply: ${_this.reply}, repost: ${_this.repost}, repostViaRepost: ${_this.repostViaRepost}, starterpackJoined: ${_this.starterpackJoined}, subscribedPost: ${_this.subscribedPost}, unverified: ${_this.unverified}, verified: ${_this.verified}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$NotificationPutPreferencesV2InputCopyWithImpl<$Res>
 /// Create a copy of NotificationPutPreferencesV2Input
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? follow = freezed,Object? like = freezed,Object? likeViaRepost = freezed,Object? mention = freezed,Object? quote = freezed,Object? reply = freezed,Object? repost = freezed,Object? repostViaRepost = freezed,Object? starterpackJoined = freezed,Object? subscribedPost = freezed,Object? unverified = freezed,Object? verified = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(NotificationPutPreferencesV2Input(
 follow: freezed == follow ? _self.follow : follow // ignore: cast_nullable_to_non_nullable
 as FilterablePreference?,like: freezed == like ? _self.like : like // ignore: cast_nullable_to_non_nullable
 as FilterablePreference?,likeViaRepost: freezed == likeViaRepost ? _self.likeViaRepost : likeViaRepost // ignore: cast_nullable_to_non_nullable
@@ -365,7 +371,7 @@ return $default(_that.follow,_that.like,_that.likeViaRepost,_that.mention,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _NotificationPutPreferencesV2Input implements NotificationPutPreferencesV2Input {
-  const _NotificationPutPreferencesV2Input({@FilterablePreferenceConverter() this.follow, @FilterablePreferenceConverter() this.like, @FilterablePreferenceConverter() this.likeViaRepost, @FilterablePreferenceConverter() this.mention, @FilterablePreferenceConverter() this.quote, @FilterablePreferenceConverter() this.reply, @FilterablePreferenceConverter() this.repost, @FilterablePreferenceConverter() this.repostViaRepost, @PreferenceConverter() this.starterpackJoined, @PreferenceConverter() this.subscribedPost, @PreferenceConverter() this.unverified, @PreferenceConverter() this.verified, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _NotificationPutPreferencesV2Input({@FilterablePreferenceConverter() this.follow, @FilterablePreferenceConverter() this.like, @FilterablePreferenceConverter() this.likeViaRepost, @FilterablePreferenceConverter() this.mention, @FilterablePreferenceConverter() this.quote, @FilterablePreferenceConverter() this.reply, @FilterablePreferenceConverter() this.repost, @FilterablePreferenceConverter() this.repostViaRepost, @PreferenceConverter() this.starterpackJoined, @PreferenceConverter() this.subscribedPost, @PreferenceConverter() this.unverified, @PreferenceConverter() this.verified,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _NotificationPutPreferencesV2Input.fromJson(Map<String, dynamic> json) => _$NotificationPutPreferencesV2InputFromJson(json);
 
 @override@FilterablePreferenceConverter() final  FilterablePreference? follow;
@@ -403,16 +409,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotificationPutPreferencesV2Input&&(identical(other.follow, follow) || other.follow == follow)&&(identical(other.like, like) || other.like == like)&&(identical(other.likeViaRepost, likeViaRepost) || other.likeViaRepost == likeViaRepost)&&(identical(other.mention, mention) || other.mention == mention)&&(identical(other.quote, quote) || other.quote == quote)&&(identical(other.reply, reply) || other.reply == reply)&&(identical(other.repost, repost) || other.repost == repost)&&(identical(other.repostViaRepost, repostViaRepost) || other.repostViaRepost == repostViaRepost)&&(identical(other.starterpackJoined, starterpackJoined) || other.starterpackJoined == starterpackJoined)&&(identical(other.subscribedPost, subscribedPost) || other.subscribedPost == subscribedPost)&&(identical(other.unverified, unverified) || other.unverified == unverified)&&(identical(other.verified, verified) || other.verified == verified)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotificationPutPreferencesV2Input&&(identical(other.follow, follow) || other.follow == follow)&&(identical(other.like, like) || other.like == like)&&(identical(other.likeViaRepost, likeViaRepost) || other.likeViaRepost == likeViaRepost)&&(identical(other.mention, mention) || other.mention == mention)&&(identical(other.quote, quote) || other.quote == quote)&&(identical(other.reply, reply) || other.reply == reply)&&(identical(other.repost, repost) || other.repost == repost)&&(identical(other.repostViaRepost, repostViaRepost) || other.repostViaRepost == repostViaRepost)&&(identical(other.starterpackJoined, starterpackJoined) || other.starterpackJoined == starterpackJoined)&&(identical(other.subscribedPost, subscribedPost) || other.subscribedPost == subscribedPost)&&(identical(other.unverified, unverified) || other.unverified == unverified)&&(identical(other.verified, verified) || other.verified == verified)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,follow,like,likeViaRepost,mention,quote,reply,repost,repostViaRepost,starterpackJoined,subscribedPost,unverified,verified,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,follow,like,likeViaRepost,mention,quote,reply,repost,repostViaRepost,starterpackJoined,subscribedPost,unverified,verified,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'NotificationPutPreferencesV2Input(follow: $follow, like: $like, likeViaRepost: $likeViaRepost, mention: $mention, quote: $quote, reply: $reply, repost: $repost, repostViaRepost: $repostViaRepost, starterpackJoined: $starterpackJoined, subscribedPost: $subscribedPost, unverified: $unverified, verified: $verified, \$unknown: ${$unknown})';
+    return 'NotificationPutPreferencesV2Input(follow: $follow, like: $like, likeViaRepost: $likeViaRepost, mention: $mention, quote: $quote, reply: $reply, repost: $repost, repostViaRepost: $repostViaRepost, starterpackJoined: $starterpackJoined, subscribedPost: $subscribedPost, unverified: $unverified, verified: $verified, \$unknown: ${$unknown})';
 }
 
 

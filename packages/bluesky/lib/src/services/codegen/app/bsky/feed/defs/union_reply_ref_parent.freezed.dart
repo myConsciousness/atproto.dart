@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_reply_ref_parent.dart';
@@ -9,6 +9,7 @@ part of 'union_reply_ref_parent.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UReplyRefParent {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReplyRefParent&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UReplyRefParent;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReplyRefParent&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UReplyRefParent;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UReplyRefParent(data: $data)';
+  final _this = this as UReplyRefParent;
+  return 'UReplyRefParent(data: ${_this.data})';
 }
 
 
@@ -202,16 +208,18 @@ $UReplyRefParentPostViewCopyWith<UReplyRefParentPostView> get copyWith => _$URep
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReplyRefParentPostView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UReplyRefParentPostView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UReplyRefParent.postView(data: $data)';
+    return 'UReplyRefParent.postView(data: $data)';
 }
 
 
@@ -277,16 +285,18 @@ $UReplyRefParentNotFoundPostCopyWith<UReplyRefParentNotFoundPost> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReplyRefParentNotFoundPost&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UReplyRefParentNotFoundPost&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UReplyRefParent.notFoundPost(data: $data)';
+    return 'UReplyRefParent.notFoundPost(data: $data)';
 }
 
 
@@ -352,16 +362,18 @@ $UReplyRefParentBlockedPostCopyWith<UReplyRefParentBlockedPost> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReplyRefParentBlockedPost&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UReplyRefParentBlockedPost&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UReplyRefParent.blockedPost(data: $data)';
+    return 'UReplyRefParent.blockedPost(data: $data)';
 }
 
 
@@ -412,7 +424,7 @@ $BlockedPostCopyWith<$Res> get data {
 
 
 class UReplyRefParentUnknown extends UReplyRefParent {
-  const UReplyRefParentUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UReplyRefParentUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -433,16 +445,18 @@ $UReplyRefParentUnknownCopyWith<UReplyRefParentUnknown> get copyWith => _$UReply
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UReplyRefParentUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UReplyRefParentUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UReplyRefParent.unknown(data: $data)';
+    return 'UReplyRefParent.unknown(data: $data)';
 }
 
 

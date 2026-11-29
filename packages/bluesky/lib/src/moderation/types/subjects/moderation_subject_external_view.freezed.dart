@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'moderation_subject_external_view.dart';
@@ -9,6 +9,7 @@ part of 'moderation_subject_external_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$ModerationSubjectExternalView {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationSubjectExternalView&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as ModerationSubjectExternalView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationSubjectExternalView&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as ModerationSubjectExternalView;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'ModerationSubjectExternalView(data: $data)';
+  final _this = this as ModerationSubjectExternalView;
+  return 'ModerationSubjectExternalView(data: ${_this.data})';
 }
 
 
@@ -208,16 +214,18 @@ $UModerationSubjectExternalViewViewExternalCopyWith<UModerationSubjectExternalVi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubjectExternalViewViewExternal&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubjectExternalViewViewExternal&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ModerationSubjectExternalView.viewExternal(data: $data)';
+    return 'ModerationSubjectExternalView.viewExternal(data: $data)';
 }
 
 
@@ -283,16 +291,18 @@ $UModerationSubjectExternalViewViewArticleCopyWith<UModerationSubjectExternalVie
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubjectExternalViewViewArticle&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubjectExternalViewViewArticle&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ModerationSubjectExternalView.viewArticle(data: $data)';
+    return 'ModerationSubjectExternalView.viewArticle(data: $data)';
 }
 
 
@@ -358,16 +368,18 @@ $UModerationSubjectExternalViewViewArticlePublicationCopyWith<UModerationSubject
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubjectExternalViewViewArticlePublication&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubjectExternalViewViewArticlePublication&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ModerationSubjectExternalView.viewArticlePublication(data: $data)';
+    return 'ModerationSubjectExternalView.viewArticlePublication(data: $data)';
 }
 
 
@@ -433,16 +445,18 @@ $UModerationSubjectExternalViewViewGalleryCopyWith<UModerationSubjectExternalVie
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubjectExternalViewViewGallery&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubjectExternalViewViewGallery&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ModerationSubjectExternalView.viewGallery(data: $data)';
+    return 'ModerationSubjectExternalView.viewGallery(data: $data)';
 }
 
 
@@ -508,16 +522,18 @@ $UModerationSubjectExternalViewViewLivestreamCopyWith<UModerationSubjectExternal
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubjectExternalViewViewLivestream&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubjectExternalViewViewLivestream&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ModerationSubjectExternalView.viewLivestream(data: $data)';
+    return 'ModerationSubjectExternalView.viewLivestream(data: $data)';
 }
 
 

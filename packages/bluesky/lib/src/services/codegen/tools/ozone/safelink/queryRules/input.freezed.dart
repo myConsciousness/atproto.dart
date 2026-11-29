@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -35,16 +36,21 @@ $SafelinkQueryRulesInputCopyWith<SafelinkQueryRulesInput> get copyWith => _$Safe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SafelinkQueryRulesInput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.limit, limit) || other.limit == limit)&&const DeepCollectionEquality().equals(other.urls, urls)&&(identical(other.patternType, patternType) || other.patternType == patternType)&&const DeepCollectionEquality().equals(other.actions, actions)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.source, source) || other.source == source)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.sortDirection, sortDirection) || other.sortDirection == sortDirection)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SafelinkQueryRulesInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SafelinkQueryRulesInput&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&const DeepCollectionEquality().equals(other.urls, _this.urls)&&(identical(other.patternType, _this.patternType) || other.patternType == _this.patternType)&&const DeepCollectionEquality().equals(other.actions, _this.actions)&&(identical(other.reason, _this.reason) || other.reason == _this.reason)&&(identical(other.source, _this.source) || other.source == _this.source)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.sortDirection, _this.sortDirection) || other.sortDirection == _this.sortDirection)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,limit,const DeepCollectionEquality().hash(urls),patternType,const DeepCollectionEquality().hash(actions),reason,source,createdBy,sortDirection,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SafelinkQueryRulesInput;
+  return Object.hash(runtimeType,_this.cursor,_this.limit,const DeepCollectionEquality().hash(_this.urls),_this.patternType,const DeepCollectionEquality().hash(_this.actions),_this.reason,_this.source,_this.createdBy,_this.sortDirection,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SafelinkQueryRulesInput(cursor: $cursor, limit: $limit, urls: $urls, patternType: $patternType, actions: $actions, reason: $reason, source: $source, createdBy: $createdBy, sortDirection: $sortDirection, \$unknown: ${$unknown})';
+  final _this = this as SafelinkQueryRulesInput;
+  return 'SafelinkQueryRulesInput(cursor: ${_this.cursor}, limit: ${_this.limit}, urls: ${_this.urls}, patternType: ${_this.patternType}, actions: ${_this.actions}, reason: ${_this.reason}, source: ${_this.source}, createdBy: ${_this.createdBy}, sortDirection: ${_this.sortDirection}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -73,7 +79,7 @@ class _$SafelinkQueryRulesInputCopyWithImpl<$Res>
 /// Create a copy of SafelinkQueryRulesInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? cursor = freezed,Object? limit = null,Object? urls = freezed,Object? patternType = freezed,Object? actions = freezed,Object? reason = freezed,Object? source = freezed,Object? createdBy = freezed,Object? sortDirection = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SafelinkQueryRulesInput(
 cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
 as int,urls: freezed == urls ? _self.urls : urls // ignore: cast_nullable_to_non_nullable
@@ -234,7 +240,7 @@ return $default(_that.cursor,_that.limit,_that.urls,_that.patternType,_that.acti
 
 @JsonSerializable(includeIfNull: false)
 class _SafelinkQueryRulesInput implements SafelinkQueryRulesInput {
-  const _SafelinkQueryRulesInput({this.cursor, this.limit = 50, final  List<String>? urls, this.patternType, final  List<String>? actions, this.reason, this.source, this.createdBy, @SafelinkQueryRulesSortDirectionConverter() this.sortDirection = const SafelinkQueryRulesSortDirection.knownValue(data: KnownSafelinkQueryRulesSortDirection.desc), final  Map<String, dynamic>? $unknown}): _urls = urls,_actions = actions,_$unknown = $unknown;
+  const _SafelinkQueryRulesInput({this.cursor, this.limit = 50,  List<String>? urls, this.patternType,  List<String>? actions, this.reason, this.source, this.createdBy, @SafelinkQueryRulesSortDirectionConverter() this.sortDirection = const SafelinkQueryRulesSortDirection.knownValue(data: KnownSafelinkQueryRulesSortDirection.desc),  Map<String, dynamic>? $unknown}): _urls = urls,_actions = actions,_$unknown = $unknown;
   factory _SafelinkQueryRulesInput.fromJson(Map<String, dynamic> json) => _$SafelinkQueryRulesInputFromJson(json);
 
 /// Cursor for pagination
@@ -292,16 +298,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SafelinkQueryRulesInput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.limit, limit) || other.limit == limit)&&const DeepCollectionEquality().equals(other._urls, _urls)&&(identical(other.patternType, patternType) || other.patternType == patternType)&&const DeepCollectionEquality().equals(other._actions, _actions)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.source, source) || other.source == source)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.sortDirection, sortDirection) || other.sortDirection == sortDirection)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SafelinkQueryRulesInput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.limit, limit) || other.limit == limit)&&const DeepCollectionEquality().equals(other.urls, _urls)&&(identical(other.patternType, patternType) || other.patternType == patternType)&&const DeepCollectionEquality().equals(other.actions, _actions)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.source, source) || other.source == source)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.sortDirection, sortDirection) || other.sortDirection == sortDirection)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,limit,const DeepCollectionEquality().hash(_urls),patternType,const DeepCollectionEquality().hash(_actions),reason,source,createdBy,sortDirection,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,cursor,limit,const DeepCollectionEquality().hash(_urls),patternType,const DeepCollectionEquality().hash(_actions),reason,source,createdBy,sortDirection,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SafelinkQueryRulesInput(cursor: $cursor, limit: $limit, urls: $urls, patternType: $patternType, actions: $actions, reason: $reason, source: $source, createdBy: $createdBy, sortDirection: $sortDirection, \$unknown: ${$unknown})';
+    return 'SafelinkQueryRulesInput(cursor: $cursor, limit: $limit, urls: $urls, patternType: $patternType, actions: $actions, reason: $reason, source: $source, createdBy: $createdBy, sortDirection: $sortDirection, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $FeedGetAuthorFeedInputCopyWith<FeedGetAuthorFeedInput> get copyWith => _$FeedGe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedGetAuthorFeedInput&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.filter, filter) || other.filter == filter)&&(identical(other.includePins, includePins) || other.includePins == includePins)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FeedGetAuthorFeedInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedGetAuthorFeedInput&&(identical(other.actor, _this.actor) || other.actor == _this.actor)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&(identical(other.filter, _this.filter) || other.filter == _this.filter)&&(identical(other.includePins, _this.includePins) || other.includePins == _this.includePins)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,actor,limit,cursor,filter,includePins,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FeedGetAuthorFeedInput;
+  return Object.hash(runtimeType,_this.actor,_this.limit,_this.cursor,_this.filter,_this.includePins,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedGetAuthorFeedInput(actor: $actor, limit: $limit, cursor: $cursor, filter: $filter, includePins: $includePins, \$unknown: ${$unknown})';
+  final _this = this as FeedGetAuthorFeedInput;
+  return 'FeedGetAuthorFeedInput(actor: ${_this.actor}, limit: ${_this.limit}, cursor: ${_this.cursor}, filter: ${_this.filter}, includePins: ${_this.includePins}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$FeedGetAuthorFeedInputCopyWithImpl<$Res>
 /// Create a copy of FeedGetAuthorFeedInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? actor = null,Object? limit = null,Object? cursor = freezed,Object? filter = null,Object? includePins = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FeedGetAuthorFeedInput(
 actor: null == actor ? _self.actor : actor // ignore: cast_nullable_to_non_nullable
 as String,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
 as int,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
@@ -224,7 +230,7 @@ return $default(_that.actor,_that.limit,_that.cursor,_that.filter,_that.includeP
 
 @JsonSerializable(includeIfNull: false)
 class _FeedGetAuthorFeedInput implements FeedGetAuthorFeedInput {
-  const _FeedGetAuthorFeedInput({required this.actor, this.limit = 50, this.cursor, @FeedGetAuthorFeedFilterConverter() this.filter = const FeedGetAuthorFeedFilter.knownValue(data: KnownFeedGetAuthorFeedFilter.posts_with_replies), this.includePins = false, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _FeedGetAuthorFeedInput({required this.actor, this.limit = 50, this.cursor, @FeedGetAuthorFeedFilterConverter() this.filter = const FeedGetAuthorFeedFilter.knownValue(data: KnownFeedGetAuthorFeedFilter.posts_with_replies), this.includePins = false,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _FeedGetAuthorFeedInput.fromJson(Map<String, dynamic> json) => _$FeedGetAuthorFeedInputFromJson(json);
 
 @override final  String actor;
@@ -256,16 +262,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedGetAuthorFeedInput&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.filter, filter) || other.filter == filter)&&(identical(other.includePins, includePins) || other.includePins == includePins)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedGetAuthorFeedInput&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.filter, filter) || other.filter == filter)&&(identical(other.includePins, includePins) || other.includePins == includePins)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,actor,limit,cursor,filter,includePins,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,actor,limit,cursor,filter,includePins,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedGetAuthorFeedInput(actor: $actor, limit: $limit, cursor: $cursor, filter: $filter, includePins: $includePins, \$unknown: ${$unknown})';
+    return 'FeedGetAuthorFeedInput(actor: $actor, limit: $limit, cursor: $cursor, filter: $filter, includePins: $includePins, \$unknown: ${$unknown})';
 }
 
 

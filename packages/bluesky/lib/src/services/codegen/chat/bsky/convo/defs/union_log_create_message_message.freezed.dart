@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_log_create_message_message.dart';
@@ -9,6 +9,7 @@ part of 'union_log_create_message_message.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$ULogCreateMessageMessage {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULogCreateMessageMessage&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as ULogCreateMessageMessage;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULogCreateMessageMessage&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as ULogCreateMessageMessage;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'ULogCreateMessageMessage(data: $data)';
+  final _this = this as ULogCreateMessageMessage;
+  return 'ULogCreateMessageMessage(data: ${_this.data})';
 }
 
 
@@ -196,16 +202,18 @@ $ULogCreateMessageMessageMessageViewCopyWith<ULogCreateMessageMessageMessageView
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULogCreateMessageMessageMessageView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULogCreateMessageMessageMessageView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ULogCreateMessageMessage.messageView(data: $data)';
+    return 'ULogCreateMessageMessage.messageView(data: $data)';
 }
 
 
@@ -271,16 +279,18 @@ $ULogCreateMessageMessageDeletedMessageViewCopyWith<ULogCreateMessageMessageDele
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULogCreateMessageMessageDeletedMessageView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULogCreateMessageMessageDeletedMessageView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ULogCreateMessageMessage.deletedMessageView(data: $data)';
+    return 'ULogCreateMessageMessage.deletedMessageView(data: $data)';
 }
 
 
@@ -331,7 +341,7 @@ $DeletedMessageViewCopyWith<$Res> get data {
 
 
 class ULogCreateMessageMessageUnknown extends ULogCreateMessageMessage {
-  const ULogCreateMessageMessageUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const ULogCreateMessageMessageUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -352,16 +362,18 @@ $ULogCreateMessageMessageUnknownCopyWith<ULogCreateMessageMessageUnknown> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULogCreateMessageMessageUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULogCreateMessageMessageUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'ULogCreateMessageMessage.unknown(data: $data)';
+    return 'ULogCreateMessageMessage.unknown(data: $data)';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ServerGetAccountInviteCodesInputCopyWith<ServerGetAccountInviteCodesInput> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerGetAccountInviteCodesInput&&(identical(other.includeUsed, includeUsed) || other.includeUsed == includeUsed)&&(identical(other.createAvailable, createAvailable) || other.createAvailable == createAvailable)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ServerGetAccountInviteCodesInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerGetAccountInviteCodesInput&&(identical(other.includeUsed, _this.includeUsed) || other.includeUsed == _this.includeUsed)&&(identical(other.createAvailable, _this.createAvailable) || other.createAvailable == _this.createAvailable)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,includeUsed,createAvailable,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ServerGetAccountInviteCodesInput;
+  return Object.hash(runtimeType,_this.includeUsed,_this.createAvailable,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerGetAccountInviteCodesInput(includeUsed: $includeUsed, createAvailable: $createAvailable, \$unknown: ${$unknown})';
+  final _this = this as ServerGetAccountInviteCodesInput;
+  return 'ServerGetAccountInviteCodesInput(includeUsed: ${_this.includeUsed}, createAvailable: ${_this.createAvailable}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ServerGetAccountInviteCodesInputCopyWithImpl<$Res>
 /// Create a copy of ServerGetAccountInviteCodesInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? includeUsed = null,Object? createAvailable = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ServerGetAccountInviteCodesInput(
 includeUsed: null == includeUsed ? _self.includeUsed : includeUsed // ignore: cast_nullable_to_non_nullable
 as bool,createAvailable: null == createAvailable ? _self.createAvailable : createAvailable // ignore: cast_nullable_to_non_nullable
 as bool,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.includeUsed,_that.createAvailable,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ServerGetAccountInviteCodesInput implements ServerGetAccountInviteCodesInput {
-  const _ServerGetAccountInviteCodesInput({this.includeUsed = true, this.createAvailable = true, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ServerGetAccountInviteCodesInput({this.includeUsed = true, this.createAvailable = true,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ServerGetAccountInviteCodesInput.fromJson(Map<String, dynamic> json) => _$ServerGetAccountInviteCodesInputFromJson(json);
 
 @override@JsonKey() final  bool includeUsed;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerGetAccountInviteCodesInput&&(identical(other.includeUsed, includeUsed) || other.includeUsed == includeUsed)&&(identical(other.createAvailable, createAvailable) || other.createAvailable == createAvailable)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerGetAccountInviteCodesInput&&(identical(other.includeUsed, includeUsed) || other.includeUsed == includeUsed)&&(identical(other.createAvailable, createAvailable) || other.createAvailable == createAvailable)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,includeUsed,createAvailable,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,includeUsed,createAvailable,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerGetAccountInviteCodesInput(includeUsed: $includeUsed, createAvailable: $createAvailable, \$unknown: ${$unknown})';
+    return 'ServerGetAccountInviteCodesInput(includeUsed: $includeUsed, createAvailable: $createAvailable, \$unknown: ${$unknown})';
 }
 
 

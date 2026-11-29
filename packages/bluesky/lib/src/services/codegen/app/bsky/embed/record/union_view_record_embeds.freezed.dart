@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_view_record_embeds.dart';
@@ -9,6 +9,7 @@ part of 'union_view_record_embeds.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UEmbedRecordViewRecordEmbeds {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbeds&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UEmbedRecordViewRecordEmbeds;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbeds&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UEmbedRecordViewRecordEmbeds;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecordEmbeds(data: $data)';
+  final _this = this as UEmbedRecordViewRecordEmbeds;
+  return 'UEmbedRecordViewRecordEmbeds(data: ${_this.data})';
 }
 
 
@@ -220,16 +226,18 @@ $UEmbedRecordViewRecordEmbedsEmbedImagesViewCopyWith<UEmbedRecordViewRecordEmbed
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedsEmbedImagesView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedsEmbedImagesView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecordEmbeds.embedImagesView(data: $data)';
+    return 'UEmbedRecordViewRecordEmbeds.embedImagesView(data: $data)';
 }
 
 
@@ -295,16 +303,18 @@ $UEmbedRecordViewRecordEmbedsEmbedVideoViewCopyWith<UEmbedRecordViewRecordEmbeds
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedsEmbedVideoView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedsEmbedVideoView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecordEmbeds.embedVideoView(data: $data)';
+    return 'UEmbedRecordViewRecordEmbeds.embedVideoView(data: $data)';
 }
 
 
@@ -370,16 +380,18 @@ $UEmbedRecordViewRecordEmbedsEmbedGalleryViewCopyWith<UEmbedRecordViewRecordEmbe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedsEmbedGalleryView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedsEmbedGalleryView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecordEmbeds.embedGalleryView(data: $data)';
+    return 'UEmbedRecordViewRecordEmbeds.embedGalleryView(data: $data)';
 }
 
 
@@ -445,16 +457,18 @@ $UEmbedRecordViewRecordEmbedsEmbedExternalViewCopyWith<UEmbedRecordViewRecordEmb
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedsEmbedExternalView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedsEmbedExternalView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecordEmbeds.embedExternalView(data: $data)';
+    return 'UEmbedRecordViewRecordEmbeds.embedExternalView(data: $data)';
 }
 
 
@@ -520,16 +534,18 @@ $UEmbedRecordViewRecordEmbedsEmbedRecordViewCopyWith<UEmbedRecordViewRecordEmbed
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedsEmbedRecordView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedsEmbedRecordView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecordEmbeds.embedRecordView(data: $data)';
+    return 'UEmbedRecordViewRecordEmbeds.embedRecordView(data: $data)';
 }
 
 
@@ -595,16 +611,18 @@ $UEmbedRecordViewRecordEmbedsEmbedRecordWithMediaViewCopyWith<UEmbedRecordViewRe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedsEmbedRecordWithMediaView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedsEmbedRecordWithMediaView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecordEmbeds.embedRecordWithMediaView(data: $data)';
+    return 'UEmbedRecordViewRecordEmbeds.embedRecordWithMediaView(data: $data)';
 }
 
 
@@ -655,7 +673,7 @@ $EmbedRecordWithMediaViewCopyWith<$Res> get data {
 
 
 class UEmbedRecordViewRecordEmbedsUnknown extends UEmbedRecordViewRecordEmbeds {
-  const UEmbedRecordViewRecordEmbedsUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UEmbedRecordViewRecordEmbedsUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -676,16 +694,18 @@ $UEmbedRecordViewRecordEmbedsUnknownCopyWith<UEmbedRecordViewRecordEmbedsUnknown
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedsUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedRecordViewRecordEmbedsUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UEmbedRecordViewRecordEmbeds.unknown(data: $data)';
+    return 'UEmbedRecordViewRecordEmbeds.unknown(data: $data)';
 }
 
 

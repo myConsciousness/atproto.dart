@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'mod_event_reverse_takedown.dart';
@@ -9,6 +9,7 @@ part of 'mod_event_reverse_takedown.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $ModEventReverseTakedownCopyWith<ModEventReverseTakedown> get copyWith => _$ModE
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventReverseTakedown&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other.policies, policies)&&(identical(other.severityLevel, severityLevel) || other.severityLevel == severityLevel)&&(identical(other.strikeCount, strikeCount) || other.strikeCount == strikeCount)&&(identical(other.strikeExpiresAt, strikeExpiresAt) || other.strikeExpiresAt == strikeExpiresAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModEventReverseTakedown;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventReverseTakedown&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&const DeepCollectionEquality().equals(other.policies, _this.policies)&&(identical(other.severityLevel, _this.severityLevel) || other.severityLevel == _this.severityLevel)&&(identical(other.strikeCount, _this.strikeCount) || other.strikeCount == _this.strikeCount)&&(identical(other.strikeExpiresAt, _this.strikeExpiresAt) || other.strikeExpiresAt == _this.strikeExpiresAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,const DeepCollectionEquality().hash(policies),severityLevel,strikeCount,strikeExpiresAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModEventReverseTakedown;
+  return Object.hash(runtimeType,_this.$type,_this.comment,const DeepCollectionEquality().hash(_this.policies),_this.severityLevel,_this.strikeCount,_this.strikeExpiresAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventReverseTakedown(\$type: ${$type}, comment: $comment, policies: $policies, severityLevel: $severityLevel, strikeCount: $strikeCount, strikeExpiresAt: $strikeExpiresAt, \$unknown: ${$unknown})';
+  final _this = this as ModEventReverseTakedown;
+  return 'ModEventReverseTakedown(\$type: ${_this.$type}, comment: ${_this.comment}, policies: ${_this.policies}, severityLevel: ${_this.severityLevel}, strikeCount: ${_this.strikeCount}, strikeExpiresAt: ${_this.strikeExpiresAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$ModEventReverseTakedownCopyWithImpl<$Res>
 /// Create a copy of ModEventReverseTakedown
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? comment = freezed,Object? policies = freezed,Object? severityLevel = freezed,Object? strikeCount = freezed,Object? strikeExpiresAt = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModEventReverseTakedown(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,comment: freezed == comment ? _self.comment : comment // ignore: cast_nullable_to_non_nullable
 as String?,policies: freezed == policies ? _self.policies : policies // ignore: cast_nullable_to_non_nullable
@@ -219,7 +225,7 @@ return $default(_that.$type,_that.comment,_that.policies,_that.severityLevel,_th
 
 @JsonSerializable(includeIfNull: false)
 class _ModEventReverseTakedown implements ModEventReverseTakedown {
-  const _ModEventReverseTakedown({this.$type = 'tools.ozone.moderation.defs#modEventReverseTakedown', this.comment, final  List<String>? policies, this.severityLevel, this.strikeCount, @JsonKey(toJson: iso8601) this.strikeExpiresAt, final  Map<String, dynamic>? $unknown}): _policies = policies,_$unknown = $unknown;
+  const _ModEventReverseTakedown({this.$type = 'tools.ozone.moderation.defs#modEventReverseTakedown', this.comment,  List<String>? policies, this.severityLevel, this.strikeCount, @JsonKey(toJson: iso8601) this.strikeExpiresAt,  Map<String, dynamic>? $unknown}): _policies = policies,_$unknown = $unknown;
   factory _ModEventReverseTakedown.fromJson(Map<String, dynamic> json) => _$ModEventReverseTakedownFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -263,16 +269,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventReverseTakedown&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other._policies, _policies)&&(identical(other.severityLevel, severityLevel) || other.severityLevel == severityLevel)&&(identical(other.strikeCount, strikeCount) || other.strikeCount == strikeCount)&&(identical(other.strikeExpiresAt, strikeExpiresAt) || other.strikeExpiresAt == strikeExpiresAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventReverseTakedown&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other.policies, _policies)&&(identical(other.severityLevel, severityLevel) || other.severityLevel == severityLevel)&&(identical(other.strikeCount, strikeCount) || other.strikeCount == strikeCount)&&(identical(other.strikeExpiresAt, strikeExpiresAt) || other.strikeExpiresAt == strikeExpiresAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,const DeepCollectionEquality().hash(_policies),severityLevel,strikeCount,strikeExpiresAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,comment,const DeepCollectionEquality().hash(_policies),severityLevel,strikeCount,strikeExpiresAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventReverseTakedown(\$type: ${$type}, comment: $comment, policies: $policies, severityLevel: $severityLevel, strikeCount: $strikeCount, strikeExpiresAt: $strikeExpiresAt, \$unknown: ${$unknown})';
+    return 'ModEventReverseTakedown(\$type: ${$type}, comment: $comment, policies: $policies, severityLevel: $severityLevel, strikeCount: $strikeCount, strikeExpiresAt: $strikeExpiresAt, \$unknown: ${$unknown})';
 }
 
 

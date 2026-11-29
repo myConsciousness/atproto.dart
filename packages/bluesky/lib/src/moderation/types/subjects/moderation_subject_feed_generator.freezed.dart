@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'moderation_subject_feed_generator.dart';
@@ -9,6 +9,7 @@ part of 'moderation_subject_feed_generator.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $ModerationSubjectFeedGeneratorCopyWith<ModerationSubjectFeedGenerator> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationSubjectFeedGenerator&&(identical(other.data, data) || other.data == data));
+  final _this = this as ModerationSubjectFeedGenerator;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationSubjectFeedGenerator&&(identical(other.data, _this.data) || other.data == _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+  final _this = this as ModerationSubjectFeedGenerator;
+  return Object.hash(runtimeType,_this.data);
+}
 
 @override
 String toString() {
-  return 'ModerationSubjectFeedGenerator(data: $data)';
+  final _this = this as ModerationSubjectFeedGenerator;
+  return 'ModerationSubjectFeedGenerator(data: ${_this.data})';
 }
 
 
@@ -63,7 +69,7 @@ class _$ModerationSubjectFeedGeneratorCopyWithImpl<$Res>
 /// Create a copy of ModerationSubjectFeedGenerator
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? data = null,}) {
-  return _then(_self.copyWith(
+  return _then(ModerationSubjectFeedGenerator.generatorView(
 data: null == data ? _self.data : data // ignore: cast_nullable_to_non_nullable
 as GeneratorView,
   ));
@@ -224,16 +230,18 @@ $UModerationSubjectFeedGeneratorCopyWith<UModerationSubjectFeedGenerator> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubjectFeedGenerator&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationSubjectFeedGenerator&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ModerationSubjectFeedGenerator.generatorView(data: $data)';
+    return 'ModerationSubjectFeedGenerator.generatorView(data: $data)';
 }
 
 

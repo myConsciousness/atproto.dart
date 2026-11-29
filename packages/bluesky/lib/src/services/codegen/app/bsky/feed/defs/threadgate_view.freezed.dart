@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'threadgate_view.dart';
@@ -9,6 +9,7 @@ part of 'threadgate_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ThreadgateViewCopyWith<ThreadgateView> get copyWith => _$ThreadgateViewCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ThreadgateView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&const DeepCollectionEquality().equals(other.record, record)&&const DeepCollectionEquality().equals(other.lists, lists)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ThreadgateView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ThreadgateView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&const DeepCollectionEquality().equals(other.record, _this.record)&&const DeepCollectionEquality().equals(other.lists, _this.lists)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,const DeepCollectionEquality().hash(record),const DeepCollectionEquality().hash(lists),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ThreadgateView;
+  return Object.hash(runtimeType,_this.$type,_this.uri,_this.cid,const DeepCollectionEquality().hash(_this.record),const DeepCollectionEquality().hash(_this.lists),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ThreadgateView(\$type: ${$type}, uri: $uri, cid: $cid, record: $record, lists: $lists, \$unknown: ${$unknown})';
+  final _this = this as ThreadgateView;
+  return 'ThreadgateView(\$type: ${_this.$type}, uri: ${_this.uri}, cid: ${_this.cid}, record: ${_this.record}, lists: ${_this.lists}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ThreadgateViewCopyWithImpl<$Res>
 /// Create a copy of ThreadgateView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = freezed,Object? cid = freezed,Object? record = freezed,Object? lists = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ThreadgateView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: freezed == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as AtUri?,cid: freezed == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
@@ -214,7 +220,7 @@ return $default(_that.$type,_that.uri,_that.cid,_that.record,_that.lists,_that.$
 
 @JsonSerializable(includeIfNull: false)
 class _ThreadgateView implements ThreadgateView {
-  const _ThreadgateView({this.$type = 'app.bsky.feed.defs#threadgateView', @AtUriConverter() this.uri, this.cid, final  Map<String, dynamic>? record, @ListViewBasicConverter() final  List<ListViewBasic>? lists, final  Map<String, dynamic>? $unknown}): _record = record,_lists = lists,_$unknown = $unknown;
+  const _ThreadgateView({this.$type = 'app.bsky.feed.defs#threadgateView', @AtUriConverter() this.uri, this.cid,  Map<String, dynamic>? record, @ListViewBasicConverter()  List<ListViewBasic>? lists,  Map<String, dynamic>? $unknown}): _record = record,_lists = lists,_$unknown = $unknown;
   factory _ThreadgateView.fromJson(Map<String, dynamic> json) => _$ThreadgateViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -261,16 +267,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ThreadgateView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&const DeepCollectionEquality().equals(other._record, _record)&&const DeepCollectionEquality().equals(other._lists, _lists)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ThreadgateView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&const DeepCollectionEquality().equals(other.record, _record)&&const DeepCollectionEquality().equals(other.lists, _lists)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,const DeepCollectionEquality().hash(_record),const DeepCollectionEquality().hash(_lists),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,uri,cid,const DeepCollectionEquality().hash(_record),const DeepCollectionEquality().hash(_lists),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ThreadgateView(\$type: ${$type}, uri: $uri, cid: $cid, record: $record, lists: $lists, \$unknown: ${$unknown})';
+    return 'ThreadgateView(\$type: ${$type}, uri: $uri, cid: $cid, record: $record, lists: $lists, \$unknown: ${$unknown})';
 }
 
 

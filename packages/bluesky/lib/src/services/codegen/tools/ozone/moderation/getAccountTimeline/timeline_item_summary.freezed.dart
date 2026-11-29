@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'timeline_item_summary.dart';
@@ -9,6 +9,7 @@ part of 'timeline_item_summary.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $TimelineItemSummaryCopyWith<TimelineItemSummary> get copyWith => _$TimelineItem
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is TimelineItemSummary&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.eventSubjectType, eventSubjectType) || other.eventSubjectType == eventSubjectType)&&(identical(other.eventType, eventType) || other.eventType == eventType)&&(identical(other.count, count) || other.count == count)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as TimelineItemSummary;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TimelineItemSummary&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.eventSubjectType, _this.eventSubjectType) || other.eventSubjectType == _this.eventSubjectType)&&(identical(other.eventType, _this.eventType) || other.eventType == _this.eventType)&&(identical(other.count, _this.count) || other.count == _this.count)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,eventSubjectType,eventType,count,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as TimelineItemSummary;
+  return Object.hash(runtimeType,_this.$type,_this.eventSubjectType,_this.eventType,_this.count,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'TimelineItemSummary(\$type: ${$type}, eventSubjectType: $eventSubjectType, eventType: $eventType, count: $count, \$unknown: ${$unknown})';
+  final _this = this as TimelineItemSummary;
+  return 'TimelineItemSummary(\$type: ${_this.$type}, eventSubjectType: ${_this.eventSubjectType}, eventType: ${_this.eventType}, count: ${_this.count}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$TimelineItemSummaryCopyWithImpl<$Res>
 /// Create a copy of TimelineItemSummary
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? eventSubjectType = null,Object? eventType = null,Object? count = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(TimelineItemSummary(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,eventSubjectType: null == eventSubjectType ? _self.eventSubjectType : eventSubjectType // ignore: cast_nullable_to_non_nullable
 as TimelineItemSummaryEventSubjectType,eventType: null == eventType ? _self.eventType : eventType // ignore: cast_nullable_to_non_nullable
@@ -231,7 +237,7 @@ return $default(_that.$type,_that.eventSubjectType,_that.eventType,_that.count,_
 
 @JsonSerializable(includeIfNull: false)
 class _TimelineItemSummary implements TimelineItemSummary {
-  const _TimelineItemSummary({this.$type = 'tools.ozone.moderation.getAccountTimeline#timelineItemSummary', @TimelineItemSummaryEventSubjectTypeConverter() required this.eventSubjectType, @TimelineItemSummaryEventTypeConverter() required this.eventType, required this.count, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _TimelineItemSummary({this.$type = 'tools.ozone.moderation.getAccountTimeline#timelineItemSummary', @TimelineItemSummaryEventSubjectTypeConverter() required this.eventSubjectType, @TimelineItemSummaryEventTypeConverter() required this.eventType, required this.count,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _TimelineItemSummary.fromJson(Map<String, dynamic> json) => _$TimelineItemSummaryFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -261,16 +267,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TimelineItemSummary&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.eventSubjectType, eventSubjectType) || other.eventSubjectType == eventSubjectType)&&(identical(other.eventType, eventType) || other.eventType == eventType)&&(identical(other.count, count) || other.count == count)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _TimelineItemSummary&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.eventSubjectType, eventSubjectType) || other.eventSubjectType == eventSubjectType)&&(identical(other.eventType, eventType) || other.eventType == eventType)&&(identical(other.count, count) || other.count == count)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,eventSubjectType,eventType,count,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,eventSubjectType,eventType,count,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'TimelineItemSummary(\$type: ${$type}, eventSubjectType: $eventSubjectType, eventType: $eventType, count: $count, \$unknown: ${$unknown})';
+    return 'TimelineItemSummary(\$type: ${$type}, eventSubjectType: $eventSubjectType, eventType: $eventType, count: $count, \$unknown: ${$unknown})';
 }
 
 

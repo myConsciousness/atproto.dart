@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'moderation_prefs_labeler.dart';
@@ -9,6 +9,7 @@ part of 'moderation_prefs_labeler.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -25,16 +26,21 @@ $ModerationPrefsLabelerCopyWith<ModerationPrefsLabeler> get copyWith => _$Modera
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationPrefsLabeler&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other.labels, labels));
+  final _this = this as ModerationPrefsLabeler;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationPrefsLabeler&&(identical(other.did, _this.did) || other.did == _this.did)&&const DeepCollectionEquality().equals(other.labels, _this.labels));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,did,const DeepCollectionEquality().hash(labels));
+int get hashCode {
+  final _this = this as ModerationPrefsLabeler;
+  return Object.hash(runtimeType,_this.did,const DeepCollectionEquality().hash(_this.labels));
+}
 
 @override
 String toString() {
-  return 'ModerationPrefsLabeler(did: $did, labels: $labels)';
+  final _this = this as ModerationPrefsLabeler;
+  return 'ModerationPrefsLabeler(did: ${_this.did}, labels: ${_this.labels})';
 }
 
 
@@ -63,7 +69,7 @@ class _$ModerationPrefsLabelerCopyWithImpl<$Res>
 /// Create a copy of ModerationPrefsLabeler
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? did = null,Object? labels = null,}) {
-  return _then(_self.copyWith(
+  return _then(ModerationPrefsLabeler(
 did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
 as String,labels: null == labels ? _self.labels : labels // ignore: cast_nullable_to_non_nullable
 as Map<String, LabelPreference>,
@@ -207,7 +213,7 @@ return $default(_that.did,_that.labels);case _:
 
 
 class _ModerationPrefsLabeler implements ModerationPrefsLabeler {
-  const _ModerationPrefsLabeler({required this.did, required final  Map<String, LabelPreference> labels}): _labels = labels;
+  const _ModerationPrefsLabeler({required this.did, required  Map<String, LabelPreference> labels}): _labels = labels;
   
 
 @override final  String did;
@@ -229,16 +235,18 @@ _$ModerationPrefsLabelerCopyWith<_ModerationPrefsLabeler> get copyWith => __$Mod
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationPrefsLabeler&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other._labels, _labels));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationPrefsLabeler&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other.labels, _labels));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,did,const DeepCollectionEquality().hash(_labels));
+int get hashCode {
+    return Object.hash(runtimeType,did,const DeepCollectionEquality().hash(_labels));
+}
 
 @override
 String toString() {
-  return 'ModerationPrefsLabeler(did: $did, labels: $labels)';
+    return 'ModerationPrefsLabeler(did: $did, labels: $labels)';
 }
 
 

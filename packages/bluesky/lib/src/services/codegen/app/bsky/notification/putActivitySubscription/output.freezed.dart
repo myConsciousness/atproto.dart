@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $NotificationPutActivitySubscriptionOutputCopyWith<NotificationPutActivitySubscr
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationPutActivitySubscriptionOutput&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.activitySubscription, activitySubscription) || other.activitySubscription == activitySubscription)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as NotificationPutActivitySubscriptionOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationPutActivitySubscriptionOutput&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.activitySubscription, _this.activitySubscription) || other.activitySubscription == _this.activitySubscription)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,subject,activitySubscription,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as NotificationPutActivitySubscriptionOutput;
+  return Object.hash(runtimeType,_this.subject,_this.activitySubscription,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'NotificationPutActivitySubscriptionOutput(subject: $subject, activitySubscription: $activitySubscription, \$unknown: ${$unknown})';
+  final _this = this as NotificationPutActivitySubscriptionOutput;
+  return 'NotificationPutActivitySubscriptionOutput(subject: ${_this.subject}, activitySubscription: ${_this.activitySubscription}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$NotificationPutActivitySubscriptionOutputCopyWithImpl<$Res>
 /// Create a copy of NotificationPutActivitySubscriptionOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? subject = null,Object? activitySubscription = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(NotificationPutActivitySubscriptionOutput(
 subject: null == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
 as String,activitySubscription: freezed == activitySubscription ? _self.activitySubscription : activitySubscription // ignore: cast_nullable_to_non_nullable
 as ActivitySubscription?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.subject,_that.activitySubscription,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _NotificationPutActivitySubscriptionOutput implements NotificationPutActivitySubscriptionOutput {
-  const _NotificationPutActivitySubscriptionOutput({required this.subject, @ActivitySubscriptionConverter() this.activitySubscription, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _NotificationPutActivitySubscriptionOutput({required this.subject, @ActivitySubscriptionConverter() this.activitySubscription,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _NotificationPutActivitySubscriptionOutput.fromJson(Map<String, dynamic> json) => _$NotificationPutActivitySubscriptionOutputFromJson(json);
 
 @override final  String subject;
@@ -251,16 +257,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotificationPutActivitySubscriptionOutput&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.activitySubscription, activitySubscription) || other.activitySubscription == activitySubscription)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotificationPutActivitySubscriptionOutput&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.activitySubscription, activitySubscription) || other.activitySubscription == activitySubscription)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,subject,activitySubscription,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,subject,activitySubscription,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'NotificationPutActivitySubscriptionOutput(subject: $subject, activitySubscription: $activitySubscription, \$unknown: ${$unknown})';
+    return 'NotificationPutActivitySubscriptionOutput(subject: $subject, activitySubscription: $activitySubscription, \$unknown: ${$unknown})';
 }
 
 

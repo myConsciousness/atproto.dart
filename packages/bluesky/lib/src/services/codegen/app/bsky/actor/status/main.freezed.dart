@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $ActorStatusRecordCopyWith<ActorStatusRecord> get copyWith => _$ActorStatusRecor
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActorStatusRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.status, status) || other.status == status)&&(identical(other.embed, embed) || other.embed == embed)&&(identical(other.durationMinutes, durationMinutes) || other.durationMinutes == durationMinutes)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ActorStatusRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActorStatusRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.embed, _this.embed) || other.embed == _this.embed)&&(identical(other.durationMinutes, _this.durationMinutes) || other.durationMinutes == _this.durationMinutes)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,status,embed,durationMinutes,createdAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ActorStatusRecord;
+  return Object.hash(runtimeType,_this.$type,_this.status,_this.embed,_this.durationMinutes,_this.createdAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ActorStatusRecord(\$type: ${$type}, status: $status, embed: $embed, durationMinutes: $durationMinutes, createdAt: $createdAt, \$unknown: ${$unknown})';
+  final _this = this as ActorStatusRecord;
+  return 'ActorStatusRecord(\$type: ${_this.$type}, status: ${_this.status}, embed: ${_this.embed}, durationMinutes: ${_this.durationMinutes}, createdAt: ${_this.createdAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$ActorStatusRecordCopyWithImpl<$Res>
 /// Create a copy of ActorStatusRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? status = null,Object? embed = freezed,Object? durationMinutes = freezed,Object? createdAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ActorStatusRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
 as ActorStatusStatus,embed: freezed == embed ? _self.embed : embed // ignore: cast_nullable_to_non_nullable
@@ -237,7 +243,7 @@ return $default(_that.$type,_that.status,_that.embed,_that.durationMinutes,_that
 
 @JsonSerializable(includeIfNull: false)
 class _ActorStatusRecord implements ActorStatusRecord {
-  const _ActorStatusRecord({this.$type = 'app.bsky.actor.status', @ActorStatusStatusConverter() required this.status, @UActorStatusEmbedConverter() this.embed, this.durationMinutes, @JsonKey(toJson: iso8601) required this.createdAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ActorStatusRecord({this.$type = 'app.bsky.actor.status', @ActorStatusStatusConverter() required this.status, @UActorStatusEmbedConverter() this.embed, this.durationMinutes, @JsonKey(toJson: iso8601) required this.createdAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ActorStatusRecord.fromJson(Map<String, dynamic> json) => _$ActorStatusRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -270,16 +276,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActorStatusRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.status, status) || other.status == status)&&(identical(other.embed, embed) || other.embed == embed)&&(identical(other.durationMinutes, durationMinutes) || other.durationMinutes == durationMinutes)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActorStatusRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.status, status) || other.status == status)&&(identical(other.embed, embed) || other.embed == embed)&&(identical(other.durationMinutes, durationMinutes) || other.durationMinutes == durationMinutes)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,status,embed,durationMinutes,createdAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,status,embed,durationMinutes,createdAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ActorStatusRecord(\$type: ${$type}, status: $status, embed: $embed, durationMinutes: $durationMinutes, createdAt: $createdAt, \$unknown: ${$unknown})';
+    return 'ActorStatusRecord(\$type: ${$type}, status: $status, embed: $embed, durationMinutes: $durationMinutes, createdAt: $createdAt, \$unknown: ${$unknown})';
 }
 
 

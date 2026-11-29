@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main_sort.dart';
@@ -9,6 +9,7 @@ part of 'main_sort.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$GraphGetFollowsSort {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetFollowsSort&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as GraphGetFollowsSort;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetFollowsSort&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as GraphGetFollowsSort;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'GraphGetFollowsSort(data: $data)';
+  final _this = this as GraphGetFollowsSort;
+  return 'GraphGetFollowsSort(data: ${_this.data})';
 }
 
 
@@ -190,16 +196,18 @@ $GraphGetFollowsSortKnownValueCopyWith<GraphGetFollowsSortKnownValue> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetFollowsSortKnownValue&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetFollowsSortKnownValue&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'GraphGetFollowsSort.knownValue(data: $data)';
+    return 'GraphGetFollowsSort.knownValue(data: $data)';
 }
 
 
@@ -256,16 +264,18 @@ $GraphGetFollowsSortUnknownCopyWith<GraphGetFollowsSortUnknown> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetFollowsSortUnknown&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetFollowsSortUnknown&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'GraphGetFollowsSort.unknown(data: $data)';
+    return 'GraphGetFollowsSort.unknown(data: $data)';
 }
 
 

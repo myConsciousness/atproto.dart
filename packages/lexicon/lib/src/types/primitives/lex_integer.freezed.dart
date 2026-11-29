@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_integer.dart';
@@ -9,6 +9,7 @@ part of 'lex_integer.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LexIntegerCopyWith<LexInteger> get copyWith => _$LexIntegerCopyWithImpl<LexInte
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexInteger&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.defaultValue, defaultValue) || other.defaultValue == defaultValue)&&(identical(other.minimum, minimum) || other.minimum == minimum)&&(identical(other.maximum, maximum) || other.maximum == maximum)&&const DeepCollectionEquality().equals(other.enumValues, enumValues)&&(identical(other.constValue, constValue) || other.constValue == constValue));
+  final _this = this as LexInteger;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexInteger&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.defaultValue, _this.defaultValue) || other.defaultValue == _this.defaultValue)&&(identical(other.minimum, _this.minimum) || other.minimum == _this.minimum)&&(identical(other.maximum, _this.maximum) || other.maximum == _this.maximum)&&const DeepCollectionEquality().equals(other.enumValues, _this.enumValues)&&(identical(other.constValue, _this.constValue) || other.constValue == _this.constValue));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,defaultValue,minimum,maximum,const DeepCollectionEquality().hash(enumValues),constValue);
+int get hashCode {
+  final _this = this as LexInteger;
+  return Object.hash(runtimeType,_this.type,_this.description,_this.defaultValue,_this.minimum,_this.maximum,const DeepCollectionEquality().hash(_this.enumValues),_this.constValue);
+}
 
 @override
 String toString() {
-  return 'LexInteger(type: $type, description: $description, defaultValue: $defaultValue, minimum: $minimum, maximum: $maximum, enumValues: $enumValues, constValue: $constValue)';
+  final _this = this as LexInteger;
+  return 'LexInteger(type: ${_this.type}, description: ${_this.description}, defaultValue: ${_this.defaultValue}, minimum: ${_this.minimum}, maximum: ${_this.maximum}, enumValues: ${_this.enumValues}, constValue: ${_this.constValue})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LexIntegerCopyWithImpl<$Res>
 /// Create a copy of LexInteger
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? type = null,Object? description = freezed,Object? defaultValue = freezed,Object? minimum = freezed,Object? maximum = freezed,Object? enumValues = freezed,Object? constValue = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LexInteger(
 type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as String,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String?,defaultValue: freezed == defaultValue ? _self.defaultValue : defaultValue // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.type,_that.description,_that.defaultValue,_that.minimum,_t
 
 @JsonSerializable(includeIfNull: false)
 class _LexInteger implements LexInteger {
-  const _LexInteger({this.type = 'integer', this.description, @JsonKey(name: 'default') this.defaultValue, this.minimum, this.maximum, @JsonKey(name: 'enum') final  List<int>? enumValues, @JsonKey(name: 'const') this.constValue}): _enumValues = enumValues;
+  const _LexInteger({this.type = 'integer', this.description, @JsonKey(name: 'default') this.defaultValue, this.minimum, this.maximum, @JsonKey(name: 'enum')  List<int>? enumValues, @JsonKey(name: 'const') this.constValue}): _enumValues = enumValues;
   factory _LexInteger.fromJson(Map<String, dynamic> json) => _$LexIntegerFromJson(json);
 
 @override@JsonKey() final  String type;
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexInteger&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.defaultValue, defaultValue) || other.defaultValue == defaultValue)&&(identical(other.minimum, minimum) || other.minimum == minimum)&&(identical(other.maximum, maximum) || other.maximum == maximum)&&const DeepCollectionEquality().equals(other._enumValues, _enumValues)&&(identical(other.constValue, constValue) || other.constValue == constValue));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexInteger&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.defaultValue, defaultValue) || other.defaultValue == defaultValue)&&(identical(other.minimum, minimum) || other.minimum == minimum)&&(identical(other.maximum, maximum) || other.maximum == maximum)&&const DeepCollectionEquality().equals(other.enumValues, _enumValues)&&(identical(other.constValue, constValue) || other.constValue == constValue));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,defaultValue,minimum,maximum,const DeepCollectionEquality().hash(_enumValues),constValue);
+int get hashCode {
+    return Object.hash(runtimeType,type,description,defaultValue,minimum,maximum,const DeepCollectionEquality().hash(_enumValues),constValue);
+}
 
 @override
 String toString() {
-  return 'LexInteger(type: $type, description: $description, defaultValue: $defaultValue, minimum: $minimum, maximum: $maximum, enumValues: $enumValues, constValue: $constValue)';
+    return 'LexInteger(type: $type, description: $description, defaultValue: $defaultValue, minimum: $minimum, maximum: $maximum, enumValues: $enumValues, constValue: $constValue)';
 }
 
 

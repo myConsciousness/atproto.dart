@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'event.dart';
@@ -9,6 +9,7 @@ part of 'event.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -33,16 +34,21 @@ $EventCopyWith<Event> get copyWith => _$EventCopyWithImpl<Event>(this as Event, 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Event&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.eventType, eventType) || other.eventType == eventType)&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.action, action) || other.action == action)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.source, source) || other.source == source)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Event;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Event&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.eventType, _this.eventType) || other.eventType == _this.eventType)&&(identical(other.url, _this.url) || other.url == _this.url)&&(identical(other.pattern, _this.pattern) || other.pattern == _this.pattern)&&(identical(other.action, _this.action) || other.action == _this.action)&&(identical(other.reason, _this.reason) || other.reason == _this.reason)&&(identical(other.source, _this.source) || other.source == _this.source)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,eventType,url,pattern,action,reason,source,createdBy,createdAt,comment,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Event;
+  return Object.hash(runtimeType,_this.$type,_this.id,_this.eventType,_this.url,_this.pattern,_this.action,_this.reason,_this.source,_this.createdBy,_this.createdAt,_this.comment,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Event(\$type: ${$type}, id: $id, eventType: $eventType, url: $url, pattern: $pattern, action: $action, reason: $reason, source: $source, createdBy: $createdBy, createdAt: $createdAt, comment: $comment, \$unknown: ${$unknown})';
+  final _this = this as Event;
+  return 'Event(\$type: ${_this.$type}, id: ${_this.id}, eventType: ${_this.eventType}, url: ${_this.url}, pattern: ${_this.pattern}, action: ${_this.action}, reason: ${_this.reason}, source: ${_this.source}, createdBy: ${_this.createdBy}, createdAt: ${_this.createdAt}, comment: ${_this.comment}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -71,7 +77,7 @@ class _$EventCopyWithImpl<$Res>
 /// Create a copy of Event
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = null,Object? eventType = null,Object? url = null,Object? pattern = null,Object? action = null,Object? reason = null,Object? source = null,Object? createdBy = null,Object? createdAt = null,Object? comment = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Event(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as int,eventType: null == eventType ? _self.eventType : eventType // ignore: cast_nullable_to_non_nullable
@@ -261,7 +267,7 @@ return $default(_that.$type,_that.id,_that.eventType,_that.url,_that.pattern,_th
 
 @JsonSerializable(includeIfNull: false)
 class _Event implements Event {
-  const _Event({this.$type = 'tools.ozone.safelink.defs#event', required this.id, @EventTypeConverter() required this.eventType, required this.url, @PatternTypeConverter() required this.pattern, @ActionTypeConverter() required this.action, @ReasonTypeConverter() required this.reason, this.source = 'ozone/default', required this.createdBy, @JsonKey(toJson: iso8601) required this.createdAt, this.comment, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _Event({this.$type = 'tools.ozone.safelink.defs#event', required this.id, @EventTypeConverter() required this.eventType, required this.url, @PatternTypeConverter() required this.pattern, @ActionTypeConverter() required this.action, @ReasonTypeConverter() required this.reason, this.source = 'ozone/default', required this.createdBy, @JsonKey(toJson: iso8601) required this.createdAt, this.comment,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _Event.fromJson(Map<String, dynamic> json) => _$EventFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -303,16 +309,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Event&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.eventType, eventType) || other.eventType == eventType)&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.action, action) || other.action == action)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.source, source) || other.source == source)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Event&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.eventType, eventType) || other.eventType == eventType)&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.action, action) || other.action == action)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.source, source) || other.source == source)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,eventType,url,pattern,action,reason,source,createdBy,createdAt,comment,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,id,eventType,url,pattern,action,reason,source,createdBy,createdAt,comment,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Event(\$type: ${$type}, id: $id, eventType: $eventType, url: $url, pattern: $pattern, action: $action, reason: $reason, source: $source, createdBy: $createdBy, createdAt: $createdAt, comment: $comment, \$unknown: ${$unknown})';
+    return 'Event(\$type: ${$type}, id: $id, eventType: $eventType, url: $url, pattern: $pattern, action: $action, reason: $reason, source: $source, createdBy: $createdBy, createdAt: $createdAt, comment: $comment, \$unknown: ${$unknown})';
 }
 
 

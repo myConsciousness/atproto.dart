@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'age_assurance_override_event.dart';
@@ -9,6 +9,7 @@ part of 'age_assurance_override_event.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $AgeAssuranceOverrideEventCopyWith<AgeAssuranceOverrideEvent> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AgeAssuranceOverrideEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.status, status) || other.status == status)&&(identical(other.access, access) || other.access == access)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AgeAssuranceOverrideEvent;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AgeAssuranceOverrideEvent&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.access, _this.access) || other.access == _this.access)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,status,access,comment,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AgeAssuranceOverrideEvent;
+  return Object.hash(runtimeType,_this.$type,_this.status,_this.access,_this.comment,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AgeAssuranceOverrideEvent(\$type: ${$type}, status: $status, access: $access, comment: $comment, \$unknown: ${$unknown})';
+  final _this = this as AgeAssuranceOverrideEvent;
+  return 'AgeAssuranceOverrideEvent(\$type: ${_this.$type}, status: ${_this.status}, access: ${_this.access}, comment: ${_this.comment}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$AgeAssuranceOverrideEventCopyWithImpl<$Res>
 /// Create a copy of AgeAssuranceOverrideEvent
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? status = null,Object? access = freezed,Object? comment = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AgeAssuranceOverrideEvent(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
 as AgeAssuranceOverrideEventStatus,access: freezed == access ? _self.access : access // ignore: cast_nullable_to_non_nullable
@@ -236,7 +242,7 @@ return $default(_that.$type,_that.status,_that.access,_that.comment,_that.$unkno
 
 @JsonSerializable(includeIfNull: false)
 class _AgeAssuranceOverrideEvent implements AgeAssuranceOverrideEvent {
-  const _AgeAssuranceOverrideEvent({this.$type = 'tools.ozone.moderation.defs#ageAssuranceOverrideEvent', @AgeAssuranceOverrideEventStatusConverter() required this.status, @AccessConverter() this.access, required this.comment, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AgeAssuranceOverrideEvent({this.$type = 'tools.ozone.moderation.defs#ageAssuranceOverrideEvent', @AgeAssuranceOverrideEventStatusConverter() required this.status, @AccessConverter() this.access, required this.comment,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AgeAssuranceOverrideEvent.fromJson(Map<String, dynamic> json) => _$AgeAssuranceOverrideEventFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -268,16 +274,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AgeAssuranceOverrideEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.status, status) || other.status == status)&&(identical(other.access, access) || other.access == access)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AgeAssuranceOverrideEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.status, status) || other.status == status)&&(identical(other.access, access) || other.access == access)&&(identical(other.comment, comment) || other.comment == comment)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,status,access,comment,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,status,access,comment,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AgeAssuranceOverrideEvent(\$type: ${$type}, status: $status, access: $access, comment: $comment, \$unknown: ${$unknown})';
+    return 'AgeAssuranceOverrideEvent(\$type: ${$type}, status: $status, access: $access, comment: $comment, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'join_link_preview_view.dart';
@@ -9,6 +9,7 @@ part of 'join_link_preview_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $JoinLinkPreviewViewCopyWith<JoinLinkPreviewView> get copyWith => _$JoinLinkPrev
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is JoinLinkPreviewView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.code, code) || other.code == code)&&(identical(other.name, name) || other.name == name)&&(identical(other.owner, owner) || other.owner == owner)&&(identical(other.memberCount, memberCount) || other.memberCount == memberCount)&&(identical(other.memberLimit, memberLimit) || other.memberLimit == memberLimit)&&(identical(other.requireApproval, requireApproval) || other.requireApproval == requireApproval)&&(identical(other.joinRule, joinRule) || other.joinRule == joinRule)&&(identical(other.convo, convo) || other.convo == convo)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as JoinLinkPreviewView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is JoinLinkPreviewView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.convoId, _this.convoId) || other.convoId == _this.convoId)&&(identical(other.code, _this.code) || other.code == _this.code)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.owner, _this.owner) || other.owner == _this.owner)&&(identical(other.memberCount, _this.memberCount) || other.memberCount == _this.memberCount)&&(identical(other.memberLimit, _this.memberLimit) || other.memberLimit == _this.memberLimit)&&(identical(other.requireApproval, _this.requireApproval) || other.requireApproval == _this.requireApproval)&&(identical(other.joinRule, _this.joinRule) || other.joinRule == _this.joinRule)&&(identical(other.convo, _this.convo) || other.convo == _this.convo)&&(identical(other.viewer, _this.viewer) || other.viewer == _this.viewer)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,convoId,code,name,owner,memberCount,memberLimit,requireApproval,joinRule,convo,viewer,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as JoinLinkPreviewView;
+  return Object.hash(runtimeType,_this.$type,_this.convoId,_this.code,_this.name,_this.owner,_this.memberCount,_this.memberLimit,_this.requireApproval,_this.joinRule,_this.convo,_this.viewer,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'JoinLinkPreviewView(\$type: ${$type}, convoId: $convoId, code: $code, name: $name, owner: $owner, memberCount: $memberCount, memberLimit: $memberLimit, requireApproval: $requireApproval, joinRule: $joinRule, convo: $convo, viewer: $viewer, \$unknown: ${$unknown})';
+  final _this = this as JoinLinkPreviewView;
+  return 'JoinLinkPreviewView(\$type: ${_this.$type}, convoId: ${_this.convoId}, code: ${_this.code}, name: ${_this.name}, owner: ${_this.owner}, memberCount: ${_this.memberCount}, memberLimit: ${_this.memberLimit}, requireApproval: ${_this.requireApproval}, joinRule: ${_this.joinRule}, convo: ${_this.convo}, viewer: ${_this.viewer}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$JoinLinkPreviewViewCopyWithImpl<$Res>
 /// Create a copy of JoinLinkPreviewView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? convoId = null,Object? code = null,Object? name = null,Object? owner = null,Object? memberCount = null,Object? memberLimit = null,Object? requireApproval = null,Object? joinRule = null,Object? convo = freezed,Object? viewer = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(JoinLinkPreviewView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,convoId: null == convoId ? _self.convoId : convoId // ignore: cast_nullable_to_non_nullable
 as String,code: null == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
@@ -263,7 +269,7 @@ return $default(_that.$type,_that.convoId,_that.code,_that.name,_that.owner,_tha
 
 @JsonSerializable(includeIfNull: false)
 class _JoinLinkPreviewView implements JoinLinkPreviewView {
-  const _JoinLinkPreviewView({this.$type = 'chat.bsky.group.defs#joinLinkPreviewView', required this.convoId, required this.code, required this.name, @ProfileViewBasicConverter() required this.owner, required this.memberCount, required this.memberLimit, required this.requireApproval, @JoinRuleConverter() required this.joinRule, @ConvoViewConverter() this.convo, @JoinLinkViewerStateConverter() this.viewer, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _JoinLinkPreviewView({this.$type = 'chat.bsky.group.defs#joinLinkPreviewView', required this.convoId, required this.code, required this.name, @ProfileViewBasicConverter() required this.owner, required this.memberCount, required this.memberLimit, required this.requireApproval, @JoinRuleConverter() required this.joinRule, @ConvoViewConverter() this.convo, @JoinLinkViewerStateConverter() this.viewer,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _JoinLinkPreviewView.fromJson(Map<String, dynamic> json) => _$JoinLinkPreviewViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -301,16 +307,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _JoinLinkPreviewView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.code, code) || other.code == code)&&(identical(other.name, name) || other.name == name)&&(identical(other.owner, owner) || other.owner == owner)&&(identical(other.memberCount, memberCount) || other.memberCount == memberCount)&&(identical(other.memberLimit, memberLimit) || other.memberLimit == memberLimit)&&(identical(other.requireApproval, requireApproval) || other.requireApproval == requireApproval)&&(identical(other.joinRule, joinRule) || other.joinRule == joinRule)&&(identical(other.convo, convo) || other.convo == convo)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _JoinLinkPreviewView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.code, code) || other.code == code)&&(identical(other.name, name) || other.name == name)&&(identical(other.owner, owner) || other.owner == owner)&&(identical(other.memberCount, memberCount) || other.memberCount == memberCount)&&(identical(other.memberLimit, memberLimit) || other.memberLimit == memberLimit)&&(identical(other.requireApproval, requireApproval) || other.requireApproval == requireApproval)&&(identical(other.joinRule, joinRule) || other.joinRule == joinRule)&&(identical(other.convo, convo) || other.convo == convo)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,convoId,code,name,owner,memberCount,memberLimit,requireApproval,joinRule,convo,viewer,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,convoId,code,name,owner,memberCount,memberLimit,requireApproval,joinRule,convo,viewer,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'JoinLinkPreviewView(\$type: ${$type}, convoId: $convoId, code: $code, name: $name, owner: $owner, memberCount: $memberCount, memberLimit: $memberLimit, requireApproval: $requireApproval, joinRule: $joinRule, convo: $convo, viewer: $viewer, \$unknown: ${$unknown})';
+    return 'JoinLinkPreviewView(\$type: ${$type}, convoId: $convoId, code: $code, name: $name, owner: $owner, memberCount: $memberCount, memberLimit: $memberLimit, requireApproval: $requireApproval, joinRule: $joinRule, convo: $convo, viewer: $viewer, \$unknown: ${$unknown})';
 }
 
 

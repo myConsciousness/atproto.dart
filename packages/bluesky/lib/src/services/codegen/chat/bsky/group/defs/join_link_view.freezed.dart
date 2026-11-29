@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'join_link_view.dart';
@@ -9,6 +9,7 @@ part of 'join_link_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $JoinLinkViewCopyWith<JoinLinkView> get copyWith => _$JoinLinkViewCopyWithImpl<J
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is JoinLinkView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.code, code) || other.code == code)&&(identical(other.enabledStatus, enabledStatus) || other.enabledStatus == enabledStatus)&&(identical(other.requireApproval, requireApproval) || other.requireApproval == requireApproval)&&(identical(other.joinRule, joinRule) || other.joinRule == joinRule)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as JoinLinkView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is JoinLinkView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.code, _this.code) || other.code == _this.code)&&(identical(other.enabledStatus, _this.enabledStatus) || other.enabledStatus == _this.enabledStatus)&&(identical(other.requireApproval, _this.requireApproval) || other.requireApproval == _this.requireApproval)&&(identical(other.joinRule, _this.joinRule) || other.joinRule == _this.joinRule)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,code,enabledStatus,requireApproval,joinRule,createdAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as JoinLinkView;
+  return Object.hash(runtimeType,_this.$type,_this.code,_this.enabledStatus,_this.requireApproval,_this.joinRule,_this.createdAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'JoinLinkView(\$type: ${$type}, code: $code, enabledStatus: $enabledStatus, requireApproval: $requireApproval, joinRule: $joinRule, createdAt: $createdAt, \$unknown: ${$unknown})';
+  final _this = this as JoinLinkView;
+  return 'JoinLinkView(\$type: ${_this.$type}, code: ${_this.code}, enabledStatus: ${_this.enabledStatus}, requireApproval: ${_this.requireApproval}, joinRule: ${_this.joinRule}, createdAt: ${_this.createdAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$JoinLinkViewCopyWithImpl<$Res>
 /// Create a copy of JoinLinkView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? code = null,Object? enabledStatus = null,Object? requireApproval = null,Object? joinRule = null,Object? createdAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(JoinLinkView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,code: null == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
 as String,enabledStatus: null == enabledStatus ? _self.enabledStatus : enabledStatus // ignore: cast_nullable_to_non_nullable
@@ -233,7 +239,7 @@ return $default(_that.$type,_that.code,_that.enabledStatus,_that.requireApproval
 
 @JsonSerializable(includeIfNull: false)
 class _JoinLinkView implements JoinLinkView {
-  const _JoinLinkView({this.$type = 'chat.bsky.group.defs#joinLinkView', required this.code, @LinkEnabledStatusConverter() required this.enabledStatus, required this.requireApproval, @JoinRuleConverter() required this.joinRule, @JsonKey(toJson: iso8601) required this.createdAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _JoinLinkView({this.$type = 'chat.bsky.group.defs#joinLinkView', required this.code, @LinkEnabledStatusConverter() required this.enabledStatus, required this.requireApproval, @JoinRuleConverter() required this.joinRule, @JsonKey(toJson: iso8601) required this.createdAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _JoinLinkView.fromJson(Map<String, dynamic> json) => _$JoinLinkViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -265,16 +271,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _JoinLinkView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.code, code) || other.code == code)&&(identical(other.enabledStatus, enabledStatus) || other.enabledStatus == enabledStatus)&&(identical(other.requireApproval, requireApproval) || other.requireApproval == requireApproval)&&(identical(other.joinRule, joinRule) || other.joinRule == joinRule)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _JoinLinkView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.code, code) || other.code == code)&&(identical(other.enabledStatus, enabledStatus) || other.enabledStatus == enabledStatus)&&(identical(other.requireApproval, requireApproval) || other.requireApproval == requireApproval)&&(identical(other.joinRule, joinRule) || other.joinRule == joinRule)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,code,enabledStatus,requireApproval,joinRule,createdAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,code,enabledStatus,requireApproval,joinRule,createdAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'JoinLinkView(\$type: ${$type}, code: $code, enabledStatus: $enabledStatus, requireApproval: $requireApproval, joinRule: $joinRule, createdAt: $createdAt, \$unknown: ${$unknown})';
+    return 'JoinLinkView(\$type: ${$type}, code: $code, enabledStatus: $enabledStatus, requireApproval: $requireApproval, joinRule: $joinRule, createdAt: $createdAt, \$unknown: ${$unknown})';
 }
 
 

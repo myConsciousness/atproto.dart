@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'live_event_preferences.dart';
@@ -9,6 +9,7 @@ part of 'live_event_preferences.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $LiveEventPreferencesCopyWith<LiveEventPreferences> get copyWith => _$LiveEventP
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LiveEventPreferences&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.hiddenFeedIds, hiddenFeedIds)&&(identical(other.hideAllFeeds, hideAllFeeds) || other.hideAllFeeds == hideAllFeeds)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as LiveEventPreferences;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LiveEventPreferences&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&const DeepCollectionEquality().equals(other.hiddenFeedIds, _this.hiddenFeedIds)&&(identical(other.hideAllFeeds, _this.hideAllFeeds) || other.hideAllFeeds == _this.hideAllFeeds)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(hiddenFeedIds),hideAllFeeds,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as LiveEventPreferences;
+  return Object.hash(runtimeType,_this.$type,const DeepCollectionEquality().hash(_this.hiddenFeedIds),_this.hideAllFeeds,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'LiveEventPreferences(\$type: ${$type}, hiddenFeedIds: $hiddenFeedIds, hideAllFeeds: $hideAllFeeds, \$unknown: ${$unknown})';
+  final _this = this as LiveEventPreferences;
+  return 'LiveEventPreferences(\$type: ${_this.$type}, hiddenFeedIds: ${_this.hiddenFeedIds}, hideAllFeeds: ${_this.hideAllFeeds}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$LiveEventPreferencesCopyWithImpl<$Res>
 /// Create a copy of LiveEventPreferences
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? hiddenFeedIds = freezed,Object? hideAllFeeds = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LiveEventPreferences(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,hiddenFeedIds: freezed == hiddenFeedIds ? _self.hiddenFeedIds : hiddenFeedIds // ignore: cast_nullable_to_non_nullable
 as List<String>?,hideAllFeeds: null == hideAllFeeds ? _self.hideAllFeeds : hideAllFeeds // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.$type,_that.hiddenFeedIds,_that.hideAllFeeds,_that.$unknow
 
 @JsonSerializable(includeIfNull: false)
 class _LiveEventPreferences implements LiveEventPreferences {
-  const _LiveEventPreferences({this.$type = 'app.bsky.actor.defs#liveEventPreferences', final  List<String>? hiddenFeedIds, this.hideAllFeeds = false, final  Map<String, dynamic>? $unknown}): _hiddenFeedIds = hiddenFeedIds,_$unknown = $unknown;
+  const _LiveEventPreferences({this.$type = 'app.bsky.actor.defs#liveEventPreferences',  List<String>? hiddenFeedIds, this.hideAllFeeds = false,  Map<String, dynamic>? $unknown}): _hiddenFeedIds = hiddenFeedIds,_$unknown = $unknown;
   factory _LiveEventPreferences.fromJson(Map<String, dynamic> json) => _$LiveEventPreferencesFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -251,16 +257,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LiveEventPreferences&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other._hiddenFeedIds, _hiddenFeedIds)&&(identical(other.hideAllFeeds, hideAllFeeds) || other.hideAllFeeds == hideAllFeeds)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LiveEventPreferences&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.hiddenFeedIds, _hiddenFeedIds)&&(identical(other.hideAllFeeds, hideAllFeeds) || other.hideAllFeeds == hideAllFeeds)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_hiddenFeedIds),hideAllFeeds,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_hiddenFeedIds),hideAllFeeds,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'LiveEventPreferences(\$type: ${$type}, hiddenFeedIds: $hiddenFeedIds, hideAllFeeds: $hideAllFeeds, \$unknown: ${$unknown})';
+    return 'LiveEventPreferences(\$type: ${$type}, hiddenFeedIds: $hiddenFeedIds, hideAllFeeds: $hideAllFeeds, \$unknown: ${$unknown})';
 }
 
 

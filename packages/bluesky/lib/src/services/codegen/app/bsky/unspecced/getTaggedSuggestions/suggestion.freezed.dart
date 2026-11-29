@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'suggestion.dart';
@@ -9,6 +9,7 @@ part of 'suggestion.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $SuggestionCopyWith<Suggestion> get copyWith => _$SuggestionCopyWithImpl<Suggest
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Suggestion&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.tag, tag) || other.tag == tag)&&(identical(other.subjectType, subjectType) || other.subjectType == subjectType)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Suggestion;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Suggestion&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.tag, _this.tag) || other.tag == _this.tag)&&(identical(other.subjectType, _this.subjectType) || other.subjectType == _this.subjectType)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,tag,subjectType,subject,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Suggestion;
+  return Object.hash(runtimeType,_this.$type,_this.tag,_this.subjectType,_this.subject,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Suggestion(\$type: ${$type}, tag: $tag, subjectType: $subjectType, subject: $subject, \$unknown: ${$unknown})';
+  final _this = this as Suggestion;
+  return 'Suggestion(\$type: ${_this.$type}, tag: ${_this.tag}, subjectType: ${_this.subjectType}, subject: ${_this.subject}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$SuggestionCopyWithImpl<$Res>
 /// Create a copy of Suggestion
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? tag = null,Object? subjectType = null,Object? subject = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Suggestion(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,tag: null == tag ? _self.tag : tag // ignore: cast_nullable_to_non_nullable
 as String,subjectType: null == subjectType ? _self.subjectType : subjectType // ignore: cast_nullable_to_non_nullable
@@ -222,7 +228,7 @@ return $default(_that.$type,_that.tag,_that.subjectType,_that.subject,_that.$unk
 
 @JsonSerializable(includeIfNull: false)
 class _Suggestion implements Suggestion {
-  const _Suggestion({this.$type = 'app.bsky.unspecced.getTaggedSuggestions#suggestion', required this.tag, @SuggestionSubjectTypeConverter() required this.subjectType, required this.subject, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _Suggestion({this.$type = 'app.bsky.unspecced.getTaggedSuggestions#suggestion', required this.tag, @SuggestionSubjectTypeConverter() required this.subjectType, required this.subject,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _Suggestion.fromJson(Map<String, dynamic> json) => _$SuggestionFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -252,16 +258,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Suggestion&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.tag, tag) || other.tag == tag)&&(identical(other.subjectType, subjectType) || other.subjectType == subjectType)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Suggestion&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.tag, tag) || other.tag == tag)&&(identical(other.subjectType, subjectType) || other.subjectType == subjectType)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,tag,subjectType,subject,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,tag,subjectType,subject,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Suggestion(\$type: ${$type}, tag: $tag, subjectType: $subjectType, subject: $subject, \$unknown: ${$unknown})';
+    return 'Suggestion(\$type: ${$type}, tag: $tag, subjectType: $subjectType, subject: $subject, \$unknown: ${$unknown})';
 }
 
 

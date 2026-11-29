@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'skeleton_feed_post.dart';
@@ -9,6 +9,7 @@ part of 'skeleton_feed_post.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $SkeletonFeedPostCopyWith<SkeletonFeedPost> get copyWith => _$SkeletonFeedPostCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SkeletonFeedPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.feedContext, feedContext) || other.feedContext == feedContext)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SkeletonFeedPost;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SkeletonFeedPost&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.post, _this.post) || other.post == _this.post)&&(identical(other.reason, _this.reason) || other.reason == _this.reason)&&(identical(other.feedContext, _this.feedContext) || other.feedContext == _this.feedContext)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,post,reason,feedContext,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SkeletonFeedPost;
+  return Object.hash(runtimeType,_this.$type,_this.post,_this.reason,_this.feedContext,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SkeletonFeedPost(\$type: ${$type}, post: $post, reason: $reason, feedContext: $feedContext, \$unknown: ${$unknown})';
+  final _this = this as SkeletonFeedPost;
+  return 'SkeletonFeedPost(\$type: ${_this.$type}, post: ${_this.post}, reason: ${_this.reason}, feedContext: ${_this.feedContext}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$SkeletonFeedPostCopyWithImpl<$Res>
 /// Create a copy of SkeletonFeedPost
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? post = null,Object? reason = freezed,Object? feedContext = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SkeletonFeedPost(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,post: null == post ? _self.post : post // ignore: cast_nullable_to_non_nullable
 as AtUri,reason: freezed == reason ? _self.reason : reason // ignore: cast_nullable_to_non_nullable
@@ -226,7 +232,7 @@ return $default(_that.$type,_that.post,_that.reason,_that.feedContext,_that.$unk
 
 @JsonSerializable(includeIfNull: false)
 class _SkeletonFeedPost implements SkeletonFeedPost {
-  const _SkeletonFeedPost({this.$type = 'app.bsky.feed.defs#skeletonFeedPost', @AtUriConverter() required this.post, @USkeletonFeedPostReasonConverter() this.reason, this.feedContext, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SkeletonFeedPost({this.$type = 'app.bsky.feed.defs#skeletonFeedPost', @AtUriConverter() required this.post, @USkeletonFeedPostReasonConverter() this.reason, this.feedContext,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SkeletonFeedPost.fromJson(Map<String, dynamic> json) => _$SkeletonFeedPostFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -257,16 +263,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SkeletonFeedPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.feedContext, feedContext) || other.feedContext == feedContext)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SkeletonFeedPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.feedContext, feedContext) || other.feedContext == feedContext)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,post,reason,feedContext,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,post,reason,feedContext,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SkeletonFeedPost(\$type: ${$type}, post: $post, reason: $reason, feedContext: $feedContext, \$unknown: ${$unknown})';
+    return 'SkeletonFeedPost(\$type: ${$type}, post: $post, reason: $reason, feedContext: $feedContext, \$unknown: ${$unknown})';
 }
 
 

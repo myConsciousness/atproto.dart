@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'failed_scheduling.dart';
@@ -9,6 +9,7 @@ part of 'failed_scheduling.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $FailedSchedulingCopyWith<FailedScheduling> get copyWith => _$FailedSchedulingCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FailedScheduling&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.error, error) || other.error == error)&&(identical(other.errorCode, errorCode) || other.errorCode == errorCode)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FailedScheduling;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FailedScheduling&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.error, _this.error) || other.error == _this.error)&&(identical(other.errorCode, _this.errorCode) || other.errorCode == _this.errorCode)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,subject,error,errorCode,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FailedScheduling;
+  return Object.hash(runtimeType,_this.$type,_this.subject,_this.error,_this.errorCode,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FailedScheduling(\$type: ${$type}, subject: $subject, error: $error, errorCode: $errorCode, \$unknown: ${$unknown})';
+  final _this = this as FailedScheduling;
+  return 'FailedScheduling(\$type: ${_this.$type}, subject: ${_this.subject}, error: ${_this.error}, errorCode: ${_this.errorCode}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$FailedSchedulingCopyWithImpl<$Res>
 /// Create a copy of FailedScheduling
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? subject = null,Object? error = null,Object? errorCode = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FailedScheduling(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,subject: null == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
 as String,error: null == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.$type,_that.subject,_that.error,_that.errorCode,_that.$unk
 
 @JsonSerializable(includeIfNull: false)
 class _FailedScheduling implements FailedScheduling {
-  const _FailedScheduling({this.$type = 'tools.ozone.moderation.scheduleAction#failedScheduling', required this.subject, required this.error, this.errorCode, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _FailedScheduling({this.$type = 'tools.ozone.moderation.scheduleAction#failedScheduling', required this.subject, required this.error, this.errorCode,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _FailedScheduling.fromJson(Map<String, dynamic> json) => _$FailedSchedulingFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FailedScheduling&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.error, error) || other.error == error)&&(identical(other.errorCode, errorCode) || other.errorCode == errorCode)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FailedScheduling&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.error, error) || other.error == error)&&(identical(other.errorCode, errorCode) || other.errorCode == errorCode)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,subject,error,errorCode,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,subject,error,errorCode,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FailedScheduling(\$type: ${$type}, subject: $subject, error: $error, errorCode: $errorCode, \$unknown: ${$unknown})';
+    return 'FailedScheduling(\$type: ${$type}, subject: $subject, error: $error, errorCode: $errorCode, \$unknown: ${$unknown})';
 }
 
 

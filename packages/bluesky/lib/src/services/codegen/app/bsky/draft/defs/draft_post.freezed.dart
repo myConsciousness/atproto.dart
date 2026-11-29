@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'draft_post.dart';
@@ -9,6 +9,7 @@ part of 'draft_post.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $DraftPostCopyWith<DraftPost> get copyWith => _$DraftPostCopyWithImpl<DraftPost>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DraftPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.text, text) || other.text == text)&&(identical(other.labels, labels) || other.labels == labels)&&const DeepCollectionEquality().equals(other.embedImages, embedImages)&&(identical(other.embedGallery, embedGallery) || other.embedGallery == embedGallery)&&const DeepCollectionEquality().equals(other.embedVideos, embedVideos)&&const DeepCollectionEquality().equals(other.embedExternals, embedExternals)&&const DeepCollectionEquality().equals(other.embedRecords, embedRecords)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as DraftPost;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DraftPost&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.text, _this.text) || other.text == _this.text)&&(identical(other.labels, _this.labels) || other.labels == _this.labels)&&const DeepCollectionEquality().equals(other.embedImages, _this.embedImages)&&(identical(other.embedGallery, _this.embedGallery) || other.embedGallery == _this.embedGallery)&&const DeepCollectionEquality().equals(other.embedVideos, _this.embedVideos)&&const DeepCollectionEquality().equals(other.embedExternals, _this.embedExternals)&&const DeepCollectionEquality().equals(other.embedRecords, _this.embedRecords)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,text,labels,const DeepCollectionEquality().hash(embedImages),embedGallery,const DeepCollectionEquality().hash(embedVideos),const DeepCollectionEquality().hash(embedExternals),const DeepCollectionEquality().hash(embedRecords),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as DraftPost;
+  return Object.hash(runtimeType,_this.$type,_this.text,_this.labels,const DeepCollectionEquality().hash(_this.embedImages),_this.embedGallery,const DeepCollectionEquality().hash(_this.embedVideos),const DeepCollectionEquality().hash(_this.embedExternals),const DeepCollectionEquality().hash(_this.embedRecords),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'DraftPost(\$type: ${$type}, text: $text, labels: $labels, embedImages: $embedImages, embedGallery: $embedGallery, embedVideos: $embedVideos, embedExternals: $embedExternals, embedRecords: $embedRecords, \$unknown: ${$unknown})';
+  final _this = this as DraftPost;
+  return 'DraftPost(\$type: ${_this.$type}, text: ${_this.text}, labels: ${_this.labels}, embedImages: ${_this.embedImages}, embedGallery: ${_this.embedGallery}, embedVideos: ${_this.embedVideos}, embedExternals: ${_this.embedExternals}, embedRecords: ${_this.embedRecords}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$DraftPostCopyWithImpl<$Res>
 /// Create a copy of DraftPost
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? text = null,Object? labels = freezed,Object? embedImages = freezed,Object? embedGallery = freezed,Object? embedVideos = freezed,Object? embedExternals = freezed,Object? embedRecords = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(DraftPost(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,text: null == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
 as String,labels: freezed == labels ? _self.labels : labels // ignore: cast_nullable_to_non_nullable
@@ -242,7 +248,7 @@ return $default(_that.$type,_that.text,_that.labels,_that.embedImages,_that.embe
 
 @JsonSerializable(includeIfNull: false)
 class _DraftPost implements DraftPost {
-  const _DraftPost({this.$type = 'app.bsky.draft.defs#draftPost', required this.text, @UDraftPostLabelsConverter() this.labels, @DraftEmbedImageConverter() final  List<DraftEmbedImage>? embedImages, @DraftEmbedGalleryConverter() this.embedGallery, @DraftEmbedVideoConverter() final  List<DraftEmbedVideo>? embedVideos, @DraftEmbedExternalConverter() final  List<DraftEmbedExternal>? embedExternals, @DraftEmbedRecordConverter() final  List<DraftEmbedRecord>? embedRecords, final  Map<String, dynamic>? $unknown}): _embedImages = embedImages,_embedVideos = embedVideos,_embedExternals = embedExternals,_embedRecords = embedRecords,_$unknown = $unknown;
+  const _DraftPost({this.$type = 'app.bsky.draft.defs#draftPost', required this.text, @UDraftPostLabelsConverter() this.labels, @DraftEmbedImageConverter()  List<DraftEmbedImage>? embedImages, @DraftEmbedGalleryConverter() this.embedGallery, @DraftEmbedVideoConverter()  List<DraftEmbedVideo>? embedVideos, @DraftEmbedExternalConverter()  List<DraftEmbedExternal>? embedExternals, @DraftEmbedRecordConverter()  List<DraftEmbedRecord>? embedRecords,  Map<String, dynamic>? $unknown}): _embedImages = embedImages,_embedVideos = embedVideos,_embedExternals = embedExternals,_embedRecords = embedRecords,_$unknown = $unknown;
   factory _DraftPost.fromJson(Map<String, dynamic> json) => _$DraftPostFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -309,16 +315,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DraftPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.text, text) || other.text == text)&&(identical(other.labels, labels) || other.labels == labels)&&const DeepCollectionEquality().equals(other._embedImages, _embedImages)&&(identical(other.embedGallery, embedGallery) || other.embedGallery == embedGallery)&&const DeepCollectionEquality().equals(other._embedVideos, _embedVideos)&&const DeepCollectionEquality().equals(other._embedExternals, _embedExternals)&&const DeepCollectionEquality().equals(other._embedRecords, _embedRecords)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _DraftPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.text, text) || other.text == text)&&(identical(other.labels, labels) || other.labels == labels)&&const DeepCollectionEquality().equals(other.embedImages, _embedImages)&&(identical(other.embedGallery, embedGallery) || other.embedGallery == embedGallery)&&const DeepCollectionEquality().equals(other.embedVideos, _embedVideos)&&const DeepCollectionEquality().equals(other.embedExternals, _embedExternals)&&const DeepCollectionEquality().equals(other.embedRecords, _embedRecords)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,text,labels,const DeepCollectionEquality().hash(_embedImages),embedGallery,const DeepCollectionEquality().hash(_embedVideos),const DeepCollectionEquality().hash(_embedExternals),const DeepCollectionEquality().hash(_embedRecords),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,text,labels,const DeepCollectionEquality().hash(_embedImages),embedGallery,const DeepCollectionEquality().hash(_embedVideos),const DeepCollectionEquality().hash(_embedExternals),const DeepCollectionEquality().hash(_embedRecords),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'DraftPost(\$type: ${$type}, text: $text, labels: $labels, embedImages: $embedImages, embedGallery: $embedGallery, embedVideos: $embedVideos, embedExternals: $embedExternals, embedRecords: $embedRecords, \$unknown: ${$unknown})';
+    return 'DraftPost(\$type: ${$type}, text: $text, labels: $labels, embedImages: $embedImages, embedGallery: $embedGallery, embedVideos: $embedVideos, embedExternals: $embedExternals, embedRecords: $embedRecords, \$unknown: ${$unknown})';
 }
 
 

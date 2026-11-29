@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ModerationGetConvoInputCopyWith<ModerationGetConvoInput> get copyWith => _$Mode
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationGetConvoInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModerationGetConvoInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationGetConvoInput&&(identical(other.convoId, _this.convoId) || other.convoId == _this.convoId)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,convoId,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModerationGetConvoInput;
+  return Object.hash(runtimeType,_this.convoId,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModerationGetConvoInput(convoId: $convoId, \$unknown: ${$unknown})';
+  final _this = this as ModerationGetConvoInput;
+  return 'ModerationGetConvoInput(convoId: ${_this.convoId}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ModerationGetConvoInputCopyWithImpl<$Res>
 /// Create a copy of ModerationGetConvoInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? convoId = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModerationGetConvoInput(
 convoId: null == convoId ? _self.convoId : convoId // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -210,7 +216,7 @@ return $default(_that.convoId,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ModerationGetConvoInput implements ModerationGetConvoInput {
-  const _ModerationGetConvoInput({required this.convoId, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ModerationGetConvoInput({required this.convoId,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ModerationGetConvoInput.fromJson(Map<String, dynamic> json) => _$ModerationGetConvoInputFromJson(json);
 
 @override final  String convoId;
@@ -237,16 +243,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationGetConvoInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationGetConvoInput&&(identical(other.convoId, convoId) || other.convoId == convoId)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,convoId,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,convoId,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModerationGetConvoInput(convoId: $convoId, \$unknown: ${$unknown})';
+    return 'ModerationGetConvoInput(convoId: $convoId, \$unknown: ${$unknown})';
 }
 
 

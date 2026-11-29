@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'operation.dart';
@@ -9,17 +9,14 @@ part of 'operation.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
 /// @nodoc
 mixin _$Operation {
 
- String get sig; String get type; Map<String, dynamic> get services; List<String> get alsoKnownAs; List<String> get rotationKeys; Map<String, dynamic> get verificationMethods;// A genesis `plc_operation` carries an explicit `prev: null`, and that
-// key IS part of the signed DAG-CBOR bytes and the bytes hashed for
-// `did:plc` derivation. It must be serialized even when null, so this
-// field opts out of the class-level `includeIfNull: false`.
-@JsonKey(includeIfNull: true) String? get prev;
+ String get sig; String get type; Map<String, dynamic> get services; List<String> get alsoKnownAs; List<String> get rotationKeys; Map<String, dynamic> get verificationMethods;@JsonKey(includeIfNull: true) String? get prev;
 /// Create a copy of Operation
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -32,16 +29,21 @@ $OperationCopyWith<Operation> get copyWith => _$OperationCopyWithImpl<Operation>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Operation&&(identical(other.sig, sig) || other.sig == sig)&&(identical(other.type, type) || other.type == type)&&const DeepCollectionEquality().equals(other.services, services)&&const DeepCollectionEquality().equals(other.alsoKnownAs, alsoKnownAs)&&const DeepCollectionEquality().equals(other.rotationKeys, rotationKeys)&&const DeepCollectionEquality().equals(other.verificationMethods, verificationMethods)&&(identical(other.prev, prev) || other.prev == prev));
+  final _this = this as Operation;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Operation&&(identical(other.sig, _this.sig) || other.sig == _this.sig)&&(identical(other.type, _this.type) || other.type == _this.type)&&const DeepCollectionEquality().equals(other.services, _this.services)&&const DeepCollectionEquality().equals(other.alsoKnownAs, _this.alsoKnownAs)&&const DeepCollectionEquality().equals(other.rotationKeys, _this.rotationKeys)&&const DeepCollectionEquality().equals(other.verificationMethods, _this.verificationMethods)&&(identical(other.prev, _this.prev) || other.prev == _this.prev));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,sig,type,const DeepCollectionEquality().hash(services),const DeepCollectionEquality().hash(alsoKnownAs),const DeepCollectionEquality().hash(rotationKeys),const DeepCollectionEquality().hash(verificationMethods),prev);
+int get hashCode {
+  final _this = this as Operation;
+  return Object.hash(runtimeType,_this.sig,_this.type,const DeepCollectionEquality().hash(_this.services),const DeepCollectionEquality().hash(_this.alsoKnownAs),const DeepCollectionEquality().hash(_this.rotationKeys),const DeepCollectionEquality().hash(_this.verificationMethods),_this.prev);
+}
 
 @override
 String toString() {
-  return 'Operation(sig: $sig, type: $type, services: $services, alsoKnownAs: $alsoKnownAs, rotationKeys: $rotationKeys, verificationMethods: $verificationMethods, prev: $prev)';
+  final _this = this as Operation;
+  return 'Operation(sig: ${_this.sig}, type: ${_this.type}, services: ${_this.services}, alsoKnownAs: ${_this.alsoKnownAs}, rotationKeys: ${_this.rotationKeys}, verificationMethods: ${_this.verificationMethods}, prev: ${_this.prev})';
 }
 
 
@@ -70,7 +72,7 @@ class _$OperationCopyWithImpl<$Res>
 /// Create a copy of Operation
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? sig = null,Object? type = null,Object? services = null,Object? alsoKnownAs = null,Object? rotationKeys = null,Object? verificationMethods = null,Object? prev = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Operation(
 sig: null == sig ? _self.sig : sig // ignore: cast_nullable_to_non_nullable
 as String,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as String,services: null == services ? _self.services : services // ignore: cast_nullable_to_non_nullable
@@ -219,7 +221,7 @@ return $default(_that.sig,_that.type,_that.services,_that.alsoKnownAs,_that.rota
 
 @JsonSerializable(includeIfNull: false)
 class _Operation implements Operation {
-  const _Operation({required this.sig, this.type = 'plc_operation', required final  Map<String, dynamic> services, required final  List<String> alsoKnownAs, required final  List<String> rotationKeys, required final  Map<String, dynamic> verificationMethods, @JsonKey(includeIfNull: true) this.prev}): _services = services,_alsoKnownAs = alsoKnownAs,_rotationKeys = rotationKeys,_verificationMethods = verificationMethods;
+  const _Operation({required this.sig, this.type = 'plc_operation', required  Map<String, dynamic> services, required  List<String> alsoKnownAs, required  List<String> rotationKeys, required  Map<String, dynamic> verificationMethods, @JsonKey(includeIfNull: true) this.prev}): _services = services,_alsoKnownAs = alsoKnownAs,_rotationKeys = rotationKeys,_verificationMethods = verificationMethods;
   factory _Operation.fromJson(Map<String, dynamic> json) => _$OperationFromJson(json);
 
 @override final  String sig;
@@ -252,10 +254,6 @@ class _Operation implements Operation {
   return EqualUnmodifiableMapView(_verificationMethods);
 }
 
-// A genesis `plc_operation` carries an explicit `prev: null`, and that
-// key IS part of the signed DAG-CBOR bytes and the bytes hashed for
-// `did:plc` derivation. It must be serialized even when null, so this
-// field opts out of the class-level `includeIfNull: false`.
 @override@JsonKey(includeIfNull: true) final  String? prev;
 
 /// Create a copy of Operation
@@ -271,16 +269,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Operation&&(identical(other.sig, sig) || other.sig == sig)&&(identical(other.type, type) || other.type == type)&&const DeepCollectionEquality().equals(other._services, _services)&&const DeepCollectionEquality().equals(other._alsoKnownAs, _alsoKnownAs)&&const DeepCollectionEquality().equals(other._rotationKeys, _rotationKeys)&&const DeepCollectionEquality().equals(other._verificationMethods, _verificationMethods)&&(identical(other.prev, prev) || other.prev == prev));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Operation&&(identical(other.sig, sig) || other.sig == sig)&&(identical(other.type, type) || other.type == type)&&const DeepCollectionEquality().equals(other.services, _services)&&const DeepCollectionEquality().equals(other.alsoKnownAs, _alsoKnownAs)&&const DeepCollectionEquality().equals(other.rotationKeys, _rotationKeys)&&const DeepCollectionEquality().equals(other.verificationMethods, _verificationMethods)&&(identical(other.prev, prev) || other.prev == prev));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,sig,type,const DeepCollectionEquality().hash(_services),const DeepCollectionEquality().hash(_alsoKnownAs),const DeepCollectionEquality().hash(_rotationKeys),const DeepCollectionEquality().hash(_verificationMethods),prev);
+int get hashCode {
+    return Object.hash(runtimeType,sig,type,const DeepCollectionEquality().hash(_services),const DeepCollectionEquality().hash(_alsoKnownAs),const DeepCollectionEquality().hash(_rotationKeys),const DeepCollectionEquality().hash(_verificationMethods),prev);
+}
 
 @override
 String toString() {
-  return 'Operation(sig: $sig, type: $type, services: $services, alsoKnownAs: $alsoKnownAs, rotationKeys: $rotationKeys, verificationMethods: $verificationMethods, prev: $prev)';
+    return 'Operation(sig: $sig, type: $type, services: $services, alsoKnownAs: $alsoKnownAs, rotationKeys: $rotationKeys, verificationMethods: $verificationMethods, prev: $prev)';
 }
 
 

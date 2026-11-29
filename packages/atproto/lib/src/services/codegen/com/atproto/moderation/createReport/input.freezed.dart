@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $ModerationCreateReportInputCopyWith<ModerationCreateReportInput> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationCreateReportInput&&(identical(other.reasonType, reasonType) || other.reasonType == reasonType)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModerationCreateReportInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationCreateReportInput&&(identical(other.reasonType, _this.reasonType) || other.reasonType == _this.reasonType)&&(identical(other.reason, _this.reason) || other.reason == _this.reason)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.modTool, _this.modTool) || other.modTool == _this.modTool)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,reasonType,reason,subject,modTool,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModerationCreateReportInput;
+  return Object.hash(runtimeType,_this.reasonType,_this.reason,_this.subject,_this.modTool,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModerationCreateReportInput(reasonType: $reasonType, reason: $reason, subject: $subject, modTool: $modTool, \$unknown: ${$unknown})';
+  final _this = this as ModerationCreateReportInput;
+  return 'ModerationCreateReportInput(reasonType: ${_this.reasonType}, reason: ${_this.reason}, subject: ${_this.subject}, modTool: ${_this.modTool}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$ModerationCreateReportInputCopyWithImpl<$Res>
 /// Create a copy of ModerationCreateReportInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? reasonType = null,Object? reason = freezed,Object? subject = null,Object? modTool = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModerationCreateReportInput(
 reasonType: null == reasonType ? _self.reasonType : reasonType // ignore: cast_nullable_to_non_nullable
 as ReasonType,reason: freezed == reason ? _self.reason : reason // ignore: cast_nullable_to_non_nullable
 as String?,subject: null == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
@@ -245,7 +251,7 @@ return $default(_that.reasonType,_that.reason,_that.subject,_that.modTool,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _ModerationCreateReportInput implements ModerationCreateReportInput {
-  const _ModerationCreateReportInput({@ReasonTypeConverter() required this.reasonType, this.reason, @UModerationCreateReportSubjectConverter() required this.subject, @ModToolConverter() this.modTool, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ModerationCreateReportInput({@ReasonTypeConverter() required this.reasonType, this.reason, @UModerationCreateReportSubjectConverter() required this.subject, @ModToolConverter() this.modTool,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ModerationCreateReportInput.fromJson(Map<String, dynamic> json) => _$ModerationCreateReportInputFromJson(json);
 
 /// Indicates the broad category of violation the report is for.
@@ -277,16 +283,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationCreateReportInput&&(identical(other.reasonType, reasonType) || other.reasonType == reasonType)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationCreateReportInput&&(identical(other.reasonType, reasonType) || other.reasonType == reasonType)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,reasonType,reason,subject,modTool,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,reasonType,reason,subject,modTool,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModerationCreateReportInput(reasonType: $reasonType, reason: $reason, subject: $subject, modTool: $modTool, \$unknown: ${$unknown})';
+    return 'ModerationCreateReportInput(reasonType: $reasonType, reason: $reason, subject: $subject, modTool: $modTool, \$unknown: ${$unknown})';
 }
 
 

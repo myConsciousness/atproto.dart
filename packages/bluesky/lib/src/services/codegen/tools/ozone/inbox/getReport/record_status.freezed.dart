@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'record_status.dart';
@@ -9,6 +9,7 @@ part of 'record_status.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $RecordStatusCopyWith<RecordStatus> get copyWith => _$RecordStatusCopyWithImpl<R
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RecordStatus&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.takendown, takendown) || other.takendown == takendown)&&(identical(other.deleted, deleted) || other.deleted == deleted)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as RecordStatus;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RecordStatus&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.takendown, _this.takendown) || other.takendown == _this.takendown)&&(identical(other.deleted, _this.deleted) || other.deleted == _this.deleted)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,takendown,deleted,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as RecordStatus;
+  return Object.hash(runtimeType,_this.$type,_this.takendown,_this.deleted,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'RecordStatus(\$type: ${$type}, takendown: $takendown, deleted: $deleted, \$unknown: ${$unknown})';
+  final _this = this as RecordStatus;
+  return 'RecordStatus(\$type: ${_this.$type}, takendown: ${_this.takendown}, deleted: ${_this.deleted}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$RecordStatusCopyWithImpl<$Res>
 /// Create a copy of RecordStatus
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? takendown = null,Object? deleted = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(RecordStatus(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,takendown: null == takendown ? _self.takendown : takendown // ignore: cast_nullable_to_non_nullable
 as bool,deleted: freezed == deleted ? _self.deleted : deleted // ignore: cast_nullable_to_non_nullable
@@ -214,7 +220,7 @@ return $default(_that.$type,_that.takendown,_that.deleted,_that.$unknown);case _
 
 @JsonSerializable(includeIfNull: false)
 class _RecordStatus implements RecordStatus {
-  const _RecordStatus({this.$type = 'tools.ozone.inbox.getReport#recordStatus', required this.takendown, this.deleted, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _RecordStatus({this.$type = 'tools.ozone.inbox.getReport#recordStatus', required this.takendown, this.deleted,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _RecordStatus.fromJson(Map<String, dynamic> json) => _$RecordStatusFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RecordStatus&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.takendown, takendown) || other.takendown == takendown)&&(identical(other.deleted, deleted) || other.deleted == deleted)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RecordStatus&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.takendown, takendown) || other.takendown == takendown)&&(identical(other.deleted, deleted) || other.deleted == deleted)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,takendown,deleted,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,takendown,deleted,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'RecordStatus(\$type: ${$type}, takendown: $takendown, deleted: $deleted, \$unknown: ${$unknown})';
+    return 'RecordStatus(\$type: ${$type}, takendown: $takendown, deleted: $deleted, \$unknown: ${$unknown})';
 }
 
 

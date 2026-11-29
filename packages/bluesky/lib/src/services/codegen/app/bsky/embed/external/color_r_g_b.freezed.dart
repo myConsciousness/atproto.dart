@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'color_r_g_b.dart';
@@ -9,6 +9,7 @@ part of 'color_r_g_b.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $EmbedExternalColorRGBCopyWith<EmbedExternalColorRGB> get copyWith => _$EmbedExt
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedExternalColorRGB&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.r, r) || other.r == r)&&(identical(other.g, g) || other.g == g)&&(identical(other.b, b) || other.b == b)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EmbedExternalColorRGB;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedExternalColorRGB&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.r, _this.r) || other.r == _this.r)&&(identical(other.g, _this.g) || other.g == _this.g)&&(identical(other.b, _this.b) || other.b == _this.b)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,r,g,b,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EmbedExternalColorRGB;
+  return Object.hash(runtimeType,_this.$type,_this.r,_this.g,_this.b,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedExternalColorRGB(\$type: ${$type}, r: $r, g: $g, b: $b, \$unknown: ${$unknown})';
+  final _this = this as EmbedExternalColorRGB;
+  return 'EmbedExternalColorRGB(\$type: ${_this.$type}, r: ${_this.r}, g: ${_this.g}, b: ${_this.b}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$EmbedExternalColorRGBCopyWithImpl<$Res>
 /// Create a copy of EmbedExternalColorRGB
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? r = null,Object? g = null,Object? b = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EmbedExternalColorRGB(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,r: null == r ? _self.r : r // ignore: cast_nullable_to_non_nullable
 as int,g: null == g ? _self.g : g // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.$type,_that.r,_that.g,_that.b,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _EmbedExternalColorRGB implements EmbedExternalColorRGB {
-  const _EmbedExternalColorRGB({this.$type = 'app.bsky.embed.external#colorRGB', required this.r, required this.g, required this.b, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _EmbedExternalColorRGB({this.$type = 'app.bsky.embed.external#colorRGB', required this.r, required this.g, required this.b,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _EmbedExternalColorRGB.fromJson(Map<String, dynamic> json) => _$EmbedExternalColorRGBFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedExternalColorRGB&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.r, r) || other.r == r)&&(identical(other.g, g) || other.g == g)&&(identical(other.b, b) || other.b == b)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedExternalColorRGB&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.r, r) || other.r == r)&&(identical(other.g, g) || other.g == g)&&(identical(other.b, b) || other.b == b)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,r,g,b,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,r,g,b,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedExternalColorRGB(\$type: ${$type}, r: $r, g: $g, b: $b, \$unknown: ${$unknown})';
+    return 'EmbedExternalColorRGB(\$type: ${$type}, r: $r, g: $g, b: $b, \$unknown: ${$unknown})';
 }
 
 

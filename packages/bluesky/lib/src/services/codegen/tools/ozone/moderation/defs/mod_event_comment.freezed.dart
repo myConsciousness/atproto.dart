@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'mod_event_comment.dart';
@@ -9,6 +9,7 @@ part of 'mod_event_comment.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ModEventCommentCopyWith<ModEventComment> get copyWith => _$ModEventCommentCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventComment&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.sticky, sticky) || other.sticky == sticky)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModEventComment;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventComment&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&(identical(other.sticky, _this.sticky) || other.sticky == _this.sticky)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,sticky,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModEventComment;
+  return Object.hash(runtimeType,_this.$type,_this.comment,_this.sticky,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventComment(\$type: ${$type}, comment: $comment, sticky: $sticky, \$unknown: ${$unknown})';
+  final _this = this as ModEventComment;
+  return 'ModEventComment(\$type: ${_this.$type}, comment: ${_this.comment}, sticky: ${_this.sticky}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ModEventCommentCopyWithImpl<$Res>
 /// Create a copy of ModEventComment
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? comment = freezed,Object? sticky = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModEventComment(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,comment: freezed == comment ? _self.comment : comment // ignore: cast_nullable_to_non_nullable
 as String?,sticky: freezed == sticky ? _self.sticky : sticky // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.$type,_that.comment,_that.sticky,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ModEventComment implements ModEventComment {
-  const _ModEventComment({this.$type = 'tools.ozone.moderation.defs#modEventComment', this.comment, this.sticky, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ModEventComment({this.$type = 'tools.ozone.moderation.defs#modEventComment', this.comment, this.sticky,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ModEventComment.fromJson(Map<String, dynamic> json) => _$ModEventCommentFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventComment&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.sticky, sticky) || other.sticky == sticky)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventComment&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.sticky, sticky) || other.sticky == sticky)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,sticky,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,comment,sticky,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventComment(\$type: ${$type}, comment: $comment, sticky: $sticky, \$unknown: ${$unknown})';
+    return 'ModEventComment(\$type: ${$type}, comment: $comment, sticky: $sticky, \$unknown: ${$unknown})';
 }
 
 

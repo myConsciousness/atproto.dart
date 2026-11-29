@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'muted_word.dart';
@@ -9,6 +9,7 @@ part of 'muted_word.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $MutedWordCopyWith<MutedWord> get copyWith => _$MutedWordCopyWithImpl<MutedWord>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MutedWord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.value, value) || other.value == value)&&const DeepCollectionEquality().equals(other.targets, targets)&&(identical(other.actorTarget, actorTarget) || other.actorTarget == actorTarget)&&(identical(other.expiresAt, expiresAt) || other.expiresAt == expiresAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as MutedWord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MutedWord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.value, _this.value) || other.value == _this.value)&&const DeepCollectionEquality().equals(other.targets, _this.targets)&&(identical(other.actorTarget, _this.actorTarget) || other.actorTarget == _this.actorTarget)&&(identical(other.expiresAt, _this.expiresAt) || other.expiresAt == _this.expiresAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,value,const DeepCollectionEquality().hash(targets),actorTarget,expiresAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as MutedWord;
+  return Object.hash(runtimeType,_this.$type,_this.id,_this.value,const DeepCollectionEquality().hash(_this.targets),_this.actorTarget,_this.expiresAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'MutedWord(\$type: ${$type}, id: $id, value: $value, targets: $targets, actorTarget: $actorTarget, expiresAt: $expiresAt, \$unknown: ${$unknown})';
+  final _this = this as MutedWord;
+  return 'MutedWord(\$type: ${_this.$type}, id: ${_this.id}, value: ${_this.value}, targets: ${_this.targets}, actorTarget: ${_this.actorTarget}, expiresAt: ${_this.expiresAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$MutedWordCopyWithImpl<$Res>
 /// Create a copy of MutedWord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = freezed,Object? value = null,Object? targets = null,Object? actorTarget = null,Object? expiresAt = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(MutedWord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: freezed == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String?,value: null == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
@@ -227,7 +233,7 @@ return $default(_that.$type,_that.id,_that.value,_that.targets,_that.actorTarget
 
 @JsonSerializable(includeIfNull: false)
 class _MutedWord implements MutedWord {
-  const _MutedWord({this.$type = 'app.bsky.actor.defs#mutedWord', this.id, required this.value, @MutedWordTargetConverter() required final  List<MutedWordTarget> targets, @MutedWordActorTargetConverter() this.actorTarget = const MutedWordActorTarget.knownValue(data: KnownMutedWordActorTarget.all), @JsonKey(toJson: iso8601) this.expiresAt, final  Map<String, dynamic>? $unknown}): _targets = targets,_$unknown = $unknown;
+  const _MutedWord({this.$type = 'app.bsky.actor.defs#mutedWord', this.id, required this.value, @MutedWordTargetConverter() required  List<MutedWordTarget> targets, @MutedWordActorTargetConverter() this.actorTarget = const MutedWordActorTarget.knownValue(data: KnownMutedWordActorTarget.all), @JsonKey(toJson: iso8601) this.expiresAt,  Map<String, dynamic>? $unknown}): _targets = targets,_$unknown = $unknown;
   factory _MutedWord.fromJson(Map<String, dynamic> json) => _$MutedWordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -268,16 +274,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MutedWord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.value, value) || other.value == value)&&const DeepCollectionEquality().equals(other._targets, _targets)&&(identical(other.actorTarget, actorTarget) || other.actorTarget == actorTarget)&&(identical(other.expiresAt, expiresAt) || other.expiresAt == expiresAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MutedWord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.value, value) || other.value == value)&&const DeepCollectionEquality().equals(other.targets, _targets)&&(identical(other.actorTarget, actorTarget) || other.actorTarget == actorTarget)&&(identical(other.expiresAt, expiresAt) || other.expiresAt == expiresAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,value,const DeepCollectionEquality().hash(_targets),actorTarget,expiresAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,id,value,const DeepCollectionEquality().hash(_targets),actorTarget,expiresAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'MutedWord(\$type: ${$type}, id: $id, value: $value, targets: $targets, actorTarget: $actorTarget, expiresAt: $expiresAt, \$unknown: ${$unknown})';
+    return 'MutedWord(\$type: ${$type}, id: $id, value: $value, targets: $targets, actorTarget: $actorTarget, expiresAt: $expiresAt, \$unknown: ${$unknown})';
 }
 
 

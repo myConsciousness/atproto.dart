@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'like.dart';
@@ -9,6 +9,7 @@ part of 'like.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LikeCopyWith<Like> get copyWith => _$LikeCopyWithImpl<Like>(this as Like, _$ide
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Like&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Like;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Like&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.indexedAt, _this.indexedAt) || other.indexedAt == _this.indexedAt)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.actor, _this.actor) || other.actor == _this.actor)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,indexedAt,createdAt,actor,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Like;
+  return Object.hash(runtimeType,_this.$type,_this.indexedAt,_this.createdAt,_this.actor,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Like(\$type: ${$type}, indexedAt: $indexedAt, createdAt: $createdAt, actor: $actor, \$unknown: ${$unknown})';
+  final _this = this as Like;
+  return 'Like(\$type: ${_this.$type}, indexedAt: ${_this.indexedAt}, createdAt: ${_this.createdAt}, actor: ${_this.actor}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LikeCopyWithImpl<$Res>
 /// Create a copy of Like
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? indexedAt = null,Object? createdAt = null,Object? actor = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Like(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,indexedAt: null == indexedAt ? _self.indexedAt : indexedAt // ignore: cast_nullable_to_non_nullable
 as DateTime,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
@@ -222,7 +228,7 @@ return $default(_that.$type,_that.indexedAt,_that.createdAt,_that.actor,_that.$u
 
 @JsonSerializable(includeIfNull: false)
 class _Like implements Like {
-  const _Like({this.$type = 'app.bsky.feed.getLikes#like', @JsonKey(toJson: iso8601) required this.indexedAt, @JsonKey(toJson: iso8601) required this.createdAt, @ProfileViewConverter() required this.actor, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _Like({this.$type = 'app.bsky.feed.getLikes#like', @JsonKey(toJson: iso8601) required this.indexedAt, @JsonKey(toJson: iso8601) required this.createdAt, @ProfileViewConverter() required this.actor,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _Like.fromJson(Map<String, dynamic> json) => _$LikeFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -252,16 +258,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Like&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Like&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,indexedAt,createdAt,actor,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,indexedAt,createdAt,actor,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Like(\$type: ${$type}, indexedAt: $indexedAt, createdAt: $createdAt, actor: $actor, \$unknown: ${$unknown})';
+    return 'Like(\$type: ${$type}, indexedAt: $indexedAt, createdAt: $createdAt, actor: $actor, \$unknown: ${$unknown})';
 }
 
 

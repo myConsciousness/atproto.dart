@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'draft_view.dart';
@@ -9,6 +9,7 @@ part of 'draft_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $DraftViewCopyWith<DraftView> get copyWith => _$DraftViewCopyWithImpl<DraftView>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DraftView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.draft, draft) || other.draft == draft)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as DraftView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DraftView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.draft, _this.draft) || other.draft == _this.draft)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,draft,createdAt,updatedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as DraftView;
+  return Object.hash(runtimeType,_this.$type,_this.id,_this.draft,_this.createdAt,_this.updatedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'DraftView(\$type: ${$type}, id: $id, draft: $draft, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
+  final _this = this as DraftView;
+  return 'DraftView(\$type: ${_this.$type}, id: ${_this.id}, draft: ${_this.draft}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$DraftViewCopyWithImpl<$Res>
 /// Create a copy of DraftView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = null,Object? draft = null,Object? createdAt = null,Object? updatedAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(DraftView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,draft: null == draft ? _self.draft : draft // ignore: cast_nullable_to_non_nullable
@@ -226,7 +232,7 @@ return $default(_that.$type,_that.id,_that.draft,_that.createdAt,_that.updatedAt
 
 @JsonSerializable(includeIfNull: false)
 class _DraftView implements DraftView {
-  const _DraftView({this.$type = 'app.bsky.draft.defs#draftView', required this.id, @DraftConverter() required this.draft, @JsonKey(toJson: iso8601) required this.createdAt, @JsonKey(toJson: iso8601) required this.updatedAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _DraftView({this.$type = 'app.bsky.draft.defs#draftView', required this.id, @DraftConverter() required this.draft, @JsonKey(toJson: iso8601) required this.createdAt, @JsonKey(toJson: iso8601) required this.updatedAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _DraftView.fromJson(Map<String, dynamic> json) => _$DraftViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -260,16 +266,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DraftView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.draft, draft) || other.draft == draft)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _DraftView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.draft, draft) || other.draft == draft)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,draft,createdAt,updatedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,id,draft,createdAt,updatedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'DraftView(\$type: ${$type}, id: $id, draft: $draft, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
+    return 'DraftView(\$type: ${$type}, id: $id, draft: $draft, createdAt: $createdAt, updatedAt: $updatedAt, \$unknown: ${$unknown})';
 }
 
 

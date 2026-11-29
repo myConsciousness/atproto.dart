@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $TempCheckSignupQueueOutputCopyWith<TempCheckSignupQueueOutput> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is TempCheckSignupQueueOutput&&(identical(other.activated, activated) || other.activated == activated)&&(identical(other.placeInQueue, placeInQueue) || other.placeInQueue == placeInQueue)&&(identical(other.estimatedTimeMs, estimatedTimeMs) || other.estimatedTimeMs == estimatedTimeMs)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as TempCheckSignupQueueOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TempCheckSignupQueueOutput&&(identical(other.activated, _this.activated) || other.activated == _this.activated)&&(identical(other.placeInQueue, _this.placeInQueue) || other.placeInQueue == _this.placeInQueue)&&(identical(other.estimatedTimeMs, _this.estimatedTimeMs) || other.estimatedTimeMs == _this.estimatedTimeMs)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,activated,placeInQueue,estimatedTimeMs,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as TempCheckSignupQueueOutput;
+  return Object.hash(runtimeType,_this.activated,_this.placeInQueue,_this.estimatedTimeMs,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'TempCheckSignupQueueOutput(activated: $activated, placeInQueue: $placeInQueue, estimatedTimeMs: $estimatedTimeMs, \$unknown: ${$unknown})';
+  final _this = this as TempCheckSignupQueueOutput;
+  return 'TempCheckSignupQueueOutput(activated: ${_this.activated}, placeInQueue: ${_this.placeInQueue}, estimatedTimeMs: ${_this.estimatedTimeMs}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$TempCheckSignupQueueOutputCopyWithImpl<$Res>
 /// Create a copy of TempCheckSignupQueueOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? activated = null,Object? placeInQueue = freezed,Object? estimatedTimeMs = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(TempCheckSignupQueueOutput(
 activated: null == activated ? _self.activated : activated // ignore: cast_nullable_to_non_nullable
 as bool,placeInQueue: freezed == placeInQueue ? _self.placeInQueue : placeInQueue // ignore: cast_nullable_to_non_nullable
 as int?,estimatedTimeMs: freezed == estimatedTimeMs ? _self.estimatedTimeMs : estimatedTimeMs // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.activated,_that.placeInQueue,_that.estimatedTimeMs,_that.$
 
 @JsonSerializable(includeIfNull: false)
 class _TempCheckSignupQueueOutput implements TempCheckSignupQueueOutput {
-  const _TempCheckSignupQueueOutput({required this.activated, this.placeInQueue, this.estimatedTimeMs, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _TempCheckSignupQueueOutput({required this.activated, this.placeInQueue, this.estimatedTimeMs,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _TempCheckSignupQueueOutput.fromJson(Map<String, dynamic> json) => _$TempCheckSignupQueueOutputFromJson(json);
 
 @override final  bool activated;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TempCheckSignupQueueOutput&&(identical(other.activated, activated) || other.activated == activated)&&(identical(other.placeInQueue, placeInQueue) || other.placeInQueue == placeInQueue)&&(identical(other.estimatedTimeMs, estimatedTimeMs) || other.estimatedTimeMs == estimatedTimeMs)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _TempCheckSignupQueueOutput&&(identical(other.activated, activated) || other.activated == activated)&&(identical(other.placeInQueue, placeInQueue) || other.placeInQueue == placeInQueue)&&(identical(other.estimatedTimeMs, estimatedTimeMs) || other.estimatedTimeMs == estimatedTimeMs)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,activated,placeInQueue,estimatedTimeMs,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,activated,placeInQueue,estimatedTimeMs,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'TempCheckSignupQueueOutput(activated: $activated, placeInQueue: $placeInQueue, estimatedTimeMs: $estimatedTimeMs, \$unknown: ${$unknown})';
+    return 'TempCheckSignupQueueOutput(activated: $activated, placeInQueue: $placeInQueue, estimatedTimeMs: $estimatedTimeMs, \$unknown: ${$unknown})';
 }
 
 

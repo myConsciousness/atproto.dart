@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_activity_item_view.dart';
@@ -9,6 +9,7 @@ part of 'union_activity_item_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UActivityItemView {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UActivityItemView&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UActivityItemView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UActivityItemView&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UActivityItemView;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UActivityItemView(data: $data)';
+  final _this = this as UActivityItemView;
+  return 'UActivityItemView(data: ${_this.data})';
 }
 
 
@@ -214,16 +220,18 @@ $UActivityItemViewEmbedExternalViewArticleCopyWith<UActivityItemViewEmbedExterna
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UActivityItemViewEmbedExternalViewArticle&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UActivityItemViewEmbedExternalViewArticle&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UActivityItemView.embedExternalViewArticle(data: $data)';
+    return 'UActivityItemView.embedExternalViewArticle(data: $data)';
 }
 
 
@@ -289,16 +297,18 @@ $UActivityItemViewEmbedExternalViewArticlePublicationCopyWith<UActivityItemViewE
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UActivityItemViewEmbedExternalViewArticlePublication&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UActivityItemViewEmbedExternalViewArticlePublication&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UActivityItemView.embedExternalViewArticlePublication(data: $data)';
+    return 'UActivityItemView.embedExternalViewArticlePublication(data: $data)';
 }
 
 
@@ -364,16 +374,18 @@ $UActivityItemViewEmbedExternalViewGalleryCopyWith<UActivityItemViewEmbedExterna
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UActivityItemViewEmbedExternalViewGallery&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UActivityItemViewEmbedExternalViewGallery&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UActivityItemView.embedExternalViewGallery(data: $data)';
+    return 'UActivityItemView.embedExternalViewGallery(data: $data)';
 }
 
 
@@ -439,16 +451,18 @@ $UActivityItemViewEmbedExternalViewLivestreamCopyWith<UActivityItemViewEmbedExte
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UActivityItemViewEmbedExternalViewLivestream&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UActivityItemViewEmbedExternalViewLivestream&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UActivityItemView.embedExternalViewLivestream(data: $data)';
+    return 'UActivityItemView.embedExternalViewLivestream(data: $data)';
 }
 
 
@@ -514,16 +528,18 @@ $UActivityItemViewPostViewCopyWith<UActivityItemViewPostView> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UActivityItemViewPostView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UActivityItemViewPostView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UActivityItemView.postView(data: $data)';
+    return 'UActivityItemView.postView(data: $data)';
 }
 
 
@@ -574,7 +590,7 @@ $PostViewCopyWith<$Res> get data {
 
 
 class UActivityItemViewUnknown extends UActivityItemView {
-  const UActivityItemViewUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UActivityItemViewUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -595,16 +611,18 @@ $UActivityItemViewUnknownCopyWith<UActivityItemViewUnknown> get copyWith => _$UA
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UActivityItemViewUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UActivityItemViewUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UActivityItemView.unknown(data: $data)';
+    return 'UActivityItemView.unknown(data: $data)';
 }
 
 

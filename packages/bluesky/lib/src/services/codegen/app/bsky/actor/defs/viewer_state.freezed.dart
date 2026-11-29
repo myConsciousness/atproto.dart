@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'viewer_state.dart';
@@ -9,6 +9,7 @@ part of 'viewer_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -33,16 +34,21 @@ $ViewerStateCopyWith<ViewerState> get copyWith => _$ViewerStateCopyWithImpl<View
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.muted, muted) || other.muted == muted)&&(identical(other.mutedOnlyReposts, mutedOnlyReposts) || other.mutedOnlyReposts == mutedOnlyReposts)&&(identical(other.mutedOnlyQuoteposts, mutedOnlyQuoteposts) || other.mutedOnlyQuoteposts == mutedOnlyQuoteposts)&&(identical(other.mutedByList, mutedByList) || other.mutedByList == mutedByList)&&(identical(other.blockedBy, blockedBy) || other.blockedBy == blockedBy)&&(identical(other.blocking, blocking) || other.blocking == blocking)&&(identical(other.blockingByList, blockingByList) || other.blockingByList == blockingByList)&&(identical(other.following, following) || other.following == following)&&(identical(other.followedBy, followedBy) || other.followedBy == followedBy)&&(identical(other.knownFollowers, knownFollowers) || other.knownFollowers == knownFollowers)&&(identical(other.activitySubscription, activitySubscription) || other.activitySubscription == activitySubscription)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ViewerState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ViewerState&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.muted, _this.muted) || other.muted == _this.muted)&&(identical(other.mutedOnlyReposts, _this.mutedOnlyReposts) || other.mutedOnlyReposts == _this.mutedOnlyReposts)&&(identical(other.mutedOnlyQuoteposts, _this.mutedOnlyQuoteposts) || other.mutedOnlyQuoteposts == _this.mutedOnlyQuoteposts)&&(identical(other.mutedByList, _this.mutedByList) || other.mutedByList == _this.mutedByList)&&(identical(other.blockedBy, _this.blockedBy) || other.blockedBy == _this.blockedBy)&&(identical(other.blocking, _this.blocking) || other.blocking == _this.blocking)&&(identical(other.blockingByList, _this.blockingByList) || other.blockingByList == _this.blockingByList)&&(identical(other.following, _this.following) || other.following == _this.following)&&(identical(other.followedBy, _this.followedBy) || other.followedBy == _this.followedBy)&&(identical(other.knownFollowers, _this.knownFollowers) || other.knownFollowers == _this.knownFollowers)&&(identical(other.activitySubscription, _this.activitySubscription) || other.activitySubscription == _this.activitySubscription)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,muted,mutedOnlyReposts,mutedOnlyQuoteposts,mutedByList,blockedBy,blocking,blockingByList,following,followedBy,knownFollowers,activitySubscription,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ViewerState;
+  return Object.hash(runtimeType,_this.$type,_this.muted,_this.mutedOnlyReposts,_this.mutedOnlyQuoteposts,_this.mutedByList,_this.blockedBy,_this.blocking,_this.blockingByList,_this.following,_this.followedBy,_this.knownFollowers,_this.activitySubscription,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ViewerState(\$type: ${$type}, muted: $muted, mutedOnlyReposts: $mutedOnlyReposts, mutedOnlyQuoteposts: $mutedOnlyQuoteposts, mutedByList: $mutedByList, blockedBy: $blockedBy, blocking: $blocking, blockingByList: $blockingByList, following: $following, followedBy: $followedBy, knownFollowers: $knownFollowers, activitySubscription: $activitySubscription, \$unknown: ${$unknown})';
+  final _this = this as ViewerState;
+  return 'ViewerState(\$type: ${_this.$type}, muted: ${_this.muted}, mutedOnlyReposts: ${_this.mutedOnlyReposts}, mutedOnlyQuoteposts: ${_this.mutedOnlyQuoteposts}, mutedByList: ${_this.mutedByList}, blockedBy: ${_this.blockedBy}, blocking: ${_this.blocking}, blockingByList: ${_this.blockingByList}, following: ${_this.following}, followedBy: ${_this.followedBy}, knownFollowers: ${_this.knownFollowers}, activitySubscription: ${_this.activitySubscription}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -71,7 +77,7 @@ class _$ViewerStateCopyWithImpl<$Res>
 /// Create a copy of ViewerState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? muted = freezed,Object? mutedOnlyReposts = freezed,Object? mutedOnlyQuoteposts = freezed,Object? mutedByList = freezed,Object? blockedBy = freezed,Object? blocking = freezed,Object? blockingByList = freezed,Object? following = freezed,Object? followedBy = freezed,Object? knownFollowers = freezed,Object? activitySubscription = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ViewerState(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,muted: freezed == muted ? _self.muted : muted // ignore: cast_nullable_to_non_nullable
 as bool?,mutedOnlyReposts: freezed == mutedOnlyReposts ? _self.mutedOnlyReposts : mutedOnlyReposts // ignore: cast_nullable_to_non_nullable
@@ -274,7 +280,7 @@ return $default(_that.$type,_that.muted,_that.mutedOnlyReposts,_that.mutedOnlyQu
 
 @JsonSerializable(includeIfNull: false)
 class _ViewerState implements ViewerState {
-  const _ViewerState({this.$type = 'app.bsky.actor.defs#viewerState', this.muted, this.mutedOnlyReposts, this.mutedOnlyQuoteposts, @ListViewBasicConverter() this.mutedByList, this.blockedBy, @AtUriConverter() this.blocking, @ListViewBasicConverter() this.blockingByList, @AtUriConverter() this.following, @AtUriConverter() this.followedBy, @KnownFollowersConverter() this.knownFollowers, @ActivitySubscriptionConverter() this.activitySubscription, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ViewerState({this.$type = 'app.bsky.actor.defs#viewerState', this.muted, this.mutedOnlyReposts, this.mutedOnlyQuoteposts, @ListViewBasicConverter() this.mutedByList, this.blockedBy, @AtUriConverter() this.blocking, @ListViewBasicConverter() this.blockingByList, @AtUriConverter() this.following, @AtUriConverter() this.followedBy, @KnownFollowersConverter() this.knownFollowers, @ActivitySubscriptionConverter() this.activitySubscription,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ViewerState.fromJson(Map<String, dynamic> json) => _$ViewerStateFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -317,16 +323,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.muted, muted) || other.muted == muted)&&(identical(other.mutedOnlyReposts, mutedOnlyReposts) || other.mutedOnlyReposts == mutedOnlyReposts)&&(identical(other.mutedOnlyQuoteposts, mutedOnlyQuoteposts) || other.mutedOnlyQuoteposts == mutedOnlyQuoteposts)&&(identical(other.mutedByList, mutedByList) || other.mutedByList == mutedByList)&&(identical(other.blockedBy, blockedBy) || other.blockedBy == blockedBy)&&(identical(other.blocking, blocking) || other.blocking == blocking)&&(identical(other.blockingByList, blockingByList) || other.blockingByList == blockingByList)&&(identical(other.following, following) || other.following == following)&&(identical(other.followedBy, followedBy) || other.followedBy == followedBy)&&(identical(other.knownFollowers, knownFollowers) || other.knownFollowers == knownFollowers)&&(identical(other.activitySubscription, activitySubscription) || other.activitySubscription == activitySubscription)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.muted, muted) || other.muted == muted)&&(identical(other.mutedOnlyReposts, mutedOnlyReposts) || other.mutedOnlyReposts == mutedOnlyReposts)&&(identical(other.mutedOnlyQuoteposts, mutedOnlyQuoteposts) || other.mutedOnlyQuoteposts == mutedOnlyQuoteposts)&&(identical(other.mutedByList, mutedByList) || other.mutedByList == mutedByList)&&(identical(other.blockedBy, blockedBy) || other.blockedBy == blockedBy)&&(identical(other.blocking, blocking) || other.blocking == blocking)&&(identical(other.blockingByList, blockingByList) || other.blockingByList == blockingByList)&&(identical(other.following, following) || other.following == following)&&(identical(other.followedBy, followedBy) || other.followedBy == followedBy)&&(identical(other.knownFollowers, knownFollowers) || other.knownFollowers == knownFollowers)&&(identical(other.activitySubscription, activitySubscription) || other.activitySubscription == activitySubscription)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,muted,mutedOnlyReposts,mutedOnlyQuoteposts,mutedByList,blockedBy,blocking,blockingByList,following,followedBy,knownFollowers,activitySubscription,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,muted,mutedOnlyReposts,mutedOnlyQuoteposts,mutedByList,blockedBy,blocking,blockingByList,following,followedBy,knownFollowers,activitySubscription,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ViewerState(\$type: ${$type}, muted: $muted, mutedOnlyReposts: $mutedOnlyReposts, mutedOnlyQuoteposts: $mutedOnlyQuoteposts, mutedByList: $mutedByList, blockedBy: $blockedBy, blocking: $blocking, blockingByList: $blockingByList, following: $following, followedBy: $followedBy, knownFollowers: $knownFollowers, activitySubscription: $activitySubscription, \$unknown: ${$unknown})';
+    return 'ViewerState(\$type: ${$type}, muted: $muted, mutedOnlyReposts: $mutedOnlyReposts, mutedOnlyQuoteposts: $mutedOnlyQuoteposts, mutedByList: $mutedByList, blockedBy: $blockedBy, blocking: $blocking, blockingByList: $blockingByList, following: $following, followedBy: $followedBy, knownFollowers: $knownFollowers, activitySubscription: $activitySubscription, \$unknown: ${$unknown})';
 }
 
 

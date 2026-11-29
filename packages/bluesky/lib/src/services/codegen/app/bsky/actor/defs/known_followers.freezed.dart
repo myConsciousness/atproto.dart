@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'known_followers.dart';
@@ -9,6 +9,7 @@ part of 'known_followers.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $KnownFollowersCopyWith<KnownFollowers> get copyWith => _$KnownFollowersCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is KnownFollowers&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.count, count) || other.count == count)&&const DeepCollectionEquality().equals(other.followers, followers)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as KnownFollowers;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is KnownFollowers&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.count, _this.count) || other.count == _this.count)&&const DeepCollectionEquality().equals(other.followers, _this.followers)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,count,const DeepCollectionEquality().hash(followers),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as KnownFollowers;
+  return Object.hash(runtimeType,_this.$type,_this.count,const DeepCollectionEquality().hash(_this.followers),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'KnownFollowers(\$type: ${$type}, count: $count, followers: $followers, \$unknown: ${$unknown})';
+  final _this = this as KnownFollowers;
+  return 'KnownFollowers(\$type: ${_this.$type}, count: ${_this.count}, followers: ${_this.followers}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$KnownFollowersCopyWithImpl<$Res>
 /// Create a copy of KnownFollowers
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? count = null,Object? followers = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(KnownFollowers(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,count: null == count ? _self.count : count // ignore: cast_nullable_to_non_nullable
 as int,followers: null == followers ? _self.followers : followers // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.count,_that.followers,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _KnownFollowers implements KnownFollowers {
-  const _KnownFollowers({this.$type = 'app.bsky.actor.defs#knownFollowers', required this.count, @ProfileViewBasicConverter() required final  List<ProfileViewBasic> followers, final  Map<String, dynamic>? $unknown}): _followers = followers,_$unknown = $unknown;
+  const _KnownFollowers({this.$type = 'app.bsky.actor.defs#knownFollowers', required this.count, @ProfileViewBasicConverter() required  List<ProfileViewBasic> followers,  Map<String, dynamic>? $unknown}): _followers = followers,_$unknown = $unknown;
   factory _KnownFollowers.fromJson(Map<String, dynamic> json) => _$KnownFollowersFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _KnownFollowers&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.count, count) || other.count == count)&&const DeepCollectionEquality().equals(other._followers, _followers)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _KnownFollowers&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.count, count) || other.count == count)&&const DeepCollectionEquality().equals(other.followers, _followers)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,count,const DeepCollectionEquality().hash(_followers),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,count,const DeepCollectionEquality().hash(_followers),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'KnownFollowers(\$type: ${$type}, count: $count, followers: $followers, \$unknown: ${$unknown})';
+    return 'KnownFollowers(\$type: ${$type}, count: $count, followers: $followers, \$unknown: ${$unknown})';
 }
 
 

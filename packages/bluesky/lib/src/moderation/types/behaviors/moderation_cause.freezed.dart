@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'moderation_cause.dart';
@@ -9,6 +9,7 @@ part of 'moderation_cause.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$ModerationCause {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationCause&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as ModerationCause;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationCause&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as ModerationCause;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'ModerationCause(data: $data)';
+  final _this = this as ModerationCause;
+  return 'ModerationCause(data: ${_this.data})';
 }
 
 
@@ -220,16 +226,18 @@ $UModerationCauseBlockingCopyWith<UModerationCauseBlocking> get copyWith => _$UM
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationCauseBlocking&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationCauseBlocking&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ModerationCause.blocking(data: $data)';
+    return 'ModerationCause.blocking(data: $data)';
 }
 
 
@@ -295,16 +303,18 @@ $UModerationCauseBlockedByCopyWith<UModerationCauseBlockedBy> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationCauseBlockedBy&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationCauseBlockedBy&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ModerationCause.blockedBy(data: $data)';
+    return 'ModerationCause.blockedBy(data: $data)';
 }
 
 
@@ -370,16 +380,18 @@ $UModerationCauseBlockOtherCopyWith<UModerationCauseBlockOther> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationCauseBlockOther&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationCauseBlockOther&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ModerationCause.blockOther(data: $data)';
+    return 'ModerationCause.blockOther(data: $data)';
 }
 
 
@@ -445,16 +457,18 @@ $UModerationCauseLabelCopyWith<UModerationCauseLabel> get copyWith => _$UModerat
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationCauseLabel&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationCauseLabel&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ModerationCause.label(data: $data)';
+    return 'ModerationCause.label(data: $data)';
 }
 
 
@@ -520,16 +534,18 @@ $UModerationCauseMutedCopyWith<UModerationCauseMuted> get copyWith => _$UModerat
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationCauseMuted&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationCauseMuted&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ModerationCause.muted(data: $data)';
+    return 'ModerationCause.muted(data: $data)';
 }
 
 
@@ -595,16 +611,18 @@ $UModerationCauseMuteWordCopyWith<UModerationCauseMuteWord> get copyWith => _$UM
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationCauseMuteWord&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationCauseMuteWord&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ModerationCause.muteWord(data: $data)';
+    return 'ModerationCause.muteWord(data: $data)';
 }
 
 
@@ -670,16 +688,18 @@ $UModerationCauseHiddenCopyWith<UModerationCauseHidden> get copyWith => _$UModer
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationCauseHidden&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationCauseHidden&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ModerationCause.hidden(data: $data)';
+    return 'ModerationCause.hidden(data: $data)';
 }
 
 

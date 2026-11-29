@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'timeline_item.dart';
@@ -9,6 +9,7 @@ part of 'timeline_item.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $TimelineItemCopyWith<TimelineItem> get copyWith => _$TimelineItemCopyWithImpl<T
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is TimelineItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.day, day) || other.day == day)&&const DeepCollectionEquality().equals(other.summary, summary)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as TimelineItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TimelineItem&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.day, _this.day) || other.day == _this.day)&&const DeepCollectionEquality().equals(other.summary, _this.summary)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,day,const DeepCollectionEquality().hash(summary),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as TimelineItem;
+  return Object.hash(runtimeType,_this.$type,_this.day,const DeepCollectionEquality().hash(_this.summary),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'TimelineItem(\$type: ${$type}, day: $day, summary: $summary, \$unknown: ${$unknown})';
+  final _this = this as TimelineItem;
+  return 'TimelineItem(\$type: ${_this.$type}, day: ${_this.day}, summary: ${_this.summary}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$TimelineItemCopyWithImpl<$Res>
 /// Create a copy of TimelineItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? day = null,Object? summary = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(TimelineItem(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,day: null == day ? _self.day : day // ignore: cast_nullable_to_non_nullable
 as String,summary: null == summary ? _self.summary : summary // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.day,_that.summary,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _TimelineItem implements TimelineItem {
-  const _TimelineItem({this.$type = 'tools.ozone.moderation.getAccountTimeline#timelineItem', required this.day, @TimelineItemSummaryConverter() required final  List<TimelineItemSummary> summary, final  Map<String, dynamic>? $unknown}): _summary = summary,_$unknown = $unknown;
+  const _TimelineItem({this.$type = 'tools.ozone.moderation.getAccountTimeline#timelineItem', required this.day, @TimelineItemSummaryConverter() required  List<TimelineItemSummary> summary,  Map<String, dynamic>? $unknown}): _summary = summary,_$unknown = $unknown;
   factory _TimelineItem.fromJson(Map<String, dynamic> json) => _$TimelineItemFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TimelineItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.day, day) || other.day == day)&&const DeepCollectionEquality().equals(other._summary, _summary)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _TimelineItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.day, day) || other.day == day)&&const DeepCollectionEquality().equals(other.summary, _summary)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,day,const DeepCollectionEquality().hash(_summary),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,day,const DeepCollectionEquality().hash(_summary),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'TimelineItem(\$type: ${$type}, day: $day, summary: $summary, \$unknown: ${$unknown})';
+    return 'TimelineItem(\$type: ${$type}, day: $day, summary: $summary, \$unknown: ${$unknown})';
 }
 
 

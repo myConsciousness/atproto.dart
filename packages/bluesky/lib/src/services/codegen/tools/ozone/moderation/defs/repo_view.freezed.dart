@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'repo_view.dart';
@@ -9,6 +9,7 @@ part of 'repo_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $RepoViewCopyWith<RepoView> get copyWith => _$RepoViewCopyWithImpl<RepoView>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepoView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.email, email) || other.email == email)&&const DeepCollectionEquality().equals(other.relatedRecords, relatedRecords)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.moderation, moderation) || other.moderation == moderation)&&(identical(other.invitedBy, invitedBy) || other.invitedBy == invitedBy)&&(identical(other.invitesDisabled, invitesDisabled) || other.invitesDisabled == invitesDisabled)&&(identical(other.inviteNote, inviteNote) || other.inviteNote == inviteNote)&&(identical(other.deactivatedAt, deactivatedAt) || other.deactivatedAt == deactivatedAt)&&const DeepCollectionEquality().equals(other.threatSignatures, threatSignatures)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as RepoView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepoView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.handle, _this.handle) || other.handle == _this.handle)&&(identical(other.email, _this.email) || other.email == _this.email)&&const DeepCollectionEquality().equals(other.relatedRecords, _this.relatedRecords)&&(identical(other.indexedAt, _this.indexedAt) || other.indexedAt == _this.indexedAt)&&(identical(other.moderation, _this.moderation) || other.moderation == _this.moderation)&&(identical(other.invitedBy, _this.invitedBy) || other.invitedBy == _this.invitedBy)&&(identical(other.invitesDisabled, _this.invitesDisabled) || other.invitesDisabled == _this.invitesDisabled)&&(identical(other.inviteNote, _this.inviteNote) || other.inviteNote == _this.inviteNote)&&(identical(other.deactivatedAt, _this.deactivatedAt) || other.deactivatedAt == _this.deactivatedAt)&&const DeepCollectionEquality().equals(other.threatSignatures, _this.threatSignatures)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,did,handle,email,const DeepCollectionEquality().hash(relatedRecords),indexedAt,moderation,invitedBy,invitesDisabled,inviteNote,deactivatedAt,const DeepCollectionEquality().hash(threatSignatures),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as RepoView;
+  return Object.hash(runtimeType,_this.$type,_this.did,_this.handle,_this.email,const DeepCollectionEquality().hash(_this.relatedRecords),_this.indexedAt,_this.moderation,_this.invitedBy,_this.invitesDisabled,_this.inviteNote,_this.deactivatedAt,const DeepCollectionEquality().hash(_this.threatSignatures),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'RepoView(\$type: ${$type}, did: $did, handle: $handle, email: $email, relatedRecords: $relatedRecords, indexedAt: $indexedAt, moderation: $moderation, invitedBy: $invitedBy, invitesDisabled: $invitesDisabled, inviteNote: $inviteNote, deactivatedAt: $deactivatedAt, threatSignatures: $threatSignatures, \$unknown: ${$unknown})';
+  final _this = this as RepoView;
+  return 'RepoView(\$type: ${_this.$type}, did: ${_this.did}, handle: ${_this.handle}, email: ${_this.email}, relatedRecords: ${_this.relatedRecords}, indexedAt: ${_this.indexedAt}, moderation: ${_this.moderation}, invitedBy: ${_this.invitedBy}, invitesDisabled: ${_this.invitesDisabled}, inviteNote: ${_this.inviteNote}, deactivatedAt: ${_this.deactivatedAt}, threatSignatures: ${_this.threatSignatures}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$RepoViewCopyWithImpl<$Res>
 /// Create a copy of RepoView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? did = null,Object? handle = null,Object? email = freezed,Object? relatedRecords = null,Object? indexedAt = null,Object? moderation = null,Object? invitedBy = freezed,Object? invitesDisabled = freezed,Object? inviteNote = freezed,Object? deactivatedAt = freezed,Object? threatSignatures = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(RepoView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
 as String,handle: null == handle ? _self.handle : handle // ignore: cast_nullable_to_non_nullable
@@ -242,7 +248,7 @@ return $default(_that.$type,_that.did,_that.handle,_that.email,_that.relatedReco
 
 @JsonSerializable(includeIfNull: false)
 class _RepoView implements RepoView {
-  const _RepoView({this.$type = 'tools.ozone.moderation.defs#repoView', required this.did, required this.handle, this.email, required final  List<Map<String, dynamic>> relatedRecords, @JsonKey(toJson: iso8601) required this.indexedAt, @ModerationConverter() required this.moderation, @InviteCodeConverter() this.invitedBy, this.invitesDisabled, this.inviteNote, @JsonKey(toJson: iso8601) this.deactivatedAt, @ThreatSignatureConverter() final  List<ThreatSignature>? threatSignatures, final  Map<String, dynamic>? $unknown}): _relatedRecords = relatedRecords,_threatSignatures = threatSignatures,_$unknown = $unknown;
+  const _RepoView({this.$type = 'tools.ozone.moderation.defs#repoView', required this.did, required this.handle, this.email, required  List<Map<String, dynamic>> relatedRecords, @JsonKey(toJson: iso8601) required this.indexedAt, @ModerationConverter() required this.moderation, @InviteCodeConverter() this.invitedBy, this.invitesDisabled, this.inviteNote, @JsonKey(toJson: iso8601) this.deactivatedAt, @ThreatSignatureConverter()  List<ThreatSignature>? threatSignatures,  Map<String, dynamic>? $unknown}): _relatedRecords = relatedRecords,_threatSignatures = threatSignatures,_$unknown = $unknown;
   factory _RepoView.fromJson(Map<String, dynamic> json) => _$RepoViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -294,16 +300,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepoView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.email, email) || other.email == email)&&const DeepCollectionEquality().equals(other._relatedRecords, _relatedRecords)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.moderation, moderation) || other.moderation == moderation)&&(identical(other.invitedBy, invitedBy) || other.invitedBy == invitedBy)&&(identical(other.invitesDisabled, invitesDisabled) || other.invitesDisabled == invitesDisabled)&&(identical(other.inviteNote, inviteNote) || other.inviteNote == inviteNote)&&(identical(other.deactivatedAt, deactivatedAt) || other.deactivatedAt == deactivatedAt)&&const DeepCollectionEquality().equals(other._threatSignatures, _threatSignatures)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepoView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.email, email) || other.email == email)&&const DeepCollectionEquality().equals(other.relatedRecords, _relatedRecords)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.moderation, moderation) || other.moderation == moderation)&&(identical(other.invitedBy, invitedBy) || other.invitedBy == invitedBy)&&(identical(other.invitesDisabled, invitesDisabled) || other.invitesDisabled == invitesDisabled)&&(identical(other.inviteNote, inviteNote) || other.inviteNote == inviteNote)&&(identical(other.deactivatedAt, deactivatedAt) || other.deactivatedAt == deactivatedAt)&&const DeepCollectionEquality().equals(other.threatSignatures, _threatSignatures)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,did,handle,email,const DeepCollectionEquality().hash(_relatedRecords),indexedAt,moderation,invitedBy,invitesDisabled,inviteNote,deactivatedAt,const DeepCollectionEquality().hash(_threatSignatures),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,did,handle,email,const DeepCollectionEquality().hash(_relatedRecords),indexedAt,moderation,invitedBy,invitesDisabled,inviteNote,deactivatedAt,const DeepCollectionEquality().hash(_threatSignatures),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'RepoView(\$type: ${$type}, did: $did, handle: $handle, email: $email, relatedRecords: $relatedRecords, indexedAt: $indexedAt, moderation: $moderation, invitedBy: $invitedBy, invitesDisabled: $invitesDisabled, inviteNote: $inviteNote, deactivatedAt: $deactivatedAt, threatSignatures: $threatSignatures, \$unknown: ${$unknown})';
+    return 'RepoView(\$type: ${$type}, did: $did, handle: $handle, email: $email, relatedRecords: $relatedRecords, indexedAt: $indexedAt, moderation: $moderation, invitedBy: $invitedBy, invitesDisabled: $invitesDisabled, inviteNote: $inviteNote, deactivatedAt: $deactivatedAt, threatSignatures: $threatSignatures, \$unknown: ${$unknown})';
 }
 
 

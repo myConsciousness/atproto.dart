@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'blocked_post.dart';
@@ -9,6 +9,7 @@ part of 'blocked_post.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $BlockedPostCopyWith<BlockedPost> get copyWith => _$BlockedPostCopyWithImpl<Bloc
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BlockedPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.blocked, blocked) || other.blocked == blocked)&&(identical(other.author, author) || other.author == author)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as BlockedPost;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is BlockedPost&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.blocked, _this.blocked) || other.blocked == _this.blocked)&&(identical(other.author, _this.author) || other.author == _this.author)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,blocked,author,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as BlockedPost;
+  return Object.hash(runtimeType,_this.$type,_this.uri,_this.blocked,_this.author,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'BlockedPost(\$type: ${$type}, uri: $uri, blocked: $blocked, author: $author, \$unknown: ${$unknown})';
+  final _this = this as BlockedPost;
+  return 'BlockedPost(\$type: ${_this.$type}, uri: ${_this.uri}, blocked: ${_this.blocked}, author: ${_this.author}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$BlockedPostCopyWithImpl<$Res>
 /// Create a copy of BlockedPost
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = null,Object? blocked = null,Object? author = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(BlockedPost(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as AtUri,blocked: null == blocked ? _self.blocked : blocked // ignore: cast_nullable_to_non_nullable
@@ -222,7 +228,7 @@ return $default(_that.$type,_that.uri,_that.blocked,_that.author,_that.$unknown)
 
 @JsonSerializable(includeIfNull: false)
 class _BlockedPost implements BlockedPost {
-  const _BlockedPost({this.$type = 'app.bsky.feed.defs#blockedPost', @AtUriConverter() required this.uri, required this.blocked, @BlockedAuthorConverter() required this.author, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _BlockedPost({this.$type = 'app.bsky.feed.defs#blockedPost', @AtUriConverter() required this.uri, required this.blocked, @BlockedAuthorConverter() required this.author,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _BlockedPost.fromJson(Map<String, dynamic> json) => _$BlockedPostFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -252,16 +258,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _BlockedPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.blocked, blocked) || other.blocked == blocked)&&(identical(other.author, author) || other.author == author)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _BlockedPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.blocked, blocked) || other.blocked == blocked)&&(identical(other.author, author) || other.author == author)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,blocked,author,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,uri,blocked,author,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'BlockedPost(\$type: ${$type}, uri: $uri, blocked: $blocked, author: $author, \$unknown: ${$unknown})';
+    return 'BlockedPost(\$type: ${$type}, uri: $uri, blocked: $blocked, author: $author, \$unknown: ${$unknown})';
 }
 
 

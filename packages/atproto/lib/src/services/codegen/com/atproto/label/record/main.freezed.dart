@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -33,16 +34,21 @@ $LabelRecordRecordCopyWith<LabelRecordRecord> get copyWith => _$LabelRecordRecor
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LabelRecordRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.val, val) || other.val == val)&&(identical(other.cts, cts) || other.cts == cts)&&(identical(other.exp, exp) || other.exp == exp)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as LabelRecordRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LabelRecordRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.val, _this.val) || other.val == _this.val)&&(identical(other.cts, _this.cts) || other.cts == _this.cts)&&(identical(other.exp, _this.exp) || other.exp == _this.exp)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,val,cts,exp,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as LabelRecordRecord;
+  return Object.hash(runtimeType,_this.$type,_this.uri,_this.cid,_this.val,_this.cts,_this.exp,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'LabelRecordRecord(\$type: ${$type}, uri: $uri, cid: $cid, val: $val, cts: $cts, exp: $exp, \$unknown: ${$unknown})';
+  final _this = this as LabelRecordRecord;
+  return 'LabelRecordRecord(\$type: ${_this.$type}, uri: ${_this.uri}, cid: ${_this.cid}, val: ${_this.val}, cts: ${_this.cts}, exp: ${_this.exp}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -71,7 +77,7 @@ class _$LabelRecordRecordCopyWithImpl<$Res>
 /// Create a copy of LabelRecordRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = null,Object? cid = freezed,Object? val = null,Object? cts = null,Object? exp = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LabelRecordRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as String,cid: freezed == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
@@ -220,7 +226,7 @@ return $default(_that.$type,_that.uri,_that.cid,_that.val,_that.cts,_that.exp,_t
 
 @JsonSerializable(includeIfNull: false)
 class _LabelRecordRecord implements LabelRecordRecord {
-  const _LabelRecordRecord({this.$type = 'com.atproto.label.record', required this.uri, this.cid, required this.val, @JsonKey(toJson: iso8601) required this.cts, @JsonKey(toJson: iso8601) this.exp, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _LabelRecordRecord({this.$type = 'com.atproto.label.record', required this.uri, this.cid, required this.val, @JsonKey(toJson: iso8601) required this.cts, @JsonKey(toJson: iso8601) this.exp,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _LabelRecordRecord.fromJson(Map<String, dynamic> json) => _$LabelRecordRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -257,16 +263,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LabelRecordRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.val, val) || other.val == val)&&(identical(other.cts, cts) || other.cts == cts)&&(identical(other.exp, exp) || other.exp == exp)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LabelRecordRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.val, val) || other.val == val)&&(identical(other.cts, cts) || other.cts == cts)&&(identical(other.exp, exp) || other.exp == exp)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,val,cts,exp,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,uri,cid,val,cts,exp,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'LabelRecordRecord(\$type: ${$type}, uri: $uri, cid: $cid, val: $val, cts: $cts, exp: $exp, \$unknown: ${$unknown})';
+    return 'LabelRecordRecord(\$type: ${$type}, uri: $uri, cid: $cid, val: $val, cts: $cts, exp: $exp, \$unknown: ${$unknown})';
 }
 
 

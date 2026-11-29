@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_xrpc_subscription.dart';
@@ -9,6 +9,7 @@ part of 'lex_xrpc_subscription.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LexXrpcSubscriptionCopyWith<LexXrpcSubscription> get copyWith => _$LexXrpcSubsc
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexXrpcSubscription&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.parameters, parameters) || other.parameters == parameters)&&(identical(other.message, message) || other.message == message)&&const DeepCollectionEquality().equals(other.infos, infos)&&const DeepCollectionEquality().equals(other.errors, errors));
+  final _this = this as LexXrpcSubscription;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexXrpcSubscription&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.parameters, _this.parameters) || other.parameters == _this.parameters)&&(identical(other.message, _this.message) || other.message == _this.message)&&const DeepCollectionEquality().equals(other.infos, _this.infos)&&const DeepCollectionEquality().equals(other.errors, _this.errors));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,parameters,message,const DeepCollectionEquality().hash(infos),const DeepCollectionEquality().hash(errors));
+int get hashCode {
+  final _this = this as LexXrpcSubscription;
+  return Object.hash(runtimeType,_this.type,_this.description,_this.parameters,_this.message,const DeepCollectionEquality().hash(_this.infos),const DeepCollectionEquality().hash(_this.errors));
+}
 
 @override
 String toString() {
-  return 'LexXrpcSubscription(type: $type, description: $description, parameters: $parameters, message: $message, infos: $infos, errors: $errors)';
+  final _this = this as LexXrpcSubscription;
+  return 'LexXrpcSubscription(type: ${_this.type}, description: ${_this.description}, parameters: ${_this.parameters}, message: ${_this.message}, infos: ${_this.infos}, errors: ${_this.errors})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LexXrpcSubscriptionCopyWithImpl<$Res>
 /// Create a copy of LexXrpcSubscription
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? type = null,Object? description = freezed,Object? parameters = freezed,Object? message = freezed,Object? infos = freezed,Object? errors = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LexXrpcSubscription(
 type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as String,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String?,parameters: freezed == parameters ? _self.parameters : parameters // ignore: cast_nullable_to_non_nullable
@@ -238,7 +244,7 @@ return $default(_that.type,_that.description,_that.parameters,_that.message,_tha
 
 @JsonSerializable(includeIfNull: false)
 class _LexXrpcSubscription implements LexXrpcSubscription {
-  const _LexXrpcSubscription({this.type = 'subscription', this.description, this.parameters, this.message, final  List<LexXrpcError>? infos, final  List<LexXrpcError>? errors}): _infos = infos,_errors = errors;
+  const _LexXrpcSubscription({this.type = 'subscription', this.description, this.parameters, this.message,  List<LexXrpcError>? infos,  List<LexXrpcError>? errors}): _infos = infos,_errors = errors;
   factory _LexXrpcSubscription.fromJson(Map<String, dynamic> json) => _$LexXrpcSubscriptionFromJson(json);
 
 @override@JsonKey() final  String type;
@@ -277,16 +283,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexXrpcSubscription&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.parameters, parameters) || other.parameters == parameters)&&(identical(other.message, message) || other.message == message)&&const DeepCollectionEquality().equals(other._infos, _infos)&&const DeepCollectionEquality().equals(other._errors, _errors));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexXrpcSubscription&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&(identical(other.parameters, parameters) || other.parameters == parameters)&&(identical(other.message, message) || other.message == message)&&const DeepCollectionEquality().equals(other.infos, _infos)&&const DeepCollectionEquality().equals(other.errors, _errors));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,parameters,message,const DeepCollectionEquality().hash(_infos),const DeepCollectionEquality().hash(_errors));
+int get hashCode {
+    return Object.hash(runtimeType,type,description,parameters,message,const DeepCollectionEquality().hash(_infos),const DeepCollectionEquality().hash(_errors));
+}
 
 @override
 String toString() {
-  return 'LexXrpcSubscription(type: $type, description: $description, parameters: $parameters, message: $message, infos: $infos, errors: $errors)';
+    return 'LexXrpcSubscription(type: $type, description: $description, parameters: $parameters, message: $message, infos: $infos, errors: $errors)';
 }
 
 

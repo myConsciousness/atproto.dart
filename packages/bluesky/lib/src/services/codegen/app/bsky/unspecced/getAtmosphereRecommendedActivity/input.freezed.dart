@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $UnspeccedGetAtmosphereRecommendedActivityInputCopyWith<UnspeccedGetAtmosphereRe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedGetAtmosphereRecommendedActivityInput&&(identical(other.limit, limit) || other.limit == limit)&&const DeepCollectionEquality().equals(other.langs, langs)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as UnspeccedGetAtmosphereRecommendedActivityInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedGetAtmosphereRecommendedActivityInput&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&const DeepCollectionEquality().equals(other.langs, _this.langs)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,limit,const DeepCollectionEquality().hash(langs),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as UnspeccedGetAtmosphereRecommendedActivityInput;
+  return Object.hash(runtimeType,_this.limit,const DeepCollectionEquality().hash(_this.langs),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedGetAtmosphereRecommendedActivityInput(limit: $limit, langs: $langs, \$unknown: ${$unknown})';
+  final _this = this as UnspeccedGetAtmosphereRecommendedActivityInput;
+  return 'UnspeccedGetAtmosphereRecommendedActivityInput(limit: ${_this.limit}, langs: ${_this.langs}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$UnspeccedGetAtmosphereRecommendedActivityInputCopyWithImpl<$Res>
 /// Create a copy of UnspeccedGetAtmosphereRecommendedActivityInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? limit = null,Object? langs = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UnspeccedGetAtmosphereRecommendedActivityInput(
 limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
 as int,langs: freezed == langs ? _self.langs : langs // ignore: cast_nullable_to_non_nullable
 as List<String>?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.limit,_that.langs,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _UnspeccedGetAtmosphereRecommendedActivityInput implements UnspeccedGetAtmosphereRecommendedActivityInput {
-  const _UnspeccedGetAtmosphereRecommendedActivityInput({this.limit = 25, final  List<String>? langs, final  Map<String, dynamic>? $unknown}): _langs = langs,_$unknown = $unknown;
+  const _UnspeccedGetAtmosphereRecommendedActivityInput({this.limit = 25,  List<String>? langs,  Map<String, dynamic>? $unknown}): _langs = langs,_$unknown = $unknown;
   factory _UnspeccedGetAtmosphereRecommendedActivityInput.fromJson(Map<String, dynamic> json) => _$UnspeccedGetAtmosphereRecommendedActivityInputFromJson(json);
 
 @override@JsonKey() final  int limit;
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedGetAtmosphereRecommendedActivityInput&&(identical(other.limit, limit) || other.limit == limit)&&const DeepCollectionEquality().equals(other._langs, _langs)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedGetAtmosphereRecommendedActivityInput&&(identical(other.limit, limit) || other.limit == limit)&&const DeepCollectionEquality().equals(other.langs, _langs)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,limit,const DeepCollectionEquality().hash(_langs),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,limit,const DeepCollectionEquality().hash(_langs),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedGetAtmosphereRecommendedActivityInput(limit: $limit, langs: $langs, \$unknown: ${$unknown})';
+    return 'UnspeccedGetAtmosphereRecommendedActivityInput(limit: $limit, langs: $langs, \$unknown: ${$unknown})';
 }
 
 

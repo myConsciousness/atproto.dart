@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'bsky_app_progress_guide.dart';
@@ -9,6 +9,7 @@ part of 'bsky_app_progress_guide.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $BskyAppProgressGuideCopyWith<BskyAppProgressGuide> get copyWith => _$BskyAppPro
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BskyAppProgressGuide&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.guide, guide) || other.guide == guide)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as BskyAppProgressGuide;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is BskyAppProgressGuide&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.guide, _this.guide) || other.guide == _this.guide)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,guide,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as BskyAppProgressGuide;
+  return Object.hash(runtimeType,_this.$type,_this.guide,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'BskyAppProgressGuide(\$type: ${$type}, guide: $guide, \$unknown: ${$unknown})';
+  final _this = this as BskyAppProgressGuide;
+  return 'BskyAppProgressGuide(\$type: ${_this.$type}, guide: ${_this.guide}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$BskyAppProgressGuideCopyWithImpl<$Res>
 /// Create a copy of BskyAppProgressGuide
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? guide = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(BskyAppProgressGuide(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,guide: null == guide ? _self.guide : guide // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.$type,_that.guide,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _BskyAppProgressGuide implements BskyAppProgressGuide {
-  const _BskyAppProgressGuide({this.$type = 'app.bsky.actor.defs#bskyAppProgressGuide', required this.guide, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _BskyAppProgressGuide({this.$type = 'app.bsky.actor.defs#bskyAppProgressGuide', required this.guide,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _BskyAppProgressGuide.fromJson(Map<String, dynamic> json) => _$BskyAppProgressGuideFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -239,16 +245,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _BskyAppProgressGuide&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.guide, guide) || other.guide == guide)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _BskyAppProgressGuide&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.guide, guide) || other.guide == guide)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,guide,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,guide,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'BskyAppProgressGuide(\$type: ${$type}, guide: $guide, \$unknown: ${$unknown})';
+    return 'BskyAppProgressGuide(\$type: ${$type}, guide: $guide, \$unknown: ${$unknown})';
 }
 
 

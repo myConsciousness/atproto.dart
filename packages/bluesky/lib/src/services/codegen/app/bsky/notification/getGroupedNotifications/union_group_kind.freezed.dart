@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_group_kind.dart';
@@ -9,6 +9,7 @@ part of 'union_group_kind.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UGroupKind {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKind&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UGroupKind;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKind&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UGroupKind;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UGroupKind(data: $data)';
+  final _this = this as UGroupKind;
+  return 'UGroupKind(data: ${_this.data})';
 }
 
 
@@ -298,16 +304,18 @@ $UGroupKindLikeGroupCopyWith<UGroupKindLikeGroup> get copyWith => _$UGroupKindLi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindLikeGroup&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindLikeGroup&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.likeGroup(data: $data)';
+    return 'UGroupKind.likeGroup(data: $data)';
 }
 
 
@@ -373,16 +381,18 @@ $UGroupKindMultiPostLikeGroupCopyWith<UGroupKindMultiPostLikeGroup> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindMultiPostLikeGroup&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindMultiPostLikeGroup&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.multiPostLikeGroup(data: $data)';
+    return 'UGroupKind.multiPostLikeGroup(data: $data)';
 }
 
 
@@ -448,16 +458,18 @@ $UGroupKindMultiPostRepostGroupCopyWith<UGroupKindMultiPostRepostGroup> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindMultiPostRepostGroup&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindMultiPostRepostGroup&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.multiPostRepostGroup(data: $data)';
+    return 'UGroupKind.multiPostRepostGroup(data: $data)';
 }
 
 
@@ -523,16 +535,18 @@ $UGroupKindMultiPostLikeViaRepostGroupCopyWith<UGroupKindMultiPostLikeViaRepostG
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindMultiPostLikeViaRepostGroup&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindMultiPostLikeViaRepostGroup&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.multiPostLikeViaRepostGroup(data: $data)';
+    return 'UGroupKind.multiPostLikeViaRepostGroup(data: $data)';
 }
 
 
@@ -598,16 +612,18 @@ $UGroupKindMultiPostRepostViaRepostGroupCopyWith<UGroupKindMultiPostRepostViaRep
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindMultiPostRepostViaRepostGroup&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindMultiPostRepostViaRepostGroup&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.multiPostRepostViaRepostGroup(data: $data)';
+    return 'UGroupKind.multiPostRepostViaRepostGroup(data: $data)';
 }
 
 
@@ -673,16 +689,18 @@ $UGroupKindRepostGroupCopyWith<UGroupKindRepostGroup> get copyWith => _$UGroupKi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindRepostGroup&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindRepostGroup&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.repostGroup(data: $data)';
+    return 'UGroupKind.repostGroup(data: $data)';
 }
 
 
@@ -748,16 +766,18 @@ $UGroupKindLikeViaRepostGroupCopyWith<UGroupKindLikeViaRepostGroup> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindLikeViaRepostGroup&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindLikeViaRepostGroup&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.likeViaRepostGroup(data: $data)';
+    return 'UGroupKind.likeViaRepostGroup(data: $data)';
 }
 
 
@@ -823,16 +843,18 @@ $UGroupKindRepostViaRepostGroupCopyWith<UGroupKindRepostViaRepostGroup> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindRepostViaRepostGroup&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindRepostViaRepostGroup&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.repostViaRepostGroup(data: $data)';
+    return 'UGroupKind.repostViaRepostGroup(data: $data)';
 }
 
 
@@ -898,16 +920,18 @@ $UGroupKindFollowGroupCopyWith<UGroupKindFollowGroup> get copyWith => _$UGroupKi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindFollowGroup&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindFollowGroup&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.followGroup(data: $data)';
+    return 'UGroupKind.followGroup(data: $data)';
 }
 
 
@@ -973,16 +997,18 @@ $UGroupKindSubscribedPostGroupCopyWith<UGroupKindSubscribedPostGroup> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindSubscribedPostGroup&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindSubscribedPostGroup&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.subscribedPostGroup(data: $data)';
+    return 'UGroupKind.subscribedPostGroup(data: $data)';
 }
 
 
@@ -1048,16 +1074,18 @@ $UGroupKindGeneratorLikeGroupCopyWith<UGroupKindGeneratorLikeGroup> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindGeneratorLikeGroup&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindGeneratorLikeGroup&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.generatorLikeGroup(data: $data)';
+    return 'UGroupKind.generatorLikeGroup(data: $data)';
 }
 
 
@@ -1123,16 +1151,18 @@ $UGroupKindReplyNotificationCopyWith<UGroupKindReplyNotification> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindReplyNotification&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindReplyNotification&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.replyNotification(data: $data)';
+    return 'UGroupKind.replyNotification(data: $data)';
 }
 
 
@@ -1198,16 +1228,18 @@ $UGroupKindQuoteNotificationCopyWith<UGroupKindQuoteNotification> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindQuoteNotification&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindQuoteNotification&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.quoteNotification(data: $data)';
+    return 'UGroupKind.quoteNotification(data: $data)';
 }
 
 
@@ -1273,16 +1305,18 @@ $UGroupKindMentionNotificationCopyWith<UGroupKindMentionNotification> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindMentionNotification&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindMentionNotification&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.mentionNotification(data: $data)';
+    return 'UGroupKind.mentionNotification(data: $data)';
 }
 
 
@@ -1348,16 +1382,18 @@ $UGroupKindFollowBackNotificationCopyWith<UGroupKindFollowBackNotification> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindFollowBackNotification&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindFollowBackNotification&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.followBackNotification(data: $data)';
+    return 'UGroupKind.followBackNotification(data: $data)';
 }
 
 
@@ -1423,16 +1459,18 @@ $UGroupKindVerifiedNotificationCopyWith<UGroupKindVerifiedNotification> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindVerifiedNotification&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindVerifiedNotification&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.verifiedNotification(data: $data)';
+    return 'UGroupKind.verifiedNotification(data: $data)';
 }
 
 
@@ -1498,16 +1536,18 @@ $UGroupKindUnverifiedNotificationCopyWith<UGroupKindUnverifiedNotification> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindUnverifiedNotification&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindUnverifiedNotification&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.unverifiedNotification(data: $data)';
+    return 'UGroupKind.unverifiedNotification(data: $data)';
 }
 
 
@@ -1573,16 +1613,18 @@ $UGroupKindStarterPackJoinedNotificationCopyWith<UGroupKindStarterPackJoinedNoti
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindStarterPackJoinedNotification&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindStarterPackJoinedNotification&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.starterPackJoinedNotification(data: $data)';
+    return 'UGroupKind.starterPackJoinedNotification(data: $data)';
 }
 
 
@@ -1648,16 +1690,18 @@ $UGroupKindContactMatchNotificationCopyWith<UGroupKindContactMatchNotification> 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindContactMatchNotification&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindContactMatchNotification&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UGroupKind.contactMatchNotification(data: $data)';
+    return 'UGroupKind.contactMatchNotification(data: $data)';
 }
 
 
@@ -1708,7 +1752,7 @@ $ContactMatchNotificationCopyWith<$Res> get data {
 
 
 class UGroupKindUnknown extends UGroupKind {
-  const UGroupKindUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UGroupKindUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -1729,16 +1773,18 @@ $UGroupKindUnknownCopyWith<UGroupKindUnknown> get copyWith => _$UGroupKindUnknow
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UGroupKindUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UGroupKind.unknown(data: $data)';
+    return 'UGroupKind.unknown(data: $data)';
 }
 
 

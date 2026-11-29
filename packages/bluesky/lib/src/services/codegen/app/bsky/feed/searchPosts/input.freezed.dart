@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -38,16 +39,21 @@ $FeedSearchPostsInputCopyWith<FeedSearchPostsInput> get copyWith => _$FeedSearch
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedSearchPostsInput&&(identical(other.q, q) || other.q == q)&&(identical(other.sort, sort) || other.sort == sort)&&(identical(other.since, since) || other.since == since)&&(identical(other.until, until) || other.until == until)&&(identical(other.mentions, mentions) || other.mentions == mentions)&&(identical(other.author, author) || other.author == author)&&(identical(other.lang, lang) || other.lang == lang)&&(identical(other.domain, domain) || other.domain == domain)&&(identical(other.url, url) || other.url == url)&&const DeepCollectionEquality().equals(other.tag, tag)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FeedSearchPostsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedSearchPostsInput&&(identical(other.q, _this.q) || other.q == _this.q)&&(identical(other.sort, _this.sort) || other.sort == _this.sort)&&(identical(other.since, _this.since) || other.since == _this.since)&&(identical(other.until, _this.until) || other.until == _this.until)&&(identical(other.mentions, _this.mentions) || other.mentions == _this.mentions)&&(identical(other.author, _this.author) || other.author == _this.author)&&(identical(other.lang, _this.lang) || other.lang == _this.lang)&&(identical(other.domain, _this.domain) || other.domain == _this.domain)&&(identical(other.url, _this.url) || other.url == _this.url)&&const DeepCollectionEquality().equals(other.tag, _this.tag)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,q,sort,since,until,mentions,author,lang,domain,url,const DeepCollectionEquality().hash(tag),limit,cursor,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FeedSearchPostsInput;
+  return Object.hash(runtimeType,_this.q,_this.sort,_this.since,_this.until,_this.mentions,_this.author,_this.lang,_this.domain,_this.url,const DeepCollectionEquality().hash(_this.tag),_this.limit,_this.cursor,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedSearchPostsInput(q: $q, sort: $sort, since: $since, until: $until, mentions: $mentions, author: $author, lang: $lang, domain: $domain, url: $url, tag: $tag, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+  final _this = this as FeedSearchPostsInput;
+  return 'FeedSearchPostsInput(q: ${_this.q}, sort: ${_this.sort}, since: ${_this.since}, until: ${_this.until}, mentions: ${_this.mentions}, author: ${_this.author}, lang: ${_this.lang}, domain: ${_this.domain}, url: ${_this.url}, tag: ${_this.tag}, limit: ${_this.limit}, cursor: ${_this.cursor}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -76,7 +82,7 @@ class _$FeedSearchPostsInputCopyWithImpl<$Res>
 /// Create a copy of FeedSearchPostsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? q = null,Object? sort = null,Object? since = freezed,Object? until = freezed,Object? mentions = freezed,Object? author = freezed,Object? lang = freezed,Object? domain = freezed,Object? url = freezed,Object? tag = freezed,Object? limit = null,Object? cursor = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FeedSearchPostsInput(
 q: null == q ? _self.q : q // ignore: cast_nullable_to_non_nullable
 as String,sort: null == sort ? _self.sort : sort // ignore: cast_nullable_to_non_nullable
 as FeedSearchPostsSort,since: freezed == since ? _self.since : since // ignore: cast_nullable_to_non_nullable
@@ -240,7 +246,7 @@ return $default(_that.q,_that.sort,_that.since,_that.until,_that.mentions,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _FeedSearchPostsInput implements FeedSearchPostsInput {
-  const _FeedSearchPostsInput({required this.q, @FeedSearchPostsSortConverter() this.sort = const FeedSearchPostsSort.knownValue(data: KnownFeedSearchPostsSort.latest), this.since, this.until, this.mentions, this.author, this.lang, this.domain, this.url, final  List<String>? tag, this.limit = 25, this.cursor, final  Map<String, dynamic>? $unknown}): _tag = tag,_$unknown = $unknown;
+  const _FeedSearchPostsInput({required this.q, @FeedSearchPostsSortConverter() this.sort = const FeedSearchPostsSort.knownValue(data: KnownFeedSearchPostsSort.latest), this.since, this.until, this.mentions, this.author, this.lang, this.domain, this.url,  List<String>? tag, this.limit = 25, this.cursor,  Map<String, dynamic>? $unknown}): _tag = tag,_$unknown = $unknown;
   factory _FeedSearchPostsInput.fromJson(Map<String, dynamic> json) => _$FeedSearchPostsInputFromJson(json);
 
 /// Search query string; syntax, phrase, boolean, and faceting is unspecified, but Lucene query syntax is recommended.
@@ -296,16 +302,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedSearchPostsInput&&(identical(other.q, q) || other.q == q)&&(identical(other.sort, sort) || other.sort == sort)&&(identical(other.since, since) || other.since == since)&&(identical(other.until, until) || other.until == until)&&(identical(other.mentions, mentions) || other.mentions == mentions)&&(identical(other.author, author) || other.author == author)&&(identical(other.lang, lang) || other.lang == lang)&&(identical(other.domain, domain) || other.domain == domain)&&(identical(other.url, url) || other.url == url)&&const DeepCollectionEquality().equals(other._tag, _tag)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedSearchPostsInput&&(identical(other.q, q) || other.q == q)&&(identical(other.sort, sort) || other.sort == sort)&&(identical(other.since, since) || other.since == since)&&(identical(other.until, until) || other.until == until)&&(identical(other.mentions, mentions) || other.mentions == mentions)&&(identical(other.author, author) || other.author == author)&&(identical(other.lang, lang) || other.lang == lang)&&(identical(other.domain, domain) || other.domain == domain)&&(identical(other.url, url) || other.url == url)&&const DeepCollectionEquality().equals(other.tag, _tag)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,q,sort,since,until,mentions,author,lang,domain,url,const DeepCollectionEquality().hash(_tag),limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,q,sort,since,until,mentions,author,lang,domain,url,const DeepCollectionEquality().hash(_tag),limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedSearchPostsInput(q: $q, sort: $sort, since: $since, until: $until, mentions: $mentions, author: $author, lang: $lang, domain: $domain, url: $url, tag: $tag, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+    return 'FeedSearchPostsInput(q: $q, sort: $sort, since: $since, until: $until, mentions: $mentions, author: $author, lang: $lang, domain: $domain, url: $url, tag: $tag, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
 }
 
 

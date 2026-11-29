@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'notification.dart';
@@ -9,6 +9,7 @@ part of 'notification.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $NotificationCopyWith<Notification> get copyWith => _$NotificationCopyWithImpl<N
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Notification&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.author, author) || other.author == author)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.reasonSubject, reasonSubject) || other.reasonSubject == reasonSubject)&&const DeepCollectionEquality().equals(other.record, record)&&(identical(other.starterPack, starterPack) || other.starterPack == starterPack)&&(identical(other.isRead, isRead) || other.isRead == isRead)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&const DeepCollectionEquality().equals(other.labels, labels)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Notification;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Notification&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.author, _this.author) || other.author == _this.author)&&(identical(other.reason, _this.reason) || other.reason == _this.reason)&&(identical(other.reasonSubject, _this.reasonSubject) || other.reasonSubject == _this.reasonSubject)&&const DeepCollectionEquality().equals(other.record, _this.record)&&(identical(other.starterPack, _this.starterPack) || other.starterPack == _this.starterPack)&&(identical(other.isRead, _this.isRead) || other.isRead == _this.isRead)&&(identical(other.indexedAt, _this.indexedAt) || other.indexedAt == _this.indexedAt)&&const DeepCollectionEquality().equals(other.labels, _this.labels)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,author,reason,reasonSubject,const DeepCollectionEquality().hash(record),starterPack,isRead,indexedAt,const DeepCollectionEquality().hash(labels),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Notification;
+  return Object.hash(runtimeType,_this.$type,_this.uri,_this.cid,_this.author,_this.reason,_this.reasonSubject,const DeepCollectionEquality().hash(_this.record),_this.starterPack,_this.isRead,_this.indexedAt,const DeepCollectionEquality().hash(_this.labels),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Notification(\$type: ${$type}, uri: $uri, cid: $cid, author: $author, reason: $reason, reasonSubject: $reasonSubject, record: $record, starterPack: $starterPack, isRead: $isRead, indexedAt: $indexedAt, labels: $labels, \$unknown: ${$unknown})';
+  final _this = this as Notification;
+  return 'Notification(\$type: ${_this.$type}, uri: ${_this.uri}, cid: ${_this.cid}, author: ${_this.author}, reason: ${_this.reason}, reasonSubject: ${_this.reasonSubject}, record: ${_this.record}, starterPack: ${_this.starterPack}, isRead: ${_this.isRead}, indexedAt: ${_this.indexedAt}, labels: ${_this.labels}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$NotificationCopyWithImpl<$Res>
 /// Create a copy of Notification
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = null,Object? cid = null,Object? author = null,Object? reason = null,Object? reasonSubject = freezed,Object? record = null,Object? starterPack = freezed,Object? isRead = null,Object? indexedAt = null,Object? labels = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Notification(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as AtUri,cid: null == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
@@ -252,7 +258,7 @@ return $default(_that.$type,_that.uri,_that.cid,_that.author,_that.reason,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _Notification implements Notification {
-  const _Notification({this.$type = 'app.bsky.notification.listNotifications#notification', @AtUriConverter() required this.uri, required this.cid, @ProfileViewConverter() required this.author, @NotificationReasonConverter() required this.reason, @AtUriConverter() this.reasonSubject, required final  Map<String, dynamic> record, @StarterPackViewBasicConverter() this.starterPack, required this.isRead, @JsonKey(toJson: iso8601) required this.indexedAt, @LabelConverter() final  List<Label>? labels, final  Map<String, dynamic>? $unknown}): _record = record,_labels = labels,_$unknown = $unknown;
+  const _Notification({this.$type = 'app.bsky.notification.listNotifications#notification', @AtUriConverter() required this.uri, required this.cid, @ProfileViewConverter() required this.author, @NotificationReasonConverter() required this.reason, @AtUriConverter() this.reasonSubject, required  Map<String, dynamic> record, @StarterPackViewBasicConverter() this.starterPack, required this.isRead, @JsonKey(toJson: iso8601) required this.indexedAt, @LabelConverter()  List<Label>? labels,  Map<String, dynamic>? $unknown}): _record = record,_labels = labels,_$unknown = $unknown;
   factory _Notification.fromJson(Map<String, dynamic> json) => _$NotificationFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -305,16 +311,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Notification&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.author, author) || other.author == author)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.reasonSubject, reasonSubject) || other.reasonSubject == reasonSubject)&&const DeepCollectionEquality().equals(other._record, _record)&&(identical(other.starterPack, starterPack) || other.starterPack == starterPack)&&(identical(other.isRead, isRead) || other.isRead == isRead)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&const DeepCollectionEquality().equals(other._labels, _labels)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Notification&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.author, author) || other.author == author)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.reasonSubject, reasonSubject) || other.reasonSubject == reasonSubject)&&const DeepCollectionEquality().equals(other.record, _record)&&(identical(other.starterPack, starterPack) || other.starterPack == starterPack)&&(identical(other.isRead, isRead) || other.isRead == isRead)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&const DeepCollectionEquality().equals(other.labels, _labels)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,author,reason,reasonSubject,const DeepCollectionEquality().hash(_record),starterPack,isRead,indexedAt,const DeepCollectionEquality().hash(_labels),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,uri,cid,author,reason,reasonSubject,const DeepCollectionEquality().hash(_record),starterPack,isRead,indexedAt,const DeepCollectionEquality().hash(_labels),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Notification(\$type: ${$type}, uri: $uri, cid: $cid, author: $author, reason: $reason, reasonSubject: $reasonSubject, record: $record, starterPack: $starterPack, isRead: $isRead, indexedAt: $indexedAt, labels: $labels, \$unknown: ${$unknown})';
+    return 'Notification(\$type: ${$type}, uri: $uri, cid: $cid, author: $author, reason: $reason, reasonSubject: $reasonSubject, record: $record, starterPack: $starterPack, isRead: $isRead, indexedAt: $indexedAt, labels: $labels, \$unknown: ${$unknown})';
 }
 
 

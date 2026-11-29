@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'unread_counts.dart';
@@ -9,6 +9,7 @@ part of 'unread_counts.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $UnreadCountsCopyWith<UnreadCounts> get copyWith => _$UnreadCountsCopyWithImpl<U
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnreadCounts&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.total, total) || other.total == total)&&(identical(other.reports, reports) || other.reports == reports)&&(identical(other.subjects, subjects) || other.subjects == subjects)&&(identical(other.accountStatus, accountStatus) || other.accountStatus == accountStatus)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as UnreadCounts;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnreadCounts&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.total, _this.total) || other.total == _this.total)&&(identical(other.reports, _this.reports) || other.reports == _this.reports)&&(identical(other.subjects, _this.subjects) || other.subjects == _this.subjects)&&(identical(other.accountStatus, _this.accountStatus) || other.accountStatus == _this.accountStatus)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,total,reports,subjects,accountStatus,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as UnreadCounts;
+  return Object.hash(runtimeType,_this.$type,_this.total,_this.reports,_this.subjects,_this.accountStatus,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'UnreadCounts(\$type: ${$type}, total: $total, reports: $reports, subjects: $subjects, accountStatus: $accountStatus, \$unknown: ${$unknown})';
+  final _this = this as UnreadCounts;
+  return 'UnreadCounts(\$type: ${_this.$type}, total: ${_this.total}, reports: ${_this.reports}, subjects: ${_this.subjects}, accountStatus: ${_this.accountStatus}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$UnreadCountsCopyWithImpl<$Res>
 /// Create a copy of UnreadCounts
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? total = null,Object? reports = freezed,Object? subjects = freezed,Object? accountStatus = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UnreadCounts(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,total: null == total ? _self.total : total // ignore: cast_nullable_to_non_nullable
 as int,reports: freezed == reports ? _self.reports : reports // ignore: cast_nullable_to_non_nullable
@@ -214,7 +220,7 @@ return $default(_that.$type,_that.total,_that.reports,_that.subjects,_that.accou
 
 @JsonSerializable(includeIfNull: false)
 class _UnreadCounts implements UnreadCounts {
-  const _UnreadCounts({this.$type = 'tools.ozone.inbox.getUnreadCount#unreadCounts', required this.total, this.reports, this.subjects, this.accountStatus, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _UnreadCounts({this.$type = 'tools.ozone.inbox.getUnreadCount#unreadCounts', required this.total, this.reports, this.subjects, this.accountStatus,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _UnreadCounts.fromJson(Map<String, dynamic> json) => _$UnreadCountsFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnreadCounts&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.total, total) || other.total == total)&&(identical(other.reports, reports) || other.reports == reports)&&(identical(other.subjects, subjects) || other.subjects == subjects)&&(identical(other.accountStatus, accountStatus) || other.accountStatus == accountStatus)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnreadCounts&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.total, total) || other.total == total)&&(identical(other.reports, reports) || other.reports == reports)&&(identical(other.subjects, subjects) || other.subjects == subjects)&&(identical(other.accountStatus, accountStatus) || other.accountStatus == accountStatus)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,total,reports,subjects,accountStatus,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,total,reports,subjects,accountStatus,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'UnreadCounts(\$type: ${$type}, total: $total, reports: $reports, subjects: $subjects, accountStatus: $accountStatus, \$unknown: ${$unknown})';
+    return 'UnreadCounts(\$type: ${$type}, total: $total, reports: $reports, subjects: $subjects, accountStatus: $accountStatus, \$unknown: ${$unknown})';
 }
 
 

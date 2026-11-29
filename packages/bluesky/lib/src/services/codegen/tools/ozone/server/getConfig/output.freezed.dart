@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ServerGetConfigOutputCopyWith<ServerGetConfigOutput> get copyWith => _$ServerGe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerGetConfigOutput&&(identical(other.appview, appview) || other.appview == appview)&&(identical(other.pds, pds) || other.pds == pds)&&(identical(other.blobDivert, blobDivert) || other.blobDivert == blobDivert)&&(identical(other.chat, chat) || other.chat == chat)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.verifierDid, verifierDid) || other.verifierDid == verifierDid)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ServerGetConfigOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerGetConfigOutput&&(identical(other.appview, _this.appview) || other.appview == _this.appview)&&(identical(other.pds, _this.pds) || other.pds == _this.pds)&&(identical(other.blobDivert, _this.blobDivert) || other.blobDivert == _this.blobDivert)&&(identical(other.chat, _this.chat) || other.chat == _this.chat)&&(identical(other.viewer, _this.viewer) || other.viewer == _this.viewer)&&(identical(other.verifierDid, _this.verifierDid) || other.verifierDid == _this.verifierDid)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,appview,pds,blobDivert,chat,viewer,verifierDid,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ServerGetConfigOutput;
+  return Object.hash(runtimeType,_this.appview,_this.pds,_this.blobDivert,_this.chat,_this.viewer,_this.verifierDid,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerGetConfigOutput(appview: $appview, pds: $pds, blobDivert: $blobDivert, chat: $chat, viewer: $viewer, verifierDid: $verifierDid, \$unknown: ${$unknown})';
+  final _this = this as ServerGetConfigOutput;
+  return 'ServerGetConfigOutput(appview: ${_this.appview}, pds: ${_this.pds}, blobDivert: ${_this.blobDivert}, chat: ${_this.chat}, viewer: ${_this.viewer}, verifierDid: ${_this.verifierDid}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ServerGetConfigOutputCopyWithImpl<$Res>
 /// Create a copy of ServerGetConfigOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? appview = freezed,Object? pds = freezed,Object? blobDivert = freezed,Object? chat = freezed,Object? viewer = freezed,Object? verifierDid = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ServerGetConfigOutput(
 appview: freezed == appview ? _self.appview : appview // ignore: cast_nullable_to_non_nullable
 as ServiceConfig?,pds: freezed == pds ? _self.pds : pds // ignore: cast_nullable_to_non_nullable
 as ServiceConfig?,blobDivert: freezed == blobDivert ? _self.blobDivert : blobDivert // ignore: cast_nullable_to_non_nullable
@@ -276,7 +282,7 @@ return $default(_that.appview,_that.pds,_that.blobDivert,_that.chat,_that.viewer
 
 @JsonSerializable(includeIfNull: false)
 class _ServerGetConfigOutput implements ServerGetConfigOutput {
-  const _ServerGetConfigOutput({@ServiceConfigConverter() this.appview, @ServiceConfigConverter() this.pds, @ServiceConfigConverter() this.blobDivert, @ServiceConfigConverter() this.chat, @ViewerConfigConverter() this.viewer, this.verifierDid, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ServerGetConfigOutput({@ServiceConfigConverter() this.appview, @ServiceConfigConverter() this.pds, @ServiceConfigConverter() this.blobDivert, @ServiceConfigConverter() this.chat, @ViewerConfigConverter() this.viewer, this.verifierDid,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ServerGetConfigOutput.fromJson(Map<String, dynamic> json) => _$ServerGetConfigOutputFromJson(json);
 
 @override@ServiceConfigConverter() final  ServiceConfig? appview;
@@ -309,16 +315,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerGetConfigOutput&&(identical(other.appview, appview) || other.appview == appview)&&(identical(other.pds, pds) || other.pds == pds)&&(identical(other.blobDivert, blobDivert) || other.blobDivert == blobDivert)&&(identical(other.chat, chat) || other.chat == chat)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.verifierDid, verifierDid) || other.verifierDid == verifierDid)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerGetConfigOutput&&(identical(other.appview, appview) || other.appview == appview)&&(identical(other.pds, pds) || other.pds == pds)&&(identical(other.blobDivert, blobDivert) || other.blobDivert == blobDivert)&&(identical(other.chat, chat) || other.chat == chat)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.verifierDid, verifierDid) || other.verifierDid == verifierDid)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,appview,pds,blobDivert,chat,viewer,verifierDid,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,appview,pds,blobDivert,chat,viewer,verifierDid,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerGetConfigOutput(appview: $appview, pds: $pds, blobDivert: $blobDivert, chat: $chat, viewer: $viewer, verifierDid: $verifierDid, \$unknown: ${$unknown})';
+    return 'ServerGetConfigOutput(appview: $appview, pds: $pds, blobDivert: $blobDivert, chat: $chat, viewer: $viewer, verifierDid: $verifierDid, \$unknown: ${$unknown})';
 }
 
 

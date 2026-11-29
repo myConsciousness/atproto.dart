@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $AdminGetSubjectStatusInputCopyWith<AdminGetSubjectStatusInput> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AdminGetSubjectStatusInput&&(identical(other.did, did) || other.did == did)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.blob, blob) || other.blob == blob)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AdminGetSubjectStatusInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AdminGetSubjectStatusInput&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.blob, _this.blob) || other.blob == _this.blob)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,did,uri,blob,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AdminGetSubjectStatusInput;
+  return Object.hash(runtimeType,_this.did,_this.uri,_this.blob,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AdminGetSubjectStatusInput(did: $did, uri: $uri, blob: $blob, \$unknown: ${$unknown})';
+  final _this = this as AdminGetSubjectStatusInput;
+  return 'AdminGetSubjectStatusInput(did: ${_this.did}, uri: ${_this.uri}, blob: ${_this.blob}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$AdminGetSubjectStatusInputCopyWithImpl<$Res>
 /// Create a copy of AdminGetSubjectStatusInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? did = freezed,Object? uri = freezed,Object? blob = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AdminGetSubjectStatusInput(
 did: freezed == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
 as String?,uri: freezed == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as AtUri?,blob: freezed == blob ? _self.blob : blob // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.did,_that.uri,_that.blob,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _AdminGetSubjectStatusInput implements AdminGetSubjectStatusInput {
-  const _AdminGetSubjectStatusInput({this.did, @AtUriConverter() this.uri, this.blob, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AdminGetSubjectStatusInput({this.did, @AtUriConverter() this.uri, this.blob,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AdminGetSubjectStatusInput.fromJson(Map<String, dynamic> json) => _$AdminGetSubjectStatusInputFromJson(json);
 
 @override final  String? did;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AdminGetSubjectStatusInput&&(identical(other.did, did) || other.did == did)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.blob, blob) || other.blob == blob)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AdminGetSubjectStatusInput&&(identical(other.did, did) || other.did == did)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.blob, blob) || other.blob == blob)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,did,uri,blob,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,did,uri,blob,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AdminGetSubjectStatusInput(did: $did, uri: $uri, blob: $blob, \$unknown: ${$unknown})';
+    return 'AdminGetSubjectStatusInput(did: $did, uri: $uri, blob: $blob, \$unknown: ${$unknown})';
 }
 
 

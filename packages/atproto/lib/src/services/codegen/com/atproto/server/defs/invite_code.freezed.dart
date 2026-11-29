@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'invite_code.dart';
@@ -9,6 +9,7 @@ part of 'invite_code.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $InviteCodeCopyWith<InviteCode> get copyWith => _$InviteCodeCopyWithImpl<InviteC
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is InviteCode&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.code, code) || other.code == code)&&(identical(other.available, available) || other.available == available)&&(identical(other.disabled, disabled) || other.disabled == disabled)&&(identical(other.forAccount, forAccount) || other.forAccount == forAccount)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.uses, uses)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as InviteCode;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is InviteCode&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.code, _this.code) || other.code == _this.code)&&(identical(other.available, _this.available) || other.available == _this.available)&&(identical(other.disabled, _this.disabled) || other.disabled == _this.disabled)&&(identical(other.forAccount, _this.forAccount) || other.forAccount == _this.forAccount)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.uses, _this.uses)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,code,available,disabled,forAccount,createdBy,createdAt,const DeepCollectionEquality().hash(uses),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as InviteCode;
+  return Object.hash(runtimeType,_this.$type,_this.code,_this.available,_this.disabled,_this.forAccount,_this.createdBy,_this.createdAt,const DeepCollectionEquality().hash(_this.uses),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'InviteCode(\$type: ${$type}, code: $code, available: $available, disabled: $disabled, forAccount: $forAccount, createdBy: $createdBy, createdAt: $createdAt, uses: $uses, \$unknown: ${$unknown})';
+  final _this = this as InviteCode;
+  return 'InviteCode(\$type: ${_this.$type}, code: ${_this.code}, available: ${_this.available}, disabled: ${_this.disabled}, forAccount: ${_this.forAccount}, createdBy: ${_this.createdBy}, createdAt: ${_this.createdAt}, uses: ${_this.uses}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$InviteCodeCopyWithImpl<$Res>
 /// Create a copy of InviteCode
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? code = null,Object? available = null,Object? disabled = null,Object? forAccount = null,Object? createdBy = null,Object? createdAt = null,Object? uses = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(InviteCode(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,code: null == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
 as String,available: null == available ? _self.available : available // ignore: cast_nullable_to_non_nullable
@@ -217,7 +223,7 @@ return $default(_that.$type,_that.code,_that.available,_that.disabled,_that.forA
 
 @JsonSerializable(includeIfNull: false)
 class _InviteCode implements InviteCode {
-  const _InviteCode({this.$type = 'com.atproto.server.defs#inviteCode', required this.code, required this.available, required this.disabled, required this.forAccount, required this.createdBy, @JsonKey(toJson: iso8601) required this.createdAt, @InviteCodeUseConverter() required final  List<InviteCodeUse> uses, final  Map<String, dynamic>? $unknown}): _uses = uses,_$unknown = $unknown;
+  const _InviteCode({this.$type = 'com.atproto.server.defs#inviteCode', required this.code, required this.available, required this.disabled, required this.forAccount, required this.createdBy, @JsonKey(toJson: iso8601) required this.createdAt, @InviteCodeUseConverter() required  List<InviteCodeUse> uses,  Map<String, dynamic>? $unknown}): _uses = uses,_$unknown = $unknown;
   factory _InviteCode.fromJson(Map<String, dynamic> json) => _$InviteCodeFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -257,16 +263,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InviteCode&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.code, code) || other.code == code)&&(identical(other.available, available) || other.available == available)&&(identical(other.disabled, disabled) || other.disabled == disabled)&&(identical(other.forAccount, forAccount) || other.forAccount == forAccount)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other._uses, _uses)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _InviteCode&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.code, code) || other.code == code)&&(identical(other.available, available) || other.available == available)&&(identical(other.disabled, disabled) || other.disabled == disabled)&&(identical(other.forAccount, forAccount) || other.forAccount == forAccount)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.uses, _uses)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,code,available,disabled,forAccount,createdBy,createdAt,const DeepCollectionEquality().hash(_uses),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,code,available,disabled,forAccount,createdBy,createdAt,const DeepCollectionEquality().hash(_uses),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'InviteCode(\$type: ${$type}, code: $code, available: $available, disabled: $disabled, forAccount: $forAccount, createdBy: $createdBy, createdAt: $createdAt, uses: $uses, \$unknown: ${$unknown})';
+    return 'InviteCode(\$type: ${$type}, code: $code, available: $available, disabled: $disabled, forAccount: $forAccount, createdBy: $createdBy, createdAt: $createdAt, uses: $uses, \$unknown: ${$unknown})';
 }
 
 

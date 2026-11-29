@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'labeler_policies.dart';
@@ -9,6 +9,7 @@ part of 'labeler_policies.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LabelerPoliciesCopyWith<LabelerPolicies> get copyWith => _$LabelerPoliciesCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LabelerPolicies&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.labelValues, labelValues)&&const DeepCollectionEquality().equals(other.labelValueDefinitions, labelValueDefinitions)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as LabelerPolicies;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LabelerPolicies&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&const DeepCollectionEquality().equals(other.labelValues, _this.labelValues)&&const DeepCollectionEquality().equals(other.labelValueDefinitions, _this.labelValueDefinitions)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(labelValues),const DeepCollectionEquality().hash(labelValueDefinitions),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as LabelerPolicies;
+  return Object.hash(runtimeType,_this.$type,const DeepCollectionEquality().hash(_this.labelValues),const DeepCollectionEquality().hash(_this.labelValueDefinitions),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'LabelerPolicies(\$type: ${$type}, labelValues: $labelValues, labelValueDefinitions: $labelValueDefinitions, \$unknown: ${$unknown})';
+  final _this = this as LabelerPolicies;
+  return 'LabelerPolicies(\$type: ${_this.$type}, labelValues: ${_this.labelValues}, labelValueDefinitions: ${_this.labelValueDefinitions}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LabelerPoliciesCopyWithImpl<$Res>
 /// Create a copy of LabelerPolicies
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? labelValues = null,Object? labelValueDefinitions = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LabelerPolicies(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,labelValues: null == labelValues ? _self.labelValues : labelValues // ignore: cast_nullable_to_non_nullable
 as List<LabelValue>,labelValueDefinitions: freezed == labelValueDefinitions ? _self.labelValueDefinitions : labelValueDefinitions // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.labelValues,_that.labelValueDefinitions,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _LabelerPolicies implements LabelerPolicies {
-  const _LabelerPolicies({this.$type = 'app.bsky.labeler.defs#labelerPolicies', @LabelValueConverter() required final  List<LabelValue> labelValues, @LabelValueDefinitionConverter() final  List<LabelValueDefinition>? labelValueDefinitions, final  Map<String, dynamic>? $unknown}): _labelValues = labelValues,_labelValueDefinitions = labelValueDefinitions,_$unknown = $unknown;
+  const _LabelerPolicies({this.$type = 'app.bsky.labeler.defs#labelerPolicies', @LabelValueConverter() required  List<LabelValue> labelValues, @LabelValueDefinitionConverter()  List<LabelValueDefinition>? labelValueDefinitions,  Map<String, dynamic>? $unknown}): _labelValues = labelValues,_labelValueDefinitions = labelValueDefinitions,_$unknown = $unknown;
   factory _LabelerPolicies.fromJson(Map<String, dynamic> json) => _$LabelerPoliciesFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -255,16 +261,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LabelerPolicies&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other._labelValues, _labelValues)&&const DeepCollectionEquality().equals(other._labelValueDefinitions, _labelValueDefinitions)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LabelerPolicies&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.labelValues, _labelValues)&&const DeepCollectionEquality().equals(other.labelValueDefinitions, _labelValueDefinitions)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_labelValues),const DeepCollectionEquality().hash(_labelValueDefinitions),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_labelValues),const DeepCollectionEquality().hash(_labelValueDefinitions),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'LabelerPolicies(\$type: ${$type}, labelValues: $labelValues, labelValueDefinitions: $labelValueDefinitions, \$unknown: ${$unknown})';
+    return 'LabelerPolicies(\$type: ${$type}, labelValues: $labelValues, labelValueDefinitions: $labelValueDefinitions, \$unknown: ${$unknown})';
 }
 
 

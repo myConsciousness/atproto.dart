@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'self_labels.dart';
@@ -9,6 +9,7 @@ part of 'self_labels.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $SelfLabelsCopyWith<SelfLabels> get copyWith => _$SelfLabelsCopyWithImpl<SelfLab
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SelfLabels&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.values, values)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SelfLabels;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SelfLabels&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&const DeepCollectionEquality().equals(other.values, _this.values)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(values),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SelfLabels;
+  return Object.hash(runtimeType,_this.$type,const DeepCollectionEquality().hash(_this.values),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SelfLabels(\$type: ${$type}, values: $values, \$unknown: ${$unknown})';
+  final _this = this as SelfLabels;
+  return 'SelfLabels(\$type: ${_this.$type}, values: ${_this.values}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$SelfLabelsCopyWithImpl<$Res>
 /// Create a copy of SelfLabels
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? values = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SelfLabels(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,values: null == values ? _self.values : values // ignore: cast_nullable_to_non_nullable
 as List<SelfLabel>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.$type,_that.values,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _SelfLabels implements SelfLabels {
-  const _SelfLabels({this.$type = 'com.atproto.label.defs#selfLabels', @SelfLabelConverter() required final  List<SelfLabel> values, final  Map<String, dynamic>? $unknown}): _values = values,_$unknown = $unknown;
+  const _SelfLabels({this.$type = 'com.atproto.label.defs#selfLabels', @SelfLabelConverter() required  List<SelfLabel> values,  Map<String, dynamic>? $unknown}): _values = values,_$unknown = $unknown;
   factory _SelfLabels.fromJson(Map<String, dynamic> json) => _$SelfLabelsFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SelfLabels&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other._values, _values)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SelfLabels&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.values, _values)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_values),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_values),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SelfLabels(\$type: ${$type}, values: $values, \$unknown: ${$unknown})';
+    return 'SelfLabels(\$type: ${$type}, values: $values, \$unknown: ${$unknown})';
 }
 
 

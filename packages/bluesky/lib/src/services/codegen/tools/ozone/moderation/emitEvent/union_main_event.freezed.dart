@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_main_event.dart';
@@ -9,6 +9,7 @@ part of 'union_main_event.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UModerationEmitEventEvent {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEvent&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UModerationEmitEventEvent;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEvent&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UModerationEmitEventEvent;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent(data: $data)';
+  final _this = this as UModerationEmitEventEvent;
+  return 'UModerationEmitEventEvent(data: ${_this.data})';
 }
 
 
@@ -334,16 +340,18 @@ $UModerationEmitEventEventModEventTakedownCopyWith<UModerationEmitEventEventModE
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventTakedown&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventTakedown&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventTakedown(data: $data)';
+    return 'UModerationEmitEventEvent.modEventTakedown(data: $data)';
 }
 
 
@@ -409,16 +417,18 @@ $UModerationEmitEventEventModEventAcknowledgeCopyWith<UModerationEmitEventEventM
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventAcknowledge&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventAcknowledge&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventAcknowledge(data: $data)';
+    return 'UModerationEmitEventEvent.modEventAcknowledge(data: $data)';
 }
 
 
@@ -484,16 +494,18 @@ $UModerationEmitEventEventModEventEscalateCopyWith<UModerationEmitEventEventModE
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventEscalate&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventEscalate&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventEscalate(data: $data)';
+    return 'UModerationEmitEventEvent.modEventEscalate(data: $data)';
 }
 
 
@@ -559,16 +571,18 @@ $UModerationEmitEventEventModEventCommentCopyWith<UModerationEmitEventEventModEv
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventComment&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventComment&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventComment(data: $data)';
+    return 'UModerationEmitEventEvent.modEventComment(data: $data)';
 }
 
 
@@ -634,16 +648,18 @@ $UModerationEmitEventEventModEventLabelCopyWith<UModerationEmitEventEventModEven
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventLabel&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventLabel&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventLabel(data: $data)';
+    return 'UModerationEmitEventEvent.modEventLabel(data: $data)';
 }
 
 
@@ -709,16 +725,18 @@ $UModerationEmitEventEventModEventReportCopyWith<UModerationEmitEventEventModEve
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventReport&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventReport&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventReport(data: $data)';
+    return 'UModerationEmitEventEvent.modEventReport(data: $data)';
 }
 
 
@@ -784,16 +802,18 @@ $UModerationEmitEventEventModEventMuteCopyWith<UModerationEmitEventEventModEvent
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventMute&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventMute&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventMute(data: $data)';
+    return 'UModerationEmitEventEvent.modEventMute(data: $data)';
 }
 
 
@@ -859,16 +879,18 @@ $UModerationEmitEventEventModEventUnmuteCopyWith<UModerationEmitEventEventModEve
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventUnmute&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventUnmute&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventUnmute(data: $data)';
+    return 'UModerationEmitEventEvent.modEventUnmute(data: $data)';
 }
 
 
@@ -934,16 +956,18 @@ $UModerationEmitEventEventModEventMuteReporterCopyWith<UModerationEmitEventEvent
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventMuteReporter&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventMuteReporter&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventMuteReporter(data: $data)';
+    return 'UModerationEmitEventEvent.modEventMuteReporter(data: $data)';
 }
 
 
@@ -1009,16 +1033,18 @@ $UModerationEmitEventEventModEventUnmuteReporterCopyWith<UModerationEmitEventEve
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventUnmuteReporter&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventUnmuteReporter&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventUnmuteReporter(data: $data)';
+    return 'UModerationEmitEventEvent.modEventUnmuteReporter(data: $data)';
 }
 
 
@@ -1084,16 +1110,18 @@ $UModerationEmitEventEventModEventReverseTakedownCopyWith<UModerationEmitEventEv
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventReverseTakedown&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventReverseTakedown&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventReverseTakedown(data: $data)';
+    return 'UModerationEmitEventEvent.modEventReverseTakedown(data: $data)';
 }
 
 
@@ -1159,16 +1187,18 @@ $UModerationEmitEventEventModEventResolveAppealCopyWith<UModerationEmitEventEven
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventResolveAppeal&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventResolveAppeal&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventResolveAppeal(data: $data)';
+    return 'UModerationEmitEventEvent.modEventResolveAppeal(data: $data)';
 }
 
 
@@ -1234,16 +1264,18 @@ $UModerationEmitEventEventModEventEmailCopyWith<UModerationEmitEventEventModEven
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventEmail&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventEmail&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventEmail(data: $data)';
+    return 'UModerationEmitEventEvent.modEventEmail(data: $data)';
 }
 
 
@@ -1309,16 +1341,18 @@ $UModerationEmitEventEventModEventDivertCopyWith<UModerationEmitEventEventModEve
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventDivert&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventDivert&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventDivert(data: $data)';
+    return 'UModerationEmitEventEvent.modEventDivert(data: $data)';
 }
 
 
@@ -1384,16 +1418,18 @@ $UModerationEmitEventEventModEventTagCopyWith<UModerationEmitEventEventModEventT
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventTag&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventTag&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventTag(data: $data)';
+    return 'UModerationEmitEventEvent.modEventTag(data: $data)';
 }
 
 
@@ -1459,16 +1495,18 @@ $UModerationEmitEventEventAccountEventCopyWith<UModerationEmitEventEventAccountE
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventAccountEvent&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventAccountEvent&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.accountEvent(data: $data)';
+    return 'UModerationEmitEventEvent.accountEvent(data: $data)';
 }
 
 
@@ -1534,16 +1572,18 @@ $UModerationEmitEventEventIdentityEventCopyWith<UModerationEmitEventEventIdentit
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventIdentityEvent&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventIdentityEvent&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.identityEvent(data: $data)';
+    return 'UModerationEmitEventEvent.identityEvent(data: $data)';
 }
 
 
@@ -1609,16 +1649,18 @@ $UModerationEmitEventEventRecordEventCopyWith<UModerationEmitEventEventRecordEve
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventRecordEvent&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventRecordEvent&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.recordEvent(data: $data)';
+    return 'UModerationEmitEventEvent.recordEvent(data: $data)';
 }
 
 
@@ -1684,16 +1726,18 @@ $UModerationEmitEventEventModEventPriorityScoreCopyWith<UModerationEmitEventEven
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventPriorityScore&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventModEventPriorityScore&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.modEventPriorityScore(data: $data)';
+    return 'UModerationEmitEventEvent.modEventPriorityScore(data: $data)';
 }
 
 
@@ -1759,16 +1803,18 @@ $UModerationEmitEventEventAgeAssuranceEventCopyWith<UModerationEmitEventEventAge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventAgeAssuranceEvent&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventAgeAssuranceEvent&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.ageAssuranceEvent(data: $data)';
+    return 'UModerationEmitEventEvent.ageAssuranceEvent(data: $data)';
 }
 
 
@@ -1834,16 +1880,18 @@ $UModerationEmitEventEventAgeAssuranceOverrideEventCopyWith<UModerationEmitEvent
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventAgeAssuranceOverrideEvent&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventAgeAssuranceOverrideEvent&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.ageAssuranceOverrideEvent(data: $data)';
+    return 'UModerationEmitEventEvent.ageAssuranceOverrideEvent(data: $data)';
 }
 
 
@@ -1909,16 +1957,18 @@ $UModerationEmitEventEventAgeAssurancePurgeEventCopyWith<UModerationEmitEventEve
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventAgeAssurancePurgeEvent&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventAgeAssurancePurgeEvent&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.ageAssurancePurgeEvent(data: $data)';
+    return 'UModerationEmitEventEvent.ageAssurancePurgeEvent(data: $data)';
 }
 
 
@@ -1984,16 +2034,18 @@ $UModerationEmitEventEventRevokeAccountCredentialsEventCopyWith<UModerationEmitE
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventRevokeAccountCredentialsEvent&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventRevokeAccountCredentialsEvent&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.revokeAccountCredentialsEvent(data: $data)';
+    return 'UModerationEmitEventEvent.revokeAccountCredentialsEvent(data: $data)';
 }
 
 
@@ -2059,16 +2111,18 @@ $UModerationEmitEventEventScheduleTakedownEventCopyWith<UModerationEmitEventEven
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventScheduleTakedownEvent&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventScheduleTakedownEvent&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.scheduleTakedownEvent(data: $data)';
+    return 'UModerationEmitEventEvent.scheduleTakedownEvent(data: $data)';
 }
 
 
@@ -2134,16 +2188,18 @@ $UModerationEmitEventEventCancelScheduledTakedownEventCopyWith<UModerationEmitEv
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventCancelScheduledTakedownEvent&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventCancelScheduledTakedownEvent&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.cancelScheduledTakedownEvent(data: $data)';
+    return 'UModerationEmitEventEvent.cancelScheduledTakedownEvent(data: $data)';
 }
 
 
@@ -2194,7 +2250,7 @@ $CancelScheduledTakedownEventCopyWith<$Res> get data {
 
 
 class UModerationEmitEventEventUnknown extends UModerationEmitEventEvent {
-  const UModerationEmitEventEventUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UModerationEmitEventEventUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -2215,16 +2271,18 @@ $UModerationEmitEventEventUnknownCopyWith<UModerationEmitEventEventUnknown> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UModerationEmitEventEventUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UModerationEmitEventEvent.unknown(data: $data)';
+    return 'UModerationEmitEventEvent.unknown(data: $data)';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'labeler_view.dart';
@@ -9,6 +9,7 @@ part of 'labeler_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LabelerViewCopyWith<LabelerView> get copyWith => _$LabelerViewCopyWithImpl<Labe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LabelerView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.creator, creator) || other.creator == creator)&&(identical(other.likeCount, likeCount) || other.likeCount == likeCount)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&const DeepCollectionEquality().equals(other.labels, labels)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as LabelerView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LabelerView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.creator, _this.creator) || other.creator == _this.creator)&&(identical(other.likeCount, _this.likeCount) || other.likeCount == _this.likeCount)&&(identical(other.viewer, _this.viewer) || other.viewer == _this.viewer)&&(identical(other.indexedAt, _this.indexedAt) || other.indexedAt == _this.indexedAt)&&const DeepCollectionEquality().equals(other.labels, _this.labels)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,creator,likeCount,viewer,indexedAt,const DeepCollectionEquality().hash(labels),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as LabelerView;
+  return Object.hash(runtimeType,_this.$type,_this.uri,_this.cid,_this.creator,_this.likeCount,_this.viewer,_this.indexedAt,const DeepCollectionEquality().hash(_this.labels),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'LabelerView(\$type: ${$type}, uri: $uri, cid: $cid, creator: $creator, likeCount: $likeCount, viewer: $viewer, indexedAt: $indexedAt, labels: $labels, \$unknown: ${$unknown})';
+  final _this = this as LabelerView;
+  return 'LabelerView(\$type: ${_this.$type}, uri: ${_this.uri}, cid: ${_this.cid}, creator: ${_this.creator}, likeCount: ${_this.likeCount}, viewer: ${_this.viewer}, indexedAt: ${_this.indexedAt}, labels: ${_this.labels}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LabelerViewCopyWithImpl<$Res>
 /// Create a copy of LabelerView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = null,Object? cid = null,Object? creator = null,Object? likeCount = freezed,Object? viewer = freezed,Object? indexedAt = null,Object? labels = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LabelerView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as AtUri,cid: null == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
@@ -238,7 +244,7 @@ return $default(_that.$type,_that.uri,_that.cid,_that.creator,_that.likeCount,_t
 
 @JsonSerializable(includeIfNull: false)
 class _LabelerView implements LabelerView {
-  const _LabelerView({this.$type = 'app.bsky.labeler.defs#labelerView', @AtUriConverter() required this.uri, required this.cid, @ProfileViewConverter() required this.creator, this.likeCount, @LabelerViewerStateConverter() this.viewer, @JsonKey(toJson: iso8601) required this.indexedAt, @LabelConverter() final  List<Label>? labels, final  Map<String, dynamic>? $unknown}): _labels = labels,_$unknown = $unknown;
+  const _LabelerView({this.$type = 'app.bsky.labeler.defs#labelerView', @AtUriConverter() required this.uri, required this.cid, @ProfileViewConverter() required this.creator, this.likeCount, @LabelerViewerStateConverter() this.viewer, @JsonKey(toJson: iso8601) required this.indexedAt, @LabelConverter()  List<Label>? labels,  Map<String, dynamic>? $unknown}): _labels = labels,_$unknown = $unknown;
   factory _LabelerView.fromJson(Map<String, dynamic> json) => _$LabelerViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -280,16 +286,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LabelerView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.creator, creator) || other.creator == creator)&&(identical(other.likeCount, likeCount) || other.likeCount == likeCount)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&const DeepCollectionEquality().equals(other._labels, _labels)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LabelerView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.creator, creator) || other.creator == creator)&&(identical(other.likeCount, likeCount) || other.likeCount == likeCount)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&const DeepCollectionEquality().equals(other.labels, _labels)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,creator,likeCount,viewer,indexedAt,const DeepCollectionEquality().hash(_labels),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,uri,cid,creator,likeCount,viewer,indexedAt,const DeepCollectionEquality().hash(_labels),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'LabelerView(\$type: ${$type}, uri: $uri, cid: $cid, creator: $creator, likeCount: $likeCount, viewer: $viewer, indexedAt: $indexedAt, labels: $labels, \$unknown: ${$unknown})';
+    return 'LabelerView(\$type: ${$type}, uri: $uri, cid: $cid, creator: $creator, likeCount: $likeCount, viewer: $viewer, indexedAt: $indexedAt, labels: $labels, \$unknown: ${$unknown})';
 }
 
 

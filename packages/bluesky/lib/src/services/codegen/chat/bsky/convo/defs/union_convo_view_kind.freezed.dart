@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_convo_view_kind.dart';
@@ -9,6 +9,7 @@ part of 'union_convo_view_kind.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UConvoViewKind {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewKind&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UConvoViewKind;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewKind&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UConvoViewKind;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UConvoViewKind(data: $data)';
+  final _this = this as UConvoViewKind;
+  return 'UConvoViewKind(data: ${_this.data})';
 }
 
 
@@ -196,16 +202,18 @@ $UConvoViewKindDirectConvoCopyWith<UConvoViewKindDirectConvo> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewKindDirectConvo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewKindDirectConvo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoViewKind.directConvo(data: $data)';
+    return 'UConvoViewKind.directConvo(data: $data)';
 }
 
 
@@ -271,16 +279,18 @@ $UConvoViewKindGroupConvoCopyWith<UConvoViewKindGroupConvo> get copyWith => _$UC
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewKindGroupConvo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewKindGroupConvo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoViewKind.groupConvo(data: $data)';
+    return 'UConvoViewKind.groupConvo(data: $data)';
 }
 
 
@@ -331,7 +341,7 @@ $GroupConvoCopyWith<$Res> get data {
 
 
 class UConvoViewKindUnknown extends UConvoViewKind {
-  const UConvoViewKindUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UConvoViewKindUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -352,16 +362,18 @@ $UConvoViewKindUnknownCopyWith<UConvoViewKindUnknown> get copyWith => _$UConvoVi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewKindUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoViewKindUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UConvoViewKind.unknown(data: $data)';
+    return 'UConvoViewKind.unknown(data: $data)';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $InboxClaimPushNotificationsOutputCopyWith<InboxClaimPushNotificationsOutput> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is InboxClaimPushNotificationsOutput&&(identical(other.processed, processed) || other.processed == processed)&&(identical(other.expired, expired) || other.expired == expired)&&(identical(other.suppressed, suppressed) || other.suppressed == suppressed)&&const DeepCollectionEquality().equals(other.notifications, notifications)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as InboxClaimPushNotificationsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is InboxClaimPushNotificationsOutput&&(identical(other.processed, _this.processed) || other.processed == _this.processed)&&(identical(other.expired, _this.expired) || other.expired == _this.expired)&&(identical(other.suppressed, _this.suppressed) || other.suppressed == _this.suppressed)&&const DeepCollectionEquality().equals(other.notifications, _this.notifications)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,processed,expired,suppressed,const DeepCollectionEquality().hash(notifications),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as InboxClaimPushNotificationsOutput;
+  return Object.hash(runtimeType,_this.processed,_this.expired,_this.suppressed,const DeepCollectionEquality().hash(_this.notifications),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'InboxClaimPushNotificationsOutput(processed: $processed, expired: $expired, suppressed: $suppressed, notifications: $notifications, \$unknown: ${$unknown})';
+  final _this = this as InboxClaimPushNotificationsOutput;
+  return 'InboxClaimPushNotificationsOutput(processed: ${_this.processed}, expired: ${_this.expired}, suppressed: ${_this.suppressed}, notifications: ${_this.notifications}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$InboxClaimPushNotificationsOutputCopyWithImpl<$Res>
 /// Create a copy of InboxClaimPushNotificationsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? processed = null,Object? expired = null,Object? suppressed = null,Object? notifications = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(InboxClaimPushNotificationsOutput(
 processed: null == processed ? _self.processed : processed // ignore: cast_nullable_to_non_nullable
 as int,expired: null == expired ? _self.expired : expired // ignore: cast_nullable_to_non_nullable
 as int,suppressed: null == suppressed ? _self.suppressed : suppressed // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.processed,_that.expired,_that.suppressed,_that.notificatio
 
 @JsonSerializable(includeIfNull: false)
 class _InboxClaimPushNotificationsOutput implements InboxClaimPushNotificationsOutput {
-  const _InboxClaimPushNotificationsOutput({required this.processed, required this.expired, required this.suppressed, @ItemConverter() required final  List<Item> notifications, final  Map<String, dynamic>? $unknown}): _notifications = notifications,_$unknown = $unknown;
+  const _InboxClaimPushNotificationsOutput({required this.processed, required this.expired, required this.suppressed, @ItemConverter() required  List<Item> notifications,  Map<String, dynamic>? $unknown}): _notifications = notifications,_$unknown = $unknown;
   factory _InboxClaimPushNotificationsOutput.fromJson(Map<String, dynamic> json) => _$InboxClaimPushNotificationsOutputFromJson(json);
 
 @override final  int processed;
@@ -249,16 +255,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InboxClaimPushNotificationsOutput&&(identical(other.processed, processed) || other.processed == processed)&&(identical(other.expired, expired) || other.expired == expired)&&(identical(other.suppressed, suppressed) || other.suppressed == suppressed)&&const DeepCollectionEquality().equals(other._notifications, _notifications)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _InboxClaimPushNotificationsOutput&&(identical(other.processed, processed) || other.processed == processed)&&(identical(other.expired, expired) || other.expired == expired)&&(identical(other.suppressed, suppressed) || other.suppressed == suppressed)&&const DeepCollectionEquality().equals(other.notifications, _notifications)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,processed,expired,suppressed,const DeepCollectionEquality().hash(_notifications),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,processed,expired,suppressed,const DeepCollectionEquality().hash(_notifications),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'InboxClaimPushNotificationsOutput(processed: $processed, expired: $expired, suppressed: $suppressed, notifications: $notifications, \$unknown: ${$unknown})';
+    return 'InboxClaimPushNotificationsOutput(processed: $processed, expired: $expired, suppressed: $suppressed, notifications: $notifications, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_xrpc_error.dart';
@@ -9,6 +9,7 @@ part of 'lex_xrpc_error.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LexXrpcErrorCopyWith<LexXrpcError> get copyWith => _$LexXrpcErrorCopyWithImpl<L
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexXrpcError&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description));
+  final _this = this as LexXrpcError;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexXrpcError&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.description, _this.description) || other.description == _this.description));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,name,description);
+int get hashCode {
+  final _this = this as LexXrpcError;
+  return Object.hash(runtimeType,_this.name,_this.description);
+}
 
 @override
 String toString() {
-  return 'LexXrpcError(name: $name, description: $description)';
+  final _this = this as LexXrpcError;
+  return 'LexXrpcError(name: ${_this.name}, description: ${_this.description})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LexXrpcErrorCopyWithImpl<$Res>
 /// Create a copy of LexXrpcError
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? name = null,Object? description = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LexXrpcError(
 name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String?,
@@ -229,16 +235,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexXrpcError&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexXrpcError&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,name,description);
+int get hashCode {
+    return Object.hash(runtimeType,name,description);
+}
 
 @override
 String toString() {
-  return 'LexXrpcError(name: $name, description: $description)';
+    return 'LexXrpcError(name: $name, description: $description)';
 }
 
 

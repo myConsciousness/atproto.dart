@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $ModerationEmitEventInputCopyWith<ModerationEmitEventInput> get copyWith => _$Mo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationEmitEventInput&&(identical(other.event, event) || other.event == event)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.subjectBlobCids, subjectBlobCids)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&(identical(other.externalId, externalId) || other.externalId == externalId)&&(identical(other.reportAction, reportAction) || other.reportAction == reportAction)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModerationEmitEventInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationEmitEventInput&&(identical(other.event, _this.event) || other.event == _this.event)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&const DeepCollectionEquality().equals(other.subjectBlobCids, _this.subjectBlobCids)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.modTool, _this.modTool) || other.modTool == _this.modTool)&&(identical(other.externalId, _this.externalId) || other.externalId == _this.externalId)&&(identical(other.reportAction, _this.reportAction) || other.reportAction == _this.reportAction)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,event,subject,const DeepCollectionEquality().hash(subjectBlobCids),createdBy,modTool,externalId,reportAction,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModerationEmitEventInput;
+  return Object.hash(runtimeType,_this.event,_this.subject,const DeepCollectionEquality().hash(_this.subjectBlobCids),_this.createdBy,_this.modTool,_this.externalId,_this.reportAction,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModerationEmitEventInput(event: $event, subject: $subject, subjectBlobCids: $subjectBlobCids, createdBy: $createdBy, modTool: $modTool, externalId: $externalId, reportAction: $reportAction, \$unknown: ${$unknown})';
+  final _this = this as ModerationEmitEventInput;
+  return 'ModerationEmitEventInput(event: ${_this.event}, subject: ${_this.subject}, subjectBlobCids: ${_this.subjectBlobCids}, createdBy: ${_this.createdBy}, modTool: ${_this.modTool}, externalId: ${_this.externalId}, reportAction: ${_this.reportAction}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$ModerationEmitEventInputCopyWithImpl<$Res>
 /// Create a copy of ModerationEmitEventInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? event = null,Object? subject = null,Object? subjectBlobCids = freezed,Object? createdBy = null,Object? modTool = freezed,Object? externalId = freezed,Object? reportAction = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModerationEmitEventInput(
 event: null == event ? _self.event : event // ignore: cast_nullable_to_non_nullable
 as UModerationEmitEventEvent,subject: null == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
 as UModerationEmitEventSubject,subjectBlobCids: freezed == subjectBlobCids ? _self.subjectBlobCids : subjectBlobCids // ignore: cast_nullable_to_non_nullable
@@ -260,7 +266,7 @@ return $default(_that.event,_that.subject,_that.subjectBlobCids,_that.createdBy,
 
 @JsonSerializable(includeIfNull: false)
 class _ModerationEmitEventInput implements ModerationEmitEventInput {
-  const _ModerationEmitEventInput({@UModerationEmitEventEventConverter() required this.event, @UModerationEmitEventSubjectConverter() required this.subject, final  List<String>? subjectBlobCids, required this.createdBy, @ModToolConverter() this.modTool, this.externalId, @ReportActionConverter() this.reportAction, final  Map<String, dynamic>? $unknown}): _subjectBlobCids = subjectBlobCids,_$unknown = $unknown;
+  const _ModerationEmitEventInput({@UModerationEmitEventEventConverter() required this.event, @UModerationEmitEventSubjectConverter() required this.subject,  List<String>? subjectBlobCids, required this.createdBy, @ModToolConverter() this.modTool, this.externalId, @ReportActionConverter() this.reportAction,  Map<String, dynamic>? $unknown}): _subjectBlobCids = subjectBlobCids,_$unknown = $unknown;
   factory _ModerationEmitEventInput.fromJson(Map<String, dynamic> json) => _$ModerationEmitEventInputFromJson(json);
 
 @override@UModerationEmitEventEventConverter() final  UModerationEmitEventEvent event;
@@ -303,16 +309,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationEmitEventInput&&(identical(other.event, event) || other.event == event)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other._subjectBlobCids, _subjectBlobCids)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&(identical(other.externalId, externalId) || other.externalId == externalId)&&(identical(other.reportAction, reportAction) || other.reportAction == reportAction)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationEmitEventInput&&(identical(other.event, event) || other.event == event)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.subjectBlobCids, _subjectBlobCids)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&(identical(other.externalId, externalId) || other.externalId == externalId)&&(identical(other.reportAction, reportAction) || other.reportAction == reportAction)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,event,subject,const DeepCollectionEquality().hash(_subjectBlobCids),createdBy,modTool,externalId,reportAction,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,event,subject,const DeepCollectionEquality().hash(_subjectBlobCids),createdBy,modTool,externalId,reportAction,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModerationEmitEventInput(event: $event, subject: $subject, subjectBlobCids: $subjectBlobCids, createdBy: $createdBy, modTool: $modTool, externalId: $externalId, reportAction: $reportAction, \$unknown: ${$unknown})';
+    return 'ModerationEmitEventInput(event: $event, subject: $subject, subjectBlobCids: $subjectBlobCids, createdBy: $createdBy, modTool: $modTool, externalId: $externalId, reportAction: $reportAction, \$unknown: ${$unknown})';
 }
 
 

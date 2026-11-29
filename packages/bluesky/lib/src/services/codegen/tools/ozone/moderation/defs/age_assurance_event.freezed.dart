@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'age_assurance_event.dart';
@@ -9,6 +9,7 @@ part of 'age_assurance_event.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -37,16 +38,21 @@ $AgeAssuranceEventCopyWith<AgeAssuranceEvent> get copyWith => _$AgeAssuranceEven
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AgeAssuranceEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.attemptId, attemptId) || other.attemptId == attemptId)&&(identical(other.status, status) || other.status == status)&&(identical(other.access, access) || other.access == access)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&(identical(other.regionCode, regionCode) || other.regionCode == regionCode)&&(identical(other.initIp, initIp) || other.initIp == initIp)&&(identical(other.initUa, initUa) || other.initUa == initUa)&&(identical(other.completeIp, completeIp) || other.completeIp == completeIp)&&(identical(other.completeUa, completeUa) || other.completeUa == completeUa)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as AgeAssuranceEvent;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AgeAssuranceEvent&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.attemptId, _this.attemptId) || other.attemptId == _this.attemptId)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.access, _this.access) || other.access == _this.access)&&(identical(other.countryCode, _this.countryCode) || other.countryCode == _this.countryCode)&&(identical(other.regionCode, _this.regionCode) || other.regionCode == _this.regionCode)&&(identical(other.initIp, _this.initIp) || other.initIp == _this.initIp)&&(identical(other.initUa, _this.initUa) || other.initUa == _this.initUa)&&(identical(other.completeIp, _this.completeIp) || other.completeIp == _this.completeIp)&&(identical(other.completeUa, _this.completeUa) || other.completeUa == _this.completeUa)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,createdAt,attemptId,status,access,countryCode,regionCode,initIp,initUa,completeIp,completeUa,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as AgeAssuranceEvent;
+  return Object.hash(runtimeType,_this.$type,_this.createdAt,_this.attemptId,_this.status,_this.access,_this.countryCode,_this.regionCode,_this.initIp,_this.initUa,_this.completeIp,_this.completeUa,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'AgeAssuranceEvent(\$type: ${$type}, createdAt: $createdAt, attemptId: $attemptId, status: $status, access: $access, countryCode: $countryCode, regionCode: $regionCode, initIp: $initIp, initUa: $initUa, completeIp: $completeIp, completeUa: $completeUa, \$unknown: ${$unknown})';
+  final _this = this as AgeAssuranceEvent;
+  return 'AgeAssuranceEvent(\$type: ${_this.$type}, createdAt: ${_this.createdAt}, attemptId: ${_this.attemptId}, status: ${_this.status}, access: ${_this.access}, countryCode: ${_this.countryCode}, regionCode: ${_this.regionCode}, initIp: ${_this.initIp}, initUa: ${_this.initUa}, completeIp: ${_this.completeIp}, completeUa: ${_this.completeUa}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -75,7 +81,7 @@ class _$AgeAssuranceEventCopyWithImpl<$Res>
 /// Create a copy of AgeAssuranceEvent
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? createdAt = null,Object? attemptId = null,Object? status = null,Object? access = freezed,Object? countryCode = freezed,Object? regionCode = freezed,Object? initIp = freezed,Object? initUa = freezed,Object? completeIp = freezed,Object? completeUa = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(AgeAssuranceEvent(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
 as DateTime,attemptId: null == attemptId ? _self.attemptId : attemptId // ignore: cast_nullable_to_non_nullable
@@ -250,7 +256,7 @@ return $default(_that.$type,_that.createdAt,_that.attemptId,_that.status,_that.a
 
 @JsonSerializable(includeIfNull: false)
 class _AgeAssuranceEvent implements AgeAssuranceEvent {
-  const _AgeAssuranceEvent({this.$type = 'tools.ozone.moderation.defs#ageAssuranceEvent', @JsonKey(toJson: iso8601) required this.createdAt, required this.attemptId, @AgeAssuranceEventStatusConverter() required this.status, @AccessConverter() this.access, this.countryCode, this.regionCode, this.initIp, this.initUa, this.completeIp, this.completeUa, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _AgeAssuranceEvent({this.$type = 'tools.ozone.moderation.defs#ageAssuranceEvent', @JsonKey(toJson: iso8601) required this.createdAt, required this.attemptId, @AgeAssuranceEventStatusConverter() required this.status, @AccessConverter() this.access, this.countryCode, this.regionCode, this.initIp, this.initUa, this.completeIp, this.completeUa,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _AgeAssuranceEvent.fromJson(Map<String, dynamic> json) => _$AgeAssuranceEventFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -296,16 +302,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AgeAssuranceEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.attemptId, attemptId) || other.attemptId == attemptId)&&(identical(other.status, status) || other.status == status)&&(identical(other.access, access) || other.access == access)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&(identical(other.regionCode, regionCode) || other.regionCode == regionCode)&&(identical(other.initIp, initIp) || other.initIp == initIp)&&(identical(other.initUa, initUa) || other.initUa == initUa)&&(identical(other.completeIp, completeIp) || other.completeIp == completeIp)&&(identical(other.completeUa, completeUa) || other.completeUa == completeUa)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AgeAssuranceEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.attemptId, attemptId) || other.attemptId == attemptId)&&(identical(other.status, status) || other.status == status)&&(identical(other.access, access) || other.access == access)&&(identical(other.countryCode, countryCode) || other.countryCode == countryCode)&&(identical(other.regionCode, regionCode) || other.regionCode == regionCode)&&(identical(other.initIp, initIp) || other.initIp == initIp)&&(identical(other.initUa, initUa) || other.initUa == initUa)&&(identical(other.completeIp, completeIp) || other.completeIp == completeIp)&&(identical(other.completeUa, completeUa) || other.completeUa == completeUa)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,createdAt,attemptId,status,access,countryCode,regionCode,initIp,initUa,completeIp,completeUa,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,createdAt,attemptId,status,access,countryCode,regionCode,initIp,initUa,completeIp,completeUa,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'AgeAssuranceEvent(\$type: ${$type}, createdAt: $createdAt, attemptId: $attemptId, status: $status, access: $access, countryCode: $countryCode, regionCode: $regionCode, initIp: $initIp, initUa: $initUa, completeIp: $completeIp, completeUa: $completeUa, \$unknown: ${$unknown})';
+    return 'AgeAssuranceEvent(\$type: ${$type}, createdAt: $createdAt, attemptId: $attemptId, status: $status, access: $access, countryCode: $countryCode, regionCode: $regionCode, initIp: $initIp, initUa: $initUa, completeIp: $completeIp, completeUa: $completeUa, \$unknown: ${$unknown})';
 }
 
 

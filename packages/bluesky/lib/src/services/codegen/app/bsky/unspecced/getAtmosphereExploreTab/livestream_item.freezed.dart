@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'livestream_item.dart';
@@ -9,6 +9,7 @@ part of 'livestream_item.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $LivestreamItemCopyWith<LivestreamItem> get copyWith => _$LivestreamItemCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LivestreamItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.bskyPostRef, bskyPostRef) || other.bskyPostRef == bskyPostRef)&&(identical(other.viewBskyPost, viewBskyPost) || other.viewBskyPost == viewBskyPost)&&(identical(other.view, view) || other.view == view)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as LivestreamItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LivestreamItem&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.bskyPostRef, _this.bskyPostRef) || other.bskyPostRef == _this.bskyPostRef)&&(identical(other.viewBskyPost, _this.viewBskyPost) || other.viewBskyPost == _this.viewBskyPost)&&(identical(other.view, _this.view) || other.view == _this.view)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,bskyPostRef,viewBskyPost,view,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as LivestreamItem;
+  return Object.hash(runtimeType,_this.$type,_this.bskyPostRef,_this.viewBskyPost,_this.view,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'LivestreamItem(\$type: ${$type}, bskyPostRef: $bskyPostRef, viewBskyPost: $viewBskyPost, view: $view, \$unknown: ${$unknown})';
+  final _this = this as LivestreamItem;
+  return 'LivestreamItem(\$type: ${_this.$type}, bskyPostRef: ${_this.bskyPostRef}, viewBskyPost: ${_this.viewBskyPost}, view: ${_this.view}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$LivestreamItemCopyWithImpl<$Res>
 /// Create a copy of LivestreamItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? bskyPostRef = freezed,Object? viewBskyPost = freezed,Object? view = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LivestreamItem(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,bskyPostRef: freezed == bskyPostRef ? _self.bskyPostRef : bskyPostRef // ignore: cast_nullable_to_non_nullable
 as RepoStrongRef?,viewBskyPost: freezed == viewBskyPost ? _self.viewBskyPost : viewBskyPost // ignore: cast_nullable_to_non_nullable
@@ -248,7 +254,7 @@ return $default(_that.$type,_that.bskyPostRef,_that.viewBskyPost,_that.view,_tha
 
 @JsonSerializable(includeIfNull: false)
 class _LivestreamItem implements LivestreamItem {
-  const _LivestreamItem({this.$type = 'app.bsky.unspecced.getAtmosphereExploreTab#livestreamItem', @RepoStrongRefConverter() this.bskyPostRef, @PostViewConverter() this.viewBskyPost, @EmbedExternalViewLivestreamConverter() required this.view, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _LivestreamItem({this.$type = 'app.bsky.unspecced.getAtmosphereExploreTab#livestreamItem', @RepoStrongRefConverter() this.bskyPostRef, @PostViewConverter() this.viewBskyPost, @EmbedExternalViewLivestreamConverter() required this.view,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _LivestreamItem.fromJson(Map<String, dynamic> json) => _$LivestreamItemFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -280,16 +286,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LivestreamItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.bskyPostRef, bskyPostRef) || other.bskyPostRef == bskyPostRef)&&(identical(other.viewBskyPost, viewBskyPost) || other.viewBskyPost == viewBskyPost)&&(identical(other.view, view) || other.view == view)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LivestreamItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.bskyPostRef, bskyPostRef) || other.bskyPostRef == bskyPostRef)&&(identical(other.viewBskyPost, viewBskyPost) || other.viewBskyPost == viewBskyPost)&&(identical(other.view, view) || other.view == view)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,bskyPostRef,viewBskyPost,view,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,bskyPostRef,viewBskyPost,view,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'LivestreamItem(\$type: ${$type}, bskyPostRef: $bskyPostRef, viewBskyPost: $viewBskyPost, view: $view, \$unknown: ${$unknown})';
+    return 'LivestreamItem(\$type: ${$type}, bskyPostRef: $bskyPostRef, viewBskyPost: $viewBskyPost, view: $view, \$unknown: ${$unknown})';
 }
 
 

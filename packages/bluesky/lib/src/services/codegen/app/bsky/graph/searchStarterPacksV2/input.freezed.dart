@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $GraphSearchStarterPacksV2InputCopyWith<GraphSearchStarterPacksV2Input> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphSearchStarterPacksV2Input&&(identical(other.q, q) || other.q == q)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GraphSearchStarterPacksV2Input;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphSearchStarterPacksV2Input&&(identical(other.q, _this.q) || other.q == _this.q)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,q,limit,cursor,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GraphSearchStarterPacksV2Input;
+  return Object.hash(runtimeType,_this.q,_this.limit,_this.cursor,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphSearchStarterPacksV2Input(q: $q, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+  final _this = this as GraphSearchStarterPacksV2Input;
+  return 'GraphSearchStarterPacksV2Input(q: ${_this.q}, limit: ${_this.limit}, cursor: ${_this.cursor}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$GraphSearchStarterPacksV2InputCopyWithImpl<$Res>
 /// Create a copy of GraphSearchStarterPacksV2Input
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? q = null,Object? limit = null,Object? cursor = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GraphSearchStarterPacksV2Input(
 q: null == q ? _self.q : q // ignore: cast_nullable_to_non_nullable
 as String,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
 as int,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.q,_that.limit,_that.cursor,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _GraphSearchStarterPacksV2Input implements GraphSearchStarterPacksV2Input {
-  const _GraphSearchStarterPacksV2Input({required this.q, this.limit = 25, this.cursor, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _GraphSearchStarterPacksV2Input({required this.q, this.limit = 25, this.cursor,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _GraphSearchStarterPacksV2Input.fromJson(Map<String, dynamic> json) => _$GraphSearchStarterPacksV2InputFromJson(json);
 
 /// Search query string. Syntax, phrase, boolean, and faceting is unspecified, but Lucene query syntax is recommended.
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphSearchStarterPacksV2Input&&(identical(other.q, q) || other.q == q)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphSearchStarterPacksV2Input&&(identical(other.q, q) || other.q == q)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,q,limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,q,limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphSearchStarterPacksV2Input(q: $q, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+    return 'GraphSearchStarterPacksV2Input(q: $q, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'create_operation_v1.dart';
@@ -9,18 +9,14 @@ part of 'create_operation_v1.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
 /// @nodoc
 mixin _$CreateOperationV1 {
 
- String get sig; String get type; String get signingKey; String get recoveryKey; String get handle; String get service;// A legacy `create` genesis operation carries an explicit `prev: null`,
-// and that key IS part of the signed DAG-CBOR bytes and the bytes
-// hashed for `did:plc` derivation. It must be serialized even when
-// null, so this field opts out of the class-level
-// `includeIfNull: false`.
-@JsonKey(includeIfNull: true) String? get prev;
+ String get sig; String get type; String get signingKey; String get recoveryKey; String get handle; String get service;@JsonKey(includeIfNull: true) String? get prev;
 /// Create a copy of CreateOperationV1
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -33,16 +29,21 @@ $CreateOperationV1CopyWith<CreateOperationV1> get copyWith => _$CreateOperationV
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreateOperationV1&&(identical(other.sig, sig) || other.sig == sig)&&(identical(other.type, type) || other.type == type)&&(identical(other.signingKey, signingKey) || other.signingKey == signingKey)&&(identical(other.recoveryKey, recoveryKey) || other.recoveryKey == recoveryKey)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.service, service) || other.service == service)&&(identical(other.prev, prev) || other.prev == prev));
+  final _this = this as CreateOperationV1;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CreateOperationV1&&(identical(other.sig, _this.sig) || other.sig == _this.sig)&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.signingKey, _this.signingKey) || other.signingKey == _this.signingKey)&&(identical(other.recoveryKey, _this.recoveryKey) || other.recoveryKey == _this.recoveryKey)&&(identical(other.handle, _this.handle) || other.handle == _this.handle)&&(identical(other.service, _this.service) || other.service == _this.service)&&(identical(other.prev, _this.prev) || other.prev == _this.prev));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,sig,type,signingKey,recoveryKey,handle,service,prev);
+int get hashCode {
+  final _this = this as CreateOperationV1;
+  return Object.hash(runtimeType,_this.sig,_this.type,_this.signingKey,_this.recoveryKey,_this.handle,_this.service,_this.prev);
+}
 
 @override
 String toString() {
-  return 'CreateOperationV1(sig: $sig, type: $type, signingKey: $signingKey, recoveryKey: $recoveryKey, handle: $handle, service: $service, prev: $prev)';
+  final _this = this as CreateOperationV1;
+  return 'CreateOperationV1(sig: ${_this.sig}, type: ${_this.type}, signingKey: ${_this.signingKey}, recoveryKey: ${_this.recoveryKey}, handle: ${_this.handle}, service: ${_this.service}, prev: ${_this.prev})';
 }
 
 
@@ -71,7 +72,7 @@ class _$CreateOperationV1CopyWithImpl<$Res>
 /// Create a copy of CreateOperationV1
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? sig = null,Object? type = null,Object? signingKey = null,Object? recoveryKey = null,Object? handle = null,Object? service = null,Object? prev = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(CreateOperationV1(
 sig: null == sig ? _self.sig : sig // ignore: cast_nullable_to_non_nullable
 as String,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as String,signingKey: null == signingKey ? _self.signingKey : signingKey // ignore: cast_nullable_to_non_nullable
@@ -229,11 +230,6 @@ class _CreateOperationV1 implements CreateOperationV1 {
 @override final  String recoveryKey;
 @override final  String handle;
 @override final  String service;
-// A legacy `create` genesis operation carries an explicit `prev: null`,
-// and that key IS part of the signed DAG-CBOR bytes and the bytes
-// hashed for `did:plc` derivation. It must be serialized even when
-// null, so this field opts out of the class-level
-// `includeIfNull: false`.
 @override@JsonKey(includeIfNull: true) final  String? prev;
 
 /// Create a copy of CreateOperationV1
@@ -249,16 +245,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreateOperationV1&&(identical(other.sig, sig) || other.sig == sig)&&(identical(other.type, type) || other.type == type)&&(identical(other.signingKey, signingKey) || other.signingKey == signingKey)&&(identical(other.recoveryKey, recoveryKey) || other.recoveryKey == recoveryKey)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.service, service) || other.service == service)&&(identical(other.prev, prev) || other.prev == prev));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CreateOperationV1&&(identical(other.sig, sig) || other.sig == sig)&&(identical(other.type, type) || other.type == type)&&(identical(other.signingKey, signingKey) || other.signingKey == signingKey)&&(identical(other.recoveryKey, recoveryKey) || other.recoveryKey == recoveryKey)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.service, service) || other.service == service)&&(identical(other.prev, prev) || other.prev == prev));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,sig,type,signingKey,recoveryKey,handle,service,prev);
+int get hashCode {
+    return Object.hash(runtimeType,sig,type,signingKey,recoveryKey,handle,service,prev);
+}
 
 @override
 String toString() {
-  return 'CreateOperationV1(sig: $sig, type: $type, signingKey: $signingKey, recoveryKey: $recoveryKey, handle: $handle, service: $service, prev: $prev)';
+    return 'CreateOperationV1(sig: $sig, type: $type, signingKey: $signingKey, recoveryKey: $recoveryKey, handle: $handle, service: $service, prev: $prev)';
 }
 
 

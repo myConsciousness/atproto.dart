@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'message_input.dart';
@@ -9,6 +9,7 @@ part of 'message_input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $MessageInputCopyWith<MessageInput> get copyWith => _$MessageInputCopyWithImpl<M
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MessageInput&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other.facets, facets)&&(identical(other.embed, embed) || other.embed == embed)&&(identical(other.replyTo, replyTo) || other.replyTo == replyTo)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as MessageInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MessageInput&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.text, _this.text) || other.text == _this.text)&&const DeepCollectionEquality().equals(other.facets, _this.facets)&&(identical(other.embed, _this.embed) || other.embed == _this.embed)&&(identical(other.replyTo, _this.replyTo) || other.replyTo == _this.replyTo)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,text,const DeepCollectionEquality().hash(facets),embed,replyTo,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as MessageInput;
+  return Object.hash(runtimeType,_this.$type,_this.text,const DeepCollectionEquality().hash(_this.facets),_this.embed,_this.replyTo,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'MessageInput(\$type: ${$type}, text: $text, facets: $facets, embed: $embed, replyTo: $replyTo, \$unknown: ${$unknown})';
+  final _this = this as MessageInput;
+  return 'MessageInput(\$type: ${_this.$type}, text: ${_this.text}, facets: ${_this.facets}, embed: ${_this.embed}, replyTo: ${_this.replyTo}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$MessageInputCopyWithImpl<$Res>
 /// Create a copy of MessageInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? text = null,Object? facets = freezed,Object? embed = freezed,Object? replyTo = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(MessageInput(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,text: null == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
 as String,facets: freezed == facets ? _self.facets : facets // ignore: cast_nullable_to_non_nullable
@@ -239,7 +245,7 @@ return $default(_that.$type,_that.text,_that.facets,_that.embed,_that.replyTo,_t
 
 @JsonSerializable(includeIfNull: false)
 class _MessageInput implements MessageInput {
-  const _MessageInput({this.$type = 'chat.bsky.convo.defs#messageInput', required this.text, @RichtextFacetConverter() final  List<RichtextFacet>? facets, @UMessageInputEmbedConverter() this.embed, @ReplyRefConverter() this.replyTo, final  Map<String, dynamic>? $unknown}): _facets = facets,_$unknown = $unknown;
+  const _MessageInput({this.$type = 'chat.bsky.convo.defs#messageInput', required this.text, @RichtextFacetConverter()  List<RichtextFacet>? facets, @UMessageInputEmbedConverter() this.embed, @ReplyRefConverter() this.replyTo,  Map<String, dynamic>? $unknown}): _facets = facets,_$unknown = $unknown;
   factory _MessageInput.fromJson(Map<String, dynamic> json) => _$MessageInputFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -279,16 +285,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MessageInput&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other._facets, _facets)&&(identical(other.embed, embed) || other.embed == embed)&&(identical(other.replyTo, replyTo) || other.replyTo == replyTo)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MessageInput&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other.facets, _facets)&&(identical(other.embed, embed) || other.embed == embed)&&(identical(other.replyTo, replyTo) || other.replyTo == replyTo)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,text,const DeepCollectionEquality().hash(_facets),embed,replyTo,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,text,const DeepCollectionEquality().hash(_facets),embed,replyTo,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'MessageInput(\$type: ${$type}, text: $text, facets: $facets, embed: $embed, replyTo: $replyTo, \$unknown: ${$unknown})';
+    return 'MessageInput(\$type: ${$type}, text: $text, facets: $facets, embed: $embed, replyTo: $replyTo, \$unknown: ${$unknown})';
 }
 
 

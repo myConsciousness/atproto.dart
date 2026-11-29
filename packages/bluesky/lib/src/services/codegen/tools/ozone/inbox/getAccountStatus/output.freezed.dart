@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -33,16 +34,21 @@ $InboxGetAccountStatusOutputCopyWith<InboxGetAccountStatusOutput> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is InboxGetAccountStatusOutput&&(identical(other.src, src) || other.src == src)&&(identical(other.standing, standing) || other.standing == standing)&&(identical(other.hasActiveStrikes, hasActiveStrikes) || other.hasActiveStrikes == hasActiveStrikes)&&(identical(other.enforcement, enforcement) || other.enforcement == enforcement)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.expiresAt, expiresAt) || other.expiresAt == expiresAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as InboxGetAccountStatusOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is InboxGetAccountStatusOutput&&(identical(other.src, _this.src) || other.src == _this.src)&&(identical(other.standing, _this.standing) || other.standing == _this.standing)&&(identical(other.hasActiveStrikes, _this.hasActiveStrikes) || other.hasActiveStrikes == _this.hasActiveStrikes)&&(identical(other.enforcement, _this.enforcement) || other.enforcement == _this.enforcement)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt)&&(identical(other.expiresAt, _this.expiresAt) || other.expiresAt == _this.expiresAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,src,standing,hasActiveStrikes,enforcement,updatedAt,expiresAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as InboxGetAccountStatusOutput;
+  return Object.hash(runtimeType,_this.src,_this.standing,_this.hasActiveStrikes,_this.enforcement,_this.updatedAt,_this.expiresAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'InboxGetAccountStatusOutput(src: $src, standing: $standing, hasActiveStrikes: $hasActiveStrikes, enforcement: $enforcement, updatedAt: $updatedAt, expiresAt: $expiresAt, \$unknown: ${$unknown})';
+  final _this = this as InboxGetAccountStatusOutput;
+  return 'InboxGetAccountStatusOutput(src: ${_this.src}, standing: ${_this.standing}, hasActiveStrikes: ${_this.hasActiveStrikes}, enforcement: ${_this.enforcement}, updatedAt: ${_this.updatedAt}, expiresAt: ${_this.expiresAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -71,7 +77,7 @@ class _$InboxGetAccountStatusOutputCopyWithImpl<$Res>
 /// Create a copy of InboxGetAccountStatusOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? src = null,Object? standing = null,Object? hasActiveStrikes = freezed,Object? enforcement = freezed,Object? updatedAt = null,Object? expiresAt = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(InboxGetAccountStatusOutput(
 src: null == src ? _self.src : src // ignore: cast_nullable_to_non_nullable
 as String,standing: null == standing ? _self.standing : standing // ignore: cast_nullable_to_non_nullable
 as InboxGetAccountStatusStanding,hasActiveStrikes: freezed == hasActiveStrikes ? _self.hasActiveStrikes : hasActiveStrikes // ignore: cast_nullable_to_non_nullable
@@ -241,7 +247,7 @@ return $default(_that.src,_that.standing,_that.hasActiveStrikes,_that.enforcemen
 
 @JsonSerializable(includeIfNull: false)
 class _InboxGetAccountStatusOutput implements InboxGetAccountStatusOutput {
-  const _InboxGetAccountStatusOutput({required this.src, @InboxGetAccountStatusStandingConverter() required this.standing, this.hasActiveStrikes, @EnforcementViewConverter() this.enforcement, @JsonKey(toJson: iso8601) required this.updatedAt, @JsonKey(toJson: iso8601) this.expiresAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _InboxGetAccountStatusOutput({required this.src, @InboxGetAccountStatusStandingConverter() required this.standing, this.hasActiveStrikes, @EnforcementViewConverter() this.enforcement, @JsonKey(toJson: iso8601) required this.updatedAt, @JsonKey(toJson: iso8601) this.expiresAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _InboxGetAccountStatusOutput.fromJson(Map<String, dynamic> json) => _$InboxGetAccountStatusOutputFromJson(json);
 
 /// DID of the moderation service returning this status.
@@ -278,16 +284,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InboxGetAccountStatusOutput&&(identical(other.src, src) || other.src == src)&&(identical(other.standing, standing) || other.standing == standing)&&(identical(other.hasActiveStrikes, hasActiveStrikes) || other.hasActiveStrikes == hasActiveStrikes)&&(identical(other.enforcement, enforcement) || other.enforcement == enforcement)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.expiresAt, expiresAt) || other.expiresAt == expiresAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _InboxGetAccountStatusOutput&&(identical(other.src, src) || other.src == src)&&(identical(other.standing, standing) || other.standing == standing)&&(identical(other.hasActiveStrikes, hasActiveStrikes) || other.hasActiveStrikes == hasActiveStrikes)&&(identical(other.enforcement, enforcement) || other.enforcement == enforcement)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.expiresAt, expiresAt) || other.expiresAt == expiresAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,src,standing,hasActiveStrikes,enforcement,updatedAt,expiresAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,src,standing,hasActiveStrikes,enforcement,updatedAt,expiresAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'InboxGetAccountStatusOutput(src: $src, standing: $standing, hasActiveStrikes: $hasActiveStrikes, enforcement: $enforcement, updatedAt: $updatedAt, expiresAt: $expiresAt, \$unknown: ${$unknown})';
+    return 'InboxGetAccountStatusOutput(src: $src, standing: $standing, hasActiveStrikes: $hasActiveStrikes, enforcement: $enforcement, updatedAt: $updatedAt, expiresAt: $expiresAt, \$unknown: ${$unknown})';
 }
 
 

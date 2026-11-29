@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'view_record.dart';
@@ -9,6 +9,7 @@ part of 'view_record.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $EmbedRecordViewRecordCopyWith<EmbedRecordViewRecord> get copyWith => _$EmbedRec
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedRecordViewRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.author, author) || other.author == author)&&const DeepCollectionEquality().equals(other.value, value)&&const DeepCollectionEquality().equals(other.labels, labels)&&(identical(other.replyCount, replyCount) || other.replyCount == replyCount)&&(identical(other.repostCount, repostCount) || other.repostCount == repostCount)&&(identical(other.likeCount, likeCount) || other.likeCount == likeCount)&&(identical(other.quoteCount, quoteCount) || other.quoteCount == quoteCount)&&(identical(other.opThreadPostIndex, opThreadPostIndex) || other.opThreadPostIndex == opThreadPostIndex)&&(identical(other.opThreadPostCount, opThreadPostCount) || other.opThreadPostCount == opThreadPostCount)&&const DeepCollectionEquality().equals(other.embeds, embeds)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.editedAt, editedAt) || other.editedAt == editedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EmbedRecordViewRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedRecordViewRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.author, _this.author) || other.author == _this.author)&&const DeepCollectionEquality().equals(other.value, _this.value)&&const DeepCollectionEquality().equals(other.labels, _this.labels)&&(identical(other.replyCount, _this.replyCount) || other.replyCount == _this.replyCount)&&(identical(other.repostCount, _this.repostCount) || other.repostCount == _this.repostCount)&&(identical(other.likeCount, _this.likeCount) || other.likeCount == _this.likeCount)&&(identical(other.quoteCount, _this.quoteCount) || other.quoteCount == _this.quoteCount)&&(identical(other.opThreadPostIndex, _this.opThreadPostIndex) || other.opThreadPostIndex == _this.opThreadPostIndex)&&(identical(other.opThreadPostCount, _this.opThreadPostCount) || other.opThreadPostCount == _this.opThreadPostCount)&&const DeepCollectionEquality().equals(other.embeds, _this.embeds)&&(identical(other.indexedAt, _this.indexedAt) || other.indexedAt == _this.indexedAt)&&(identical(other.editedAt, _this.editedAt) || other.editedAt == _this.editedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,author,const DeepCollectionEquality().hash(value),const DeepCollectionEquality().hash(labels),replyCount,repostCount,likeCount,quoteCount,opThreadPostIndex,opThreadPostCount,const DeepCollectionEquality().hash(embeds),indexedAt,editedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EmbedRecordViewRecord;
+  return Object.hash(runtimeType,_this.$type,_this.uri,_this.cid,_this.author,const DeepCollectionEquality().hash(_this.value),const DeepCollectionEquality().hash(_this.labels),_this.replyCount,_this.repostCount,_this.likeCount,_this.quoteCount,_this.opThreadPostIndex,_this.opThreadPostCount,const DeepCollectionEquality().hash(_this.embeds),_this.indexedAt,_this.editedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedRecordViewRecord(\$type: ${$type}, uri: $uri, cid: $cid, author: $author, value: $value, labels: $labels, replyCount: $replyCount, repostCount: $repostCount, likeCount: $likeCount, quoteCount: $quoteCount, opThreadPostIndex: $opThreadPostIndex, opThreadPostCount: $opThreadPostCount, embeds: $embeds, indexedAt: $indexedAt, editedAt: $editedAt, \$unknown: ${$unknown})';
+  final _this = this as EmbedRecordViewRecord;
+  return 'EmbedRecordViewRecord(\$type: ${_this.$type}, uri: ${_this.uri}, cid: ${_this.cid}, author: ${_this.author}, value: ${_this.value}, labels: ${_this.labels}, replyCount: ${_this.replyCount}, repostCount: ${_this.repostCount}, likeCount: ${_this.likeCount}, quoteCount: ${_this.quoteCount}, opThreadPostIndex: ${_this.opThreadPostIndex}, opThreadPostCount: ${_this.opThreadPostCount}, embeds: ${_this.embeds}, indexedAt: ${_this.indexedAt}, editedAt: ${_this.editedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$EmbedRecordViewRecordCopyWithImpl<$Res>
 /// Create a copy of EmbedRecordViewRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = null,Object? cid = null,Object? author = null,Object? value = null,Object? labels = freezed,Object? replyCount = freezed,Object? repostCount = freezed,Object? likeCount = freezed,Object? quoteCount = freezed,Object? opThreadPostIndex = freezed,Object? opThreadPostCount = freezed,Object? embeds = freezed,Object? indexedAt = null,Object? editedAt = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EmbedRecordViewRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as AtUri,cid: null == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
@@ -236,7 +242,7 @@ return $default(_that.$type,_that.uri,_that.cid,_that.author,_that.value,_that.l
 
 @JsonSerializable(includeIfNull: false)
 class _EmbedRecordViewRecord implements EmbedRecordViewRecord {
-  const _EmbedRecordViewRecord({this.$type = 'app.bsky.embed.record#viewRecord', @AtUriConverter() required this.uri, required this.cid, @ProfileViewBasicConverter() required this.author, required final  Map<String, dynamic> value, @LabelConverter() final  List<Label>? labels, this.replyCount, this.repostCount, this.likeCount, this.quoteCount, this.opThreadPostIndex, this.opThreadPostCount, @UEmbedRecordViewRecordEmbedsConverter() final  List<UEmbedRecordViewRecordEmbeds>? embeds, @JsonKey(toJson: iso8601) required this.indexedAt, @JsonKey(toJson: iso8601) this.editedAt, final  Map<String, dynamic>? $unknown}): _value = value,_labels = labels,_embeds = embeds,_$unknown = $unknown;
+  const _EmbedRecordViewRecord({this.$type = 'app.bsky.embed.record#viewRecord', @AtUriConverter() required this.uri, required this.cid, @ProfileViewBasicConverter() required this.author, required  Map<String, dynamic> value, @LabelConverter()  List<Label>? labels, this.replyCount, this.repostCount, this.likeCount, this.quoteCount, this.opThreadPostIndex, this.opThreadPostCount, @UEmbedRecordViewRecordEmbedsConverter()  List<UEmbedRecordViewRecordEmbeds>? embeds, @JsonKey(toJson: iso8601) required this.indexedAt, @JsonKey(toJson: iso8601) this.editedAt,  Map<String, dynamic>? $unknown}): _value = value,_labels = labels,_embeds = embeds,_$unknown = $unknown;
   factory _EmbedRecordViewRecord.fromJson(Map<String, dynamic> json) => _$EmbedRecordViewRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -302,16 +308,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedRecordViewRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.author, author) || other.author == author)&&const DeepCollectionEquality().equals(other._value, _value)&&const DeepCollectionEquality().equals(other._labels, _labels)&&(identical(other.replyCount, replyCount) || other.replyCount == replyCount)&&(identical(other.repostCount, repostCount) || other.repostCount == repostCount)&&(identical(other.likeCount, likeCount) || other.likeCount == likeCount)&&(identical(other.quoteCount, quoteCount) || other.quoteCount == quoteCount)&&(identical(other.opThreadPostIndex, opThreadPostIndex) || other.opThreadPostIndex == opThreadPostIndex)&&(identical(other.opThreadPostCount, opThreadPostCount) || other.opThreadPostCount == opThreadPostCount)&&const DeepCollectionEquality().equals(other._embeds, _embeds)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.editedAt, editedAt) || other.editedAt == editedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedRecordViewRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.author, author) || other.author == author)&&const DeepCollectionEquality().equals(other.value, _value)&&const DeepCollectionEquality().equals(other.labels, _labels)&&(identical(other.replyCount, replyCount) || other.replyCount == replyCount)&&(identical(other.repostCount, repostCount) || other.repostCount == repostCount)&&(identical(other.likeCount, likeCount) || other.likeCount == likeCount)&&(identical(other.quoteCount, quoteCount) || other.quoteCount == quoteCount)&&(identical(other.opThreadPostIndex, opThreadPostIndex) || other.opThreadPostIndex == opThreadPostIndex)&&(identical(other.opThreadPostCount, opThreadPostCount) || other.opThreadPostCount == opThreadPostCount)&&const DeepCollectionEquality().equals(other.embeds, _embeds)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.editedAt, editedAt) || other.editedAt == editedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,author,const DeepCollectionEquality().hash(_value),const DeepCollectionEquality().hash(_labels),replyCount,repostCount,likeCount,quoteCount,opThreadPostIndex,opThreadPostCount,const DeepCollectionEquality().hash(_embeds),indexedAt,editedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,uri,cid,author,const DeepCollectionEquality().hash(_value),const DeepCollectionEquality().hash(_labels),replyCount,repostCount,likeCount,quoteCount,opThreadPostIndex,opThreadPostCount,const DeepCollectionEquality().hash(_embeds),indexedAt,editedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedRecordViewRecord(\$type: ${$type}, uri: $uri, cid: $cid, author: $author, value: $value, labels: $labels, replyCount: $replyCount, repostCount: $repostCount, likeCount: $likeCount, quoteCount: $quoteCount, opThreadPostIndex: $opThreadPostIndex, opThreadPostCount: $opThreadPostCount, embeds: $embeds, indexedAt: $indexedAt, editedAt: $editedAt, \$unknown: ${$unknown})';
+    return 'EmbedRecordViewRecord(\$type: ${$type}, uri: $uri, cid: $cid, author: $author, value: $value, labels: $labels, replyCount: $replyCount, repostCount: $repostCount, likeCount: $likeCount, quoteCount: $quoteCount, opThreadPostIndex: $opThreadPostIndex, opThreadPostCount: $opThreadPostCount, embeds: $embeds, indexedAt: $indexedAt, editedAt: $editedAt, \$unknown: ${$unknown})';
 }
 
 

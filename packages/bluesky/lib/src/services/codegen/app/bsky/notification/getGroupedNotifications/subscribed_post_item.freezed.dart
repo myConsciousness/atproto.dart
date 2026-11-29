@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'subscribed_post_item.dart';
@@ -9,6 +9,7 @@ part of 'subscribed_post_item.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $SubscribedPostItemCopyWith<SubscribedPostItem> get copyWith => _$SubscribedPost
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SubscribedPostItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.post, post) || other.post == post)&&(identical(other.parent, parent) || other.parent == parent)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SubscribedPostItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SubscribedPostItem&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.actor, _this.actor) || other.actor == _this.actor)&&(identical(other.post, _this.post) || other.post == _this.post)&&(identical(other.parent, _this.parent) || other.parent == _this.parent)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,actor,post,parent,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SubscribedPostItem;
+  return Object.hash(runtimeType,_this.$type,_this.actor,_this.post,_this.parent,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SubscribedPostItem(\$type: ${$type}, actor: $actor, post: $post, parent: $parent, \$unknown: ${$unknown})';
+  final _this = this as SubscribedPostItem;
+  return 'SubscribedPostItem(\$type: ${_this.$type}, actor: ${_this.actor}, post: ${_this.post}, parent: ${_this.parent}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$SubscribedPostItemCopyWithImpl<$Res>
 /// Create a copy of SubscribedPostItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? actor = null,Object? post = null,Object? parent = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SubscribedPostItem(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,actor: null == actor ? _self.actor : actor // ignore: cast_nullable_to_non_nullable
 as String,post: null == post ? _self.post : post // ignore: cast_nullable_to_non_nullable
@@ -214,7 +220,7 @@ return $default(_that.$type,_that.actor,_that.post,_that.parent,_that.$unknown);
 
 @JsonSerializable(includeIfNull: false)
 class _SubscribedPostItem implements SubscribedPostItem {
-  const _SubscribedPostItem({this.$type = 'app.bsky.notification.getGroupedNotifications#subscribedPostItem', required this.actor, @AtUriConverter() required this.post, @AtUriConverter() this.parent, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SubscribedPostItem({this.$type = 'app.bsky.notification.getGroupedNotifications#subscribedPostItem', required this.actor, @AtUriConverter() required this.post, @AtUriConverter() this.parent,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SubscribedPostItem.fromJson(Map<String, dynamic> json) => _$SubscribedPostItemFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SubscribedPostItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.post, post) || other.post == post)&&(identical(other.parent, parent) || other.parent == parent)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SubscribedPostItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.post, post) || other.post == post)&&(identical(other.parent, parent) || other.parent == parent)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,actor,post,parent,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,actor,post,parent,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SubscribedPostItem(\$type: ${$type}, actor: $actor, post: $post, parent: $parent, \$unknown: ${$unknown})';
+    return 'SubscribedPostItem(\$type: ${$type}, actor: $actor, post: $post, parent: $parent, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $FeedGetTimelineInputCopyWith<FeedGetTimelineInput> get copyWith => _$FeedGetTim
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedGetTimelineInput&&(identical(other.algorithm, algorithm) || other.algorithm == algorithm)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.since, since) || other.since == since)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FeedGetTimelineInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedGetTimelineInput&&(identical(other.algorithm, _this.algorithm) || other.algorithm == _this.algorithm)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&(identical(other.since, _this.since) || other.since == _this.since)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,algorithm,limit,cursor,since,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FeedGetTimelineInput;
+  return Object.hash(runtimeType,_this.algorithm,_this.limit,_this.cursor,_this.since,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedGetTimelineInput(algorithm: $algorithm, limit: $limit, cursor: $cursor, since: $since, \$unknown: ${$unknown})';
+  final _this = this as FeedGetTimelineInput;
+  return 'FeedGetTimelineInput(algorithm: ${_this.algorithm}, limit: ${_this.limit}, cursor: ${_this.cursor}, since: ${_this.since}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$FeedGetTimelineInputCopyWithImpl<$Res>
 /// Create a copy of FeedGetTimelineInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? algorithm = freezed,Object? limit = null,Object? cursor = freezed,Object? since = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FeedGetTimelineInput(
 algorithm: freezed == algorithm ? _self.algorithm : algorithm // ignore: cast_nullable_to_non_nullable
 as String?,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
 as int,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.algorithm,_that.limit,_that.cursor,_that.since,_that.$unkn
 
 @JsonSerializable(includeIfNull: false)
 class _FeedGetTimelineInput implements FeedGetTimelineInput {
-  const _FeedGetTimelineInput({this.algorithm, this.limit = 50, this.cursor, this.since, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _FeedGetTimelineInput({this.algorithm, this.limit = 50, this.cursor, this.since,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _FeedGetTimelineInput.fromJson(Map<String, dynamic> json) => _$FeedGetTimelineInputFromJson(json);
 
 /// Variant 'algorithm' for timeline. Implementation-specific. NOTE: most feed flexibility has been moved to feed generator mechanism.
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedGetTimelineInput&&(identical(other.algorithm, algorithm) || other.algorithm == algorithm)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.since, since) || other.since == since)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedGetTimelineInput&&(identical(other.algorithm, algorithm) || other.algorithm == algorithm)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.since, since) || other.since == since)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,algorithm,limit,cursor,since,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,algorithm,limit,cursor,since,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedGetTimelineInput(algorithm: $algorithm, limit: $limit, cursor: $cursor, since: $since, \$unknown: ${$unknown})';
+    return 'FeedGetTimelineInput(algorithm: $algorithm, limit: $limit, cursor: $cursor, since: $since, \$unknown: ${$unknown})';
 }
 
 

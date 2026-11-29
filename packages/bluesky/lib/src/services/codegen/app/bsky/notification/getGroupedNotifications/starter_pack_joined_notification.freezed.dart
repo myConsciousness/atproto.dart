@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'starter_pack_joined_notification.dart';
@@ -9,6 +9,7 @@ part of 'starter_pack_joined_notification.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $StarterPackJoinedNotificationCopyWith<StarterPackJoinedNotification> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is StarterPackJoinedNotification&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.starterPack, starterPack) || other.starterPack == starterPack)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as StarterPackJoinedNotification;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is StarterPackJoinedNotification&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.actor, _this.actor) || other.actor == _this.actor)&&(identical(other.starterPack, _this.starterPack) || other.starterPack == _this.starterPack)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,actor,starterPack,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as StarterPackJoinedNotification;
+  return Object.hash(runtimeType,_this.$type,_this.actor,_this.starterPack,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'StarterPackJoinedNotification(\$type: ${$type}, actor: $actor, starterPack: $starterPack, \$unknown: ${$unknown})';
+  final _this = this as StarterPackJoinedNotification;
+  return 'StarterPackJoinedNotification(\$type: ${_this.$type}, actor: ${_this.actor}, starterPack: ${_this.starterPack}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$StarterPackJoinedNotificationCopyWithImpl<$Res>
 /// Create a copy of StarterPackJoinedNotification
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? actor = null,Object? starterPack = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(StarterPackJoinedNotification(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,actor: null == actor ? _self.actor : actor // ignore: cast_nullable_to_non_nullable
 as String,starterPack: null == starterPack ? _self.starterPack : starterPack // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.actor,_that.starterPack,_that.$unknown);case _
 
 @JsonSerializable(includeIfNull: false)
 class _StarterPackJoinedNotification implements StarterPackJoinedNotification {
-  const _StarterPackJoinedNotification({this.$type = 'app.bsky.notification.getGroupedNotifications#starterPackJoinedNotification', required this.actor, @AtUriConverter() required this.starterPack, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _StarterPackJoinedNotification({this.$type = 'app.bsky.notification.getGroupedNotifications#starterPackJoinedNotification', required this.actor, @AtUriConverter() required this.starterPack,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _StarterPackJoinedNotification.fromJson(Map<String, dynamic> json) => _$StarterPackJoinedNotificationFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _StarterPackJoinedNotification&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.starterPack, starterPack) || other.starterPack == starterPack)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _StarterPackJoinedNotification&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.starterPack, starterPack) || other.starterPack == starterPack)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,actor,starterPack,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,actor,starterPack,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'StarterPackJoinedNotification(\$type: ${$type}, actor: $actor, starterPack: $starterPack, \$unknown: ${$unknown})';
+    return 'StarterPackJoinedNotification(\$type: ${$type}, actor: $actor, starterPack: $starterPack, \$unknown: ${$unknown})';
 }
 
 

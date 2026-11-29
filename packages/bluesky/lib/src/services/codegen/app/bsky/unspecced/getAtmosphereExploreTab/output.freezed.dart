@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $UnspeccedGetAtmosphereExploreTabOutputCopyWith<UnspeccedGetAtmosphereExploreTab
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedGetAtmosphereExploreTabOutput&&(identical(other.announcementBanner, announcementBanner) || other.announcementBanner == announcementBanner)&&(identical(other.articles, articles) || other.articles == articles)&&(identical(other.publications, publications) || other.publications == publications)&&(identical(other.photos, photos) || other.photos == photos)&&(identical(other.livestreams, livestreams) || other.livestreams == livestreams)&&const DeepCollectionEquality().equals(other.apps, apps)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as UnspeccedGetAtmosphereExploreTabOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedGetAtmosphereExploreTabOutput&&(identical(other.announcementBanner, _this.announcementBanner) || other.announcementBanner == _this.announcementBanner)&&(identical(other.articles, _this.articles) || other.articles == _this.articles)&&(identical(other.publications, _this.publications) || other.publications == _this.publications)&&(identical(other.photos, _this.photos) || other.photos == _this.photos)&&(identical(other.livestreams, _this.livestreams) || other.livestreams == _this.livestreams)&&const DeepCollectionEquality().equals(other.apps, _this.apps)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,announcementBanner,articles,publications,photos,livestreams,const DeepCollectionEquality().hash(apps),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as UnspeccedGetAtmosphereExploreTabOutput;
+  return Object.hash(runtimeType,_this.announcementBanner,_this.articles,_this.publications,_this.photos,_this.livestreams,const DeepCollectionEquality().hash(_this.apps),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedGetAtmosphereExploreTabOutput(announcementBanner: $announcementBanner, articles: $articles, publications: $publications, photos: $photos, livestreams: $livestreams, apps: $apps, \$unknown: ${$unknown})';
+  final _this = this as UnspeccedGetAtmosphereExploreTabOutput;
+  return 'UnspeccedGetAtmosphereExploreTabOutput(announcementBanner: ${_this.announcementBanner}, articles: ${_this.articles}, publications: ${_this.publications}, photos: ${_this.photos}, livestreams: ${_this.livestreams}, apps: ${_this.apps}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$UnspeccedGetAtmosphereExploreTabOutputCopyWithImpl<$Res>
 /// Create a copy of UnspeccedGetAtmosphereExploreTabOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? announcementBanner = freezed,Object? articles = null,Object? publications = null,Object? photos = null,Object? livestreams = null,Object? apps = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UnspeccedGetAtmosphereExploreTabOutput(
 announcementBanner: freezed == announcementBanner ? _self.announcementBanner : announcementBanner // ignore: cast_nullable_to_non_nullable
 as AnnouncementBanner?,articles: null == articles ? _self.articles : articles // ignore: cast_nullable_to_non_nullable
 as ArticleList,publications: null == publications ? _self.publications : publications // ignore: cast_nullable_to_non_nullable
@@ -263,7 +269,7 @@ return $default(_that.announcementBanner,_that.articles,_that.publications,_that
 
 @JsonSerializable(includeIfNull: false)
 class _UnspeccedGetAtmosphereExploreTabOutput implements UnspeccedGetAtmosphereExploreTabOutput {
-  const _UnspeccedGetAtmosphereExploreTabOutput({@AnnouncementBannerConverter() this.announcementBanner, @ArticleListConverter() required this.articles, @PublicationListConverter() required this.publications, @GalleryListConverter() required this.photos, @LivestreamListConverter() required this.livestreams, @AppCardConverter() required final  List<AppCard> apps, final  Map<String, dynamic>? $unknown}): _apps = apps,_$unknown = $unknown;
+  const _UnspeccedGetAtmosphereExploreTabOutput({@AnnouncementBannerConverter() this.announcementBanner, @ArticleListConverter() required this.articles, @PublicationListConverter() required this.publications, @GalleryListConverter() required this.photos, @LivestreamListConverter() required this.livestreams, @AppCardConverter() required  List<AppCard> apps,  Map<String, dynamic>? $unknown}): _apps = apps,_$unknown = $unknown;
   factory _UnspeccedGetAtmosphereExploreTabOutput.fromJson(Map<String, dynamic> json) => _$UnspeccedGetAtmosphereExploreTabOutputFromJson(json);
 
 @override@AnnouncementBannerConverter() final  AnnouncementBanner? announcementBanner;
@@ -301,16 +307,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedGetAtmosphereExploreTabOutput&&(identical(other.announcementBanner, announcementBanner) || other.announcementBanner == announcementBanner)&&(identical(other.articles, articles) || other.articles == articles)&&(identical(other.publications, publications) || other.publications == publications)&&(identical(other.photos, photos) || other.photos == photos)&&(identical(other.livestreams, livestreams) || other.livestreams == livestreams)&&const DeepCollectionEquality().equals(other._apps, _apps)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedGetAtmosphereExploreTabOutput&&(identical(other.announcementBanner, announcementBanner) || other.announcementBanner == announcementBanner)&&(identical(other.articles, articles) || other.articles == articles)&&(identical(other.publications, publications) || other.publications == publications)&&(identical(other.photos, photos) || other.photos == photos)&&(identical(other.livestreams, livestreams) || other.livestreams == livestreams)&&const DeepCollectionEquality().equals(other.apps, _apps)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,announcementBanner,articles,publications,photos,livestreams,const DeepCollectionEquality().hash(_apps),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,announcementBanner,articles,publications,photos,livestreams,const DeepCollectionEquality().hash(_apps),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedGetAtmosphereExploreTabOutput(announcementBanner: $announcementBanner, articles: $articles, publications: $publications, photos: $photos, livestreams: $livestreams, apps: $apps, \$unknown: ${$unknown})';
+    return 'UnspeccedGetAtmosphereExploreTabOutput(announcementBanner: $announcementBanner, articles: $articles, publications: $publications, photos: $photos, livestreams: $livestreams, apps: $apps, \$unknown: ${$unknown})';
 }
 
 

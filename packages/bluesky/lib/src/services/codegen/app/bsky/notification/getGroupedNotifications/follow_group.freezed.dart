@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'follow_group.dart';
@@ -9,6 +9,7 @@ part of 'follow_group.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $FollowGroupCopyWith<FollowGroup> get copyWith => _$FollowGroupCopyWithImpl<Foll
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FollowGroup&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.items, items)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FollowGroup;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FollowGroup&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&const DeepCollectionEquality().equals(other.items, _this.items)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(items),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FollowGroup;
+  return Object.hash(runtimeType,_this.$type,const DeepCollectionEquality().hash(_this.items),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FollowGroup(\$type: ${$type}, items: $items, \$unknown: ${$unknown})';
+  final _this = this as FollowGroup;
+  return 'FollowGroup(\$type: ${_this.$type}, items: ${_this.items}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$FollowGroupCopyWithImpl<$Res>
 /// Create a copy of FollowGroup
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? items = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FollowGroup(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
 as List<FollowItem>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.$type,_that.items,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _FollowGroup implements FollowGroup {
-  const _FollowGroup({this.$type = 'app.bsky.notification.getGroupedNotifications#followGroup', @FollowItemConverter() required final  List<FollowItem> items, final  Map<String, dynamic>? $unknown}): _items = items,_$unknown = $unknown;
+  const _FollowGroup({this.$type = 'app.bsky.notification.getGroupedNotifications#followGroup', @FollowItemConverter() required  List<FollowItem> items,  Map<String, dynamic>? $unknown}): _items = items,_$unknown = $unknown;
   factory _FollowGroup.fromJson(Map<String, dynamic> json) => _$FollowGroupFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FollowGroup&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other._items, _items)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FollowGroup&&(identical(other.$type, $type) || other.$type == $type)&&const DeepCollectionEquality().equals(other.items, _items)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_items),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,const DeepCollectionEquality().hash(_items),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FollowGroup(\$type: ${$type}, items: $items, \$unknown: ${$unknown})';
+    return 'FollowGroup(\$type: ${$type}, items: $items, \$unknown: ${$unknown})';
 }
 
 

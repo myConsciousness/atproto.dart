@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_xrpc_parameters.dart';
@@ -9,6 +9,7 @@ part of 'lex_xrpc_parameters.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LexXrpcParametersCopyWith<LexXrpcParameters> get copyWith => _$LexXrpcParameter
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexXrpcParameters&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.requiredProperties, requiredProperties)&&const DeepCollectionEquality().equals(other.properties, properties));
+  final _this = this as LexXrpcParameters;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexXrpcParameters&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.description, _this.description) || other.description == _this.description)&&const DeepCollectionEquality().equals(other.requiredProperties, _this.requiredProperties)&&const DeepCollectionEquality().equals(other.properties, _this.properties));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,const DeepCollectionEquality().hash(requiredProperties),const DeepCollectionEquality().hash(properties));
+int get hashCode {
+  final _this = this as LexXrpcParameters;
+  return Object.hash(runtimeType,_this.type,_this.description,const DeepCollectionEquality().hash(_this.requiredProperties),const DeepCollectionEquality().hash(_this.properties));
+}
 
 @override
 String toString() {
-  return 'LexXrpcParameters(type: $type, description: $description, requiredProperties: $requiredProperties, properties: $properties)';
+  final _this = this as LexXrpcParameters;
+  return 'LexXrpcParameters(type: ${_this.type}, description: ${_this.description}, requiredProperties: ${_this.requiredProperties}, properties: ${_this.properties})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LexXrpcParametersCopyWithImpl<$Res>
 /// Create a copy of LexXrpcParameters
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? type = null,Object? description = freezed,Object? requiredProperties = freezed,Object? properties = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LexXrpcParameters(
 type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as String,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String?,requiredProperties: freezed == requiredProperties ? _self.requiredProperties : requiredProperties // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.type,_that.description,_that.requiredProperties,_that.prop
 
 @JsonSerializable(includeIfNull: false)
 class _LexXrpcParameters implements LexXrpcParameters {
-  const _LexXrpcParameters({this.type = 'params', this.description, @JsonKey(name: 'required') final  List<String>? requiredProperties, @LexXrpcParametersPropertyConverter() final  Map<String, LexXrpcParametersProperty>? properties}): _requiredProperties = requiredProperties,_properties = properties;
+  const _LexXrpcParameters({this.type = 'params', this.description, @JsonKey(name: 'required')  List<String>? requiredProperties, @LexXrpcParametersPropertyConverter()  Map<String, LexXrpcParametersProperty>? properties}): _requiredProperties = requiredProperties,_properties = properties;
   factory _LexXrpcParameters.fromJson(Map<String, dynamic> json) => _$LexXrpcParametersFromJson(json);
 
 @override@JsonKey() final  String type;
@@ -249,16 +255,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexXrpcParameters&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other._requiredProperties, _requiredProperties)&&const DeepCollectionEquality().equals(other._properties, _properties));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexXrpcParameters&&(identical(other.type, type) || other.type == type)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.requiredProperties, _requiredProperties)&&const DeepCollectionEquality().equals(other.properties, _properties));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,type,description,const DeepCollectionEquality().hash(_requiredProperties),const DeepCollectionEquality().hash(_properties));
+int get hashCode {
+    return Object.hash(runtimeType,type,description,const DeepCollectionEquality().hash(_requiredProperties),const DeepCollectionEquality().hash(_properties));
+}
 
 @override
 String toString() {
-  return 'LexXrpcParameters(type: $type, description: $description, requiredProperties: $requiredProperties, properties: $properties)';
+    return 'LexXrpcParameters(type: $type, description: $description, requiredProperties: $requiredProperties, properties: $properties)';
 }
 
 

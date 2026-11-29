@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'suite_user.dart';
@@ -9,6 +9,7 @@ part of 'suite_user.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ModerationTestSuiteUserCopyWith<ModerationTestSuiteUser> get copyWith => _$Mode
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationTestSuiteUser&&(identical(other.blocking, blocking) || other.blocking == blocking)&&(identical(other.blockingByList, blockingByList) || other.blockingByList == blockingByList)&&(identical(other.blockedBy, blockedBy) || other.blockedBy == blockedBy)&&(identical(other.muted, muted) || other.muted == muted)&&(identical(other.mutedByList, mutedByList) || other.mutedByList == mutedByList));
+  final _this = this as ModerationTestSuiteUser;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationTestSuiteUser&&(identical(other.blocking, _this.blocking) || other.blocking == _this.blocking)&&(identical(other.blockingByList, _this.blockingByList) || other.blockingByList == _this.blockingByList)&&(identical(other.blockedBy, _this.blockedBy) || other.blockedBy == _this.blockedBy)&&(identical(other.muted, _this.muted) || other.muted == _this.muted)&&(identical(other.mutedByList, _this.mutedByList) || other.mutedByList == _this.mutedByList));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,blocking,blockingByList,blockedBy,muted,mutedByList);
+int get hashCode {
+  final _this = this as ModerationTestSuiteUser;
+  return Object.hash(runtimeType,_this.blocking,_this.blockingByList,_this.blockedBy,_this.muted,_this.mutedByList);
+}
 
 @override
 String toString() {
-  return 'ModerationTestSuiteUser(blocking: $blocking, blockingByList: $blockingByList, blockedBy: $blockedBy, muted: $muted, mutedByList: $mutedByList)';
+  final _this = this as ModerationTestSuiteUser;
+  return 'ModerationTestSuiteUser(blocking: ${_this.blocking}, blockingByList: ${_this.blockingByList}, blockedBy: ${_this.blockedBy}, muted: ${_this.muted}, mutedByList: ${_this.mutedByList})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ModerationTestSuiteUserCopyWithImpl<$Res>
 /// Create a copy of ModerationTestSuiteUser
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? blocking = null,Object? blockingByList = null,Object? blockedBy = null,Object? muted = null,Object? mutedByList = null,}) {
-  return _then(_self.copyWith(
+  return _then(ModerationTestSuiteUser(
 blocking: null == blocking ? _self.blocking : blocking // ignore: cast_nullable_to_non_nullable
 as bool,blockingByList: null == blockingByList ? _self.blockingByList : blockingByList // ignore: cast_nullable_to_non_nullable
 as bool,blockedBy: null == blockedBy ? _self.blockedBy : blockedBy // ignore: cast_nullable_to_non_nullable
@@ -235,16 +241,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationTestSuiteUser&&(identical(other.blocking, blocking) || other.blocking == blocking)&&(identical(other.blockingByList, blockingByList) || other.blockingByList == blockingByList)&&(identical(other.blockedBy, blockedBy) || other.blockedBy == blockedBy)&&(identical(other.muted, muted) || other.muted == muted)&&(identical(other.mutedByList, mutedByList) || other.mutedByList == mutedByList));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationTestSuiteUser&&(identical(other.blocking, blocking) || other.blocking == blocking)&&(identical(other.blockingByList, blockingByList) || other.blockingByList == blockingByList)&&(identical(other.blockedBy, blockedBy) || other.blockedBy == blockedBy)&&(identical(other.muted, muted) || other.muted == muted)&&(identical(other.mutedByList, mutedByList) || other.mutedByList == mutedByList));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,blocking,blockingByList,blockedBy,muted,mutedByList);
+int get hashCode {
+    return Object.hash(runtimeType,blocking,blockingByList,blockedBy,muted,mutedByList);
+}
 
 @override
 String toString() {
-  return 'ModerationTestSuiteUser(blocking: $blocking, blockingByList: $blockingByList, blockedBy: $blockedBy, muted: $muted, mutedByList: $mutedByList)';
+    return 'ModerationTestSuiteUser(blocking: $blocking, blockingByList: $blockingByList, blockedBy: $blockedBy, muted: $muted, mutedByList: $mutedByList)';
 }
 
 

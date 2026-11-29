@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $SafelinkRemoveRuleInputCopyWith<SafelinkRemoveRuleInput> get copyWith => _$Safe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SafelinkRemoveRuleInput&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.source, source) || other.source == source)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SafelinkRemoveRuleInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SafelinkRemoveRuleInput&&(identical(other.url, _this.url) || other.url == _this.url)&&(identical(other.pattern, _this.pattern) || other.pattern == _this.pattern)&&(identical(other.source, _this.source) || other.source == _this.source)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,url,pattern,source,comment,createdBy,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SafelinkRemoveRuleInput;
+  return Object.hash(runtimeType,_this.url,_this.pattern,_this.source,_this.comment,_this.createdBy,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SafelinkRemoveRuleInput(url: $url, pattern: $pattern, source: $source, comment: $comment, createdBy: $createdBy, \$unknown: ${$unknown})';
+  final _this = this as SafelinkRemoveRuleInput;
+  return 'SafelinkRemoveRuleInput(url: ${_this.url}, pattern: ${_this.pattern}, source: ${_this.source}, comment: ${_this.comment}, createdBy: ${_this.createdBy}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$SafelinkRemoveRuleInputCopyWithImpl<$Res>
 /// Create a copy of SafelinkRemoveRuleInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? url = null,Object? pattern = null,Object? source = null,Object? comment = freezed,Object? createdBy = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SafelinkRemoveRuleInput(
 url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
 as String,pattern: null == pattern ? _self.pattern : pattern // ignore: cast_nullable_to_non_nullable
 as PatternType,source: null == source ? _self.source : source // ignore: cast_nullable_to_non_nullable
@@ -227,7 +233,7 @@ return $default(_that.url,_that.pattern,_that.source,_that.comment,_that.created
 
 @JsonSerializable(includeIfNull: false)
 class _SafelinkRemoveRuleInput implements SafelinkRemoveRuleInput {
-  const _SafelinkRemoveRuleInput({required this.url, @PatternTypeConverter() required this.pattern, this.source = 'ozone/default', this.comment, this.createdBy, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SafelinkRemoveRuleInput({required this.url, @PatternTypeConverter() required this.pattern, this.source = 'ozone/default', this.comment, this.createdBy,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SafelinkRemoveRuleInput.fromJson(Map<String, dynamic> json) => _$SafelinkRemoveRuleInputFromJson(json);
 
 /// The URL or domain to remove the rule for
@@ -262,16 +268,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SafelinkRemoveRuleInput&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.source, source) || other.source == source)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SafelinkRemoveRuleInput&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.source, source) || other.source == source)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,url,pattern,source,comment,createdBy,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,url,pattern,source,comment,createdBy,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SafelinkRemoveRuleInput(url: $url, pattern: $pattern, source: $source, comment: $comment, createdBy: $createdBy, \$unknown: ${$unknown})';
+    return 'SafelinkRemoveRuleInput(url: $url, pattern: $pattern, source: $source, comment: $comment, createdBy: $createdBy, \$unknown: ${$unknown})';
 }
 
 

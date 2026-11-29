@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_system_message_view_data.dart';
@@ -9,6 +9,7 @@ part of 'union_system_message_view_data.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$USystemMessageViewData {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewData&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as USystemMessageViewData;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewData&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as USystemMessageViewData;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'USystemMessageViewData(data: $data)';
+  final _this = this as USystemMessageViewData;
+  return 'USystemMessageViewData(data: ${_this.data})';
 }
 
 
@@ -256,16 +262,18 @@ $USystemMessageViewDataSystemMessageDataAddMemberCopyWith<USystemMessageViewData
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataAddMember&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataAddMember&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USystemMessageViewData.systemMessageDataAddMember(data: $data)';
+    return 'USystemMessageViewData.systemMessageDataAddMember(data: $data)';
 }
 
 
@@ -331,16 +339,18 @@ $USystemMessageViewDataSystemMessageDataRemoveMemberCopyWith<USystemMessageViewD
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataRemoveMember&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataRemoveMember&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USystemMessageViewData.systemMessageDataRemoveMember(data: $data)';
+    return 'USystemMessageViewData.systemMessageDataRemoveMember(data: $data)';
 }
 
 
@@ -406,16 +416,18 @@ $USystemMessageViewDataSystemMessageDataMemberJoinCopyWith<USystemMessageViewDat
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataMemberJoin&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataMemberJoin&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USystemMessageViewData.systemMessageDataMemberJoin(data: $data)';
+    return 'USystemMessageViewData.systemMessageDataMemberJoin(data: $data)';
 }
 
 
@@ -481,16 +493,18 @@ $USystemMessageViewDataSystemMessageDataMemberLeaveCopyWith<USystemMessageViewDa
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataMemberLeave&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataMemberLeave&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USystemMessageViewData.systemMessageDataMemberLeave(data: $data)';
+    return 'USystemMessageViewData.systemMessageDataMemberLeave(data: $data)';
 }
 
 
@@ -556,16 +570,18 @@ $USystemMessageViewDataSystemMessageDataLockConvoCopyWith<USystemMessageViewData
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataLockConvo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataLockConvo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USystemMessageViewData.systemMessageDataLockConvo(data: $data)';
+    return 'USystemMessageViewData.systemMessageDataLockConvo(data: $data)';
 }
 
 
@@ -631,16 +647,18 @@ $USystemMessageViewDataSystemMessageDataUnlockConvoCopyWith<USystemMessageViewDa
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataUnlockConvo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataUnlockConvo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USystemMessageViewData.systemMessageDataUnlockConvo(data: $data)';
+    return 'USystemMessageViewData.systemMessageDataUnlockConvo(data: $data)';
 }
 
 
@@ -706,16 +724,18 @@ $USystemMessageViewDataSystemMessageDataLockConvoPermanentlyCopyWith<USystemMess
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataLockConvoPermanently&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataLockConvoPermanently&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USystemMessageViewData.systemMessageDataLockConvoPermanently(data: $data)';
+    return 'USystemMessageViewData.systemMessageDataLockConvoPermanently(data: $data)';
 }
 
 
@@ -781,16 +801,18 @@ $USystemMessageViewDataSystemMessageDataEditGroupCopyWith<USystemMessageViewData
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataEditGroup&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataEditGroup&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USystemMessageViewData.systemMessageDataEditGroup(data: $data)';
+    return 'USystemMessageViewData.systemMessageDataEditGroup(data: $data)';
 }
 
 
@@ -856,16 +878,18 @@ $USystemMessageViewDataSystemMessageDataCreateJoinLinkCopyWith<USystemMessageVie
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataCreateJoinLink&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataCreateJoinLink&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USystemMessageViewData.systemMessageDataCreateJoinLink(data: $data)';
+    return 'USystemMessageViewData.systemMessageDataCreateJoinLink(data: $data)';
 }
 
 
@@ -931,16 +955,18 @@ $USystemMessageViewDataSystemMessageDataEditJoinLinkCopyWith<USystemMessageViewD
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataEditJoinLink&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataEditJoinLink&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USystemMessageViewData.systemMessageDataEditJoinLink(data: $data)';
+    return 'USystemMessageViewData.systemMessageDataEditJoinLink(data: $data)';
 }
 
 
@@ -1006,16 +1032,18 @@ $USystemMessageViewDataSystemMessageDataEnableJoinLinkCopyWith<USystemMessageVie
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataEnableJoinLink&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataEnableJoinLink&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USystemMessageViewData.systemMessageDataEnableJoinLink(data: $data)';
+    return 'USystemMessageViewData.systemMessageDataEnableJoinLink(data: $data)';
 }
 
 
@@ -1081,16 +1109,18 @@ $USystemMessageViewDataSystemMessageDataDisableJoinLinkCopyWith<USystemMessageVi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataDisableJoinLink&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataSystemMessageDataDisableJoinLink&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'USystemMessageViewData.systemMessageDataDisableJoinLink(data: $data)';
+    return 'USystemMessageViewData.systemMessageDataDisableJoinLink(data: $data)';
 }
 
 
@@ -1141,7 +1171,7 @@ $SystemMessageDataDisableJoinLinkCopyWith<$Res> get data {
 
 
 class USystemMessageViewDataUnknown extends USystemMessageViewData {
-  const USystemMessageViewDataUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const USystemMessageViewDataUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -1162,16 +1192,18 @@ $USystemMessageViewDataUnknownCopyWith<USystemMessageViewDataUnknown> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is USystemMessageViewDataUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'USystemMessageViewData.unknown(data: $data)';
+    return 'USystemMessageViewData.unknown(data: $data)';
 }
 
 

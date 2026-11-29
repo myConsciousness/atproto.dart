@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LabelerServiceRecordCopyWith<LabelerServiceRecord> get copyWith => _$LabelerSer
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LabelerServiceRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.policies, policies) || other.policies == policies)&&(identical(other.labels, labels) || other.labels == labels)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.reasonTypes, reasonTypes)&&const DeepCollectionEquality().equals(other.subjectTypes, subjectTypes)&&const DeepCollectionEquality().equals(other.subjectCollections, subjectCollections)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as LabelerServiceRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LabelerServiceRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.policies, _this.policies) || other.policies == _this.policies)&&(identical(other.labels, _this.labels) || other.labels == _this.labels)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.reasonTypes, _this.reasonTypes)&&const DeepCollectionEquality().equals(other.subjectTypes, _this.subjectTypes)&&const DeepCollectionEquality().equals(other.subjectCollections, _this.subjectCollections)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,policies,labels,createdAt,const DeepCollectionEquality().hash(reasonTypes),const DeepCollectionEquality().hash(subjectTypes),const DeepCollectionEquality().hash(subjectCollections),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as LabelerServiceRecord;
+  return Object.hash(runtimeType,_this.$type,_this.policies,_this.labels,_this.createdAt,const DeepCollectionEquality().hash(_this.reasonTypes),const DeepCollectionEquality().hash(_this.subjectTypes),const DeepCollectionEquality().hash(_this.subjectCollections),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'LabelerServiceRecord(\$type: ${$type}, policies: $policies, labels: $labels, createdAt: $createdAt, reasonTypes: $reasonTypes, subjectTypes: $subjectTypes, subjectCollections: $subjectCollections, \$unknown: ${$unknown})';
+  final _this = this as LabelerServiceRecord;
+  return 'LabelerServiceRecord(\$type: ${_this.$type}, policies: ${_this.policies}, labels: ${_this.labels}, createdAt: ${_this.createdAt}, reasonTypes: ${_this.reasonTypes}, subjectTypes: ${_this.subjectTypes}, subjectCollections: ${_this.subjectCollections}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LabelerServiceRecordCopyWithImpl<$Res>
 /// Create a copy of LabelerServiceRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? policies = null,Object? labels = freezed,Object? createdAt = null,Object? reasonTypes = freezed,Object? subjectTypes = freezed,Object? subjectCollections = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LabelerServiceRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,policies: null == policies ? _self.policies : policies // ignore: cast_nullable_to_non_nullable
 as LabelerPolicies,labels: freezed == labels ? _self.labels : labels // ignore: cast_nullable_to_non_nullable
@@ -237,7 +243,7 @@ return $default(_that.$type,_that.policies,_that.labels,_that.createdAt,_that.re
 
 @JsonSerializable(includeIfNull: false)
 class _LabelerServiceRecord implements LabelerServiceRecord {
-  const _LabelerServiceRecord({this.$type = 'app.bsky.labeler.service', @LabelerPoliciesConverter() required this.policies, @ULabelerServiceLabelsConverter() this.labels, @JsonKey(toJson: iso8601) required this.createdAt, @ReasonTypeConverter() final  List<ReasonType>? reasonTypes, @SubjectTypeConverter() final  List<SubjectType>? subjectTypes, final  List<String>? subjectCollections, final  Map<String, dynamic>? $unknown}): _reasonTypes = reasonTypes,_subjectTypes = subjectTypes,_subjectCollections = subjectCollections,_$unknown = $unknown;
+  const _LabelerServiceRecord({this.$type = 'app.bsky.labeler.service', @LabelerPoliciesConverter() required this.policies, @ULabelerServiceLabelsConverter() this.labels, @JsonKey(toJson: iso8601) required this.createdAt, @ReasonTypeConverter()  List<ReasonType>? reasonTypes, @SubjectTypeConverter()  List<SubjectType>? subjectTypes,  List<String>? subjectCollections,  Map<String, dynamic>? $unknown}): _reasonTypes = reasonTypes,_subjectTypes = subjectTypes,_subjectCollections = subjectCollections,_$unknown = $unknown;
   factory _LabelerServiceRecord.fromJson(Map<String, dynamic> json) => _$LabelerServiceRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -294,16 +300,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LabelerServiceRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.policies, policies) || other.policies == policies)&&(identical(other.labels, labels) || other.labels == labels)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other._reasonTypes, _reasonTypes)&&const DeepCollectionEquality().equals(other._subjectTypes, _subjectTypes)&&const DeepCollectionEquality().equals(other._subjectCollections, _subjectCollections)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LabelerServiceRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.policies, policies) || other.policies == policies)&&(identical(other.labels, labels) || other.labels == labels)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.reasonTypes, _reasonTypes)&&const DeepCollectionEquality().equals(other.subjectTypes, _subjectTypes)&&const DeepCollectionEquality().equals(other.subjectCollections, _subjectCollections)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,policies,labels,createdAt,const DeepCollectionEquality().hash(_reasonTypes),const DeepCollectionEquality().hash(_subjectTypes),const DeepCollectionEquality().hash(_subjectCollections),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,policies,labels,createdAt,const DeepCollectionEquality().hash(_reasonTypes),const DeepCollectionEquality().hash(_subjectTypes),const DeepCollectionEquality().hash(_subjectCollections),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'LabelerServiceRecord(\$type: ${$type}, policies: $policies, labels: $labels, createdAt: $createdAt, reasonTypes: $reasonTypes, subjectTypes: $subjectTypes, subjectCollections: $subjectCollections, \$unknown: ${$unknown})';
+    return 'LabelerServiceRecord(\$type: ${$type}, policies: $policies, labels: $labels, createdAt: $createdAt, reasonTypes: $reasonTypes, subjectTypes: $subjectTypes, subjectCollections: $subjectCollections, \$unknown: ${$unknown})';
 }
 
 

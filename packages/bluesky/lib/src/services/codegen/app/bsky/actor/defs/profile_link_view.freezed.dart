@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'profile_link_view.dart';
@@ -9,6 +9,7 @@ part of 'profile_link_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $ProfileLinkViewCopyWith<ProfileLinkView> get copyWith => _$ProfileLinkViewCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProfileLinkView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.url, url) || other.url == url)&&(identical(other.title, title) || other.title == title)&&(identical(other.icon, icon) || other.icon == icon)&&const DeepCollectionEquality().equals(other.labels, labels)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ProfileLinkView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProfileLinkView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.url, _this.url) || other.url == _this.url)&&(identical(other.title, _this.title) || other.title == _this.title)&&(identical(other.icon, _this.icon) || other.icon == _this.icon)&&const DeepCollectionEquality().equals(other.labels, _this.labels)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,url,title,icon,const DeepCollectionEquality().hash(labels),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ProfileLinkView;
+  return Object.hash(runtimeType,_this.$type,_this.uri,_this.cid,_this.url,_this.title,_this.icon,const DeepCollectionEquality().hash(_this.labels),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ProfileLinkView(\$type: ${$type}, uri: $uri, cid: $cid, url: $url, title: $title, icon: $icon, labels: $labels, \$unknown: ${$unknown})';
+  final _this = this as ProfileLinkView;
+  return 'ProfileLinkView(\$type: ${_this.$type}, uri: ${_this.uri}, cid: ${_this.cid}, url: ${_this.url}, title: ${_this.title}, icon: ${_this.icon}, labels: ${_this.labels}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$ProfileLinkViewCopyWithImpl<$Res>
 /// Create a copy of ProfileLinkView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = null,Object? cid = null,Object? url = null,Object? title = freezed,Object? icon = freezed,Object? labels = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ProfileLinkView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as AtUri,cid: null == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
@@ -219,7 +225,7 @@ return $default(_that.$type,_that.uri,_that.cid,_that.url,_that.title,_that.icon
 
 @JsonSerializable(includeIfNull: false)
 class _ProfileLinkView implements ProfileLinkView {
-  const _ProfileLinkView({this.$type = 'app.bsky.actor.defs#profileLinkView', @AtUriConverter() required this.uri, required this.cid, required this.url, this.title, this.icon, @LabelConverter() final  List<Label>? labels, final  Map<String, dynamic>? $unknown}): _labels = labels,_$unknown = $unknown;
+  const _ProfileLinkView({this.$type = 'app.bsky.actor.defs#profileLinkView', @AtUriConverter() required this.uri, required this.cid, required this.url, this.title, this.icon, @LabelConverter()  List<Label>? labels,  Map<String, dynamic>? $unknown}): _labels = labels,_$unknown = $unknown;
   factory _ProfileLinkView.fromJson(Map<String, dynamic> json) => _$ProfileLinkViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -263,16 +269,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProfileLinkView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.url, url) || other.url == url)&&(identical(other.title, title) || other.title == title)&&(identical(other.icon, icon) || other.icon == icon)&&const DeepCollectionEquality().equals(other._labels, _labels)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProfileLinkView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.url, url) || other.url == url)&&(identical(other.title, title) || other.title == title)&&(identical(other.icon, icon) || other.icon == icon)&&const DeepCollectionEquality().equals(other.labels, _labels)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,uri,cid,url,title,icon,const DeepCollectionEquality().hash(_labels),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,uri,cid,url,title,icon,const DeepCollectionEquality().hash(_labels),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ProfileLinkView(\$type: ${$type}, uri: $uri, cid: $cid, url: $url, title: $title, icon: $icon, labels: $labels, \$unknown: ${$unknown})';
+    return 'ProfileLinkView(\$type: ${$type}, uri: $uri, cid: $cid, url: $url, title: $title, icon: $icon, labels: $labels, \$unknown: ${$unknown})';
 }
 
 

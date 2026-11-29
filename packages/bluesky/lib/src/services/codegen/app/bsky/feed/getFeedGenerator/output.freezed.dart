@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $FeedGetFeedGeneratorOutputCopyWith<FeedGetFeedGeneratorOutput> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedGetFeedGeneratorOutput&&(identical(other.view, view) || other.view == view)&&(identical(other.isOnline, isOnline) || other.isOnline == isOnline)&&(identical(other.isValid, isValid) || other.isValid == isValid)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FeedGetFeedGeneratorOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedGetFeedGeneratorOutput&&(identical(other.view, _this.view) || other.view == _this.view)&&(identical(other.isOnline, _this.isOnline) || other.isOnline == _this.isOnline)&&(identical(other.isValid, _this.isValid) || other.isValid == _this.isValid)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,view,isOnline,isValid,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FeedGetFeedGeneratorOutput;
+  return Object.hash(runtimeType,_this.view,_this.isOnline,_this.isValid,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedGetFeedGeneratorOutput(view: $view, isOnline: $isOnline, isValid: $isValid, \$unknown: ${$unknown})';
+  final _this = this as FeedGetFeedGeneratorOutput;
+  return 'FeedGetFeedGeneratorOutput(view: ${_this.view}, isOnline: ${_this.isOnline}, isValid: ${_this.isValid}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$FeedGetFeedGeneratorOutputCopyWithImpl<$Res>
 /// Create a copy of FeedGetFeedGeneratorOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? view = null,Object? isOnline = null,Object? isValid = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FeedGetFeedGeneratorOutput(
 view: null == view ? _self.view : view // ignore: cast_nullable_to_non_nullable
 as GeneratorView,isOnline: null == isOnline ? _self.isOnline : isOnline // ignore: cast_nullable_to_non_nullable
 as bool,isValid: null == isValid ? _self.isValid : isValid // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.view,_that.isOnline,_that.isValid,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _FeedGetFeedGeneratorOutput implements FeedGetFeedGeneratorOutput {
-  const _FeedGetFeedGeneratorOutput({@GeneratorViewConverter() required this.view, required this.isOnline, required this.isValid, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _FeedGetFeedGeneratorOutput({@GeneratorViewConverter() required this.view, required this.isOnline, required this.isValid,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _FeedGetFeedGeneratorOutput.fromJson(Map<String, dynamic> json) => _$FeedGetFeedGeneratorOutputFromJson(json);
 
 @override@GeneratorViewConverter() final  GeneratorView view;
@@ -254,16 +260,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedGetFeedGeneratorOutput&&(identical(other.view, view) || other.view == view)&&(identical(other.isOnline, isOnline) || other.isOnline == isOnline)&&(identical(other.isValid, isValid) || other.isValid == isValid)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedGetFeedGeneratorOutput&&(identical(other.view, view) || other.view == view)&&(identical(other.isOnline, isOnline) || other.isOnline == isOnline)&&(identical(other.isValid, isValid) || other.isValid == isValid)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,view,isOnline,isValid,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,view,isOnline,isValid,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedGetFeedGeneratorOutput(view: $view, isOnline: $isOnline, isValid: $isValid, \$unknown: ${$unknown})';
+    return 'FeedGetFeedGeneratorOutput(view: $view, isOnline: $isOnline, isValid: $isValid, \$unknown: ${$unknown})';
 }
 
 

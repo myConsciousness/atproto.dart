@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'document_data.dart';
@@ -9,6 +9,7 @@ part of 'document_data.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $DocumentDataCopyWith<DocumentData> get copyWith => _$DocumentDataCopyWithImpl<D
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DocumentData&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other.verificationMethods, verificationMethods)&&const DeepCollectionEquality().equals(other.rotationKeys, rotationKeys)&&const DeepCollectionEquality().equals(other.alsoKnownAs, alsoKnownAs)&&const DeepCollectionEquality().equals(other.services, services));
+  final _this = this as DocumentData;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DocumentData&&(identical(other.did, _this.did) || other.did == _this.did)&&const DeepCollectionEquality().equals(other.verificationMethods, _this.verificationMethods)&&const DeepCollectionEquality().equals(other.rotationKeys, _this.rotationKeys)&&const DeepCollectionEquality().equals(other.alsoKnownAs, _this.alsoKnownAs)&&const DeepCollectionEquality().equals(other.services, _this.services));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,did,const DeepCollectionEquality().hash(verificationMethods),const DeepCollectionEquality().hash(rotationKeys),const DeepCollectionEquality().hash(alsoKnownAs),const DeepCollectionEquality().hash(services));
+int get hashCode {
+  final _this = this as DocumentData;
+  return Object.hash(runtimeType,_this.did,const DeepCollectionEquality().hash(_this.verificationMethods),const DeepCollectionEquality().hash(_this.rotationKeys),const DeepCollectionEquality().hash(_this.alsoKnownAs),const DeepCollectionEquality().hash(_this.services));
+}
 
 @override
 String toString() {
-  return 'DocumentData(did: $did, verificationMethods: $verificationMethods, rotationKeys: $rotationKeys, alsoKnownAs: $alsoKnownAs, services: $services)';
+  final _this = this as DocumentData;
+  return 'DocumentData(did: ${_this.did}, verificationMethods: ${_this.verificationMethods}, rotationKeys: ${_this.rotationKeys}, alsoKnownAs: ${_this.alsoKnownAs}, services: ${_this.services})';
 }
 
 
@@ -66,7 +72,7 @@ class _$DocumentDataCopyWithImpl<$Res>
 /// Create a copy of DocumentData
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? did = null,Object? verificationMethods = null,Object? rotationKeys = null,Object? alsoKnownAs = null,Object? services = null,}) {
-  return _then(_self.copyWith(
+  return _then(DocumentData(
 did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
 as String,verificationMethods: null == verificationMethods ? _self.verificationMethods : verificationMethods // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>,rotationKeys: null == rotationKeys ? _self.rotationKeys : rotationKeys // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.did,_that.verificationMethods,_that.rotationKeys,_that.als
 
 @JsonSerializable(includeIfNull: false)
 class _DocumentData implements DocumentData {
-  const _DocumentData({required this.did, required final  Map<String, dynamic> verificationMethods, required final  List<String> rotationKeys, required final  List<String> alsoKnownAs, required final  Map<String, dynamic> services}): _verificationMethods = verificationMethods,_rotationKeys = rotationKeys,_alsoKnownAs = alsoKnownAs,_services = services;
+  const _DocumentData({required this.did, required  Map<String, dynamic> verificationMethods, required  List<String> rotationKeys, required  List<String> alsoKnownAs, required  Map<String, dynamic> services}): _verificationMethods = verificationMethods,_rotationKeys = rotationKeys,_alsoKnownAs = alsoKnownAs,_services = services;
   factory _DocumentData.fromJson(Map<String, dynamic> json) => _$DocumentDataFromJson(json);
 
 @override final  String did;
@@ -259,16 +265,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DocumentData&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other._verificationMethods, _verificationMethods)&&const DeepCollectionEquality().equals(other._rotationKeys, _rotationKeys)&&const DeepCollectionEquality().equals(other._alsoKnownAs, _alsoKnownAs)&&const DeepCollectionEquality().equals(other._services, _services));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _DocumentData&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other.verificationMethods, _verificationMethods)&&const DeepCollectionEquality().equals(other.rotationKeys, _rotationKeys)&&const DeepCollectionEquality().equals(other.alsoKnownAs, _alsoKnownAs)&&const DeepCollectionEquality().equals(other.services, _services));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,did,const DeepCollectionEquality().hash(_verificationMethods),const DeepCollectionEquality().hash(_rotationKeys),const DeepCollectionEquality().hash(_alsoKnownAs),const DeepCollectionEquality().hash(_services));
+int get hashCode {
+    return Object.hash(runtimeType,did,const DeepCollectionEquality().hash(_verificationMethods),const DeepCollectionEquality().hash(_rotationKeys),const DeepCollectionEquality().hash(_alsoKnownAs),const DeepCollectionEquality().hash(_services));
+}
 
 @override
 String toString() {
-  return 'DocumentData(did: $did, verificationMethods: $verificationMethods, rotationKeys: $rotationKeys, alsoKnownAs: $alsoKnownAs, services: $services)';
+    return 'DocumentData(did: $did, verificationMethods: $verificationMethods, rotationKeys: $rotationKeys, alsoKnownAs: $alsoKnownAs, services: $services)';
 }
 
 

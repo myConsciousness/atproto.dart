@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -34,16 +35,21 @@ $ReportCloseReportsInputCopyWith<ReportCloseReportsInput> get copyWith => _$Repo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportCloseReportsInput&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.includeAllOwned, includeAllOwned) || other.includeAllOwned == includeAllOwned)&&(identical(other.reportId, reportId) || other.reportId == reportId)&&const DeepCollectionEquality().equals(other.reportTypes, reportTypes)&&const DeepCollectionEquality().equals(other.excludedReportTypes, excludedReportTypes)&&(identical(other.actionEventId, actionEventId) || other.actionEventId == actionEventId)&&(identical(other.internalNote, internalNote) || other.internalNote == internalNote)&&(identical(other.isAutomated, isAutomated) || other.isAutomated == isAutomated)&&const DeepCollectionEquality().equals(other.meta, meta)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportCloseReportsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportCloseReportsInput&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.includeAllOwned, _this.includeAllOwned) || other.includeAllOwned == _this.includeAllOwned)&&(identical(other.reportId, _this.reportId) || other.reportId == _this.reportId)&&const DeepCollectionEquality().equals(other.reportTypes, _this.reportTypes)&&const DeepCollectionEquality().equals(other.excludedReportTypes, _this.excludedReportTypes)&&(identical(other.actionEventId, _this.actionEventId) || other.actionEventId == _this.actionEventId)&&(identical(other.internalNote, _this.internalNote) || other.internalNote == _this.internalNote)&&(identical(other.isAutomated, _this.isAutomated) || other.isAutomated == _this.isAutomated)&&const DeepCollectionEquality().equals(other.meta, _this.meta)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,subject,includeAllOwned,reportId,const DeepCollectionEquality().hash(reportTypes),const DeepCollectionEquality().hash(excludedReportTypes),actionEventId,internalNote,isAutomated,const DeepCollectionEquality().hash(meta),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportCloseReportsInput;
+  return Object.hash(runtimeType,_this.subject,_this.includeAllOwned,_this.reportId,const DeepCollectionEquality().hash(_this.reportTypes),const DeepCollectionEquality().hash(_this.excludedReportTypes),_this.actionEventId,_this.internalNote,_this.isAutomated,const DeepCollectionEquality().hash(_this.meta),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportCloseReportsInput(subject: $subject, includeAllOwned: $includeAllOwned, reportId: $reportId, reportTypes: $reportTypes, excludedReportTypes: $excludedReportTypes, actionEventId: $actionEventId, internalNote: $internalNote, isAutomated: $isAutomated, meta: $meta, \$unknown: ${$unknown})';
+  final _this = this as ReportCloseReportsInput;
+  return 'ReportCloseReportsInput(subject: ${_this.subject}, includeAllOwned: ${_this.includeAllOwned}, reportId: ${_this.reportId}, reportTypes: ${_this.reportTypes}, excludedReportTypes: ${_this.excludedReportTypes}, actionEventId: ${_this.actionEventId}, internalNote: ${_this.internalNote}, isAutomated: ${_this.isAutomated}, meta: ${_this.meta}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -72,7 +78,7 @@ class _$ReportCloseReportsInputCopyWithImpl<$Res>
 /// Create a copy of ReportCloseReportsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? subject = null,Object? includeAllOwned = null,Object? reportId = freezed,Object? reportTypes = freezed,Object? excludedReportTypes = freezed,Object? actionEventId = freezed,Object? internalNote = freezed,Object? isAutomated = null,Object? meta = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportCloseReportsInput(
 subject: null == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
 as String,includeAllOwned: null == includeAllOwned ? _self.includeAllOwned : includeAllOwned // ignore: cast_nullable_to_non_nullable
 as bool,reportId: freezed == reportId ? _self.reportId : reportId // ignore: cast_nullable_to_non_nullable
@@ -224,7 +230,7 @@ return $default(_that.subject,_that.includeAllOwned,_that.reportId,_that.reportT
 
 @JsonSerializable(includeIfNull: false)
 class _ReportCloseReportsInput implements ReportCloseReportsInput {
-  const _ReportCloseReportsInput({required this.subject, this.includeAllOwned = false, this.reportId, final  List<String>? reportTypes, final  List<String>? excludedReportTypes, this.actionEventId, this.internalNote, this.isAutomated = false, final  Map<String, dynamic>? meta, final  Map<String, dynamic>? $unknown}): _reportTypes = reportTypes,_excludedReportTypes = excludedReportTypes,_meta = meta,_$unknown = $unknown;
+  const _ReportCloseReportsInput({required this.subject, this.includeAllOwned = false, this.reportId,  List<String>? reportTypes,  List<String>? excludedReportTypes, this.actionEventId, this.internalNote, this.isAutomated = false,  Map<String, dynamic>? meta,  Map<String, dynamic>? $unknown}): _reportTypes = reportTypes,_excludedReportTypes = excludedReportTypes,_meta = meta,_$unknown = $unknown;
   factory _ReportCloseReportsInput.fromJson(Map<String, dynamic> json) => _$ReportCloseReportsInputFromJson(json);
 
 /// Subject DID (account-level reports) or AT-URI (record-level reports) whose reports should be closed.
@@ -289,16 +295,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportCloseReportsInput&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.includeAllOwned, includeAllOwned) || other.includeAllOwned == includeAllOwned)&&(identical(other.reportId, reportId) || other.reportId == reportId)&&const DeepCollectionEquality().equals(other._reportTypes, _reportTypes)&&const DeepCollectionEquality().equals(other._excludedReportTypes, _excludedReportTypes)&&(identical(other.actionEventId, actionEventId) || other.actionEventId == actionEventId)&&(identical(other.internalNote, internalNote) || other.internalNote == internalNote)&&(identical(other.isAutomated, isAutomated) || other.isAutomated == isAutomated)&&const DeepCollectionEquality().equals(other._meta, _meta)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportCloseReportsInput&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.includeAllOwned, includeAllOwned) || other.includeAllOwned == includeAllOwned)&&(identical(other.reportId, reportId) || other.reportId == reportId)&&const DeepCollectionEquality().equals(other.reportTypes, _reportTypes)&&const DeepCollectionEquality().equals(other.excludedReportTypes, _excludedReportTypes)&&(identical(other.actionEventId, actionEventId) || other.actionEventId == actionEventId)&&(identical(other.internalNote, internalNote) || other.internalNote == internalNote)&&(identical(other.isAutomated, isAutomated) || other.isAutomated == isAutomated)&&const DeepCollectionEquality().equals(other.meta, _meta)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,subject,includeAllOwned,reportId,const DeepCollectionEquality().hash(_reportTypes),const DeepCollectionEquality().hash(_excludedReportTypes),actionEventId,internalNote,isAutomated,const DeepCollectionEquality().hash(_meta),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,subject,includeAllOwned,reportId,const DeepCollectionEquality().hash(_reportTypes),const DeepCollectionEquality().hash(_excludedReportTypes),actionEventId,internalNote,isAutomated,const DeepCollectionEquality().hash(_meta),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportCloseReportsInput(subject: $subject, includeAllOwned: $includeAllOwned, reportId: $reportId, reportTypes: $reportTypes, excludedReportTypes: $excludedReportTypes, actionEventId: $actionEventId, internalNote: $internalNote, isAutomated: $isAutomated, meta: $meta, \$unknown: ${$unknown})';
+    return 'ReportCloseReportsInput(subject: $subject, includeAllOwned: $includeAllOwned, reportId: $reportId, reportTypes: $reportTypes, excludedReportTypes: $excludedReportTypes, actionEventId: $actionEventId, internalNote: $internalNote, isAutomated: $isAutomated, meta: $meta, \$unknown: ${$unknown})';
 }
 
 

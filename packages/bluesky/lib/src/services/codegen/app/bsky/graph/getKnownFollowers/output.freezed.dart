@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $GraphGetKnownFollowersOutputCopyWith<GraphGetKnownFollowersOutput> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetKnownFollowersOutput&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.followers, followers)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GraphGetKnownFollowersOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetKnownFollowersOutput&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.followers, _this.followers)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,subject,cursor,const DeepCollectionEquality().hash(followers),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GraphGetKnownFollowersOutput;
+  return Object.hash(runtimeType,_this.subject,_this.cursor,const DeepCollectionEquality().hash(_this.followers),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphGetKnownFollowersOutput(subject: $subject, cursor: $cursor, followers: $followers, \$unknown: ${$unknown})';
+  final _this = this as GraphGetKnownFollowersOutput;
+  return 'GraphGetKnownFollowersOutput(subject: ${_this.subject}, cursor: ${_this.cursor}, followers: ${_this.followers}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$GraphGetKnownFollowersOutputCopyWithImpl<$Res>
 /// Create a copy of GraphGetKnownFollowersOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? subject = null,Object? cursor = freezed,Object? followers = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GraphGetKnownFollowersOutput(
 subject: null == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
 as ProfileView,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,followers: null == followers ? _self.followers : followers // ignore: cast_nullable_to_non_nullable
@@ -221,7 +227,7 @@ return $default(_that.subject,_that.cursor,_that.followers,_that.$unknown);case 
 
 @JsonSerializable(includeIfNull: false)
 class _GraphGetKnownFollowersOutput implements GraphGetKnownFollowersOutput {
-  const _GraphGetKnownFollowersOutput({@ProfileViewConverter() required this.subject, this.cursor, @ProfileViewConverter() required final  List<ProfileView> followers, final  Map<String, dynamic>? $unknown}): _followers = followers,_$unknown = $unknown;
+  const _GraphGetKnownFollowersOutput({@ProfileViewConverter() required this.subject, this.cursor, @ProfileViewConverter() required  List<ProfileView> followers,  Map<String, dynamic>? $unknown}): _followers = followers,_$unknown = $unknown;
   factory _GraphGetKnownFollowersOutput.fromJson(Map<String, dynamic> json) => _$GraphGetKnownFollowersOutputFromJson(json);
 
 @override@ProfileViewConverter() final  ProfileView subject;
@@ -256,16 +262,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphGetKnownFollowersOutput&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._followers, _followers)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphGetKnownFollowersOutput&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.followers, _followers)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,subject,cursor,const DeepCollectionEquality().hash(_followers),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,subject,cursor,const DeepCollectionEquality().hash(_followers),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphGetKnownFollowersOutput(subject: $subject, cursor: $cursor, followers: $followers, \$unknown: ${$unknown})';
+    return 'GraphGetKnownFollowersOutput(subject: $subject, cursor: $cursor, followers: $followers, \$unknown: ${$unknown})';
 }
 
 

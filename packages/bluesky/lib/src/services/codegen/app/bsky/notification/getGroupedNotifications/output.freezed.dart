@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $NotificationGetGroupedNotificationsOutputCopyWith<NotificationGetGroupedNotific
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationGetGroupedNotificationsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.groups, groups)&&(identical(other.seenAt, seenAt) || other.seenAt == seenAt)&&const DeepCollectionEquality().equals(other.relatedViews, relatedViews)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as NotificationGetGroupedNotificationsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationGetGroupedNotificationsOutput&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.groups, _this.groups)&&(identical(other.seenAt, _this.seenAt) || other.seenAt == _this.seenAt)&&const DeepCollectionEquality().equals(other.relatedViews, _this.relatedViews)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(groups),seenAt,const DeepCollectionEquality().hash(relatedViews),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as NotificationGetGroupedNotificationsOutput;
+  return Object.hash(runtimeType,_this.cursor,const DeepCollectionEquality().hash(_this.groups),_this.seenAt,const DeepCollectionEquality().hash(_this.relatedViews),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'NotificationGetGroupedNotificationsOutput(cursor: $cursor, groups: $groups, seenAt: $seenAt, relatedViews: $relatedViews, \$unknown: ${$unknown})';
+  final _this = this as NotificationGetGroupedNotificationsOutput;
+  return 'NotificationGetGroupedNotificationsOutput(cursor: ${_this.cursor}, groups: ${_this.groups}, seenAt: ${_this.seenAt}, relatedViews: ${_this.relatedViews}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$NotificationGetGroupedNotificationsOutputCopyWithImpl<$Res>
 /// Create a copy of NotificationGetGroupedNotificationsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? cursor = freezed,Object? groups = null,Object? seenAt = freezed,Object? relatedViews = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(NotificationGetGroupedNotificationsOutput(
 cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,groups: null == groups ? _self.groups : groups // ignore: cast_nullable_to_non_nullable
 as List<Group>,seenAt: freezed == seenAt ? _self.seenAt : seenAt // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.cursor,_that.groups,_that.seenAt,_that.relatedViews,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _NotificationGetGroupedNotificationsOutput implements NotificationGetGroupedNotificationsOutput {
-  const _NotificationGetGroupedNotificationsOutput({this.cursor, @GroupConverter() required final  List<Group> groups, @JsonKey(toJson: iso8601) this.seenAt, @UNotificationGetGroupedNotificationsRelatedViewsConverter() final  List<UNotificationGetGroupedNotificationsRelatedViews>? relatedViews, final  Map<String, dynamic>? $unknown}): _groups = groups,_relatedViews = relatedViews,_$unknown = $unknown;
+  const _NotificationGetGroupedNotificationsOutput({this.cursor, @GroupConverter() required  List<Group> groups, @JsonKey(toJson: iso8601) this.seenAt, @UNotificationGetGroupedNotificationsRelatedViewsConverter()  List<UNotificationGetGroupedNotificationsRelatedViews>? relatedViews,  Map<String, dynamic>? $unknown}): _groups = groups,_relatedViews = relatedViews,_$unknown = $unknown;
   factory _NotificationGetGroupedNotificationsOutput.fromJson(Map<String, dynamic> json) => _$NotificationGetGroupedNotificationsOutputFromJson(json);
 
 @override final  String? cursor;
@@ -257,16 +263,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotificationGetGroupedNotificationsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._groups, _groups)&&(identical(other.seenAt, seenAt) || other.seenAt == seenAt)&&const DeepCollectionEquality().equals(other._relatedViews, _relatedViews)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _NotificationGetGroupedNotificationsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.groups, _groups)&&(identical(other.seenAt, seenAt) || other.seenAt == seenAt)&&const DeepCollectionEquality().equals(other.relatedViews, _relatedViews)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(_groups),seenAt,const DeepCollectionEquality().hash(_relatedViews),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(_groups),seenAt,const DeepCollectionEquality().hash(_relatedViews),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'NotificationGetGroupedNotificationsOutput(cursor: $cursor, groups: $groups, seenAt: $seenAt, relatedViews: $relatedViews, \$unknown: ${$unknown})';
+    return 'NotificationGetGroupedNotificationsOutput(cursor: $cursor, groups: $groups, seenAt: $seenAt, relatedViews: $relatedViews, \$unknown: ${$unknown})';
 }
 
 

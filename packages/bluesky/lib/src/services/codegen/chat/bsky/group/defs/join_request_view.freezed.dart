@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'join_request_view.dart';
@@ -9,6 +9,7 @@ part of 'join_request_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $JoinRequestViewCopyWith<JoinRequestView> get copyWith => _$JoinRequestViewCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is JoinRequestView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.requestedBy, requestedBy) || other.requestedBy == requestedBy)&&(identical(other.requestedAt, requestedAt) || other.requestedAt == requestedAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as JoinRequestView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is JoinRequestView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.convoId, _this.convoId) || other.convoId == _this.convoId)&&(identical(other.requestedBy, _this.requestedBy) || other.requestedBy == _this.requestedBy)&&(identical(other.requestedAt, _this.requestedAt) || other.requestedAt == _this.requestedAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,convoId,requestedBy,requestedAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as JoinRequestView;
+  return Object.hash(runtimeType,_this.$type,_this.convoId,_this.requestedBy,_this.requestedAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'JoinRequestView(\$type: ${$type}, convoId: $convoId, requestedBy: $requestedBy, requestedAt: $requestedAt, \$unknown: ${$unknown})';
+  final _this = this as JoinRequestView;
+  return 'JoinRequestView(\$type: ${_this.$type}, convoId: ${_this.convoId}, requestedBy: ${_this.requestedBy}, requestedAt: ${_this.requestedAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$JoinRequestViewCopyWithImpl<$Res>
 /// Create a copy of JoinRequestView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? convoId = null,Object? requestedBy = null,Object? requestedAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(JoinRequestView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,convoId: null == convoId ? _self.convoId : convoId // ignore: cast_nullable_to_non_nullable
 as String,requestedBy: null == requestedBy ? _self.requestedBy : requestedBy // ignore: cast_nullable_to_non_nullable
@@ -222,7 +228,7 @@ return $default(_that.$type,_that.convoId,_that.requestedBy,_that.requestedAt,_t
 
 @JsonSerializable(includeIfNull: false)
 class _JoinRequestView implements JoinRequestView {
-  const _JoinRequestView({this.$type = 'chat.bsky.group.defs#joinRequestView', required this.convoId, @ProfileViewBasicConverter() required this.requestedBy, @JsonKey(toJson: iso8601) required this.requestedAt, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _JoinRequestView({this.$type = 'chat.bsky.group.defs#joinRequestView', required this.convoId, @ProfileViewBasicConverter() required this.requestedBy, @JsonKey(toJson: iso8601) required this.requestedAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _JoinRequestView.fromJson(Map<String, dynamic> json) => _$JoinRequestViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -252,16 +258,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _JoinRequestView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.requestedBy, requestedBy) || other.requestedBy == requestedBy)&&(identical(other.requestedAt, requestedAt) || other.requestedAt == requestedAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _JoinRequestView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.requestedBy, requestedBy) || other.requestedBy == requestedBy)&&(identical(other.requestedAt, requestedAt) || other.requestedAt == requestedAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,convoId,requestedBy,requestedAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,convoId,requestedBy,requestedAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'JoinRequestView(\$type: ${$type}, convoId: $convoId, requestedBy: $requestedBy, requestedAt: $requestedAt, \$unknown: ${$unknown})';
+    return 'JoinRequestView(\$type: ${$type}, convoId: $convoId, requestedBy: $requestedBy, requestedAt: $requestedAt, \$unknown: ${$unknown})';
 }
 
 

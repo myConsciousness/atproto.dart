@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'main.dart';
@@ -9,6 +9,7 @@ part of 'main.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ActorDeclarationRecordCopyWith<ActorDeclarationRecord> get copyWith => _$ActorD
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActorDeclarationRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.allowIncoming, allowIncoming) || other.allowIncoming == allowIncoming)&&(identical(other.allowGroupInvites, allowGroupInvites) || other.allowGroupInvites == allowGroupInvites)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ActorDeclarationRecord;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActorDeclarationRecord&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.allowIncoming, _this.allowIncoming) || other.allowIncoming == _this.allowIncoming)&&(identical(other.allowGroupInvites, _this.allowGroupInvites) || other.allowGroupInvites == _this.allowGroupInvites)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,allowIncoming,allowGroupInvites,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ActorDeclarationRecord;
+  return Object.hash(runtimeType,_this.$type,_this.allowIncoming,_this.allowGroupInvites,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ActorDeclarationRecord(\$type: ${$type}, allowIncoming: $allowIncoming, allowGroupInvites: $allowGroupInvites, \$unknown: ${$unknown})';
+  final _this = this as ActorDeclarationRecord;
+  return 'ActorDeclarationRecord(\$type: ${_this.$type}, allowIncoming: ${_this.allowIncoming}, allowGroupInvites: ${_this.allowGroupInvites}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ActorDeclarationRecordCopyWithImpl<$Res>
 /// Create a copy of ActorDeclarationRecord
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? allowIncoming = null,Object? allowGroupInvites = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ActorDeclarationRecord(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,allowIncoming: null == allowIncoming ? _self.allowIncoming : allowIncoming // ignore: cast_nullable_to_non_nullable
 as ActorDeclarationAllowIncoming,allowGroupInvites: freezed == allowGroupInvites ? _self.allowGroupInvites : allowGroupInvites // ignore: cast_nullable_to_non_nullable
@@ -234,7 +240,7 @@ return $default(_that.$type,_that.allowIncoming,_that.allowGroupInvites,_that.$u
 
 @JsonSerializable(includeIfNull: false)
 class _ActorDeclarationRecord implements ActorDeclarationRecord {
-  const _ActorDeclarationRecord({this.$type = 'chat.bsky.actor.declaration', @ActorDeclarationAllowIncomingConverter() required this.allowIncoming, @ActorDeclarationAllowGroupInvitesConverter() this.allowGroupInvites, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ActorDeclarationRecord({this.$type = 'chat.bsky.actor.declaration', @ActorDeclarationAllowIncomingConverter() required this.allowIncoming, @ActorDeclarationAllowGroupInvitesConverter() this.allowGroupInvites,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ActorDeclarationRecord.fromJson(Map<String, dynamic> json) => _$ActorDeclarationRecordFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -264,16 +270,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActorDeclarationRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.allowIncoming, allowIncoming) || other.allowIncoming == allowIncoming)&&(identical(other.allowGroupInvites, allowGroupInvites) || other.allowGroupInvites == allowGroupInvites)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActorDeclarationRecord&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.allowIncoming, allowIncoming) || other.allowIncoming == allowIncoming)&&(identical(other.allowGroupInvites, allowGroupInvites) || other.allowGroupInvites == allowGroupInvites)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,allowIncoming,allowGroupInvites,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,allowIncoming,allowGroupInvites,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ActorDeclarationRecord(\$type: ${$type}, allowIncoming: $allowIncoming, allowGroupInvites: $allowGroupInvites, \$unknown: ${$unknown})';
+    return 'ActorDeclarationRecord(\$type: ${$type}, allowIncoming: $allowIncoming, allowGroupInvites: $allowGroupInvites, \$unknown: ${$unknown})';
 }
 
 

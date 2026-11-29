@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'event_chat_accepted.dart';
@@ -9,6 +9,7 @@ part of 'event_chat_accepted.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -34,16 +35,21 @@ $EventChatAcceptedCopyWith<EventChatAccepted> get copyWith => _$EventChatAccepte
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EventChatAccepted&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actorDid, actorDid) || other.actorDid == actorDid)&&(identical(other.convoCreatedAt, convoCreatedAt) || other.convoCreatedAt == convoCreatedAt)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.groupMemberCount, groupMemberCount) || other.groupMemberCount == groupMemberCount)&&(identical(other.groupName, groupName) || other.groupName == groupName)&&(identical(other.method, method) || other.method == method)&&(identical(other.ownerDid, ownerDid) || other.ownerDid == ownerDid)&&(identical(other.rev, rev) || other.rev == rev)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EventChatAccepted;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EventChatAccepted&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.actorDid, _this.actorDid) || other.actorDid == _this.actorDid)&&(identical(other.convoCreatedAt, _this.convoCreatedAt) || other.convoCreatedAt == _this.convoCreatedAt)&&(identical(other.convoId, _this.convoId) || other.convoId == _this.convoId)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.groupMemberCount, _this.groupMemberCount) || other.groupMemberCount == _this.groupMemberCount)&&(identical(other.groupName, _this.groupName) || other.groupName == _this.groupName)&&(identical(other.method, _this.method) || other.method == _this.method)&&(identical(other.ownerDid, _this.ownerDid) || other.ownerDid == _this.ownerDid)&&(identical(other.rev, _this.rev) || other.rev == _this.rev)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,actorDid,convoCreatedAt,convoId,createdAt,groupMemberCount,groupName,method,ownerDid,rev,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EventChatAccepted;
+  return Object.hash(runtimeType,_this.$type,_this.actorDid,_this.convoCreatedAt,_this.convoId,_this.createdAt,_this.groupMemberCount,_this.groupName,_this.method,_this.ownerDid,_this.rev,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EventChatAccepted(\$type: ${$type}, actorDid: $actorDid, convoCreatedAt: $convoCreatedAt, convoId: $convoId, createdAt: $createdAt, groupMemberCount: $groupMemberCount, groupName: $groupName, method: $method, ownerDid: $ownerDid, rev: $rev, \$unknown: ${$unknown})';
+  final _this = this as EventChatAccepted;
+  return 'EventChatAccepted(\$type: ${_this.$type}, actorDid: ${_this.actorDid}, convoCreatedAt: ${_this.convoCreatedAt}, convoId: ${_this.convoId}, createdAt: ${_this.createdAt}, groupMemberCount: ${_this.groupMemberCount}, groupName: ${_this.groupName}, method: ${_this.method}, ownerDid: ${_this.ownerDid}, rev: ${_this.rev}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -72,7 +78,7 @@ class _$EventChatAcceptedCopyWithImpl<$Res>
 /// Create a copy of EventChatAccepted
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? actorDid = null,Object? convoCreatedAt = null,Object? convoId = null,Object? createdAt = null,Object? groupMemberCount = freezed,Object? groupName = freezed,Object? method = null,Object? ownerDid = freezed,Object? rev = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EventChatAccepted(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,actorDid: null == actorDid ? _self.actorDid : actorDid // ignore: cast_nullable_to_non_nullable
 as String,convoCreatedAt: null == convoCreatedAt ? _self.convoCreatedAt : convoCreatedAt // ignore: cast_nullable_to_non_nullable
@@ -234,7 +240,7 @@ return $default(_that.$type,_that.actorDid,_that.convoCreatedAt,_that.convoId,_t
 
 @JsonSerializable(includeIfNull: false)
 class _EventChatAccepted implements EventChatAccepted {
-  const _EventChatAccepted({this.$type = 'chat.bsky.moderation.subscribeModEvents#eventChatAccepted', required this.actorDid, @JsonKey(toJson: iso8601) required this.convoCreatedAt, required this.convoId, @JsonKey(toJson: iso8601) required this.createdAt, this.groupMemberCount, this.groupName, @EventChatAcceptedMethodConverter() required this.method, this.ownerDid, required this.rev, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _EventChatAccepted({this.$type = 'chat.bsky.moderation.subscribeModEvents#eventChatAccepted', required this.actorDid, @JsonKey(toJson: iso8601) required this.convoCreatedAt, required this.convoId, @JsonKey(toJson: iso8601) required this.createdAt, this.groupMemberCount, this.groupName, @EventChatAcceptedMethodConverter() required this.method, this.ownerDid, required this.rev,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _EventChatAccepted.fromJson(Map<String, dynamic> json) => _$EventChatAcceptedFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -276,16 +282,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventChatAccepted&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actorDid, actorDid) || other.actorDid == actorDid)&&(identical(other.convoCreatedAt, convoCreatedAt) || other.convoCreatedAt == convoCreatedAt)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.groupMemberCount, groupMemberCount) || other.groupMemberCount == groupMemberCount)&&(identical(other.groupName, groupName) || other.groupName == groupName)&&(identical(other.method, method) || other.method == method)&&(identical(other.ownerDid, ownerDid) || other.ownerDid == ownerDid)&&(identical(other.rev, rev) || other.rev == rev)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventChatAccepted&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actorDid, actorDid) || other.actorDid == actorDid)&&(identical(other.convoCreatedAt, convoCreatedAt) || other.convoCreatedAt == convoCreatedAt)&&(identical(other.convoId, convoId) || other.convoId == convoId)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.groupMemberCount, groupMemberCount) || other.groupMemberCount == groupMemberCount)&&(identical(other.groupName, groupName) || other.groupName == groupName)&&(identical(other.method, method) || other.method == method)&&(identical(other.ownerDid, ownerDid) || other.ownerDid == ownerDid)&&(identical(other.rev, rev) || other.rev == rev)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,actorDid,convoCreatedAt,convoId,createdAt,groupMemberCount,groupName,method,ownerDid,rev,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,actorDid,convoCreatedAt,convoId,createdAt,groupMemberCount,groupName,method,ownerDid,rev,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EventChatAccepted(\$type: ${$type}, actorDid: $actorDid, convoCreatedAt: $convoCreatedAt, convoId: $convoId, createdAt: $createdAt, groupMemberCount: $groupMemberCount, groupName: $groupName, method: $method, ownerDid: $ownerDid, rev: $rev, \$unknown: ${$unknown})';
+    return 'EventChatAccepted(\$type: ${$type}, actorDid: $actorDid, convoCreatedAt: $convoCreatedAt, convoId: $convoId, createdAt: $createdAt, groupMemberCount: $groupMemberCount, groupName: $groupName, method: $method, ownerDid: $ownerDid, rev: $rev, \$unknown: ${$unknown})';
 }
 
 

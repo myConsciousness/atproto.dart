@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_post_interaction_settings_pref_postgate_embedding_rules.dart';
@@ -9,6 +9,7 @@ part of 'union_post_interaction_settings_pref_postgate_embedding_rules.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UPostInteractionSettingsPrefPostgateEmbeddingRules {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefPostgateEmbeddingRules&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UPostInteractionSettingsPrefPostgateEmbeddingRules;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefPostgateEmbeddingRules&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UPostInteractionSettingsPrefPostgateEmbeddingRules;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UPostInteractionSettingsPrefPostgateEmbeddingRules(data: $data)';
+  final _this = this as UPostInteractionSettingsPrefPostgateEmbeddingRules;
+  return 'UPostInteractionSettingsPrefPostgateEmbeddingRules(data: ${_this.data})';
 }
 
 
@@ -190,16 +196,18 @@ $UPostInteractionSettingsPrefPostgateEmbeddingRulesDisableRuleCopyWith<UPostInte
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefPostgateEmbeddingRulesDisableRule&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefPostgateEmbeddingRulesDisableRule&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPostInteractionSettingsPrefPostgateEmbeddingRules.disableRule(data: $data)';
+    return 'UPostInteractionSettingsPrefPostgateEmbeddingRules.disableRule(data: $data)';
 }
 
 
@@ -250,7 +258,7 @@ $DisableRuleCopyWith<$Res> get data {
 
 
 class UPostInteractionSettingsPrefPostgateEmbeddingRulesUnknown extends UPostInteractionSettingsPrefPostgateEmbeddingRules {
-  const UPostInteractionSettingsPrefPostgateEmbeddingRulesUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UPostInteractionSettingsPrefPostgateEmbeddingRulesUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -271,16 +279,18 @@ $UPostInteractionSettingsPrefPostgateEmbeddingRulesUnknownCopyWith<UPostInteract
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefPostgateEmbeddingRulesUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPostInteractionSettingsPrefPostgateEmbeddingRulesUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UPostInteractionSettingsPrefPostgateEmbeddingRules.unknown(data: $data)';
+    return 'UPostInteractionSettingsPrefPostgateEmbeddingRules.unknown(data: $data)';
 }
 
 

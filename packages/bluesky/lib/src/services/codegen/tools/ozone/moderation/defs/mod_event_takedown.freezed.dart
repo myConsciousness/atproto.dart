@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'mod_event_takedown.dart';
@@ -9,6 +9,7 @@ part of 'mod_event_takedown.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -33,16 +34,21 @@ $ModEventTakedownCopyWith<ModEventTakedown> get copyWith => _$ModEventTakedownCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventTakedown&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.durationInHours, durationInHours) || other.durationInHours == durationInHours)&&(identical(other.acknowledgeAccountSubjects, acknowledgeAccountSubjects) || other.acknowledgeAccountSubjects == acknowledgeAccountSubjects)&&const DeepCollectionEquality().equals(other.policies, policies)&&(identical(other.severityLevel, severityLevel) || other.severityLevel == severityLevel)&&const DeepCollectionEquality().equals(other.targetServices, targetServices)&&(identical(other.strikeCount, strikeCount) || other.strikeCount == strikeCount)&&(identical(other.strikeExpiresAt, strikeExpiresAt) || other.strikeExpiresAt == strikeExpiresAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModEventTakedown;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventTakedown&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&(identical(other.durationInHours, _this.durationInHours) || other.durationInHours == _this.durationInHours)&&(identical(other.acknowledgeAccountSubjects, _this.acknowledgeAccountSubjects) || other.acknowledgeAccountSubjects == _this.acknowledgeAccountSubjects)&&const DeepCollectionEquality().equals(other.policies, _this.policies)&&(identical(other.severityLevel, _this.severityLevel) || other.severityLevel == _this.severityLevel)&&const DeepCollectionEquality().equals(other.targetServices, _this.targetServices)&&(identical(other.strikeCount, _this.strikeCount) || other.strikeCount == _this.strikeCount)&&(identical(other.strikeExpiresAt, _this.strikeExpiresAt) || other.strikeExpiresAt == _this.strikeExpiresAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,durationInHours,acknowledgeAccountSubjects,const DeepCollectionEquality().hash(policies),severityLevel,const DeepCollectionEquality().hash(targetServices),strikeCount,strikeExpiresAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModEventTakedown;
+  return Object.hash(runtimeType,_this.$type,_this.comment,_this.durationInHours,_this.acknowledgeAccountSubjects,const DeepCollectionEquality().hash(_this.policies),_this.severityLevel,const DeepCollectionEquality().hash(_this.targetServices),_this.strikeCount,_this.strikeExpiresAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventTakedown(\$type: ${$type}, comment: $comment, durationInHours: $durationInHours, acknowledgeAccountSubjects: $acknowledgeAccountSubjects, policies: $policies, severityLevel: $severityLevel, targetServices: $targetServices, strikeCount: $strikeCount, strikeExpiresAt: $strikeExpiresAt, \$unknown: ${$unknown})';
+  final _this = this as ModEventTakedown;
+  return 'ModEventTakedown(\$type: ${_this.$type}, comment: ${_this.comment}, durationInHours: ${_this.durationInHours}, acknowledgeAccountSubjects: ${_this.acknowledgeAccountSubjects}, policies: ${_this.policies}, severityLevel: ${_this.severityLevel}, targetServices: ${_this.targetServices}, strikeCount: ${_this.strikeCount}, strikeExpiresAt: ${_this.strikeExpiresAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -71,7 +77,7 @@ class _$ModEventTakedownCopyWithImpl<$Res>
 /// Create a copy of ModEventTakedown
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? comment = freezed,Object? durationInHours = freezed,Object? acknowledgeAccountSubjects = freezed,Object? policies = freezed,Object? severityLevel = freezed,Object? targetServices = freezed,Object? strikeCount = freezed,Object? strikeExpiresAt = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModEventTakedown(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,comment: freezed == comment ? _self.comment : comment // ignore: cast_nullable_to_non_nullable
 as String?,durationInHours: freezed == durationInHours ? _self.durationInHours : durationInHours // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.$type,_that.comment,_that.durationInHours,_that.acknowledg
 
 @JsonSerializable(includeIfNull: false)
 class _ModEventTakedown implements ModEventTakedown {
-  const _ModEventTakedown({this.$type = 'tools.ozone.moderation.defs#modEventTakedown', this.comment, this.durationInHours, this.acknowledgeAccountSubjects, final  List<String>? policies, this.severityLevel, @ModEventTakedownTargetServicesConverter() final  List<ModEventTakedownTargetServices>? targetServices, this.strikeCount, @JsonKey(toJson: iso8601) this.strikeExpiresAt, final  Map<String, dynamic>? $unknown}): _policies = policies,_targetServices = targetServices,_$unknown = $unknown;
+  const _ModEventTakedown({this.$type = 'tools.ozone.moderation.defs#modEventTakedown', this.comment, this.durationInHours, this.acknowledgeAccountSubjects,  List<String>? policies, this.severityLevel, @ModEventTakedownTargetServicesConverter()  List<ModEventTakedownTargetServices>? targetServices, this.strikeCount, @JsonKey(toJson: iso8601) this.strikeExpiresAt,  Map<String, dynamic>? $unknown}): _policies = policies,_targetServices = targetServices,_$unknown = $unknown;
   factory _ModEventTakedown.fromJson(Map<String, dynamic> json) => _$ModEventTakedownFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -279,16 +285,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventTakedown&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.durationInHours, durationInHours) || other.durationInHours == durationInHours)&&(identical(other.acknowledgeAccountSubjects, acknowledgeAccountSubjects) || other.acknowledgeAccountSubjects == acknowledgeAccountSubjects)&&const DeepCollectionEquality().equals(other._policies, _policies)&&(identical(other.severityLevel, severityLevel) || other.severityLevel == severityLevel)&&const DeepCollectionEquality().equals(other._targetServices, _targetServices)&&(identical(other.strikeCount, strikeCount) || other.strikeCount == strikeCount)&&(identical(other.strikeExpiresAt, strikeExpiresAt) || other.strikeExpiresAt == strikeExpiresAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventTakedown&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.durationInHours, durationInHours) || other.durationInHours == durationInHours)&&(identical(other.acknowledgeAccountSubjects, acknowledgeAccountSubjects) || other.acknowledgeAccountSubjects == acknowledgeAccountSubjects)&&const DeepCollectionEquality().equals(other.policies, _policies)&&(identical(other.severityLevel, severityLevel) || other.severityLevel == severityLevel)&&const DeepCollectionEquality().equals(other.targetServices, _targetServices)&&(identical(other.strikeCount, strikeCount) || other.strikeCount == strikeCount)&&(identical(other.strikeExpiresAt, strikeExpiresAt) || other.strikeExpiresAt == strikeExpiresAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,durationInHours,acknowledgeAccountSubjects,const DeepCollectionEquality().hash(_policies),severityLevel,const DeepCollectionEquality().hash(_targetServices),strikeCount,strikeExpiresAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,comment,durationInHours,acknowledgeAccountSubjects,const DeepCollectionEquality().hash(_policies),severityLevel,const DeepCollectionEquality().hash(_targetServices),strikeCount,strikeExpiresAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventTakedown(\$type: ${$type}, comment: $comment, durationInHours: $durationInHours, acknowledgeAccountSubjects: $acknowledgeAccountSubjects, policies: $policies, severityLevel: $severityLevel, targetServices: $targetServices, strikeCount: $strikeCount, strikeExpiresAt: $strikeExpiresAt, \$unknown: ${$unknown})';
+    return 'ModEventTakedown(\$type: ${$type}, comment: $comment, durationInHours: $durationInHours, acknowledgeAccountSubjects: $acknowledgeAccountSubjects, policies: $policies, severityLevel: $severityLevel, targetServices: $targetServices, strikeCount: $strikeCount, strikeExpiresAt: $strikeExpiresAt, \$unknown: ${$unknown})';
 }
 
 

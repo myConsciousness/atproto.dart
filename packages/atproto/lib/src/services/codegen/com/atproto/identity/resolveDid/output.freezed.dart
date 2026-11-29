@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $IdentityResolveDidOutputCopyWith<IdentityResolveDidOutput> get copyWith => _$Id
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is IdentityResolveDidOutput&&const DeepCollectionEquality().equals(other.didDoc, didDoc)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as IdentityResolveDidOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is IdentityResolveDidOutput&&const DeepCollectionEquality().equals(other.didDoc, _this.didDoc)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(didDoc),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as IdentityResolveDidOutput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.didDoc),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'IdentityResolveDidOutput(didDoc: $didDoc, \$unknown: ${$unknown})';
+  final _this = this as IdentityResolveDidOutput;
+  return 'IdentityResolveDidOutput(didDoc: ${_this.didDoc}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$IdentityResolveDidOutputCopyWithImpl<$Res>
 /// Create a copy of IdentityResolveDidOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? didDoc = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(IdentityResolveDidOutput(
 didDoc: null == didDoc ? _self.didDoc : didDoc // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -210,7 +216,7 @@ return $default(_that.didDoc,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _IdentityResolveDidOutput implements IdentityResolveDidOutput {
-  const _IdentityResolveDidOutput({required final  Map<String, dynamic> didDoc, final  Map<String, dynamic>? $unknown}): _didDoc = didDoc,_$unknown = $unknown;
+  const _IdentityResolveDidOutput({required  Map<String, dynamic> didDoc,  Map<String, dynamic>? $unknown}): _didDoc = didDoc,_$unknown = $unknown;
   factory _IdentityResolveDidOutput.fromJson(Map<String, dynamic> json) => _$IdentityResolveDidOutputFromJson(json);
 
  final  Map<String, dynamic> _didDoc;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _IdentityResolveDidOutput&&const DeepCollectionEquality().equals(other._didDoc, _didDoc)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _IdentityResolveDidOutput&&const DeepCollectionEquality().equals(other.didDoc, _didDoc)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_didDoc),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_didDoc),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'IdentityResolveDidOutput(didDoc: $didDoc, \$unknown: ${$unknown})';
+    return 'IdentityResolveDidOutput(didDoc: $didDoc, \$unknown: ${$unknown})';
 }
 
 

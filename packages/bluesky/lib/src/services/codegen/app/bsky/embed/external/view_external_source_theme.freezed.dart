@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'view_external_source_theme.dart';
@@ -9,6 +9,7 @@ part of 'view_external_source_theme.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $EmbedExternalViewExternalSourceThemeCopyWith<EmbedExternalViewExternalSourceThe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedExternalViewExternalSourceTheme&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.backgroundRGB, backgroundRGB) || other.backgroundRGB == backgroundRGB)&&(identical(other.foregroundRGB, foregroundRGB) || other.foregroundRGB == foregroundRGB)&&(identical(other.accentRGB, accentRGB) || other.accentRGB == accentRGB)&&(identical(other.accentForegroundRGB, accentForegroundRGB) || other.accentForegroundRGB == accentForegroundRGB)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EmbedExternalViewExternalSourceTheme;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedExternalViewExternalSourceTheme&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.backgroundRGB, _this.backgroundRGB) || other.backgroundRGB == _this.backgroundRGB)&&(identical(other.foregroundRGB, _this.foregroundRGB) || other.foregroundRGB == _this.foregroundRGB)&&(identical(other.accentRGB, _this.accentRGB) || other.accentRGB == _this.accentRGB)&&(identical(other.accentForegroundRGB, _this.accentForegroundRGB) || other.accentForegroundRGB == _this.accentForegroundRGB)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,backgroundRGB,foregroundRGB,accentRGB,accentForegroundRGB,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EmbedExternalViewExternalSourceTheme;
+  return Object.hash(runtimeType,_this.$type,_this.backgroundRGB,_this.foregroundRGB,_this.accentRGB,_this.accentForegroundRGB,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedExternalViewExternalSourceTheme(\$type: ${$type}, backgroundRGB: $backgroundRGB, foregroundRGB: $foregroundRGB, accentRGB: $accentRGB, accentForegroundRGB: $accentForegroundRGB, \$unknown: ${$unknown})';
+  final _this = this as EmbedExternalViewExternalSourceTheme;
+  return 'EmbedExternalViewExternalSourceTheme(\$type: ${_this.$type}, backgroundRGB: ${_this.backgroundRGB}, foregroundRGB: ${_this.foregroundRGB}, accentRGB: ${_this.accentRGB}, accentForegroundRGB: ${_this.accentForegroundRGB}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$EmbedExternalViewExternalSourceThemeCopyWithImpl<$Res>
 /// Create a copy of EmbedExternalViewExternalSourceTheme
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? backgroundRGB = freezed,Object? foregroundRGB = freezed,Object? accentRGB = freezed,Object? accentForegroundRGB = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EmbedExternalViewExternalSourceTheme(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,backgroundRGB: freezed == backgroundRGB ? _self.backgroundRGB : backgroundRGB // ignore: cast_nullable_to_non_nullable
 as EmbedExternalColorRGB?,foregroundRGB: freezed == foregroundRGB ? _self.foregroundRGB : foregroundRGB // ignore: cast_nullable_to_non_nullable
@@ -262,7 +268,7 @@ return $default(_that.$type,_that.backgroundRGB,_that.foregroundRGB,_that.accent
 
 @JsonSerializable(includeIfNull: false)
 class _EmbedExternalViewExternalSourceTheme implements EmbedExternalViewExternalSourceTheme {
-  const _EmbedExternalViewExternalSourceTheme({this.$type = 'app.bsky.embed.external#viewExternalSourceTheme', @EmbedExternalColorRGBConverter() this.backgroundRGB, @EmbedExternalColorRGBConverter() this.foregroundRGB, @EmbedExternalColorRGBConverter() this.accentRGB, @EmbedExternalColorRGBConverter() this.accentForegroundRGB, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _EmbedExternalViewExternalSourceTheme({this.$type = 'app.bsky.embed.external#viewExternalSourceTheme', @EmbedExternalColorRGBConverter() this.backgroundRGB, @EmbedExternalColorRGBConverter() this.foregroundRGB, @EmbedExternalColorRGBConverter() this.accentRGB, @EmbedExternalColorRGBConverter() this.accentForegroundRGB,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _EmbedExternalViewExternalSourceTheme.fromJson(Map<String, dynamic> json) => _$EmbedExternalViewExternalSourceThemeFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -293,16 +299,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedExternalViewExternalSourceTheme&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.backgroundRGB, backgroundRGB) || other.backgroundRGB == backgroundRGB)&&(identical(other.foregroundRGB, foregroundRGB) || other.foregroundRGB == foregroundRGB)&&(identical(other.accentRGB, accentRGB) || other.accentRGB == accentRGB)&&(identical(other.accentForegroundRGB, accentForegroundRGB) || other.accentForegroundRGB == accentForegroundRGB)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedExternalViewExternalSourceTheme&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.backgroundRGB, backgroundRGB) || other.backgroundRGB == backgroundRGB)&&(identical(other.foregroundRGB, foregroundRGB) || other.foregroundRGB == foregroundRGB)&&(identical(other.accentRGB, accentRGB) || other.accentRGB == accentRGB)&&(identical(other.accentForegroundRGB, accentForegroundRGB) || other.accentForegroundRGB == accentForegroundRGB)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,backgroundRGB,foregroundRGB,accentRGB,accentForegroundRGB,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,backgroundRGB,foregroundRGB,accentRGB,accentForegroundRGB,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedExternalViewExternalSourceTheme(\$type: ${$type}, backgroundRGB: $backgroundRGB, foregroundRGB: $foregroundRGB, accentRGB: $accentRGB, accentForegroundRGB: $accentForegroundRGB, \$unknown: ${$unknown})';
+    return 'EmbedExternalViewExternalSourceTheme(\$type: ${$type}, backgroundRGB: $backgroundRGB, foregroundRGB: $foregroundRGB, accentRGB: $accentRGB, accentForegroundRGB: $accentForegroundRGB, \$unknown: ${$unknown})';
 }
 
 

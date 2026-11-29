@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_main_related_views.dart';
@@ -9,6 +9,7 @@ part of 'union_main_related_views.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UNotificationGetGroupedNotificationsRelatedViews {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViews&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UNotificationGetGroupedNotificationsRelatedViews;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViews&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UNotificationGetGroupedNotificationsRelatedViews;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UNotificationGetGroupedNotificationsRelatedViews(data: $data)';
+  final _this = this as UNotificationGetGroupedNotificationsRelatedViews;
+  return 'UNotificationGetGroupedNotificationsRelatedViews(data: ${_this.data})';
 }
 
 
@@ -220,16 +226,18 @@ $UNotificationGetGroupedNotificationsRelatedViewsProfileViewBasicCopyWith<UNotif
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViewsProfileViewBasic&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViewsProfileViewBasic&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UNotificationGetGroupedNotificationsRelatedViews.profileViewBasic(data: $data)';
+    return 'UNotificationGetGroupedNotificationsRelatedViews.profileViewBasic(data: $data)';
 }
 
 
@@ -295,16 +303,18 @@ $UNotificationGetGroupedNotificationsRelatedViewsBlockedPostCopyWith<UNotificati
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViewsBlockedPost&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViewsBlockedPost&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UNotificationGetGroupedNotificationsRelatedViews.blockedPost(data: $data)';
+    return 'UNotificationGetGroupedNotificationsRelatedViews.blockedPost(data: $data)';
 }
 
 
@@ -370,16 +380,18 @@ $UNotificationGetGroupedNotificationsRelatedViewsGeneratorViewCopyWith<UNotifica
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViewsGeneratorView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViewsGeneratorView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UNotificationGetGroupedNotificationsRelatedViews.generatorView(data: $data)';
+    return 'UNotificationGetGroupedNotificationsRelatedViews.generatorView(data: $data)';
 }
 
 
@@ -445,16 +457,18 @@ $UNotificationGetGroupedNotificationsRelatedViewsNotFoundPostCopyWith<UNotificat
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViewsNotFoundPost&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViewsNotFoundPost&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UNotificationGetGroupedNotificationsRelatedViews.notFoundPost(data: $data)';
+    return 'UNotificationGetGroupedNotificationsRelatedViews.notFoundPost(data: $data)';
 }
 
 
@@ -520,16 +534,18 @@ $UNotificationGetGroupedNotificationsRelatedViewsPostViewCopyWith<UNotificationG
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViewsPostView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViewsPostView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UNotificationGetGroupedNotificationsRelatedViews.postView(data: $data)';
+    return 'UNotificationGetGroupedNotificationsRelatedViews.postView(data: $data)';
 }
 
 
@@ -595,16 +611,18 @@ $UNotificationGetGroupedNotificationsRelatedViewsStarterPackViewBasicCopyWith<UN
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViewsStarterPackViewBasic&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViewsStarterPackViewBasic&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UNotificationGetGroupedNotificationsRelatedViews.starterPackViewBasic(data: $data)';
+    return 'UNotificationGetGroupedNotificationsRelatedViews.starterPackViewBasic(data: $data)';
 }
 
 
@@ -655,7 +673,7 @@ $StarterPackViewBasicCopyWith<$Res> get data {
 
 
 class UNotificationGetGroupedNotificationsRelatedViewsUnknown extends UNotificationGetGroupedNotificationsRelatedViews {
-  const UNotificationGetGroupedNotificationsRelatedViewsUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UNotificationGetGroupedNotificationsRelatedViewsUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -676,16 +694,18 @@ $UNotificationGetGroupedNotificationsRelatedViewsUnknownCopyWith<UNotificationGe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViewsUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UNotificationGetGroupedNotificationsRelatedViewsUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UNotificationGetGroupedNotificationsRelatedViews.unknown(data: $data)';
+    return 'UNotificationGetGroupedNotificationsRelatedViews.unknown(data: $data)';
 }
 
 

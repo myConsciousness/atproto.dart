@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'activity_item_related_activity.dart';
@@ -9,6 +9,7 @@ part of 'activity_item_related_activity.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ActivityItemRelatedActivityCopyWith<ActivityItemRelatedActivity> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityItemRelatedActivity&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.ref, ref) || other.ref == ref)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ActivityItemRelatedActivity;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityItemRelatedActivity&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.ref, _this.ref) || other.ref == _this.ref)&&(identical(other.collection, _this.collection) || other.collection == _this.collection)&&(identical(other.indexedAt, _this.indexedAt) || other.indexedAt == _this.indexedAt)&&(identical(other.actor, _this.actor) || other.actor == _this.actor)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,ref,collection,indexedAt,actor,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ActivityItemRelatedActivity;
+  return Object.hash(runtimeType,_this.$type,_this.ref,_this.collection,_this.indexedAt,_this.actor,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ActivityItemRelatedActivity(\$type: ${$type}, ref: $ref, collection: $collection, indexedAt: $indexedAt, actor: $actor, \$unknown: ${$unknown})';
+  final _this = this as ActivityItemRelatedActivity;
+  return 'ActivityItemRelatedActivity(\$type: ${_this.$type}, ref: ${_this.ref}, collection: ${_this.collection}, indexedAt: ${_this.indexedAt}, actor: ${_this.actor}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ActivityItemRelatedActivityCopyWithImpl<$Res>
 /// Create a copy of ActivityItemRelatedActivity
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? ref = null,Object? collection = null,Object? indexedAt = null,Object? actor = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ActivityItemRelatedActivity(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,ref: null == ref ? _self.ref : ref // ignore: cast_nullable_to_non_nullable
 as RepoStrongRef,collection: null == collection ? _self.collection : collection // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.$type,_that.ref,_that.collection,_that.indexedAt,_that.act
 
 @JsonSerializable(includeIfNull: false)
 class _ActivityItemRelatedActivity implements ActivityItemRelatedActivity {
-  const _ActivityItemRelatedActivity({this.$type = 'app.bsky.unspecced.getAtmosphereTimelineV2#activityItemRelatedActivity', @RepoStrongRefConverter() required this.ref, required this.collection, @JsonKey(toJson: iso8601) required this.indexedAt, required this.actor, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ActivityItemRelatedActivity({this.$type = 'app.bsky.unspecced.getAtmosphereTimelineV2#activityItemRelatedActivity', @RepoStrongRefConverter() required this.ref, required this.collection, @JsonKey(toJson: iso8601) required this.indexedAt, required this.actor,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ActivityItemRelatedActivity.fromJson(Map<String, dynamic> json) => _$ActivityItemRelatedActivityFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -254,16 +260,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActivityItemRelatedActivity&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.ref, ref) || other.ref == ref)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActivityItemRelatedActivity&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.ref, ref) || other.ref == ref)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,ref,collection,indexedAt,actor,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,ref,collection,indexedAt,actor,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ActivityItemRelatedActivity(\$type: ${$type}, ref: $ref, collection: $collection, indexedAt: $indexedAt, actor: $actor, \$unknown: ${$unknown})';
+    return 'ActivityItemRelatedActivity(\$type: ${$type}, ref: $ref, collection: $collection, indexedAt: $indexedAt, actor: $actor, \$unknown: ${$unknown})';
 }
 
 

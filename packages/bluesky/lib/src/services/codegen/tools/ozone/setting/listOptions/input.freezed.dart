@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $SettingListOptionsInputCopyWith<SettingListOptionsInput> get copyWith => _$Sett
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SettingListOptionsInput&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.prefix, prefix) || other.prefix == prefix)&&const DeepCollectionEquality().equals(other.keys, keys)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SettingListOptionsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SettingListOptionsInput&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&(identical(other.scope, _this.scope) || other.scope == _this.scope)&&(identical(other.prefix, _this.prefix) || other.prefix == _this.prefix)&&const DeepCollectionEquality().equals(other.keys, _this.keys)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,limit,cursor,scope,prefix,const DeepCollectionEquality().hash(keys),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SettingListOptionsInput;
+  return Object.hash(runtimeType,_this.limit,_this.cursor,_this.scope,_this.prefix,const DeepCollectionEquality().hash(_this.keys),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SettingListOptionsInput(limit: $limit, cursor: $cursor, scope: $scope, prefix: $prefix, keys: $keys, \$unknown: ${$unknown})';
+  final _this = this as SettingListOptionsInput;
+  return 'SettingListOptionsInput(limit: ${_this.limit}, cursor: ${_this.cursor}, scope: ${_this.scope}, prefix: ${_this.prefix}, keys: ${_this.keys}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$SettingListOptionsInputCopyWithImpl<$Res>
 /// Create a copy of SettingListOptionsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? limit = null,Object? cursor = freezed,Object? scope = null,Object? prefix = freezed,Object? keys = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SettingListOptionsInput(
 limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
 as int,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,scope: null == scope ? _self.scope : scope // ignore: cast_nullable_to_non_nullable
@@ -224,7 +230,7 @@ return $default(_that.limit,_that.cursor,_that.scope,_that.prefix,_that.keys,_th
 
 @JsonSerializable(includeIfNull: false)
 class _SettingListOptionsInput implements SettingListOptionsInput {
-  const _SettingListOptionsInput({this.limit = 50, this.cursor, @SettingListOptionsScopeConverter() this.scope = const SettingListOptionsScope.knownValue(data: KnownSettingListOptionsScope.instance), this.prefix, final  List<String>? keys, final  Map<String, dynamic>? $unknown}): _keys = keys,_$unknown = $unknown;
+  const _SettingListOptionsInput({this.limit = 50, this.cursor, @SettingListOptionsScopeConverter() this.scope = const SettingListOptionsScope.knownValue(data: KnownSettingListOptionsScope.instance), this.prefix,  List<String>? keys,  Map<String, dynamic>? $unknown}): _keys = keys,_$unknown = $unknown;
   factory _SettingListOptionsInput.fromJson(Map<String, dynamic> json) => _$SettingListOptionsInputFromJson(json);
 
 @override@JsonKey() final  int limit;
@@ -264,16 +270,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SettingListOptionsInput&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.prefix, prefix) || other.prefix == prefix)&&const DeepCollectionEquality().equals(other._keys, _keys)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SettingListOptionsInput&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.prefix, prefix) || other.prefix == prefix)&&const DeepCollectionEquality().equals(other.keys, _keys)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,limit,cursor,scope,prefix,const DeepCollectionEquality().hash(_keys),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,limit,cursor,scope,prefix,const DeepCollectionEquality().hash(_keys),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SettingListOptionsInput(limit: $limit, cursor: $cursor, scope: $scope, prefix: $prefix, keys: $keys, \$unknown: ${$unknown})';
+    return 'SettingListOptionsInput(limit: $limit, cursor: $cursor, scope: $scope, prefix: $prefix, keys: $keys, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -33,16 +34,21 @@ $UnspeccedGetPostThreadV2InputCopyWith<UnspeccedGetPostThreadV2Input> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedGetPostThreadV2Input&&(identical(other.anchor, anchor) || other.anchor == anchor)&&(identical(other.above, above) || other.above == above)&&(identical(other.below, below) || other.below == below)&&(identical(other.branchingFactor, branchingFactor) || other.branchingFactor == branchingFactor)&&(identical(other.sort, sort) || other.sort == sort)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as UnspeccedGetPostThreadV2Input;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedGetPostThreadV2Input&&(identical(other.anchor, _this.anchor) || other.anchor == _this.anchor)&&(identical(other.above, _this.above) || other.above == _this.above)&&(identical(other.below, _this.below) || other.below == _this.below)&&(identical(other.branchingFactor, _this.branchingFactor) || other.branchingFactor == _this.branchingFactor)&&(identical(other.sort, _this.sort) || other.sort == _this.sort)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,anchor,above,below,branchingFactor,sort,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as UnspeccedGetPostThreadV2Input;
+  return Object.hash(runtimeType,_this.anchor,_this.above,_this.below,_this.branchingFactor,_this.sort,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedGetPostThreadV2Input(anchor: $anchor, above: $above, below: $below, branchingFactor: $branchingFactor, sort: $sort, \$unknown: ${$unknown})';
+  final _this = this as UnspeccedGetPostThreadV2Input;
+  return 'UnspeccedGetPostThreadV2Input(anchor: ${_this.anchor}, above: ${_this.above}, below: ${_this.below}, branchingFactor: ${_this.branchingFactor}, sort: ${_this.sort}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -71,7 +77,7 @@ class _$UnspeccedGetPostThreadV2InputCopyWithImpl<$Res>
 /// Create a copy of UnspeccedGetPostThreadV2Input
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? anchor = null,Object? above = null,Object? below = null,Object? branchingFactor = null,Object? sort = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UnspeccedGetPostThreadV2Input(
 anchor: null == anchor ? _self.anchor : anchor // ignore: cast_nullable_to_non_nullable
 as AtUri,above: null == above ? _self.above : above // ignore: cast_nullable_to_non_nullable
 as bool,below: null == below ? _self.below : below // ignore: cast_nullable_to_non_nullable
@@ -228,7 +234,7 @@ return $default(_that.anchor,_that.above,_that.below,_that.branchingFactor,_that
 
 @JsonSerializable(includeIfNull: false)
 class _UnspeccedGetPostThreadV2Input implements UnspeccedGetPostThreadV2Input {
-  const _UnspeccedGetPostThreadV2Input({@AtUriConverter() required this.anchor, this.above = true, this.below = 6, this.branchingFactor = 10, @UnspeccedGetPostThreadV2SortConverter() this.sort = const UnspeccedGetPostThreadV2Sort.knownValue(data: KnownUnspeccedGetPostThreadV2Sort.oldest), final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _UnspeccedGetPostThreadV2Input({@AtUriConverter() required this.anchor, this.above = true, this.below = 6, this.branchingFactor = 10, @UnspeccedGetPostThreadV2SortConverter() this.sort = const UnspeccedGetPostThreadV2Sort.knownValue(data: KnownUnspeccedGetPostThreadV2Sort.oldest),  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _UnspeccedGetPostThreadV2Input.fromJson(Map<String, dynamic> json) => _$UnspeccedGetPostThreadV2InputFromJson(json);
 
 /// Reference (AT-URI) to post record. This is the anchor post, and the thread will be built around it. It can be any post in the tree, not necessarily a root post.
@@ -264,16 +270,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedGetPostThreadV2Input&&(identical(other.anchor, anchor) || other.anchor == anchor)&&(identical(other.above, above) || other.above == above)&&(identical(other.below, below) || other.below == below)&&(identical(other.branchingFactor, branchingFactor) || other.branchingFactor == branchingFactor)&&(identical(other.sort, sort) || other.sort == sort)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedGetPostThreadV2Input&&(identical(other.anchor, anchor) || other.anchor == anchor)&&(identical(other.above, above) || other.above == above)&&(identical(other.below, below) || other.below == below)&&(identical(other.branchingFactor, branchingFactor) || other.branchingFactor == branchingFactor)&&(identical(other.sort, sort) || other.sort == sort)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,anchor,above,below,branchingFactor,sort,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,anchor,above,below,branchingFactor,sort,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedGetPostThreadV2Input(anchor: $anchor, above: $above, below: $below, branchingFactor: $branchingFactor, sort: $sort, \$unknown: ${$unknown})';
+    return 'UnspeccedGetPostThreadV2Input(anchor: $anchor, above: $above, below: $below, branchingFactor: $branchingFactor, sort: $sort, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ConvoUpdateReadOutputCopyWith<ConvoUpdateReadOutput> get copyWith => _$ConvoUpd
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConvoUpdateReadOutput&&(identical(other.convo, convo) || other.convo == convo)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ConvoUpdateReadOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConvoUpdateReadOutput&&(identical(other.convo, _this.convo) || other.convo == _this.convo)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,convo,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ConvoUpdateReadOutput;
+  return Object.hash(runtimeType,_this.convo,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ConvoUpdateReadOutput(convo: $convo, \$unknown: ${$unknown})';
+  final _this = this as ConvoUpdateReadOutput;
+  return 'ConvoUpdateReadOutput(convo: ${_this.convo}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ConvoUpdateReadOutputCopyWithImpl<$Res>
 /// Create a copy of ConvoUpdateReadOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? convo = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ConvoUpdateReadOutput(
 convo: null == convo ? _self.convo : convo // ignore: cast_nullable_to_non_nullable
 as ConvoView,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -219,7 +225,7 @@ return $default(_that.convo,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ConvoUpdateReadOutput implements ConvoUpdateReadOutput {
-  const _ConvoUpdateReadOutput({@ConvoViewConverter() required this.convo, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ConvoUpdateReadOutput({@ConvoViewConverter() required this.convo,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ConvoUpdateReadOutput.fromJson(Map<String, dynamic> json) => _$ConvoUpdateReadOutputFromJson(json);
 
 @override@ConvoViewConverter() final  ConvoView convo;
@@ -246,16 +252,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConvoUpdateReadOutput&&(identical(other.convo, convo) || other.convo == convo)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConvoUpdateReadOutput&&(identical(other.convo, convo) || other.convo == convo)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,convo,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,convo,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ConvoUpdateReadOutput(convo: $convo, \$unknown: ${$unknown})';
+    return 'ConvoUpdateReadOutput(convo: $convo, \$unknown: ${$unknown})';
 }
 
 

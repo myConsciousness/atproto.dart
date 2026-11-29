@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'profile_associated_chat.dart';
@@ -9,6 +9,7 @@ part of 'profile_associated_chat.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ProfileAssociatedChatCopyWith<ProfileAssociatedChat> get copyWith => _$ProfileA
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProfileAssociatedChat&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.allowIncoming, allowIncoming) || other.allowIncoming == allowIncoming)&&(identical(other.allowGroupInvites, allowGroupInvites) || other.allowGroupInvites == allowGroupInvites)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ProfileAssociatedChat;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProfileAssociatedChat&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.allowIncoming, _this.allowIncoming) || other.allowIncoming == _this.allowIncoming)&&(identical(other.allowGroupInvites, _this.allowGroupInvites) || other.allowGroupInvites == _this.allowGroupInvites)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,allowIncoming,allowGroupInvites,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ProfileAssociatedChat;
+  return Object.hash(runtimeType,_this.$type,_this.allowIncoming,_this.allowGroupInvites,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ProfileAssociatedChat(\$type: ${$type}, allowIncoming: $allowIncoming, allowGroupInvites: $allowGroupInvites, \$unknown: ${$unknown})';
+  final _this = this as ProfileAssociatedChat;
+  return 'ProfileAssociatedChat(\$type: ${_this.$type}, allowIncoming: ${_this.allowIncoming}, allowGroupInvites: ${_this.allowGroupInvites}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ProfileAssociatedChatCopyWithImpl<$Res>
 /// Create a copy of ProfileAssociatedChat
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? allowIncoming = null,Object? allowGroupInvites = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ProfileAssociatedChat(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,allowIncoming: null == allowIncoming ? _self.allowIncoming : allowIncoming // ignore: cast_nullable_to_non_nullable
 as ProfileAssociatedChatAllowIncoming,allowGroupInvites: freezed == allowGroupInvites ? _self.allowGroupInvites : allowGroupInvites // ignore: cast_nullable_to_non_nullable
@@ -233,7 +239,7 @@ return $default(_that.$type,_that.allowIncoming,_that.allowGroupInvites,_that.$u
 
 @JsonSerializable(includeIfNull: false)
 class _ProfileAssociatedChat implements ProfileAssociatedChat {
-  const _ProfileAssociatedChat({this.$type = 'app.bsky.actor.defs#profileAssociatedChat', @ProfileAssociatedChatAllowIncomingConverter() required this.allowIncoming, @ProfileAssociatedChatAllowGroupInvitesConverter() this.allowGroupInvites, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ProfileAssociatedChat({this.$type = 'app.bsky.actor.defs#profileAssociatedChat', @ProfileAssociatedChatAllowIncomingConverter() required this.allowIncoming, @ProfileAssociatedChatAllowGroupInvitesConverter() this.allowGroupInvites,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ProfileAssociatedChat.fromJson(Map<String, dynamic> json) => _$ProfileAssociatedChatFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -262,16 +268,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProfileAssociatedChat&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.allowIncoming, allowIncoming) || other.allowIncoming == allowIncoming)&&(identical(other.allowGroupInvites, allowGroupInvites) || other.allowGroupInvites == allowGroupInvites)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProfileAssociatedChat&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.allowIncoming, allowIncoming) || other.allowIncoming == allowIncoming)&&(identical(other.allowGroupInvites, allowGroupInvites) || other.allowGroupInvites == allowGroupInvites)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,allowIncoming,allowGroupInvites,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,allowIncoming,allowGroupInvites,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ProfileAssociatedChat(\$type: ${$type}, allowIncoming: $allowIncoming, allowGroupInvites: $allowGroupInvites, \$unknown: ${$unknown})';
+    return 'ProfileAssociatedChat(\$type: ${$type}, allowIncoming: $allowIncoming, allowGroupInvites: $allowGroupInvites, \$unknown: ${$unknown})';
 }
 
 

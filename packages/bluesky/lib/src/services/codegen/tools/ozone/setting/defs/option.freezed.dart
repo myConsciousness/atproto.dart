@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'option.dart';
@@ -9,6 +9,7 @@ part of 'option.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $OptionCopyWith<Option> get copyWith => _$OptionCopyWithImpl<Option>(this as Opt
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Option&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.key, key) || other.key == key)&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other.value, value)&&(identical(other.description, description) || other.description == description)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.managerRole, managerRole) || other.managerRole == managerRole)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.lastUpdatedBy, lastUpdatedBy) || other.lastUpdatedBy == lastUpdatedBy)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as Option;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Option&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.key, _this.key) || other.key == _this.key)&&(identical(other.did, _this.did) || other.did == _this.did)&&const DeepCollectionEquality().equals(other.value, _this.value)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt)&&(identical(other.managerRole, _this.managerRole) || other.managerRole == _this.managerRole)&&(identical(other.scope, _this.scope) || other.scope == _this.scope)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.lastUpdatedBy, _this.lastUpdatedBy) || other.lastUpdatedBy == _this.lastUpdatedBy)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,key,did,const DeepCollectionEquality().hash(value),description,createdAt,updatedAt,managerRole,scope,createdBy,lastUpdatedBy,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as Option;
+  return Object.hash(runtimeType,_this.$type,_this.key,_this.did,const DeepCollectionEquality().hash(_this.value),_this.description,_this.createdAt,_this.updatedAt,_this.managerRole,_this.scope,_this.createdBy,_this.lastUpdatedBy,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'Option(\$type: ${$type}, key: $key, did: $did, value: $value, description: $description, createdAt: $createdAt, updatedAt: $updatedAt, managerRole: $managerRole, scope: $scope, createdBy: $createdBy, lastUpdatedBy: $lastUpdatedBy, \$unknown: ${$unknown})';
+  final _this = this as Option;
+  return 'Option(\$type: ${_this.$type}, key: ${_this.key}, did: ${_this.did}, value: ${_this.value}, description: ${_this.description}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt}, managerRole: ${_this.managerRole}, scope: ${_this.scope}, createdBy: ${_this.createdBy}, lastUpdatedBy: ${_this.lastUpdatedBy}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$OptionCopyWithImpl<$Res>
 /// Create a copy of Option
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? key = null,Object? did = null,Object? value = null,Object? description = freezed,Object? createdAt = freezed,Object? updatedAt = freezed,Object? managerRole = freezed,Object? scope = null,Object? createdBy = null,Object? lastUpdatedBy = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(Option(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,key: null == key ? _self.key : key // ignore: cast_nullable_to_non_nullable
 as String,did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
@@ -241,7 +247,7 @@ return $default(_that.$type,_that.key,_that.did,_that.value,_that.description,_t
 
 @JsonSerializable(includeIfNull: false)
 class _Option implements Option {
-  const _Option({this.$type = 'tools.ozone.setting.defs#option', required this.key, required this.did, required final  Map<String, dynamic> value, this.description, @JsonKey(toJson: iso8601) this.createdAt, @JsonKey(toJson: iso8601) this.updatedAt, @OptionManagerRoleConverter() this.managerRole, @OptionScopeConverter() required this.scope, required this.createdBy, required this.lastUpdatedBy, final  Map<String, dynamic>? $unknown}): _value = value,_$unknown = $unknown;
+  const _Option({this.$type = 'tools.ozone.setting.defs#option', required this.key, required this.did, required  Map<String, dynamic> value, this.description, @JsonKey(toJson: iso8601) this.createdAt, @JsonKey(toJson: iso8601) this.updatedAt, @OptionManagerRoleConverter() this.managerRole, @OptionScopeConverter() required this.scope, required this.createdBy, required this.lastUpdatedBy,  Map<String, dynamic>? $unknown}): _value = value,_$unknown = $unknown;
   factory _Option.fromJson(Map<String, dynamic> json) => _$OptionFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -284,16 +290,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Option&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.key, key) || other.key == key)&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other._value, _value)&&(identical(other.description, description) || other.description == description)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.managerRole, managerRole) || other.managerRole == managerRole)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.lastUpdatedBy, lastUpdatedBy) || other.lastUpdatedBy == lastUpdatedBy)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Option&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.key, key) || other.key == key)&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other.value, _value)&&(identical(other.description, description) || other.description == description)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.managerRole, managerRole) || other.managerRole == managerRole)&&(identical(other.scope, scope) || other.scope == scope)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.lastUpdatedBy, lastUpdatedBy) || other.lastUpdatedBy == lastUpdatedBy)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,key,did,const DeepCollectionEquality().hash(_value),description,createdAt,updatedAt,managerRole,scope,createdBy,lastUpdatedBy,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,key,did,const DeepCollectionEquality().hash(_value),description,createdAt,updatedAt,managerRole,scope,createdBy,lastUpdatedBy,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'Option(\$type: ${$type}, key: $key, did: $did, value: $value, description: $description, createdAt: $createdAt, updatedAt: $updatedAt, managerRole: $managerRole, scope: $scope, createdBy: $createdBy, lastUpdatedBy: $lastUpdatedBy, \$unknown: ${$unknown})';
+    return 'Option(\$type: ${$type}, key: $key, did: $did, value: $value, description: $description, createdAt: $createdAt, updatedAt: $updatedAt, managerRole: $managerRole, scope: $scope, createdBy: $createdBy, lastUpdatedBy: $lastUpdatedBy, \$unknown: ${$unknown})';
 }
 
 

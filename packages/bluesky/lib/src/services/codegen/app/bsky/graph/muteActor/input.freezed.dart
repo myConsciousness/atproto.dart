@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $GraphMuteActorInputCopyWith<GraphMuteActorInput> get copyWith => _$GraphMuteAct
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphMuteActorInput&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.onlyReposts, onlyReposts) || other.onlyReposts == onlyReposts)&&(identical(other.onlyQuoteposts, onlyQuoteposts) || other.onlyQuoteposts == onlyQuoteposts)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GraphMuteActorInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphMuteActorInput&&(identical(other.actor, _this.actor) || other.actor == _this.actor)&&(identical(other.onlyReposts, _this.onlyReposts) || other.onlyReposts == _this.onlyReposts)&&(identical(other.onlyQuoteposts, _this.onlyQuoteposts) || other.onlyQuoteposts == _this.onlyQuoteposts)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,actor,onlyReposts,onlyQuoteposts,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GraphMuteActorInput;
+  return Object.hash(runtimeType,_this.actor,_this.onlyReposts,_this.onlyQuoteposts,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphMuteActorInput(actor: $actor, onlyReposts: $onlyReposts, onlyQuoteposts: $onlyQuoteposts, \$unknown: ${$unknown})';
+  final _this = this as GraphMuteActorInput;
+  return 'GraphMuteActorInput(actor: ${_this.actor}, onlyReposts: ${_this.onlyReposts}, onlyQuoteposts: ${_this.onlyQuoteposts}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$GraphMuteActorInputCopyWithImpl<$Res>
 /// Create a copy of GraphMuteActorInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? actor = null,Object? onlyReposts = freezed,Object? onlyQuoteposts = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GraphMuteActorInput(
 actor: null == actor ? _self.actor : actor // ignore: cast_nullable_to_non_nullable
 as String,onlyReposts: freezed == onlyReposts ? _self.onlyReposts : onlyReposts // ignore: cast_nullable_to_non_nullable
 as bool?,onlyQuoteposts: freezed == onlyQuoteposts ? _self.onlyQuoteposts : onlyQuoteposts // ignore: cast_nullable_to_non_nullable
@@ -214,7 +220,7 @@ return $default(_that.actor,_that.onlyReposts,_that.onlyQuoteposts,_that.$unknow
 
 @JsonSerializable(includeIfNull: false)
 class _GraphMuteActorInput implements GraphMuteActorInput {
-  const _GraphMuteActorInput({required this.actor, this.onlyReposts, this.onlyQuoteposts, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _GraphMuteActorInput({required this.actor, this.onlyReposts, this.onlyQuoteposts,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _GraphMuteActorInput.fromJson(Map<String, dynamic> json) => _$GraphMuteActorInputFromJson(json);
 
 @override final  String actor;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphMuteActorInput&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.onlyReposts, onlyReposts) || other.onlyReposts == onlyReposts)&&(identical(other.onlyQuoteposts, onlyQuoteposts) || other.onlyQuoteposts == onlyQuoteposts)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphMuteActorInput&&(identical(other.actor, actor) || other.actor == actor)&&(identical(other.onlyReposts, onlyReposts) || other.onlyReposts == onlyReposts)&&(identical(other.onlyQuoteposts, onlyQuoteposts) || other.onlyQuoteposts == onlyQuoteposts)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,actor,onlyReposts,onlyQuoteposts,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,actor,onlyReposts,onlyQuoteposts,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphMuteActorInput(actor: $actor, onlyReposts: $onlyReposts, onlyQuoteposts: $onlyQuoteposts, \$unknown: ${$unknown})';
+    return 'GraphMuteActorInput(actor: $actor, onlyReposts: $onlyReposts, onlyQuoteposts: $onlyQuoteposts, \$unknown: ${$unknown})';
 }
 
 

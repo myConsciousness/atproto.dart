@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $GraphGetListOutputCopyWith<GraphGetListOutput> get copyWith => _$GraphGetListOu
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetListOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.list, list) || other.list == list)&&const DeepCollectionEquality().equals(other.items, items)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GraphGetListOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetListOutput&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&(identical(other.list, _this.list) || other.list == _this.list)&&const DeepCollectionEquality().equals(other.items, _this.items)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,list,const DeepCollectionEquality().hash(items),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GraphGetListOutput;
+  return Object.hash(runtimeType,_this.cursor,_this.list,const DeepCollectionEquality().hash(_this.items),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphGetListOutput(cursor: $cursor, list: $list, items: $items, \$unknown: ${$unknown})';
+  final _this = this as GraphGetListOutput;
+  return 'GraphGetListOutput(cursor: ${_this.cursor}, list: ${_this.list}, items: ${_this.items}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$GraphGetListOutputCopyWithImpl<$Res>
 /// Create a copy of GraphGetListOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? cursor = freezed,Object? list = null,Object? items = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GraphGetListOutput(
 cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,list: null == list ? _self.list : list // ignore: cast_nullable_to_non_nullable
 as ListView,items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
@@ -221,7 +227,7 @@ return $default(_that.cursor,_that.list,_that.items,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _GraphGetListOutput implements GraphGetListOutput {
-  const _GraphGetListOutput({this.cursor, @ListViewConverter() required this.list, @ListItemViewConverter() required final  List<ListItemView> items, final  Map<String, dynamic>? $unknown}): _items = items,_$unknown = $unknown;
+  const _GraphGetListOutput({this.cursor, @ListViewConverter() required this.list, @ListItemViewConverter() required  List<ListItemView> items,  Map<String, dynamic>? $unknown}): _items = items,_$unknown = $unknown;
   factory _GraphGetListOutput.fromJson(Map<String, dynamic> json) => _$GraphGetListOutputFromJson(json);
 
 @override final  String? cursor;
@@ -256,16 +262,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphGetListOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.list, list) || other.list == list)&&const DeepCollectionEquality().equals(other._items, _items)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphGetListOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.list, list) || other.list == list)&&const DeepCollectionEquality().equals(other.items, _items)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,list,const DeepCollectionEquality().hash(_items),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,cursor,list,const DeepCollectionEquality().hash(_items),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphGetListOutput(cursor: $cursor, list: $list, items: $items, \$unknown: ${$unknown})';
+    return 'GraphGetListOutput(cursor: $cursor, list: $list, items: $items, \$unknown: ${$unknown})';
 }
 
 

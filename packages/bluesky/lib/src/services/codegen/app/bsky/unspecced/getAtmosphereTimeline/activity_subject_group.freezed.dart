@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'activity_subject_group.dart';
@@ -9,6 +9,7 @@ part of 'activity_subject_group.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ActivitySubjectGroupCopyWith<ActivitySubjectGroup> get copyWith => _$ActivitySu
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivitySubjectGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.activities, activities)&&const DeepCollectionEquality().equals(other.actors, actors)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ActivitySubjectGroup;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivitySubjectGroup&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.collection, _this.collection) || other.collection == _this.collection)&&(identical(other.indexedAt, _this.indexedAt) || other.indexedAt == _this.indexedAt)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&const DeepCollectionEquality().equals(other.activities, _this.activities)&&const DeepCollectionEquality().equals(other.actors, _this.actors)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,collection,indexedAt,subject,const DeepCollectionEquality().hash(activities),const DeepCollectionEquality().hash(actors),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ActivitySubjectGroup;
+  return Object.hash(runtimeType,_this.$type,_this.id,_this.collection,_this.indexedAt,_this.subject,const DeepCollectionEquality().hash(_this.activities),const DeepCollectionEquality().hash(_this.actors),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ActivitySubjectGroup(\$type: ${$type}, id: $id, collection: $collection, indexedAt: $indexedAt, subject: $subject, activities: $activities, actors: $actors, \$unknown: ${$unknown})';
+  final _this = this as ActivitySubjectGroup;
+  return 'ActivitySubjectGroup(\$type: ${_this.$type}, id: ${_this.id}, collection: ${_this.collection}, indexedAt: ${_this.indexedAt}, subject: ${_this.subject}, activities: ${_this.activities}, actors: ${_this.actors}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ActivitySubjectGroupCopyWithImpl<$Res>
 /// Create a copy of ActivitySubjectGroup
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = null,Object? collection = null,Object? indexedAt = null,Object? subject = null,Object? activities = null,Object? actors = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ActivitySubjectGroup(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,collection: null == collection ? _self.collection : collection // ignore: cast_nullable_to_non_nullable
@@ -225,7 +231,7 @@ return $default(_that.$type,_that.id,_that.collection,_that.indexedAt,_that.subj
 
 @JsonSerializable(includeIfNull: false)
 class _ActivitySubjectGroup implements ActivitySubjectGroup {
-  const _ActivitySubjectGroup({this.$type = 'app.bsky.unspecced.getAtmosphereTimeline#activitySubjectGroup', required this.id, required this.collection, @JsonKey(toJson: iso8601) required this.indexedAt, @ActivitySubjectConverter() required this.subject, @ActivityGroupItemConverter() required final  List<ActivityGroupItem> activities, @ProfileViewBasicConverter() required final  List<ProfileViewBasic> actors, final  Map<String, dynamic>? $unknown}): _activities = activities,_actors = actors,_$unknown = $unknown;
+  const _ActivitySubjectGroup({this.$type = 'app.bsky.unspecced.getAtmosphereTimeline#activitySubjectGroup', required this.id, required this.collection, @JsonKey(toJson: iso8601) required this.indexedAt, @ActivitySubjectConverter() required this.subject, @ActivityGroupItemConverter() required  List<ActivityGroupItem> activities, @ProfileViewBasicConverter() required  List<ProfileViewBasic> actors,  Map<String, dynamic>? $unknown}): _activities = activities,_actors = actors,_$unknown = $unknown;
   factory _ActivitySubjectGroup.fromJson(Map<String, dynamic> json) => _$ActivitySubjectGroupFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -270,16 +276,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActivitySubjectGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other._activities, _activities)&&const DeepCollectionEquality().equals(other._actors, _actors)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActivitySubjectGroup&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.activities, _activities)&&const DeepCollectionEquality().equals(other.actors, _actors)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,collection,indexedAt,subject,const DeepCollectionEquality().hash(_activities),const DeepCollectionEquality().hash(_actors),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,id,collection,indexedAt,subject,const DeepCollectionEquality().hash(_activities),const DeepCollectionEquality().hash(_actors),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ActivitySubjectGroup(\$type: ${$type}, id: $id, collection: $collection, indexedAt: $indexedAt, subject: $subject, activities: $activities, actors: $actors, \$unknown: ${$unknown})';
+    return 'ActivitySubjectGroup(\$type: ${$type}, id: $id, collection: $collection, indexedAt: $indexedAt, subject: $subject, activities: $activities, actors: $actors, \$unknown: ${$unknown})';
 }
 
 

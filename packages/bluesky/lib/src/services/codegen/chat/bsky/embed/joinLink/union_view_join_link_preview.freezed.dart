@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_view_join_link_preview.dart';
@@ -9,6 +9,7 @@ part of 'union_view_join_link_preview.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UEmbedJoinLinkViewJoinLinkPreview {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedJoinLinkViewJoinLinkPreview&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UEmbedJoinLinkViewJoinLinkPreview;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedJoinLinkViewJoinLinkPreview&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UEmbedJoinLinkViewJoinLinkPreview;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UEmbedJoinLinkViewJoinLinkPreview(data: $data)';
+  final _this = this as UEmbedJoinLinkViewJoinLinkPreview;
+  return 'UEmbedJoinLinkViewJoinLinkPreview(data: ${_this.data})';
 }
 
 
@@ -202,16 +208,18 @@ $UEmbedJoinLinkViewJoinLinkPreviewJoinLinkPreviewViewCopyWith<UEmbedJoinLinkView
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedJoinLinkViewJoinLinkPreviewJoinLinkPreviewView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedJoinLinkViewJoinLinkPreviewJoinLinkPreviewView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedJoinLinkViewJoinLinkPreview.joinLinkPreviewView(data: $data)';
+    return 'UEmbedJoinLinkViewJoinLinkPreview.joinLinkPreviewView(data: $data)';
 }
 
 
@@ -277,16 +285,18 @@ $UEmbedJoinLinkViewJoinLinkPreviewDisabledJoinLinkPreviewViewCopyWith<UEmbedJoin
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedJoinLinkViewJoinLinkPreviewDisabledJoinLinkPreviewView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedJoinLinkViewJoinLinkPreviewDisabledJoinLinkPreviewView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedJoinLinkViewJoinLinkPreview.disabledJoinLinkPreviewView(data: $data)';
+    return 'UEmbedJoinLinkViewJoinLinkPreview.disabledJoinLinkPreviewView(data: $data)';
 }
 
 
@@ -352,16 +362,18 @@ $UEmbedJoinLinkViewJoinLinkPreviewInvalidJoinLinkPreviewViewCopyWith<UEmbedJoinL
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedJoinLinkViewJoinLinkPreviewInvalidJoinLinkPreviewView&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedJoinLinkViewJoinLinkPreviewInvalidJoinLinkPreviewView&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedJoinLinkViewJoinLinkPreview.invalidJoinLinkPreviewView(data: $data)';
+    return 'UEmbedJoinLinkViewJoinLinkPreview.invalidJoinLinkPreviewView(data: $data)';
 }
 
 
@@ -412,7 +424,7 @@ $InvalidJoinLinkPreviewViewCopyWith<$Res> get data {
 
 
 class UEmbedJoinLinkViewJoinLinkPreviewUnknown extends UEmbedJoinLinkViewJoinLinkPreview {
-  const UEmbedJoinLinkViewJoinLinkPreviewUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UEmbedJoinLinkViewJoinLinkPreviewUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -433,16 +445,18 @@ $UEmbedJoinLinkViewJoinLinkPreviewUnknownCopyWith<UEmbedJoinLinkViewJoinLinkPrev
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedJoinLinkViewJoinLinkPreviewUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedJoinLinkViewJoinLinkPreviewUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UEmbedJoinLinkViewJoinLinkPreview.unknown(data: $data)';
+    return 'UEmbedJoinLinkViewJoinLinkPreview.unknown(data: $data)';
 }
 
 

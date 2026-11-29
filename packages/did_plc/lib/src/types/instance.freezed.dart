@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'instance.dart';
@@ -9,6 +9,7 @@ part of 'instance.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $InstanceCopyWith<Instance> get copyWith => _$InstanceCopyWithImpl<Instance>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Instance&&(identical(other.version, version) || other.version == version));
+  final _this = this as Instance;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Instance&&(identical(other.version, _this.version) || other.version == _this.version));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,version);
+int get hashCode {
+  final _this = this as Instance;
+  return Object.hash(runtimeType,_this.version);
+}
 
 @override
 String toString() {
-  return 'Instance(version: $version)';
+  final _this = this as Instance;
+  return 'Instance(version: ${_this.version})';
 }
 
 
@@ -66,7 +72,7 @@ class _$InstanceCopyWithImpl<$Res>
 /// Create a copy of Instance
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? version = null,}) {
-  return _then(_self.copyWith(
+  return _then(Instance(
 version: null == version ? _self.version : version // ignore: cast_nullable_to_non_nullable
 as String,
   ));
@@ -227,16 +233,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Instance&&(identical(other.version, version) || other.version == version));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Instance&&(identical(other.version, version) || other.version == version));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,version);
+int get hashCode {
+    return Object.hash(runtimeType,version);
+}
 
 @override
 String toString() {
-  return 'Instance(version: $version)';
+    return 'Instance(version: $version)';
 }
 
 

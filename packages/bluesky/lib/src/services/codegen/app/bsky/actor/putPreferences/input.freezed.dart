@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ActorPutPreferencesInputCopyWith<ActorPutPreferencesInput> get copyWith => _$Ac
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActorPutPreferencesInput&&const DeepCollectionEquality().equals(other.preferences, preferences)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ActorPutPreferencesInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActorPutPreferencesInput&&const DeepCollectionEquality().equals(other.preferences, _this.preferences)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(preferences),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ActorPutPreferencesInput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.preferences),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ActorPutPreferencesInput(preferences: $preferences, \$unknown: ${$unknown})';
+  final _this = this as ActorPutPreferencesInput;
+  return 'ActorPutPreferencesInput(preferences: ${_this.preferences}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ActorPutPreferencesInputCopyWithImpl<$Res>
 /// Create a copy of ActorPutPreferencesInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? preferences = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ActorPutPreferencesInput(
 preferences: null == preferences ? _self.preferences : preferences // ignore: cast_nullable_to_non_nullable
 as List<UPreferences>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -210,7 +216,7 @@ return $default(_that.preferences,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ActorPutPreferencesInput implements ActorPutPreferencesInput {
-  const _ActorPutPreferencesInput({@UPreferencesConverter() required final  List<UPreferences> preferences, final  Map<String, dynamic>? $unknown}): _preferences = preferences,_$unknown = $unknown;
+  const _ActorPutPreferencesInput({@UPreferencesConverter() required  List<UPreferences> preferences,  Map<String, dynamic>? $unknown}): _preferences = preferences,_$unknown = $unknown;
   factory _ActorPutPreferencesInput.fromJson(Map<String, dynamic> json) => _$ActorPutPreferencesInputFromJson(json);
 
  final  List<UPreferences> _preferences;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActorPutPreferencesInput&&const DeepCollectionEquality().equals(other._preferences, _preferences)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActorPutPreferencesInput&&const DeepCollectionEquality().equals(other.preferences, _preferences)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_preferences),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_preferences),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ActorPutPreferencesInput(preferences: $preferences, \$unknown: ${$unknown})';
+    return 'ActorPutPreferencesInput(preferences: $preferences, \$unknown: ${$unknown})';
 }
 
 

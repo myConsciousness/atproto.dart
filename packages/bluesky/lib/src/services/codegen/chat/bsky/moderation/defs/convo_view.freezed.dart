@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'convo_view.dart';
@@ -9,6 +9,7 @@ part of 'convo_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ConvoViewCopyWith<ConvoView> get copyWith => _$ConvoViewCopyWithImpl<ConvoView>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConvoView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.kind, kind) || other.kind == kind)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ConvoView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConvoView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.rev, _this.rev) || other.rev == _this.rev)&&(identical(other.kind, _this.kind) || other.kind == _this.kind)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,rev,kind,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ConvoView;
+  return Object.hash(runtimeType,_this.$type,_this.id,_this.rev,_this.kind,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ConvoView(\$type: ${$type}, id: $id, rev: $rev, kind: $kind, \$unknown: ${$unknown})';
+  final _this = this as ConvoView;
+  return 'ConvoView(\$type: ${_this.$type}, id: ${_this.id}, rev: ${_this.rev}, kind: ${_this.kind}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ConvoViewCopyWithImpl<$Res>
 /// Create a copy of ConvoView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = null,Object? rev = null,Object? kind = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ConvoView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,rev: null == rev ? _self.rev : rev // ignore: cast_nullable_to_non_nullable
@@ -225,7 +231,7 @@ return $default(_that.$type,_that.id,_that.rev,_that.kind,_that.$unknown);case _
 
 @JsonSerializable(includeIfNull: false)
 class _ConvoView implements ConvoView {
-  const _ConvoView({this.$type = 'chat.bsky.moderation.defs#convoView', required this.id, required this.rev, @UConvoViewKindConverter() this.kind, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ConvoView({this.$type = 'chat.bsky.moderation.defs#convoView', required this.id, required this.rev, @UConvoViewKindConverter() this.kind,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ConvoView.fromJson(Map<String, dynamic> json) => _$ConvoViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -255,16 +261,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConvoView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.kind, kind) || other.kind == kind)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConvoView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.rev, rev) || other.rev == rev)&&(identical(other.kind, kind) || other.kind == kind)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,rev,kind,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,id,rev,kind,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ConvoView(\$type: ${$type}, id: $id, rev: $rev, kind: $kind, \$unknown: ${$unknown})';
+    return 'ConvoView(\$type: ${$type}, id: $id, rev: $rev, kind: $kind, \$unknown: ${$unknown})';
 }
 
 

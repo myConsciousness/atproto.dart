@@ -1,5 +1,10 @@
 # Release Note
 
+## v2.20.0
+
+- fix!: removed `copyWith` from `USubjectViewProfile`, `UVerificationViewSubjectProfile` and `UVerificationViewIssuerProfile`, and the nested `copyWith.profile`, `copyWith.subjectProfile` and `copyWith.issuerProfile` on `SubjectView` and `VerificationView` (BREAKING). These `tools.ozone` unions declare no refs and only wrap raw JSON; freezed 4 cannot generate a compiling `copyWith` for them
+- chore: regenerated sources with freezed 4
+
 ## v2.19.1
 
 - chore: updated `app.bsky.embed.external#viewArticle.likers`

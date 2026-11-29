@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'viewer_state.dart';
@@ -9,6 +9,7 @@ part of 'viewer_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ViewerStateCopyWith<ViewerState> get copyWith => _$ViewerStateCopyWithImpl<View
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.repost, repost) || other.repost == repost)&&(identical(other.like, like) || other.like == like)&&(identical(other.bookmarked, bookmarked) || other.bookmarked == bookmarked)&&(identical(other.threadMuted, threadMuted) || other.threadMuted == threadMuted)&&(identical(other.replyDisabled, replyDisabled) || other.replyDisabled == replyDisabled)&&(identical(other.embeddingDisabled, embeddingDisabled) || other.embeddingDisabled == embeddingDisabled)&&(identical(other.pinned, pinned) || other.pinned == pinned)&&(identical(other.knownLikers, knownLikers) || other.knownLikers == knownLikers)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ViewerState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ViewerState&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.repost, _this.repost) || other.repost == _this.repost)&&(identical(other.like, _this.like) || other.like == _this.like)&&(identical(other.bookmarked, _this.bookmarked) || other.bookmarked == _this.bookmarked)&&(identical(other.threadMuted, _this.threadMuted) || other.threadMuted == _this.threadMuted)&&(identical(other.replyDisabled, _this.replyDisabled) || other.replyDisabled == _this.replyDisabled)&&(identical(other.embeddingDisabled, _this.embeddingDisabled) || other.embeddingDisabled == _this.embeddingDisabled)&&(identical(other.pinned, _this.pinned) || other.pinned == _this.pinned)&&(identical(other.knownLikers, _this.knownLikers) || other.knownLikers == _this.knownLikers)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,repost,like,bookmarked,threadMuted,replyDisabled,embeddingDisabled,pinned,knownLikers,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ViewerState;
+  return Object.hash(runtimeType,_this.$type,_this.repost,_this.like,_this.bookmarked,_this.threadMuted,_this.replyDisabled,_this.embeddingDisabled,_this.pinned,_this.knownLikers,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ViewerState(\$type: ${$type}, repost: $repost, like: $like, bookmarked: $bookmarked, threadMuted: $threadMuted, replyDisabled: $replyDisabled, embeddingDisabled: $embeddingDisabled, pinned: $pinned, knownLikers: $knownLikers, \$unknown: ${$unknown})';
+  final _this = this as ViewerState;
+  return 'ViewerState(\$type: ${_this.$type}, repost: ${_this.repost}, like: ${_this.like}, bookmarked: ${_this.bookmarked}, threadMuted: ${_this.threadMuted}, replyDisabled: ${_this.replyDisabled}, embeddingDisabled: ${_this.embeddingDisabled}, pinned: ${_this.pinned}, knownLikers: ${_this.knownLikers}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ViewerStateCopyWithImpl<$Res>
 /// Create a copy of ViewerState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? repost = freezed,Object? like = freezed,Object? bookmarked = freezed,Object? threadMuted = freezed,Object? replyDisabled = freezed,Object? embeddingDisabled = freezed,Object? pinned = freezed,Object? knownLikers = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ViewerState(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,repost: freezed == repost ? _self.repost : repost // ignore: cast_nullable_to_non_nullable
 as AtUri?,like: freezed == like ? _self.like : like // ignore: cast_nullable_to_non_nullable
@@ -231,7 +237,7 @@ return $default(_that.$type,_that.repost,_that.like,_that.bookmarked,_that.threa
 
 @JsonSerializable(includeIfNull: false)
 class _ViewerState implements ViewerState {
-  const _ViewerState({this.$type = 'app.bsky.feed.defs#viewerState', @AtUriConverter() this.repost, @AtUriConverter() this.like, this.bookmarked, this.threadMuted, this.replyDisabled, this.embeddingDisabled, this.pinned, @KnownLikersConverter() this.knownLikers, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ViewerState({this.$type = 'app.bsky.feed.defs#viewerState', @AtUriConverter() this.repost, @AtUriConverter() this.like, this.bookmarked, this.threadMuted, this.replyDisabled, this.embeddingDisabled, this.pinned, @KnownLikersConverter() this.knownLikers,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ViewerState.fromJson(Map<String, dynamic> json) => _$ViewerStateFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -267,16 +273,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.repost, repost) || other.repost == repost)&&(identical(other.like, like) || other.like == like)&&(identical(other.bookmarked, bookmarked) || other.bookmarked == bookmarked)&&(identical(other.threadMuted, threadMuted) || other.threadMuted == threadMuted)&&(identical(other.replyDisabled, replyDisabled) || other.replyDisabled == replyDisabled)&&(identical(other.embeddingDisabled, embeddingDisabled) || other.embeddingDisabled == embeddingDisabled)&&(identical(other.pinned, pinned) || other.pinned == pinned)&&(identical(other.knownLikers, knownLikers) || other.knownLikers == knownLikers)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.repost, repost) || other.repost == repost)&&(identical(other.like, like) || other.like == like)&&(identical(other.bookmarked, bookmarked) || other.bookmarked == bookmarked)&&(identical(other.threadMuted, threadMuted) || other.threadMuted == threadMuted)&&(identical(other.replyDisabled, replyDisabled) || other.replyDisabled == replyDisabled)&&(identical(other.embeddingDisabled, embeddingDisabled) || other.embeddingDisabled == embeddingDisabled)&&(identical(other.pinned, pinned) || other.pinned == pinned)&&(identical(other.knownLikers, knownLikers) || other.knownLikers == knownLikers)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,repost,like,bookmarked,threadMuted,replyDisabled,embeddingDisabled,pinned,knownLikers,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,repost,like,bookmarked,threadMuted,replyDisabled,embeddingDisabled,pinned,knownLikers,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ViewerState(\$type: ${$type}, repost: $repost, like: $like, bookmarked: $bookmarked, threadMuted: $threadMuted, replyDisabled: $replyDisabled, embeddingDisabled: $embeddingDisabled, pinned: $pinned, knownLikers: $knownLikers, \$unknown: ${$unknown})';
+    return 'ViewerState(\$type: ${$type}, repost: $repost, like: $like, bookmarked: $bookmarked, threadMuted: $threadMuted, replyDisabled: $replyDisabled, embeddingDisabled: $embeddingDisabled, pinned: $pinned, knownLikers: $knownLikers, \$unknown: ${$unknown})';
 }
 
 

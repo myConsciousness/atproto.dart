@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_preferences.dart';
@@ -9,6 +9,7 @@ part of 'union_preferences.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UPreferences {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferences&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UPreferences;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferences&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UPreferences;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UPreferences(data: $data)';
+  final _this = this as UPreferences;
+  return 'UPreferences(data: ${_this.data})';
 }
 
 
@@ -280,16 +286,18 @@ $UPreferencesAdultContentPrefCopyWith<UPreferencesAdultContentPref> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesAdultContentPref&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesAdultContentPref&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.adultContentPref(data: $data)';
+    return 'UPreferences.adultContentPref(data: $data)';
 }
 
 
@@ -355,16 +363,18 @@ $UPreferencesContentLabelPrefCopyWith<UPreferencesContentLabelPref> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesContentLabelPref&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesContentLabelPref&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.contentLabelPref(data: $data)';
+    return 'UPreferences.contentLabelPref(data: $data)';
 }
 
 
@@ -430,16 +440,18 @@ $UPreferencesSavedFeedsPrefCopyWith<UPreferencesSavedFeedsPref> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesSavedFeedsPref&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesSavedFeedsPref&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.savedFeedsPref(data: $data)';
+    return 'UPreferences.savedFeedsPref(data: $data)';
 }
 
 
@@ -505,16 +517,18 @@ $UPreferencesSavedFeedsPrefV2CopyWith<UPreferencesSavedFeedsPrefV2> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesSavedFeedsPrefV2&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesSavedFeedsPrefV2&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.savedFeedsPrefV2(data: $data)';
+    return 'UPreferences.savedFeedsPrefV2(data: $data)';
 }
 
 
@@ -580,16 +594,18 @@ $UPreferencesPersonalDetailsPrefCopyWith<UPreferencesPersonalDetailsPref> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesPersonalDetailsPref&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesPersonalDetailsPref&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.personalDetailsPref(data: $data)';
+    return 'UPreferences.personalDetailsPref(data: $data)';
 }
 
 
@@ -655,16 +671,18 @@ $UPreferencesDeclaredAgePrefCopyWith<UPreferencesDeclaredAgePref> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesDeclaredAgePref&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesDeclaredAgePref&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.declaredAgePref(data: $data)';
+    return 'UPreferences.declaredAgePref(data: $data)';
 }
 
 
@@ -730,16 +748,18 @@ $UPreferencesFeedViewPrefCopyWith<UPreferencesFeedViewPref> get copyWith => _$UP
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesFeedViewPref&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesFeedViewPref&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.feedViewPref(data: $data)';
+    return 'UPreferences.feedViewPref(data: $data)';
 }
 
 
@@ -805,16 +825,18 @@ $UPreferencesThreadViewPrefCopyWith<UPreferencesThreadViewPref> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesThreadViewPref&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesThreadViewPref&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.threadViewPref(data: $data)';
+    return 'UPreferences.threadViewPref(data: $data)';
 }
 
 
@@ -880,16 +902,18 @@ $UPreferencesInterestsPrefCopyWith<UPreferencesInterestsPref> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesInterestsPref&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesInterestsPref&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.interestsPref(data: $data)';
+    return 'UPreferences.interestsPref(data: $data)';
 }
 
 
@@ -955,16 +979,18 @@ $UPreferencesMutedWordsPrefCopyWith<UPreferencesMutedWordsPref> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesMutedWordsPref&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesMutedWordsPref&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.mutedWordsPref(data: $data)';
+    return 'UPreferences.mutedWordsPref(data: $data)';
 }
 
 
@@ -1030,16 +1056,18 @@ $UPreferencesHiddenPostsPrefCopyWith<UPreferencesHiddenPostsPref> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesHiddenPostsPref&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesHiddenPostsPref&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.hiddenPostsPref(data: $data)';
+    return 'UPreferences.hiddenPostsPref(data: $data)';
 }
 
 
@@ -1105,16 +1133,18 @@ $UPreferencesBskyAppStatePrefCopyWith<UPreferencesBskyAppStatePref> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesBskyAppStatePref&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesBskyAppStatePref&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.bskyAppStatePref(data: $data)';
+    return 'UPreferences.bskyAppStatePref(data: $data)';
 }
 
 
@@ -1180,16 +1210,18 @@ $UPreferencesLabelersPrefCopyWith<UPreferencesLabelersPref> get copyWith => _$UP
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesLabelersPref&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesLabelersPref&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.labelersPref(data: $data)';
+    return 'UPreferences.labelersPref(data: $data)';
 }
 
 
@@ -1255,16 +1287,18 @@ $UPreferencesPostInteractionSettingsPrefCopyWith<UPreferencesPostInteractionSett
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesPostInteractionSettingsPref&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesPostInteractionSettingsPref&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.postInteractionSettingsPref(data: $data)';
+    return 'UPreferences.postInteractionSettingsPref(data: $data)';
 }
 
 
@@ -1330,16 +1364,18 @@ $UPreferencesVerificationPrefsCopyWith<UPreferencesVerificationPrefs> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesVerificationPrefs&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesVerificationPrefs&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.verificationPrefs(data: $data)';
+    return 'UPreferences.verificationPrefs(data: $data)';
 }
 
 
@@ -1405,16 +1441,18 @@ $UPreferencesLiveEventPreferencesCopyWith<UPreferencesLiveEventPreferences> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesLiveEventPreferences&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesLiveEventPreferences&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UPreferences.liveEventPreferences(data: $data)';
+    return 'UPreferences.liveEventPreferences(data: $data)';
 }
 
 
@@ -1465,7 +1503,7 @@ $LiveEventPreferencesCopyWith<$Res> get data {
 
 
 class UPreferencesUnknown extends UPreferences {
-  const UPreferencesUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UPreferencesUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -1486,16 +1524,18 @@ $UPreferencesUnknownCopyWith<UPreferencesUnknown> get copyWith => _$UPreferences
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UPreferencesUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UPreferences.unknown(data: $data)';
+    return 'UPreferences.unknown(data: $data)';
 }
 
 

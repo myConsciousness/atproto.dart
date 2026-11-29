@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'view_image.dart';
@@ -9,6 +9,7 @@ part of 'view_image.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $EmbedGalleryViewImageCopyWith<EmbedGalleryViewImage> get copyWith => _$EmbedGal
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedGalleryViewImage&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.thumbnail, thumbnail) || other.thumbnail == thumbnail)&&(identical(other.fullsize, fullsize) || other.fullsize == fullsize)&&(identical(other.alt, alt) || other.alt == alt)&&(identical(other.aspectRatio, aspectRatio) || other.aspectRatio == aspectRatio)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as EmbedGalleryViewImage;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EmbedGalleryViewImage&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.thumbnail, _this.thumbnail) || other.thumbnail == _this.thumbnail)&&(identical(other.fullsize, _this.fullsize) || other.fullsize == _this.fullsize)&&(identical(other.alt, _this.alt) || other.alt == _this.alt)&&(identical(other.aspectRatio, _this.aspectRatio) || other.aspectRatio == _this.aspectRatio)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,thumbnail,fullsize,alt,aspectRatio,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as EmbedGalleryViewImage;
+  return Object.hash(runtimeType,_this.$type,_this.thumbnail,_this.fullsize,_this.alt,_this.aspectRatio,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedGalleryViewImage(\$type: ${$type}, thumbnail: $thumbnail, fullsize: $fullsize, alt: $alt, aspectRatio: $aspectRatio, \$unknown: ${$unknown})';
+  final _this = this as EmbedGalleryViewImage;
+  return 'EmbedGalleryViewImage(\$type: ${_this.$type}, thumbnail: ${_this.thumbnail}, fullsize: ${_this.fullsize}, alt: ${_this.alt}, aspectRatio: ${_this.aspectRatio}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$EmbedGalleryViewImageCopyWithImpl<$Res>
 /// Create a copy of EmbedGalleryViewImage
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? thumbnail = null,Object? fullsize = null,Object? alt = null,Object? aspectRatio = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(EmbedGalleryViewImage(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,thumbnail: null == thumbnail ? _self.thumbnail : thumbnail // ignore: cast_nullable_to_non_nullable
 as String,fullsize: null == fullsize ? _self.fullsize : fullsize // ignore: cast_nullable_to_non_nullable
@@ -226,7 +232,7 @@ return $default(_that.$type,_that.thumbnail,_that.fullsize,_that.alt,_that.aspec
 
 @JsonSerializable(includeIfNull: false)
 class _EmbedGalleryViewImage implements EmbedGalleryViewImage {
-  const _EmbedGalleryViewImage({this.$type = 'app.bsky.embed.gallery#viewImage', required this.thumbnail, required this.fullsize, required this.alt, @AspectRatioConverter() required this.aspectRatio, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _EmbedGalleryViewImage({this.$type = 'app.bsky.embed.gallery#viewImage', required this.thumbnail, required this.fullsize, required this.alt, @AspectRatioConverter() required this.aspectRatio,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _EmbedGalleryViewImage.fromJson(Map<String, dynamic> json) => _$EmbedGalleryViewImageFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -260,16 +266,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedGalleryViewImage&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.thumbnail, thumbnail) || other.thumbnail == thumbnail)&&(identical(other.fullsize, fullsize) || other.fullsize == fullsize)&&(identical(other.alt, alt) || other.alt == alt)&&(identical(other.aspectRatio, aspectRatio) || other.aspectRatio == aspectRatio)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _EmbedGalleryViewImage&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.thumbnail, thumbnail) || other.thumbnail == thumbnail)&&(identical(other.fullsize, fullsize) || other.fullsize == fullsize)&&(identical(other.alt, alt) || other.alt == alt)&&(identical(other.aspectRatio, aspectRatio) || other.aspectRatio == aspectRatio)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,thumbnail,fullsize,alt,aspectRatio,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,thumbnail,fullsize,alt,aspectRatio,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'EmbedGalleryViewImage(\$type: ${$type}, thumbnail: $thumbnail, fullsize: $fullsize, alt: $alt, aspectRatio: $aspectRatio, \$unknown: ${$unknown})';
+    return 'EmbedGalleryViewImage(\$type: ${$type}, thumbnail: $thumbnail, fullsize: $fullsize, alt: $alt, aspectRatio: $aspectRatio, \$unknown: ${$unknown})';
 }
 
 

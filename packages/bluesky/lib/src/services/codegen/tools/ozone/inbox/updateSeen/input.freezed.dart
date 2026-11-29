@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $InboxUpdateSeenInputCopyWith<InboxUpdateSeenInput> get copyWith => _$InboxUpdat
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is InboxUpdateSeenInput&&const DeepCollectionEquality().equals(other.sections, sections)&&(identical(other.seenAt, seenAt) || other.seenAt == seenAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as InboxUpdateSeenInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is InboxUpdateSeenInput&&const DeepCollectionEquality().equals(other.sections, _this.sections)&&(identical(other.seenAt, _this.seenAt) || other.seenAt == _this.seenAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(sections),seenAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as InboxUpdateSeenInput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.sections),_this.seenAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'InboxUpdateSeenInput(sections: $sections, seenAt: $seenAt, \$unknown: ${$unknown})';
+  final _this = this as InboxUpdateSeenInput;
+  return 'InboxUpdateSeenInput(sections: ${_this.sections}, seenAt: ${_this.seenAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$InboxUpdateSeenInputCopyWithImpl<$Res>
 /// Create a copy of InboxUpdateSeenInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? sections = null,Object? seenAt = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(InboxUpdateSeenInput(
 sections: null == sections ? _self.sections : sections // ignore: cast_nullable_to_non_nullable
 as List<InboxUpdateSeenSections>,seenAt: freezed == seenAt ? _self.seenAt : seenAt // ignore: cast_nullable_to_non_nullable
 as DateTime?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.sections,_that.seenAt,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _InboxUpdateSeenInput implements InboxUpdateSeenInput {
-  const _InboxUpdateSeenInput({@InboxUpdateSeenSectionsConverter() required final  List<InboxUpdateSeenSections> sections, @JsonKey(toJson: iso8601) this.seenAt, final  Map<String, dynamic>? $unknown}): _sections = sections,_$unknown = $unknown;
+  const _InboxUpdateSeenInput({@InboxUpdateSeenSectionsConverter() required  List<InboxUpdateSeenSections> sections, @JsonKey(toJson: iso8601) this.seenAt,  Map<String, dynamic>? $unknown}): _sections = sections,_$unknown = $unknown;
   factory _InboxUpdateSeenInput.fromJson(Map<String, dynamic> json) => _$InboxUpdateSeenInputFromJson(json);
 
  final  List<InboxUpdateSeenSections> _sections;
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InboxUpdateSeenInput&&const DeepCollectionEquality().equals(other._sections, _sections)&&(identical(other.seenAt, seenAt) || other.seenAt == seenAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _InboxUpdateSeenInput&&const DeepCollectionEquality().equals(other.sections, _sections)&&(identical(other.seenAt, seenAt) || other.seenAt == seenAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_sections),seenAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_sections),seenAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'InboxUpdateSeenInput(sections: $sections, seenAt: $seenAt, \$unknown: ${$unknown})';
+    return 'InboxUpdateSeenInput(sections: $sections, seenAt: $seenAt, \$unknown: ${$unknown})';
 }
 
 

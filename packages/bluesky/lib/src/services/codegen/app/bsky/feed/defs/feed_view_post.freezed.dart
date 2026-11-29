@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'feed_view_post.dart';
@@ -9,6 +9,7 @@ part of 'feed_view_post.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $FeedViewPostCopyWith<FeedViewPost> get copyWith => _$FeedViewPostCopyWithImpl<F
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedViewPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.reply, reply) || other.reply == reply)&&(identical(other.opThreadPostIndex, opThreadPostIndex) || other.opThreadPostIndex == opThreadPostIndex)&&(identical(other.opThreadPostCount, opThreadPostCount) || other.opThreadPostCount == opThreadPostCount)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.feedContext, feedContext) || other.feedContext == feedContext)&&(identical(other.reqId, reqId) || other.reqId == reqId)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FeedViewPost;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FeedViewPost&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.post, _this.post) || other.post == _this.post)&&(identical(other.reply, _this.reply) || other.reply == _this.reply)&&(identical(other.opThreadPostIndex, _this.opThreadPostIndex) || other.opThreadPostIndex == _this.opThreadPostIndex)&&(identical(other.opThreadPostCount, _this.opThreadPostCount) || other.opThreadPostCount == _this.opThreadPostCount)&&(identical(other.reason, _this.reason) || other.reason == _this.reason)&&(identical(other.feedContext, _this.feedContext) || other.feedContext == _this.feedContext)&&(identical(other.reqId, _this.reqId) || other.reqId == _this.reqId)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,post,reply,opThreadPostIndex,opThreadPostCount,reason,feedContext,reqId,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FeedViewPost;
+  return Object.hash(runtimeType,_this.$type,_this.post,_this.reply,_this.opThreadPostIndex,_this.opThreadPostCount,_this.reason,_this.feedContext,_this.reqId,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedViewPost(\$type: ${$type}, post: $post, reply: $reply, opThreadPostIndex: $opThreadPostIndex, opThreadPostCount: $opThreadPostCount, reason: $reason, feedContext: $feedContext, reqId: $reqId, \$unknown: ${$unknown})';
+  final _this = this as FeedViewPost;
+  return 'FeedViewPost(\$type: ${_this.$type}, post: ${_this.post}, reply: ${_this.reply}, opThreadPostIndex: ${_this.opThreadPostIndex}, opThreadPostCount: ${_this.opThreadPostCount}, reason: ${_this.reason}, feedContext: ${_this.feedContext}, reqId: ${_this.reqId}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$FeedViewPostCopyWithImpl<$Res>
 /// Create a copy of FeedViewPost
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? post = null,Object? reply = freezed,Object? opThreadPostIndex = freezed,Object? opThreadPostCount = freezed,Object? reason = freezed,Object? feedContext = freezed,Object? reqId = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FeedViewPost(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,post: null == post ? _self.post : post // ignore: cast_nullable_to_non_nullable
 as PostView,reply: freezed == reply ? _self.reply : reply // ignore: cast_nullable_to_non_nullable
@@ -254,7 +260,7 @@ return $default(_that.$type,_that.post,_that.reply,_that.opThreadPostIndex,_that
 
 @JsonSerializable(includeIfNull: false)
 class _FeedViewPost implements FeedViewPost {
-  const _FeedViewPost({this.$type = 'app.bsky.feed.defs#feedViewPost', @PostViewConverter() required this.post, @ReplyRefConverter() this.reply, this.opThreadPostIndex, this.opThreadPostCount, @UFeedViewPostReasonConverter() this.reason, this.feedContext, this.reqId, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _FeedViewPost({this.$type = 'app.bsky.feed.defs#feedViewPost', @PostViewConverter() required this.post, @ReplyRefConverter() this.reply, this.opThreadPostIndex, this.opThreadPostCount, @UFeedViewPostReasonConverter() this.reason, this.feedContext, this.reqId,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _FeedViewPost.fromJson(Map<String, dynamic> json) => _$FeedViewPostFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -292,16 +298,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedViewPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.reply, reply) || other.reply == reply)&&(identical(other.opThreadPostIndex, opThreadPostIndex) || other.opThreadPostIndex == opThreadPostIndex)&&(identical(other.opThreadPostCount, opThreadPostCount) || other.opThreadPostCount == opThreadPostCount)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.feedContext, feedContext) || other.feedContext == feedContext)&&(identical(other.reqId, reqId) || other.reqId == reqId)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FeedViewPost&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.post, post) || other.post == post)&&(identical(other.reply, reply) || other.reply == reply)&&(identical(other.opThreadPostIndex, opThreadPostIndex) || other.opThreadPostIndex == opThreadPostIndex)&&(identical(other.opThreadPostCount, opThreadPostCount) || other.opThreadPostCount == opThreadPostCount)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.feedContext, feedContext) || other.feedContext == feedContext)&&(identical(other.reqId, reqId) || other.reqId == reqId)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,post,reply,opThreadPostIndex,opThreadPostCount,reason,feedContext,reqId,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,post,reply,opThreadPostIndex,opThreadPostCount,reason,feedContext,reqId,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FeedViewPost(\$type: ${$type}, post: $post, reply: $reply, opThreadPostIndex: $opThreadPostIndex, opThreadPostCount: $opThreadPostCount, reason: $reason, feedContext: $feedContext, reqId: $reqId, \$unknown: ${$unknown})';
+    return 'FeedViewPost(\$type: ${$type}, post: $post, reply: $reply, opThreadPostIndex: $opThreadPostIndex, opThreadPostCount: $opThreadPostCount, reason: $reason, feedContext: $feedContext, reqId: $reqId, \$unknown: ${$unknown})';
 }
 
 

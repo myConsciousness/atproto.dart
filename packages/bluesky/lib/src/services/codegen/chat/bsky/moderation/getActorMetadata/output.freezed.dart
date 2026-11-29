@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ModerationGetActorMetadataOutputCopyWith<ModerationGetActorMetadataOutput> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationGetActorMetadataOutput&&(identical(other.day, day) || other.day == day)&&(identical(other.month, month) || other.month == month)&&(identical(other.all, all) || other.all == all)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModerationGetActorMetadataOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationGetActorMetadataOutput&&(identical(other.day, _this.day) || other.day == _this.day)&&(identical(other.month, _this.month) || other.month == _this.month)&&(identical(other.all, _this.all) || other.all == _this.all)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,day,month,all,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModerationGetActorMetadataOutput;
+  return Object.hash(runtimeType,_this.day,_this.month,_this.all,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModerationGetActorMetadataOutput(day: $day, month: $month, all: $all, \$unknown: ${$unknown})';
+  final _this = this as ModerationGetActorMetadataOutput;
+  return 'ModerationGetActorMetadataOutput(day: ${_this.day}, month: ${_this.month}, all: ${_this.all}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ModerationGetActorMetadataOutputCopyWithImpl<$Res>
 /// Create a copy of ModerationGetActorMetadataOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? day = null,Object? month = null,Object? all = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModerationGetActorMetadataOutput(
 day: null == day ? _self.day : day // ignore: cast_nullable_to_non_nullable
 as Metadata,month: null == month ? _self.month : month // ignore: cast_nullable_to_non_nullable
 as Metadata,all: null == all ? _self.all : all // ignore: cast_nullable_to_non_nullable
@@ -239,7 +245,7 @@ return $default(_that.day,_that.month,_that.all,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ModerationGetActorMetadataOutput implements ModerationGetActorMetadataOutput {
-  const _ModerationGetActorMetadataOutput({@MetadataConverter() required this.day, @MetadataConverter() required this.month, @MetadataConverter() required this.all, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ModerationGetActorMetadataOutput({@MetadataConverter() required this.day, @MetadataConverter() required this.month, @MetadataConverter() required this.all,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ModerationGetActorMetadataOutput.fromJson(Map<String, dynamic> json) => _$ModerationGetActorMetadataOutputFromJson(json);
 
 @override@MetadataConverter() final  Metadata day;
@@ -268,16 +274,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationGetActorMetadataOutput&&(identical(other.day, day) || other.day == day)&&(identical(other.month, month) || other.month == month)&&(identical(other.all, all) || other.all == all)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationGetActorMetadataOutput&&(identical(other.day, day) || other.day == day)&&(identical(other.month, month) || other.month == month)&&(identical(other.all, all) || other.all == all)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,day,month,all,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,day,month,all,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModerationGetActorMetadataOutput(day: $day, month: $month, all: $all, \$unknown: ${$unknown})';
+    return 'ModerationGetActorMetadataOutput(day: $day, month: $month, all: $all, \$unknown: ${$unknown})';
 }
 
 

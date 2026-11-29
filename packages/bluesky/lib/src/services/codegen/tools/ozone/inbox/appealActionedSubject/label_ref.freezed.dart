@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'label_ref.dart';
@@ -9,6 +9,7 @@ part of 'label_ref.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $LabelRefCopyWith<LabelRef> get copyWith => _$LabelRefCopyWithImpl<LabelRef>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LabelRef&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.val, val) || other.val == val)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as LabelRef;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LabelRef&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.val, _this.val) || other.val == _this.val)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,val,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as LabelRef;
+  return Object.hash(runtimeType,_this.$type,_this.val,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'LabelRef(\$type: ${$type}, val: $val, \$unknown: ${$unknown})';
+  final _this = this as LabelRef;
+  return 'LabelRef(\$type: ${_this.$type}, val: ${_this.val}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$LabelRefCopyWithImpl<$Res>
 /// Create a copy of LabelRef
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? val = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LabelRef(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,val: null == val ? _self.val : val // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.$type,_that.val,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _LabelRef implements LabelRef {
-  const _LabelRef({this.$type = 'tools.ozone.inbox.appealActionedSubject#labelRef', required this.val, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _LabelRef({this.$type = 'tools.ozone.inbox.appealActionedSubject#labelRef', required this.val,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _LabelRef.fromJson(Map<String, dynamic> json) => _$LabelRefFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LabelRef&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.val, val) || other.val == val)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LabelRef&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.val, val) || other.val == val)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,val,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,val,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'LabelRef(\$type: ${$type}, val: $val, \$unknown: ${$unknown})';
+    return 'LabelRef(\$type: ${$type}, val: $val, \$unknown: ${$unknown})';
 }
 
 

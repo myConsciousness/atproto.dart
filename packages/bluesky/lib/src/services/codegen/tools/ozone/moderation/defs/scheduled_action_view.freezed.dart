@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'scheduled_action_view.dart';
@@ -9,6 +9,7 @@ part of 'scheduled_action_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -42,16 +43,21 @@ $ScheduledActionViewCopyWith<ScheduledActionView> get copyWith => _$ScheduledAct
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ScheduledActionView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.action, action) || other.action == action)&&const DeepCollectionEquality().equals(other.eventData, eventData)&&(identical(other.did, did) || other.did == did)&&(identical(other.executeAt, executeAt) || other.executeAt == executeAt)&&(identical(other.executeAfter, executeAfter) || other.executeAfter == executeAfter)&&(identical(other.executeUntil, executeUntil) || other.executeUntil == executeUntil)&&(identical(other.randomizeExecution, randomizeExecution) || other.randomizeExecution == randomizeExecution)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.status, status) || other.status == status)&&(identical(other.lastExecutedAt, lastExecutedAt) || other.lastExecutedAt == lastExecutedAt)&&(identical(other.lastFailureReason, lastFailureReason) || other.lastFailureReason == lastFailureReason)&&(identical(other.executionEventId, executionEventId) || other.executionEventId == executionEventId)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ScheduledActionView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ScheduledActionView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.action, _this.action) || other.action == _this.action)&&const DeepCollectionEquality().equals(other.eventData, _this.eventData)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.executeAt, _this.executeAt) || other.executeAt == _this.executeAt)&&(identical(other.executeAfter, _this.executeAfter) || other.executeAfter == _this.executeAfter)&&(identical(other.executeUntil, _this.executeUntil) || other.executeUntil == _this.executeUntil)&&(identical(other.randomizeExecution, _this.randomizeExecution) || other.randomizeExecution == _this.randomizeExecution)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.lastExecutedAt, _this.lastExecutedAt) || other.lastExecutedAt == _this.lastExecutedAt)&&(identical(other.lastFailureReason, _this.lastFailureReason) || other.lastFailureReason == _this.lastFailureReason)&&(identical(other.executionEventId, _this.executionEventId) || other.executionEventId == _this.executionEventId)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,action,const DeepCollectionEquality().hash(eventData),did,executeAt,executeAfter,executeUntil,randomizeExecution,createdBy,createdAt,updatedAt,status,lastExecutedAt,lastFailureReason,executionEventId,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ScheduledActionView;
+  return Object.hash(runtimeType,_this.$type,_this.id,_this.action,const DeepCollectionEquality().hash(_this.eventData),_this.did,_this.executeAt,_this.executeAfter,_this.executeUntil,_this.randomizeExecution,_this.createdBy,_this.createdAt,_this.updatedAt,_this.status,_this.lastExecutedAt,_this.lastFailureReason,_this.executionEventId,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ScheduledActionView(\$type: ${$type}, id: $id, action: $action, eventData: $eventData, did: $did, executeAt: $executeAt, executeAfter: $executeAfter, executeUntil: $executeUntil, randomizeExecution: $randomizeExecution, createdBy: $createdBy, createdAt: $createdAt, updatedAt: $updatedAt, status: $status, lastExecutedAt: $lastExecutedAt, lastFailureReason: $lastFailureReason, executionEventId: $executionEventId, \$unknown: ${$unknown})';
+  final _this = this as ScheduledActionView;
+  return 'ScheduledActionView(\$type: ${_this.$type}, id: ${_this.id}, action: ${_this.action}, eventData: ${_this.eventData}, did: ${_this.did}, executeAt: ${_this.executeAt}, executeAfter: ${_this.executeAfter}, executeUntil: ${_this.executeUntil}, randomizeExecution: ${_this.randomizeExecution}, createdBy: ${_this.createdBy}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt}, status: ${_this.status}, lastExecutedAt: ${_this.lastExecutedAt}, lastFailureReason: ${_this.lastFailureReason}, executionEventId: ${_this.executionEventId}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -80,7 +86,7 @@ class _$ScheduledActionViewCopyWithImpl<$Res>
 /// Create a copy of ScheduledActionView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = null,Object? action = null,Object? eventData = freezed,Object? did = null,Object? executeAt = freezed,Object? executeAfter = freezed,Object? executeUntil = freezed,Object? randomizeExecution = freezed,Object? createdBy = null,Object? createdAt = null,Object? updatedAt = freezed,Object? status = null,Object? lastExecutedAt = freezed,Object? lastFailureReason = freezed,Object? executionEventId = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ScheduledActionView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as int,action: null == action ? _self.action : action // ignore: cast_nullable_to_non_nullable
@@ -257,7 +263,7 @@ return $default(_that.$type,_that.id,_that.action,_that.eventData,_that.did,_tha
 
 @JsonSerializable(includeIfNull: false)
 class _ScheduledActionView implements ScheduledActionView {
-  const _ScheduledActionView({this.$type = 'tools.ozone.moderation.defs#scheduledActionView', required this.id, @ScheduledActionViewActionConverter() required this.action, final  Map<String, dynamic>? eventData, required this.did, @JsonKey(toJson: iso8601) this.executeAt, @JsonKey(toJson: iso8601) this.executeAfter, @JsonKey(toJson: iso8601) this.executeUntil, this.randomizeExecution, required this.createdBy, @JsonKey(toJson: iso8601) required this.createdAt, @JsonKey(toJson: iso8601) this.updatedAt, @ScheduledActionViewStatusConverter() required this.status, @JsonKey(toJson: iso8601) this.lastExecutedAt, this.lastFailureReason, this.executionEventId, final  Map<String, dynamic>? $unknown}): _eventData = eventData,_$unknown = $unknown;
+  const _ScheduledActionView({this.$type = 'tools.ozone.moderation.defs#scheduledActionView', required this.id, @ScheduledActionViewActionConverter() required this.action,  Map<String, dynamic>? eventData, required this.did, @JsonKey(toJson: iso8601) this.executeAt, @JsonKey(toJson: iso8601) this.executeAfter, @JsonKey(toJson: iso8601) this.executeUntil, this.randomizeExecution, required this.createdBy, @JsonKey(toJson: iso8601) required this.createdAt, @JsonKey(toJson: iso8601) this.updatedAt, @ScheduledActionViewStatusConverter() required this.status, @JsonKey(toJson: iso8601) this.lastExecutedAt, this.lastFailureReason, this.executionEventId,  Map<String, dynamic>? $unknown}): _eventData = eventData,_$unknown = $unknown;
   factory _ScheduledActionView.fromJson(Map<String, dynamic> json) => _$ScheduledActionViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -321,16 +327,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ScheduledActionView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.action, action) || other.action == action)&&const DeepCollectionEquality().equals(other._eventData, _eventData)&&(identical(other.did, did) || other.did == did)&&(identical(other.executeAt, executeAt) || other.executeAt == executeAt)&&(identical(other.executeAfter, executeAfter) || other.executeAfter == executeAfter)&&(identical(other.executeUntil, executeUntil) || other.executeUntil == executeUntil)&&(identical(other.randomizeExecution, randomizeExecution) || other.randomizeExecution == randomizeExecution)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.status, status) || other.status == status)&&(identical(other.lastExecutedAt, lastExecutedAt) || other.lastExecutedAt == lastExecutedAt)&&(identical(other.lastFailureReason, lastFailureReason) || other.lastFailureReason == lastFailureReason)&&(identical(other.executionEventId, executionEventId) || other.executionEventId == executionEventId)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ScheduledActionView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.action, action) || other.action == action)&&const DeepCollectionEquality().equals(other.eventData, _eventData)&&(identical(other.did, did) || other.did == did)&&(identical(other.executeAt, executeAt) || other.executeAt == executeAt)&&(identical(other.executeAfter, executeAfter) || other.executeAfter == executeAfter)&&(identical(other.executeUntil, executeUntil) || other.executeUntil == executeUntil)&&(identical(other.randomizeExecution, randomizeExecution) || other.randomizeExecution == randomizeExecution)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.status, status) || other.status == status)&&(identical(other.lastExecutedAt, lastExecutedAt) || other.lastExecutedAt == lastExecutedAt)&&(identical(other.lastFailureReason, lastFailureReason) || other.lastFailureReason == lastFailureReason)&&(identical(other.executionEventId, executionEventId) || other.executionEventId == executionEventId)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,action,const DeepCollectionEquality().hash(_eventData),did,executeAt,executeAfter,executeUntil,randomizeExecution,createdBy,createdAt,updatedAt,status,lastExecutedAt,lastFailureReason,executionEventId,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,id,action,const DeepCollectionEquality().hash(_eventData),did,executeAt,executeAfter,executeUntil,randomizeExecution,createdBy,createdAt,updatedAt,status,lastExecutedAt,lastFailureReason,executionEventId,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ScheduledActionView(\$type: ${$type}, id: $id, action: $action, eventData: $eventData, did: $did, executeAt: $executeAt, executeAfter: $executeAfter, executeUntil: $executeUntil, randomizeExecution: $randomizeExecution, createdBy: $createdBy, createdAt: $createdAt, updatedAt: $updatedAt, status: $status, lastExecutedAt: $lastExecutedAt, lastFailureReason: $lastFailureReason, executionEventId: $executionEventId, \$unknown: ${$unknown})';
+    return 'ScheduledActionView(\$type: ${$type}, id: $id, action: $action, eventData: $eventData, did: $did, executeAt: $executeAt, executeAfter: $executeAfter, executeUntil: $executeUntil, randomizeExecution: $randomizeExecution, createdBy: $createdBy, createdAt: $createdAt, updatedAt: $updatedAt, status: $status, lastExecutedAt: $lastExecutedAt, lastFailureReason: $lastFailureReason, executionEventId: $executionEventId, \$unknown: ${$unknown})';
 }
 
 

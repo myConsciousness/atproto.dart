@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'list_viewer_state.dart';
@@ -9,6 +9,7 @@ part of 'list_viewer_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ListViewerStateCopyWith<ListViewerState> get copyWith => _$ListViewerStateCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ListViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.muted, muted) || other.muted == muted)&&(identical(other.blocked, blocked) || other.blocked == blocked)&&(identical(other.referenceListOptOut, referenceListOptOut) || other.referenceListOptOut == referenceListOptOut)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ListViewerState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ListViewerState&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.muted, _this.muted) || other.muted == _this.muted)&&(identical(other.blocked, _this.blocked) || other.blocked == _this.blocked)&&(identical(other.referenceListOptOut, _this.referenceListOptOut) || other.referenceListOptOut == _this.referenceListOptOut)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,muted,blocked,referenceListOptOut,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ListViewerState;
+  return Object.hash(runtimeType,_this.$type,_this.muted,_this.blocked,_this.referenceListOptOut,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ListViewerState(\$type: ${$type}, muted: $muted, blocked: $blocked, referenceListOptOut: $referenceListOptOut, \$unknown: ${$unknown})';
+  final _this = this as ListViewerState;
+  return 'ListViewerState(\$type: ${_this.$type}, muted: ${_this.muted}, blocked: ${_this.blocked}, referenceListOptOut: ${_this.referenceListOptOut}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ListViewerStateCopyWithImpl<$Res>
 /// Create a copy of ListViewerState
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? muted = freezed,Object? blocked = freezed,Object? referenceListOptOut = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ListViewerState(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,muted: freezed == muted ? _self.muted : muted // ignore: cast_nullable_to_non_nullable
 as bool?,blocked: freezed == blocked ? _self.blocked : blocked // ignore: cast_nullable_to_non_nullable
@@ -214,7 +220,7 @@ return $default(_that.$type,_that.muted,_that.blocked,_that.referenceListOptOut,
 
 @JsonSerializable(includeIfNull: false)
 class _ListViewerState implements ListViewerState {
-  const _ListViewerState({this.$type = 'app.bsky.graph.defs#listViewerState', this.muted, @AtUriConverter() this.blocked, @AtUriConverter() this.referenceListOptOut, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ListViewerState({this.$type = 'app.bsky.graph.defs#listViewerState', this.muted, @AtUriConverter() this.blocked, @AtUriConverter() this.referenceListOptOut,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ListViewerState.fromJson(Map<String, dynamic> json) => _$ListViewerStateFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ListViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.muted, muted) || other.muted == muted)&&(identical(other.blocked, blocked) || other.blocked == blocked)&&(identical(other.referenceListOptOut, referenceListOptOut) || other.referenceListOptOut == referenceListOptOut)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ListViewerState&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.muted, muted) || other.muted == muted)&&(identical(other.blocked, blocked) || other.blocked == blocked)&&(identical(other.referenceListOptOut, referenceListOptOut) || other.referenceListOptOut == referenceListOptOut)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,muted,blocked,referenceListOptOut,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,muted,blocked,referenceListOptOut,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ListViewerState(\$type: ${$type}, muted: $muted, blocked: $blocked, referenceListOptOut: $referenceListOptOut, \$unknown: ${$unknown})';
+    return 'ListViewerState(\$type: ${$type}, muted: $muted, blocked: $blocked, referenceListOptOut: $referenceListOptOut, \$unknown: ${$unknown})';
 }
 
 

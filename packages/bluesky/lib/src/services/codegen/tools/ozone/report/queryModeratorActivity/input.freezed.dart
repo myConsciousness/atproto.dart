@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $ReportQueryModeratorActivityInputCopyWith<ReportQueryModeratorActivityInput> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportQueryModeratorActivityInput&&(identical(other.moderator, moderator) || other.moderator == moderator)&&(identical(other.createdAfter, createdAfter) || other.createdAfter == createdAfter)&&(identical(other.createdBefore, createdBefore) || other.createdBefore == createdBefore)&&const DeepCollectionEquality().equals(other.types, types)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportQueryModeratorActivityInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportQueryModeratorActivityInput&&(identical(other.moderator, _this.moderator) || other.moderator == _this.moderator)&&(identical(other.createdAfter, _this.createdAfter) || other.createdAfter == _this.createdAfter)&&(identical(other.createdBefore, _this.createdBefore) || other.createdBefore == _this.createdBefore)&&const DeepCollectionEquality().equals(other.types, _this.types)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,moderator,createdAfter,createdBefore,const DeepCollectionEquality().hash(types),limit,cursor,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportQueryModeratorActivityInput;
+  return Object.hash(runtimeType,_this.moderator,_this.createdAfter,_this.createdBefore,const DeepCollectionEquality().hash(_this.types),_this.limit,_this.cursor,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportQueryModeratorActivityInput(moderator: $moderator, createdAfter: $createdAfter, createdBefore: $createdBefore, types: $types, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+  final _this = this as ReportQueryModeratorActivityInput;
+  return 'ReportQueryModeratorActivityInput(moderator: ${_this.moderator}, createdAfter: ${_this.createdAfter}, createdBefore: ${_this.createdBefore}, types: ${_this.types}, limit: ${_this.limit}, cursor: ${_this.cursor}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$ReportQueryModeratorActivityInputCopyWithImpl<$Res>
 /// Create a copy of ReportQueryModeratorActivityInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? moderator = null,Object? createdAfter = null,Object? createdBefore = null,Object? types = freezed,Object? limit = null,Object? cursor = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportQueryModeratorActivityInput(
 moderator: null == moderator ? _self.moderator : moderator // ignore: cast_nullable_to_non_nullable
 as String,createdAfter: null == createdAfter ? _self.createdAfter : createdAfter // ignore: cast_nullable_to_non_nullable
 as DateTime,createdBefore: null == createdBefore ? _self.createdBefore : createdBefore // ignore: cast_nullable_to_non_nullable
@@ -217,7 +223,7 @@ return $default(_that.moderator,_that.createdAfter,_that.createdBefore,_that.typ
 
 @JsonSerializable(includeIfNull: false)
 class _ReportQueryModeratorActivityInput implements ReportQueryModeratorActivityInput {
-  const _ReportQueryModeratorActivityInput({required this.moderator, @JsonKey(toJson: iso8601) required this.createdAfter, @JsonKey(toJson: iso8601) required this.createdBefore, final  List<String>? types, this.limit = 50, this.cursor, final  Map<String, dynamic>? $unknown}): _types = types,_$unknown = $unknown;
+  const _ReportQueryModeratorActivityInput({required this.moderator, @JsonKey(toJson: iso8601) required this.createdAfter, @JsonKey(toJson: iso8601) required this.createdBefore,  List<String>? types, this.limit = 50, this.cursor,  Map<String, dynamic>? $unknown}): _types = types,_$unknown = $unknown;
   factory _ReportQueryModeratorActivityInput.fromJson(Map<String, dynamic> json) => _$ReportQueryModeratorActivityInputFromJson(json);
 
 @override final  String moderator;
@@ -259,16 +265,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportQueryModeratorActivityInput&&(identical(other.moderator, moderator) || other.moderator == moderator)&&(identical(other.createdAfter, createdAfter) || other.createdAfter == createdAfter)&&(identical(other.createdBefore, createdBefore) || other.createdBefore == createdBefore)&&const DeepCollectionEquality().equals(other._types, _types)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportQueryModeratorActivityInput&&(identical(other.moderator, moderator) || other.moderator == moderator)&&(identical(other.createdAfter, createdAfter) || other.createdAfter == createdAfter)&&(identical(other.createdBefore, createdBefore) || other.createdBefore == createdBefore)&&const DeepCollectionEquality().equals(other.types, _types)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,moderator,createdAfter,createdBefore,const DeepCollectionEquality().hash(_types),limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,moderator,createdAfter,createdBefore,const DeepCollectionEquality().hash(_types),limit,cursor,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportQueryModeratorActivityInput(moderator: $moderator, createdAfter: $createdAfter, createdBefore: $createdBefore, types: $types, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
+    return 'ReportQueryModeratorActivityInput(moderator: $moderator, createdAfter: $createdAfter, createdBefore: $createdBefore, types: $types, limit: $limit, cursor: $cursor, \$unknown: ${$unknown})';
 }
 
 

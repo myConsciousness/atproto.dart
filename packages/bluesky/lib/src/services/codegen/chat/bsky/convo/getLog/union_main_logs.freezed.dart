@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_main_logs.dart';
@@ -9,6 +9,7 @@ part of 'union_main_logs.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UConvoGetLogLogs {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogs&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UConvoGetLogLogs;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogs&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UConvoGetLogLogs;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs(data: $data)';
+  final _this = this as UConvoGetLogLogs;
+  return 'UConvoGetLogLogs(data: ${_this.data})';
 }
 
 
@@ -364,16 +370,18 @@ $UConvoGetLogLogsLogBeginConvoCopyWith<UConvoGetLogLogsLogBeginConvo> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogBeginConvo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogBeginConvo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logBeginConvo(data: $data)';
+    return 'UConvoGetLogLogs.logBeginConvo(data: $data)';
 }
 
 
@@ -439,16 +447,18 @@ $UConvoGetLogLogsLogAcceptConvoCopyWith<UConvoGetLogLogsLogAcceptConvo> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogAcceptConvo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogAcceptConvo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logAcceptConvo(data: $data)';
+    return 'UConvoGetLogLogs.logAcceptConvo(data: $data)';
 }
 
 
@@ -514,16 +524,18 @@ $UConvoGetLogLogsLogLeaveConvoCopyWith<UConvoGetLogLogsLogLeaveConvo> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogLeaveConvo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogLeaveConvo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logLeaveConvo(data: $data)';
+    return 'UConvoGetLogLogs.logLeaveConvo(data: $data)';
 }
 
 
@@ -589,16 +601,18 @@ $UConvoGetLogLogsLogMuteConvoCopyWith<UConvoGetLogLogsLogMuteConvo> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogMuteConvo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogMuteConvo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logMuteConvo(data: $data)';
+    return 'UConvoGetLogLogs.logMuteConvo(data: $data)';
 }
 
 
@@ -664,16 +678,18 @@ $UConvoGetLogLogsLogUnmuteConvoCopyWith<UConvoGetLogLogsLogUnmuteConvo> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogUnmuteConvo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogUnmuteConvo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logUnmuteConvo(data: $data)';
+    return 'UConvoGetLogLogs.logUnmuteConvo(data: $data)';
 }
 
 
@@ -739,16 +755,18 @@ $UConvoGetLogLogsLogCreateMessageCopyWith<UConvoGetLogLogsLogCreateMessage> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogCreateMessage&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogCreateMessage&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logCreateMessage(data: $data)';
+    return 'UConvoGetLogLogs.logCreateMessage(data: $data)';
 }
 
 
@@ -814,16 +832,18 @@ $UConvoGetLogLogsLogDeleteMessageCopyWith<UConvoGetLogLogsLogDeleteMessage> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogDeleteMessage&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogDeleteMessage&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logDeleteMessage(data: $data)';
+    return 'UConvoGetLogLogs.logDeleteMessage(data: $data)';
 }
 
 
@@ -889,16 +909,18 @@ $UConvoGetLogLogsLogReadMessageCopyWith<UConvoGetLogLogsLogReadMessage> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogReadMessage&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogReadMessage&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logReadMessage(data: $data)';
+    return 'UConvoGetLogLogs.logReadMessage(data: $data)';
 }
 
 
@@ -964,16 +986,18 @@ $UConvoGetLogLogsLogAddReactionCopyWith<UConvoGetLogLogsLogAddReaction> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogAddReaction&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogAddReaction&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logAddReaction(data: $data)';
+    return 'UConvoGetLogLogs.logAddReaction(data: $data)';
 }
 
 
@@ -1039,16 +1063,18 @@ $UConvoGetLogLogsLogRemoveReactionCopyWith<UConvoGetLogLogsLogRemoveReaction> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogRemoveReaction&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogRemoveReaction&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logRemoveReaction(data: $data)';
+    return 'UConvoGetLogLogs.logRemoveReaction(data: $data)';
 }
 
 
@@ -1114,16 +1140,18 @@ $UConvoGetLogLogsLogReadConvoCopyWith<UConvoGetLogLogsLogReadConvo> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogReadConvo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogReadConvo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logReadConvo(data: $data)';
+    return 'UConvoGetLogLogs.logReadConvo(data: $data)';
 }
 
 
@@ -1189,16 +1217,18 @@ $UConvoGetLogLogsLogAddMemberCopyWith<UConvoGetLogLogsLogAddMember> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogAddMember&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogAddMember&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logAddMember(data: $data)';
+    return 'UConvoGetLogLogs.logAddMember(data: $data)';
 }
 
 
@@ -1264,16 +1294,18 @@ $UConvoGetLogLogsLogRemoveMemberCopyWith<UConvoGetLogLogsLogRemoveMember> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogRemoveMember&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogRemoveMember&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logRemoveMember(data: $data)';
+    return 'UConvoGetLogLogs.logRemoveMember(data: $data)';
 }
 
 
@@ -1339,16 +1371,18 @@ $UConvoGetLogLogsLogMemberJoinCopyWith<UConvoGetLogLogsLogMemberJoin> get copyWi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogMemberJoin&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogMemberJoin&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logMemberJoin(data: $data)';
+    return 'UConvoGetLogLogs.logMemberJoin(data: $data)';
 }
 
 
@@ -1414,16 +1448,18 @@ $UConvoGetLogLogsLogMemberLeaveCopyWith<UConvoGetLogLogsLogMemberLeave> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogMemberLeave&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogMemberLeave&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logMemberLeave(data: $data)';
+    return 'UConvoGetLogLogs.logMemberLeave(data: $data)';
 }
 
 
@@ -1489,16 +1525,18 @@ $UConvoGetLogLogsLogLockConvoCopyWith<UConvoGetLogLogsLogLockConvo> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogLockConvo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogLockConvo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logLockConvo(data: $data)';
+    return 'UConvoGetLogLogs.logLockConvo(data: $data)';
 }
 
 
@@ -1564,16 +1602,18 @@ $UConvoGetLogLogsLogUnlockConvoCopyWith<UConvoGetLogLogsLogUnlockConvo> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogUnlockConvo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogUnlockConvo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logUnlockConvo(data: $data)';
+    return 'UConvoGetLogLogs.logUnlockConvo(data: $data)';
 }
 
 
@@ -1639,16 +1679,18 @@ $UConvoGetLogLogsLogLockConvoPermanentlyCopyWith<UConvoGetLogLogsLogLockConvoPer
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogLockConvoPermanently&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogLockConvoPermanently&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logLockConvoPermanently(data: $data)';
+    return 'UConvoGetLogLogs.logLockConvoPermanently(data: $data)';
 }
 
 
@@ -1714,16 +1756,18 @@ $UConvoGetLogLogsLogEditGroupCopyWith<UConvoGetLogLogsLogEditGroup> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogEditGroup&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogEditGroup&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logEditGroup(data: $data)';
+    return 'UConvoGetLogLogs.logEditGroup(data: $data)';
 }
 
 
@@ -1789,16 +1833,18 @@ $UConvoGetLogLogsLogCreateJoinLinkCopyWith<UConvoGetLogLogsLogCreateJoinLink> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogCreateJoinLink&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogCreateJoinLink&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logCreateJoinLink(data: $data)';
+    return 'UConvoGetLogLogs.logCreateJoinLink(data: $data)';
 }
 
 
@@ -1864,16 +1910,18 @@ $UConvoGetLogLogsLogEditJoinLinkCopyWith<UConvoGetLogLogsLogEditJoinLink> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogEditJoinLink&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogEditJoinLink&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logEditJoinLink(data: $data)';
+    return 'UConvoGetLogLogs.logEditJoinLink(data: $data)';
 }
 
 
@@ -1939,16 +1987,18 @@ $UConvoGetLogLogsLogEnableJoinLinkCopyWith<UConvoGetLogLogsLogEnableJoinLink> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogEnableJoinLink&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogEnableJoinLink&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logEnableJoinLink(data: $data)';
+    return 'UConvoGetLogLogs.logEnableJoinLink(data: $data)';
 }
 
 
@@ -2014,16 +2064,18 @@ $UConvoGetLogLogsLogDisableJoinLinkCopyWith<UConvoGetLogLogsLogDisableJoinLink> 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogDisableJoinLink&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogDisableJoinLink&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logDisableJoinLink(data: $data)';
+    return 'UConvoGetLogLogs.logDisableJoinLink(data: $data)';
 }
 
 
@@ -2089,16 +2141,18 @@ $UConvoGetLogLogsLogIncomingJoinRequestCopyWith<UConvoGetLogLogsLogIncomingJoinR
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogIncomingJoinRequest&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogIncomingJoinRequest&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logIncomingJoinRequest(data: $data)';
+    return 'UConvoGetLogLogs.logIncomingJoinRequest(data: $data)';
 }
 
 
@@ -2164,16 +2218,18 @@ $UConvoGetLogLogsLogApproveJoinRequestCopyWith<UConvoGetLogLogsLogApproveJoinReq
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogApproveJoinRequest&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogApproveJoinRequest&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logApproveJoinRequest(data: $data)';
+    return 'UConvoGetLogLogs.logApproveJoinRequest(data: $data)';
 }
 
 
@@ -2239,16 +2295,18 @@ $UConvoGetLogLogsLogRejectJoinRequestCopyWith<UConvoGetLogLogsLogRejectJoinReque
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogRejectJoinRequest&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogRejectJoinRequest&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logRejectJoinRequest(data: $data)';
+    return 'UConvoGetLogLogs.logRejectJoinRequest(data: $data)';
 }
 
 
@@ -2314,16 +2372,18 @@ $UConvoGetLogLogsLogOutgoingJoinRequestCopyWith<UConvoGetLogLogsLogOutgoingJoinR
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogOutgoingJoinRequest&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogOutgoingJoinRequest&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logOutgoingJoinRequest(data: $data)';
+    return 'UConvoGetLogLogs.logOutgoingJoinRequest(data: $data)';
 }
 
 
@@ -2389,16 +2449,18 @@ $UConvoGetLogLogsLogWithdrawIncomingJoinRequestCopyWith<UConvoGetLogLogsLogWithd
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogWithdrawIncomingJoinRequest&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogWithdrawIncomingJoinRequest&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logWithdrawIncomingJoinRequest(data: $data)';
+    return 'UConvoGetLogLogs.logWithdrawIncomingJoinRequest(data: $data)';
 }
 
 
@@ -2464,16 +2526,18 @@ $UConvoGetLogLogsLogWithdrawOutgoingJoinRequestCopyWith<UConvoGetLogLogsLogWithd
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogWithdrawOutgoingJoinRequest&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogWithdrawOutgoingJoinRequest&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logWithdrawOutgoingJoinRequest(data: $data)';
+    return 'UConvoGetLogLogs.logWithdrawOutgoingJoinRequest(data: $data)';
 }
 
 
@@ -2539,16 +2603,18 @@ $UConvoGetLogLogsLogReadJoinRequestsCopyWith<UConvoGetLogLogsLogReadJoinRequests
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogReadJoinRequests&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsLogReadJoinRequests&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.logReadJoinRequests(data: $data)';
+    return 'UConvoGetLogLogs.logReadJoinRequests(data: $data)';
 }
 
 
@@ -2599,7 +2665,7 @@ $LogReadJoinRequestsCopyWith<$Res> get data {
 
 
 class UConvoGetLogLogsUnknown extends UConvoGetLogLogs {
-  const UConvoGetLogLogsUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UConvoGetLogLogsUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -2620,16 +2686,18 @@ $UConvoGetLogLogsUnknownCopyWith<UConvoGetLogLogsUnknown> get copyWith => _$UCon
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConvoGetLogLogsUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UConvoGetLogLogs.unknown(data: $data)';
+    return 'UConvoGetLogLogs.unknown(data: $data)';
 }
 
 

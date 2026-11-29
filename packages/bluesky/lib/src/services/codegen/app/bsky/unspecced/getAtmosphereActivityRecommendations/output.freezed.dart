@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $UnspeccedGetAtmosphereActivityRecommendationsOutputCopyWith<UnspeccedGetAtmosph
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedGetAtmosphereActivityRecommendationsOutput&&const DeepCollectionEquality().equals(other.items, items)&&(identical(other.recIdStr, recIdStr) || other.recIdStr == recIdStr)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as UnspeccedGetAtmosphereActivityRecommendationsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedGetAtmosphereActivityRecommendationsOutput&&const DeepCollectionEquality().equals(other.items, _this.items)&&(identical(other.recIdStr, _this.recIdStr) || other.recIdStr == _this.recIdStr)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(items),recIdStr,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as UnspeccedGetAtmosphereActivityRecommendationsOutput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.items),_this.recIdStr,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedGetAtmosphereActivityRecommendationsOutput(items: $items, recIdStr: $recIdStr, \$unknown: ${$unknown})';
+  final _this = this as UnspeccedGetAtmosphereActivityRecommendationsOutput;
+  return 'UnspeccedGetAtmosphereActivityRecommendationsOutput(items: ${_this.items}, recIdStr: ${_this.recIdStr}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$UnspeccedGetAtmosphereActivityRecommendationsOutputCopyWithImpl<$Res>
 /// Create a copy of UnspeccedGetAtmosphereActivityRecommendationsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? items = null,Object? recIdStr = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UnspeccedGetAtmosphereActivityRecommendationsOutput(
 items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
 as List<Item>,recIdStr: null == recIdStr ? _self.recIdStr : recIdStr // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.items,_that.recIdStr,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _UnspeccedGetAtmosphereActivityRecommendationsOutput implements UnspeccedGetAtmosphereActivityRecommendationsOutput {
-  const _UnspeccedGetAtmosphereActivityRecommendationsOutput({@ItemConverter() required final  List<Item> items, required this.recIdStr, final  Map<String, dynamic>? $unknown}): _items = items,_$unknown = $unknown;
+  const _UnspeccedGetAtmosphereActivityRecommendationsOutput({@ItemConverter() required  List<Item> items, required this.recIdStr,  Map<String, dynamic>? $unknown}): _items = items,_$unknown = $unknown;
   factory _UnspeccedGetAtmosphereActivityRecommendationsOutput.fromJson(Map<String, dynamic> json) => _$UnspeccedGetAtmosphereActivityRecommendationsOutputFromJson(json);
 
  final  List<Item> _items;
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedGetAtmosphereActivityRecommendationsOutput&&const DeepCollectionEquality().equals(other._items, _items)&&(identical(other.recIdStr, recIdStr) || other.recIdStr == recIdStr)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedGetAtmosphereActivityRecommendationsOutput&&const DeepCollectionEquality().equals(other.items, _items)&&(identical(other.recIdStr, recIdStr) || other.recIdStr == recIdStr)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_items),recIdStr,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_items),recIdStr,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedGetAtmosphereActivityRecommendationsOutput(items: $items, recIdStr: $recIdStr, \$unknown: ${$unknown})';
+    return 'UnspeccedGetAtmosphereActivityRecommendationsOutput(items: $items, recIdStr: $recIdStr, \$unknown: ${$unknown})';
 }
 
 

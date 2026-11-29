@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_config_region_rules.dart';
@@ -9,6 +9,7 @@ part of 'union_config_region_rules.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UConfigRegionRules {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRules&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UConfigRegionRules;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRules&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UConfigRegionRules;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UConfigRegionRules(data: $data)';
+  final _this = this as UConfigRegionRules;
+  return 'UConfigRegionRules(data: ${_this.data})';
 }
 
 
@@ -226,16 +232,18 @@ $UConfigRegionRulesConfigRegionRuleDefaultCopyWith<UConfigRegionRulesConfigRegio
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesConfigRegionRuleDefault&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesConfigRegionRuleDefault&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConfigRegionRules.configRegionRuleDefault(data: $data)';
+    return 'UConfigRegionRules.configRegionRuleDefault(data: $data)';
 }
 
 
@@ -301,16 +309,18 @@ $UConfigRegionRulesConfigRegionRuleIfDeclaredOverAgeCopyWith<UConfigRegionRulesC
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesConfigRegionRuleIfDeclaredOverAge&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesConfigRegionRuleIfDeclaredOverAge&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConfigRegionRules.configRegionRuleIfDeclaredOverAge(data: $data)';
+    return 'UConfigRegionRules.configRegionRuleIfDeclaredOverAge(data: $data)';
 }
 
 
@@ -376,16 +386,18 @@ $UConfigRegionRulesConfigRegionRuleIfDeclaredUnderAgeCopyWith<UConfigRegionRules
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesConfigRegionRuleIfDeclaredUnderAge&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesConfigRegionRuleIfDeclaredUnderAge&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConfigRegionRules.configRegionRuleIfDeclaredUnderAge(data: $data)';
+    return 'UConfigRegionRules.configRegionRuleIfDeclaredUnderAge(data: $data)';
 }
 
 
@@ -451,16 +463,18 @@ $UConfigRegionRulesConfigRegionRuleIfAssuredOverAgeCopyWith<UConfigRegionRulesCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesConfigRegionRuleIfAssuredOverAge&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesConfigRegionRuleIfAssuredOverAge&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConfigRegionRules.configRegionRuleIfAssuredOverAge(data: $data)';
+    return 'UConfigRegionRules.configRegionRuleIfAssuredOverAge(data: $data)';
 }
 
 
@@ -526,16 +540,18 @@ $UConfigRegionRulesConfigRegionRuleIfAssuredUnderAgeCopyWith<UConfigRegionRulesC
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesConfigRegionRuleIfAssuredUnderAge&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesConfigRegionRuleIfAssuredUnderAge&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConfigRegionRules.configRegionRuleIfAssuredUnderAge(data: $data)';
+    return 'UConfigRegionRules.configRegionRuleIfAssuredUnderAge(data: $data)';
 }
 
 
@@ -601,16 +617,18 @@ $UConfigRegionRulesConfigRegionRuleIfAccountNewerThanCopyWith<UConfigRegionRules
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesConfigRegionRuleIfAccountNewerThan&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesConfigRegionRuleIfAccountNewerThan&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConfigRegionRules.configRegionRuleIfAccountNewerThan(data: $data)';
+    return 'UConfigRegionRules.configRegionRuleIfAccountNewerThan(data: $data)';
 }
 
 
@@ -676,16 +694,18 @@ $UConfigRegionRulesConfigRegionRuleIfAccountOlderThanCopyWith<UConfigRegionRules
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesConfigRegionRuleIfAccountOlderThan&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesConfigRegionRuleIfAccountOlderThan&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UConfigRegionRules.configRegionRuleIfAccountOlderThan(data: $data)';
+    return 'UConfigRegionRules.configRegionRuleIfAccountOlderThan(data: $data)';
 }
 
 
@@ -736,7 +756,7 @@ $ConfigRegionRuleIfAccountOlderThanCopyWith<$Res> get data {
 
 
 class UConfigRegionRulesUnknown extends UConfigRegionRules {
-  const UConfigRegionRulesUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UConfigRegionRulesUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -757,16 +777,18 @@ $UConfigRegionRulesUnknownCopyWith<UConfigRegionRulesUnknown> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UConfigRegionRulesUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UConfigRegionRules.unknown(data: $data)';
+    return 'UConfigRegionRules.unknown(data: $data)';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $SafelinkQueryEventsOutputCopyWith<SafelinkQueryEventsOutput> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SafelinkQueryEventsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.events, events)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SafelinkQueryEventsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SafelinkQueryEventsOutput&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.events, _this.events)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(events),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SafelinkQueryEventsOutput;
+  return Object.hash(runtimeType,_this.cursor,const DeepCollectionEquality().hash(_this.events),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SafelinkQueryEventsOutput(cursor: $cursor, events: $events, \$unknown: ${$unknown})';
+  final _this = this as SafelinkQueryEventsOutput;
+  return 'SafelinkQueryEventsOutput(cursor: ${_this.cursor}, events: ${_this.events}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$SafelinkQueryEventsOutputCopyWithImpl<$Res>
 /// Create a copy of SafelinkQueryEventsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? cursor = freezed,Object? events = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SafelinkQueryEventsOutput(
 cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,events: null == events ? _self.events : events // ignore: cast_nullable_to_non_nullable
 as List<Event>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.cursor,_that.events,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _SafelinkQueryEventsOutput implements SafelinkQueryEventsOutput {
-  const _SafelinkQueryEventsOutput({this.cursor, @EventConverter() required final  List<Event> events, final  Map<String, dynamic>? $unknown}): _events = events,_$unknown = $unknown;
+  const _SafelinkQueryEventsOutput({this.cursor, @EventConverter() required  List<Event> events,  Map<String, dynamic>? $unknown}): _events = events,_$unknown = $unknown;
   factory _SafelinkQueryEventsOutput.fromJson(Map<String, dynamic> json) => _$SafelinkQueryEventsOutputFromJson(json);
 
 /// Next cursor for pagination. Only present if there are more results.
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SafelinkQueryEventsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._events, _events)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SafelinkQueryEventsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.events, _events)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(_events),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(_events),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SafelinkQueryEventsOutput(cursor: $cursor, events: $events, \$unknown: ${$unknown})';
+    return 'SafelinkQueryEventsOutput(cursor: $cursor, events: $events, \$unknown: ${$unknown})';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'failed_event.dart';
@@ -9,6 +9,7 @@ part of 'failed_event.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $FailedEventCopyWith<FailedEvent> get copyWith => _$FailedEventCopyWithImpl<Fail
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is FailedEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.error, error) || other.error == error)&&(identical(other.errorName, errorName) || other.errorName == errorName)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as FailedEvent;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FailedEvent&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.error, _this.error) || other.error == _this.error)&&(identical(other.errorName, _this.errorName) || other.errorName == _this.errorName)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,error,errorName,subject,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as FailedEvent;
+  return Object.hash(runtimeType,_this.$type,_this.error,_this.errorName,_this.subject,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'FailedEvent(\$type: ${$type}, error: $error, errorName: $errorName, subject: $subject, \$unknown: ${$unknown})';
+  final _this = this as FailedEvent;
+  return 'FailedEvent(\$type: ${_this.$type}, error: ${_this.error}, errorName: ${_this.errorName}, subject: ${_this.subject}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$FailedEventCopyWithImpl<$Res>
 /// Create a copy of FailedEvent
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? error = null,Object? errorName = freezed,Object? subject = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(FailedEvent(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,error: null == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
 as String,errorName: freezed == errorName ? _self.errorName : errorName // ignore: cast_nullable_to_non_nullable
@@ -236,7 +242,7 @@ return $default(_that.$type,_that.error,_that.errorName,_that.subject,_that.$unk
 
 @JsonSerializable(includeIfNull: false)
 class _FailedEvent implements FailedEvent {
-  const _FailedEvent({this.$type = 'tools.ozone.moderation.emitEvents#failedEvent', required this.error, @FailedEventErrorNameConverter() this.errorName, @UFailedEventSubjectConverter() required this.subject, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _FailedEvent({this.$type = 'tools.ozone.moderation.emitEvents#failedEvent', required this.error, @FailedEventErrorNameConverter() this.errorName, @UFailedEventSubjectConverter() required this.subject,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _FailedEvent.fromJson(Map<String, dynamic> json) => _$FailedEventFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -268,16 +274,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FailedEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.error, error) || other.error == error)&&(identical(other.errorName, errorName) || other.errorName == errorName)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _FailedEvent&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.error, error) || other.error == error)&&(identical(other.errorName, errorName) || other.errorName == errorName)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,error,errorName,subject,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,error,errorName,subject,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'FailedEvent(\$type: ${$type}, error: $error, errorName: $errorName, subject: $subject, \$unknown: ${$unknown})';
+    return 'FailedEvent(\$type: ${$type}, error: $error, errorName: $errorName, subject: $subject, \$unknown: ${$unknown})';
 }
 
 

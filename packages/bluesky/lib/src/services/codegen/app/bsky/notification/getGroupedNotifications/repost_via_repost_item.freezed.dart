@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'repost_via_repost_item.dart';
@@ -9,6 +9,7 @@ part of 'repost_via_repost_item.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $RepostViaRepostItemCopyWith<RepostViaRepostItem> get copyWith => _$RepostViaRep
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepostViaRepostItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as RepostViaRepostItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepostViaRepostItem&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.actor, _this.actor) || other.actor == _this.actor)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,actor,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as RepostViaRepostItem;
+  return Object.hash(runtimeType,_this.$type,_this.actor,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'RepostViaRepostItem(\$type: ${$type}, actor: $actor, \$unknown: ${$unknown})';
+  final _this = this as RepostViaRepostItem;
+  return 'RepostViaRepostItem(\$type: ${_this.$type}, actor: ${_this.actor}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$RepostViaRepostItemCopyWithImpl<$Res>
 /// Create a copy of RepostViaRepostItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? actor = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(RepostViaRepostItem(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,actor: null == actor ? _self.actor : actor // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.$type,_that.actor,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _RepostViaRepostItem implements RepostViaRepostItem {
-  const _RepostViaRepostItem({this.$type = 'app.bsky.notification.getGroupedNotifications#repostViaRepostItem', required this.actor, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _RepostViaRepostItem({this.$type = 'app.bsky.notification.getGroupedNotifications#repostViaRepostItem', required this.actor,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _RepostViaRepostItem.fromJson(Map<String, dynamic> json) => _$RepostViaRepostItemFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -239,16 +245,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepostViaRepostItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepostViaRepostItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,actor,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,actor,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'RepostViaRepostItem(\$type: ${$type}, actor: $actor, \$unknown: ${$unknown})';
+    return 'RepostViaRepostItem(\$type: ${$type}, actor: $actor, \$unknown: ${$unknown})';
 }
 
 

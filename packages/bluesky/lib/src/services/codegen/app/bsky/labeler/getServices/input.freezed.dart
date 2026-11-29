@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LabelerGetServicesInputCopyWith<LabelerGetServicesInput> get copyWith => _$Labe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LabelerGetServicesInput&&const DeepCollectionEquality().equals(other.dids, dids)&&(identical(other.detailed, detailed) || other.detailed == detailed)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as LabelerGetServicesInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LabelerGetServicesInput&&const DeepCollectionEquality().equals(other.dids, _this.dids)&&(identical(other.detailed, _this.detailed) || other.detailed == _this.detailed)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(dids),detailed,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as LabelerGetServicesInput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.dids),_this.detailed,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'LabelerGetServicesInput(dids: $dids, detailed: $detailed, \$unknown: ${$unknown})';
+  final _this = this as LabelerGetServicesInput;
+  return 'LabelerGetServicesInput(dids: ${_this.dids}, detailed: ${_this.detailed}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LabelerGetServicesInputCopyWithImpl<$Res>
 /// Create a copy of LabelerGetServicesInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? dids = null,Object? detailed = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(LabelerGetServicesInput(
 dids: null == dids ? _self.dids : dids // ignore: cast_nullable_to_non_nullable
 as List<String>,detailed: null == detailed ? _self.detailed : detailed // ignore: cast_nullable_to_non_nullable
 as bool,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.dids,_that.detailed,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _LabelerGetServicesInput implements LabelerGetServicesInput {
-  const _LabelerGetServicesInput({required final  List<String> dids, this.detailed = false, final  Map<String, dynamic>? $unknown}): _dids = dids,_$unknown = $unknown;
+  const _LabelerGetServicesInput({required  List<String> dids, this.detailed = false,  Map<String, dynamic>? $unknown}): _dids = dids,_$unknown = $unknown;
   factory _LabelerGetServicesInput.fromJson(Map<String, dynamic> json) => _$LabelerGetServicesInputFromJson(json);
 
  final  List<String> _dids;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LabelerGetServicesInput&&const DeepCollectionEquality().equals(other._dids, _dids)&&(identical(other.detailed, detailed) || other.detailed == detailed)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LabelerGetServicesInput&&const DeepCollectionEquality().equals(other.dids, _dids)&&(identical(other.detailed, detailed) || other.detailed == detailed)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_dids),detailed,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_dids),detailed,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'LabelerGetServicesInput(dids: $dids, detailed: $detailed, \$unknown: ${$unknown})';
+    return 'LabelerGetServicesInput(dids: $dids, detailed: $detailed, \$unknown: ${$unknown})';
 }
 
 

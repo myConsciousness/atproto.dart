@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'verification_method.dart';
@@ -9,6 +9,7 @@ part of 'verification_method.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $VerificationMethodCopyWith<VerificationMethod> get copyWith => _$VerificationMe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerificationMethod&&(identical(other.id, id) || other.id == id)&&(identical(other.type, type) || other.type == type)&&(identical(other.controller, controller) || other.controller == controller)&&(identical(other.publicKeyMultibase, publicKeyMultibase) || other.publicKeyMultibase == publicKeyMultibase));
+  final _this = this as VerificationMethod;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is VerificationMethod&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.controller, _this.controller) || other.controller == _this.controller)&&(identical(other.publicKeyMultibase, _this.publicKeyMultibase) || other.publicKeyMultibase == _this.publicKeyMultibase));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,type,controller,publicKeyMultibase);
+int get hashCode {
+  final _this = this as VerificationMethod;
+  return Object.hash(runtimeType,_this.id,_this.type,_this.controller,_this.publicKeyMultibase);
+}
 
 @override
 String toString() {
-  return 'VerificationMethod(id: $id, type: $type, controller: $controller, publicKeyMultibase: $publicKeyMultibase)';
+  final _this = this as VerificationMethod;
+  return 'VerificationMethod(id: ${_this.id}, type: ${_this.type}, controller: ${_this.controller}, publicKeyMultibase: ${_this.publicKeyMultibase})';
 }
 
 
@@ -66,7 +72,7 @@ class _$VerificationMethodCopyWithImpl<$Res>
 /// Create a copy of VerificationMethod
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? type = null,Object? controller = null,Object? publicKeyMultibase = null,}) {
-  return _then(_self.copyWith(
+  return _then(VerificationMethod(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
 as String,controller: null == controller ? _self.controller : controller // ignore: cast_nullable_to_non_nullable
@@ -233,16 +239,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerificationMethod&&(identical(other.id, id) || other.id == id)&&(identical(other.type, type) || other.type == type)&&(identical(other.controller, controller) || other.controller == controller)&&(identical(other.publicKeyMultibase, publicKeyMultibase) || other.publicKeyMultibase == publicKeyMultibase));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _VerificationMethod&&(identical(other.id, id) || other.id == id)&&(identical(other.type, type) || other.type == type)&&(identical(other.controller, controller) || other.controller == controller)&&(identical(other.publicKeyMultibase, publicKeyMultibase) || other.publicKeyMultibase == publicKeyMultibase));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,type,controller,publicKeyMultibase);
+int get hashCode {
+    return Object.hash(runtimeType,id,type,controller,publicKeyMultibase);
+}
 
 @override
 String toString() {
-  return 'VerificationMethod(id: $id, type: $type, controller: $controller, publicKeyMultibase: $publicKeyMultibase)';
+    return 'VerificationMethod(id: $id, type: $type, controller: $controller, publicKeyMultibase: $publicKeyMultibase)';
 }
 
 

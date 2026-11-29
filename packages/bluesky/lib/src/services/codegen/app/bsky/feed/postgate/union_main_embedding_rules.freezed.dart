@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_main_embedding_rules.dart';
@@ -9,6 +9,7 @@ part of 'union_main_embedding_rules.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UFeedPostgateEmbeddingRules {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostgateEmbeddingRules&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UFeedPostgateEmbeddingRules;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostgateEmbeddingRules&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UFeedPostgateEmbeddingRules;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UFeedPostgateEmbeddingRules(data: $data)';
+  final _this = this as UFeedPostgateEmbeddingRules;
+  return 'UFeedPostgateEmbeddingRules(data: ${_this.data})';
 }
 
 
@@ -190,16 +196,18 @@ $UFeedPostgateEmbeddingRulesDisableRuleCopyWith<UFeedPostgateEmbeddingRulesDisab
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostgateEmbeddingRulesDisableRule&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostgateEmbeddingRulesDisableRule&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UFeedPostgateEmbeddingRules.disableRule(data: $data)';
+    return 'UFeedPostgateEmbeddingRules.disableRule(data: $data)';
 }
 
 
@@ -250,7 +258,7 @@ $DisableRuleCopyWith<$Res> get data {
 
 
 class UFeedPostgateEmbeddingRulesUnknown extends UFeedPostgateEmbeddingRules {
-  const UFeedPostgateEmbeddingRulesUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UFeedPostgateEmbeddingRulesUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -271,16 +279,18 @@ $UFeedPostgateEmbeddingRulesUnknownCopyWith<UFeedPostgateEmbeddingRulesUnknown> 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostgateEmbeddingRulesUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UFeedPostgateEmbeddingRulesUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UFeedPostgateEmbeddingRules.unknown(data: $data)';
+    return 'UFeedPostgateEmbeddingRules.unknown(data: $data)';
 }
 
 

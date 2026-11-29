@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'report_activity_view.dart';
@@ -9,6 +9,7 @@ part of 'report_activity_view.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -37,16 +38,21 @@ $ReportActivityViewCopyWith<ReportActivityView> get copyWith => _$ReportActivity
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportActivityView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.activity, activity) || other.activity == activity)&&(identical(other.internalNote, internalNote) || other.internalNote == internalNote)&&(identical(other.publicNote, publicNote) || other.publicNote == publicNote)&&const DeepCollectionEquality().equals(other.meta, meta)&&(identical(other.isAutomated, isAutomated) || other.isAutomated == isAutomated)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.moderator, moderator) || other.moderator == moderator)&&(identical(other.report, report) || other.report == report)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ReportActivityView;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportActivityView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.reportId, _this.reportId) || other.reportId == _this.reportId)&&(identical(other.activity, _this.activity) || other.activity == _this.activity)&&(identical(other.internalNote, _this.internalNote) || other.internalNote == _this.internalNote)&&(identical(other.publicNote, _this.publicNote) || other.publicNote == _this.publicNote)&&const DeepCollectionEquality().equals(other.meta, _this.meta)&&(identical(other.isAutomated, _this.isAutomated) || other.isAutomated == _this.isAutomated)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.moderator, _this.moderator) || other.moderator == _this.moderator)&&(identical(other.report, _this.report) || other.report == _this.report)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,reportId,activity,internalNote,publicNote,const DeepCollectionEquality().hash(meta),isAutomated,createdBy,moderator,report,createdAt,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ReportActivityView;
+  return Object.hash(runtimeType,_this.$type,_this.id,_this.reportId,_this.activity,_this.internalNote,_this.publicNote,const DeepCollectionEquality().hash(_this.meta),_this.isAutomated,_this.createdBy,_this.moderator,_this.report,_this.createdAt,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportActivityView(\$type: ${$type}, id: $id, reportId: $reportId, activity: $activity, internalNote: $internalNote, publicNote: $publicNote, meta: $meta, isAutomated: $isAutomated, createdBy: $createdBy, moderator: $moderator, report: $report, createdAt: $createdAt, \$unknown: ${$unknown})';
+  final _this = this as ReportActivityView;
+  return 'ReportActivityView(\$type: ${_this.$type}, id: ${_this.id}, reportId: ${_this.reportId}, activity: ${_this.activity}, internalNote: ${_this.internalNote}, publicNote: ${_this.publicNote}, meta: ${_this.meta}, isAutomated: ${_this.isAutomated}, createdBy: ${_this.createdBy}, moderator: ${_this.moderator}, report: ${_this.report}, createdAt: ${_this.createdAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -75,7 +81,7 @@ class _$ReportActivityViewCopyWithImpl<$Res>
 /// Create a copy of ReportActivityView
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = null,Object? reportId = null,Object? activity = null,Object? internalNote = freezed,Object? publicNote = freezed,Object? meta = freezed,Object? isAutomated = null,Object? createdBy = null,Object? moderator = freezed,Object? report = freezed,Object? createdAt = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ReportActivityView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as int,reportId: null == reportId ? _self.reportId : reportId // ignore: cast_nullable_to_non_nullable
@@ -263,7 +269,7 @@ return $default(_that.$type,_that.id,_that.reportId,_that.activity,_that.interna
 
 @JsonSerializable(includeIfNull: false)
 class _ReportActivityView implements ReportActivityView {
-  const _ReportActivityView({this.$type = 'tools.ozone.report.defs#reportActivityView', required this.id, required this.reportId, @UReportActivityViewActivityConverter() required this.activity, this.internalNote, this.publicNote, final  Map<String, dynamic>? meta, required this.isAutomated, required this.createdBy, @MemberConverter() this.moderator, @ReportViewConverter() this.report, @JsonKey(toJson: iso8601) required this.createdAt, final  Map<String, dynamic>? $unknown}): _meta = meta,_$unknown = $unknown;
+  const _ReportActivityView({this.$type = 'tools.ozone.report.defs#reportActivityView', required this.id, required this.reportId, @UReportActivityViewActivityConverter() required this.activity, this.internalNote, this.publicNote,  Map<String, dynamic>? meta, required this.isAutomated, required this.createdBy, @MemberConverter() this.moderator, @ReportViewConverter() this.report, @JsonKey(toJson: iso8601) required this.createdAt,  Map<String, dynamic>? $unknown}): _meta = meta,_$unknown = $unknown;
   factory _ReportActivityView.fromJson(Map<String, dynamic> json) => _$ReportActivityViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -318,16 +324,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportActivityView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.activity, activity) || other.activity == activity)&&(identical(other.internalNote, internalNote) || other.internalNote == internalNote)&&(identical(other.publicNote, publicNote) || other.publicNote == publicNote)&&const DeepCollectionEquality().equals(other._meta, _meta)&&(identical(other.isAutomated, isAutomated) || other.isAutomated == isAutomated)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.moderator, moderator) || other.moderator == moderator)&&(identical(other.report, report) || other.report == report)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportActivityView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.reportId, reportId) || other.reportId == reportId)&&(identical(other.activity, activity) || other.activity == activity)&&(identical(other.internalNote, internalNote) || other.internalNote == internalNote)&&(identical(other.publicNote, publicNote) || other.publicNote == publicNote)&&const DeepCollectionEquality().equals(other.meta, _meta)&&(identical(other.isAutomated, isAutomated) || other.isAutomated == isAutomated)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.moderator, moderator) || other.moderator == moderator)&&(identical(other.report, report) || other.report == report)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,id,reportId,activity,internalNote,publicNote,const DeepCollectionEquality().hash(_meta),isAutomated,createdBy,moderator,report,createdAt,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,id,reportId,activity,internalNote,publicNote,const DeepCollectionEquality().hash(_meta),isAutomated,createdBy,moderator,report,createdAt,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ReportActivityView(\$type: ${$type}, id: $id, reportId: $reportId, activity: $activity, internalNote: $internalNote, publicNote: $publicNote, meta: $meta, isAutomated: $isAutomated, createdBy: $createdBy, moderator: $moderator, report: $report, createdAt: $createdAt, \$unknown: ${$unknown})';
+    return 'ReportActivityView(\$type: ${$type}, id: $id, reportId: $reportId, activity: $activity, internalNote: $internalNote, publicNote: $publicNote, meta: $meta, isAutomated: $isAutomated, createdBy: $createdBy, moderator: $moderator, report: $report, createdAt: $createdAt, \$unknown: ${$unknown})';
 }
 
 

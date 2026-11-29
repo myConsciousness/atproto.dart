@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'repo_op.dart';
@@ -9,6 +9,7 @@ part of 'repo_op.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $RepoOpCopyWith<RepoOp> get copyWith => _$RepoOpCopyWithImpl<RepoOp>(this as Rep
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepoOp&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.action, action) || other.action == action)&&(identical(other.path, path) || other.path == path)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.prev, prev) || other.prev == prev)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as RepoOp;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepoOp&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.action, _this.action) || other.action == _this.action)&&(identical(other.path, _this.path) || other.path == _this.path)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.prev, _this.prev) || other.prev == _this.prev)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,action,path,cid,prev,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as RepoOp;
+  return Object.hash(runtimeType,_this.$type,_this.action,_this.path,_this.cid,_this.prev,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'RepoOp(\$type: ${$type}, action: $action, path: $path, cid: $cid, prev: $prev, \$unknown: ${$unknown})';
+  final _this = this as RepoOp;
+  return 'RepoOp(\$type: ${_this.$type}, action: ${_this.action}, path: ${_this.path}, cid: ${_this.cid}, prev: ${_this.prev}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$RepoOpCopyWithImpl<$Res>
 /// Create a copy of RepoOp
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? action = null,Object? path = null,Object? cid = freezed,Object? prev = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(RepoOp(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,action: null == action ? _self.action : action // ignore: cast_nullable_to_non_nullable
 as RepoOpAction,path: null == path ? _self.path : path // ignore: cast_nullable_to_non_nullable
@@ -225,7 +231,7 @@ return $default(_that.$type,_that.action,_that.path,_that.cid,_that.prev,_that.$
 
 @JsonSerializable(includeIfNull: false)
 class _RepoOp implements RepoOp {
-  const _RepoOp({this.$type = 'com.atproto.sync.subscribeRepos#repoOp', @RepoOpActionConverter() required this.action, required this.path, @JsonKey(includeIfNull: true) required this.cid, this.prev, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _RepoOp({this.$type = 'com.atproto.sync.subscribeRepos#repoOp', @RepoOpActionConverter() required this.action, required this.path, @JsonKey(includeIfNull: true) required this.cid, this.prev,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _RepoOp.fromJson(Map<String, dynamic> json) => _$RepoOpFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -258,16 +264,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepoOp&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.action, action) || other.action == action)&&(identical(other.path, path) || other.path == path)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.prev, prev) || other.prev == prev)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepoOp&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.action, action) || other.action == action)&&(identical(other.path, path) || other.path == path)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.prev, prev) || other.prev == prev)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,action,path,cid,prev,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,action,path,cid,prev,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'RepoOp(\$type: ${$type}, action: $action, path: $path, cid: $cid, prev: $prev, \$unknown: ${$unknown})';
+    return 'RepoOp(\$type: ${$type}, action: $action, path: $path, cid: $cid, prev: $prev, \$unknown: ${$unknown})';
 }
 
 

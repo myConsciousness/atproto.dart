@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_user_type.dart';
@@ -9,6 +9,7 @@ part of 'lex_user_type.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$LexUserType {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexUserType&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as LexUserType;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexUserType&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as LexUserType;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'LexUserType(data: $data)';
+  final _this = this as LexUserType;
+  return 'LexUserType(data: ${_this.data})';
 }
 
 
@@ -262,16 +268,18 @@ $ULexUserTypeRecordCopyWith<ULexUserTypeRecord> get copyWith => _$ULexUserTypeRe
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeRecord&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeRecord&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexUserType.record(data: $data)';
+    return 'LexUserType.record(data: $data)';
 }
 
 
@@ -337,16 +345,18 @@ $ULexUserTypeXrpcQueryCopyWith<ULexUserTypeXrpcQuery> get copyWith => _$ULexUser
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeXrpcQuery&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeXrpcQuery&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexUserType.xrpcQuery(data: $data)';
+    return 'LexUserType.xrpcQuery(data: $data)';
 }
 
 
@@ -412,16 +422,18 @@ $ULexUserTypeXrpcProcedureCopyWith<ULexUserTypeXrpcProcedure> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeXrpcProcedure&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeXrpcProcedure&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexUserType.xrpcProcedure(data: $data)';
+    return 'LexUserType.xrpcProcedure(data: $data)';
 }
 
 
@@ -487,16 +499,18 @@ $ULexUserTypeXrpcSubscriptionCopyWith<ULexUserTypeXrpcSubscription> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeXrpcSubscription&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeXrpcSubscription&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexUserType.xrpcSubscription(data: $data)';
+    return 'LexUserType.xrpcSubscription(data: $data)';
 }
 
 
@@ -562,16 +576,18 @@ $ULexUserTypeBlobCopyWith<ULexUserTypeBlob> get copyWith => _$ULexUserTypeBlobCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeBlob&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeBlob&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexUserType.blob(data: $data)';
+    return 'LexUserType.blob(data: $data)';
 }
 
 
@@ -637,16 +653,18 @@ $ULexUserTypeArrayCopyWith<ULexUserTypeArray> get copyWith => _$ULexUserTypeArra
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeArray&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeArray&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexUserType.array(data: $data)';
+    return 'LexUserType.array(data: $data)';
 }
 
 
@@ -712,16 +730,18 @@ $ULexUserTypeTokenCopyWith<ULexUserTypeToken> get copyWith => _$ULexUserTypeToke
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeToken&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeToken&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexUserType.token(data: $data)';
+    return 'LexUserType.token(data: $data)';
 }
 
 
@@ -787,16 +807,18 @@ $ULexUserTypeObjectCopyWith<ULexUserTypeObject> get copyWith => _$ULexUserTypeOb
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeObject&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeObject&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexUserType.object(data: $data)';
+    return 'LexUserType.object(data: $data)';
 }
 
 
@@ -862,16 +884,18 @@ $ULexUserTypeBooleanCopyWith<ULexUserTypeBoolean> get copyWith => _$ULexUserType
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeBoolean&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeBoolean&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexUserType.boolean(data: $data)';
+    return 'LexUserType.boolean(data: $data)';
 }
 
 
@@ -937,16 +961,18 @@ $ULexUserTypeIntegerCopyWith<ULexUserTypeInteger> get copyWith => _$ULexUserType
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeInteger&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeInteger&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexUserType.integer(data: $data)';
+    return 'LexUserType.integer(data: $data)';
 }
 
 
@@ -1012,16 +1038,18 @@ $ULexUserTypeStringCopyWith<ULexUserTypeString> get copyWith => _$ULexUserTypeSt
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeString&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeString&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexUserType.string(data: $data)';
+    return 'LexUserType.string(data: $data)';
 }
 
 
@@ -1087,16 +1115,18 @@ $ULexUserTypeBytesCopyWith<ULexUserTypeBytes> get copyWith => _$ULexUserTypeByte
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeBytes&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeBytes&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexUserType.bytes(data: $data)';
+    return 'LexUserType.bytes(data: $data)';
 }
 
 
@@ -1162,16 +1192,18 @@ $ULexUserTypeCidLinkCopyWith<ULexUserTypeCidLink> get copyWith => _$ULexUserType
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeCidLink&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeCidLink&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexUserType.cidLink(data: $data)';
+    return 'LexUserType.cidLink(data: $data)';
 }
 
 
@@ -1237,16 +1269,18 @@ $ULexUserTypeUnknownCopyWith<ULexUserTypeUnknown> get copyWith => _$ULexUserType
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeUnknown&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeUnknown&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexUserType.unknown(data: $data)';
+    return 'LexUserType.unknown(data: $data)';
 }
 
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -32,16 +33,21 @@ $SafelinkAddRuleInputCopyWith<SafelinkAddRuleInput> get copyWith => _$SafelinkAd
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SafelinkAddRuleInput&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.action, action) || other.action == action)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.source, source) || other.source == source)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as SafelinkAddRuleInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SafelinkAddRuleInput&&(identical(other.url, _this.url) || other.url == _this.url)&&(identical(other.pattern, _this.pattern) || other.pattern == _this.pattern)&&(identical(other.action, _this.action) || other.action == _this.action)&&(identical(other.reason, _this.reason) || other.reason == _this.reason)&&(identical(other.source, _this.source) || other.source == _this.source)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,url,pattern,action,reason,source,comment,createdBy,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as SafelinkAddRuleInput;
+  return Object.hash(runtimeType,_this.url,_this.pattern,_this.action,_this.reason,_this.source,_this.comment,_this.createdBy,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'SafelinkAddRuleInput(url: $url, pattern: $pattern, action: $action, reason: $reason, source: $source, comment: $comment, createdBy: $createdBy, \$unknown: ${$unknown})';
+  final _this = this as SafelinkAddRuleInput;
+  return 'SafelinkAddRuleInput(url: ${_this.url}, pattern: ${_this.pattern}, action: ${_this.action}, reason: ${_this.reason}, source: ${_this.source}, comment: ${_this.comment}, createdBy: ${_this.createdBy}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -70,7 +76,7 @@ class _$SafelinkAddRuleInputCopyWithImpl<$Res>
 /// Create a copy of SafelinkAddRuleInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? url = null,Object? pattern = null,Object? action = null,Object? reason = null,Object? source = null,Object? comment = freezed,Object? createdBy = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(SafelinkAddRuleInput(
 url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
 as String,pattern: null == pattern ? _self.pattern : pattern // ignore: cast_nullable_to_non_nullable
 as PatternType,action: null == action ? _self.action : action // ignore: cast_nullable_to_non_nullable
@@ -247,7 +253,7 @@ return $default(_that.url,_that.pattern,_that.action,_that.reason,_that.source,_
 
 @JsonSerializable(includeIfNull: false)
 class _SafelinkAddRuleInput implements SafelinkAddRuleInput {
-  const _SafelinkAddRuleInput({required this.url, @PatternTypeConverter() required this.pattern, @ActionTypeConverter() required this.action, @ReasonTypeConverter() required this.reason, this.source = 'ozone/default', this.comment, this.createdBy, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SafelinkAddRuleInput({required this.url, @PatternTypeConverter() required this.pattern, @ActionTypeConverter() required this.action, @ReasonTypeConverter() required this.reason, this.source = 'ozone/default', this.comment, this.createdBy,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SafelinkAddRuleInput.fromJson(Map<String, dynamic> json) => _$SafelinkAddRuleInputFromJson(json);
 
 /// The URL or domain to apply the rule to
@@ -284,16 +290,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SafelinkAddRuleInput&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.action, action) || other.action == action)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.source, source) || other.source == source)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SafelinkAddRuleInput&&(identical(other.url, url) || other.url == url)&&(identical(other.pattern, pattern) || other.pattern == pattern)&&(identical(other.action, action) || other.action == action)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.source, source) || other.source == source)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,url,pattern,action,reason,source,comment,createdBy,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,url,pattern,action,reason,source,comment,createdBy,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'SafelinkAddRuleInput(url: $url, pattern: $pattern, action: $action, reason: $reason, source: $source, comment: $comment, createdBy: $createdBy, \$unknown: ${$unknown})';
+    return 'SafelinkAddRuleInput(url: $url, pattern: $pattern, action: $action, reason: $reason, source: $source, comment: $comment, createdBy: $createdBy, \$unknown: ${$unknown})';
 }
 
 

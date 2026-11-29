@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $CommunicationListTemplatesOutputCopyWith<CommunicationListTemplatesOutput> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CommunicationListTemplatesOutput&&const DeepCollectionEquality().equals(other.communicationTemplates, communicationTemplates)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as CommunicationListTemplatesOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CommunicationListTemplatesOutput&&const DeepCollectionEquality().equals(other.communicationTemplates, _this.communicationTemplates)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(communicationTemplates),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as CommunicationListTemplatesOutput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.communicationTemplates),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'CommunicationListTemplatesOutput(communicationTemplates: $communicationTemplates, \$unknown: ${$unknown})';
+  final _this = this as CommunicationListTemplatesOutput;
+  return 'CommunicationListTemplatesOutput(communicationTemplates: ${_this.communicationTemplates}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$CommunicationListTemplatesOutputCopyWithImpl<$Res>
 /// Create a copy of CommunicationListTemplatesOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? communicationTemplates = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(CommunicationListTemplatesOutput(
 communicationTemplates: null == communicationTemplates ? _self.communicationTemplates : communicationTemplates // ignore: cast_nullable_to_non_nullable
 as List<TemplateView>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -210,7 +216,7 @@ return $default(_that.communicationTemplates,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _CommunicationListTemplatesOutput implements CommunicationListTemplatesOutput {
-  const _CommunicationListTemplatesOutput({@TemplateViewConverter() required final  List<TemplateView> communicationTemplates, final  Map<String, dynamic>? $unknown}): _communicationTemplates = communicationTemplates,_$unknown = $unknown;
+  const _CommunicationListTemplatesOutput({@TemplateViewConverter() required  List<TemplateView> communicationTemplates,  Map<String, dynamic>? $unknown}): _communicationTemplates = communicationTemplates,_$unknown = $unknown;
   factory _CommunicationListTemplatesOutput.fromJson(Map<String, dynamic> json) => _$CommunicationListTemplatesOutputFromJson(json);
 
  final  List<TemplateView> _communicationTemplates;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CommunicationListTemplatesOutput&&const DeepCollectionEquality().equals(other._communicationTemplates, _communicationTemplates)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CommunicationListTemplatesOutput&&const DeepCollectionEquality().equals(other.communicationTemplates, _communicationTemplates)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_communicationTemplates),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_communicationTemplates),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'CommunicationListTemplatesOutput(communicationTemplates: $communicationTemplates, \$unknown: ${$unknown})';
+    return 'CommunicationListTemplatesOutput(communicationTemplates: $communicationTemplates, \$unknown: ${$unknown})';
 }
 
 

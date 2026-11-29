@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'grant_error.dart';
@@ -9,6 +9,7 @@ part of 'grant_error.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $GrantErrorCopyWith<GrantError> get copyWith => _$GrantErrorCopyWithImpl<GrantEr
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GrantError&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.error, error) || other.error == error)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GrantError;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GrantError&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.error, _this.error) || other.error == _this.error)&&(identical(other.subject, _this.subject) || other.subject == _this.subject)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,error,subject,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GrantError;
+  return Object.hash(runtimeType,_this.$type,_this.error,_this.subject,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GrantError(\$type: ${$type}, error: $error, subject: $subject, \$unknown: ${$unknown})';
+  final _this = this as GrantError;
+  return 'GrantError(\$type: ${_this.$type}, error: ${_this.error}, subject: ${_this.subject}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$GrantErrorCopyWithImpl<$Res>
 /// Create a copy of GrantError
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? error = null,Object? subject = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GrantError(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,error: null == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
 as String,subject: null == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
@@ -214,7 +220,7 @@ return $default(_that.$type,_that.error,_that.subject,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _GrantError implements GrantError {
-  const _GrantError({this.$type = 'tools.ozone.verification.grantVerifications#grantError', required this.error, required this.subject, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _GrantError({this.$type = 'tools.ozone.verification.grantVerifications#grantError', required this.error, required this.subject,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _GrantError.fromJson(Map<String, dynamic> json) => _$GrantErrorFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GrantError&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.error, error) || other.error == error)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GrantError&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.error, error) || other.error == error)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,error,subject,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,error,subject,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GrantError(\$type: ${$type}, error: $error, subject: $subject, \$unknown: ${$unknown})';
+    return 'GrantError(\$type: ${$type}, error: $error, subject: $subject, \$unknown: ${$unknown})';
 }
 
 

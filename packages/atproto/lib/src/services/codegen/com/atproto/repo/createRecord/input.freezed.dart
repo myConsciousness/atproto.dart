@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -33,16 +34,21 @@ $RepoCreateRecordInputCopyWith<RepoCreateRecordInput> get copyWith => _$RepoCrea
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepoCreateRecordInput&&(identical(other.repo, repo) || other.repo == repo)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.rkey, rkey) || other.rkey == rkey)&&(identical(other.validate, validate) || other.validate == validate)&&const DeepCollectionEquality().equals(other.record, record)&&(identical(other.swapCommit, swapCommit) || other.swapCommit == swapCommit)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as RepoCreateRecordInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepoCreateRecordInput&&(identical(other.repo, _this.repo) || other.repo == _this.repo)&&(identical(other.collection, _this.collection) || other.collection == _this.collection)&&(identical(other.rkey, _this.rkey) || other.rkey == _this.rkey)&&(identical(other.validate, _this.validate) || other.validate == _this.validate)&&const DeepCollectionEquality().equals(other.record, _this.record)&&(identical(other.swapCommit, _this.swapCommit) || other.swapCommit == _this.swapCommit)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,repo,collection,rkey,validate,const DeepCollectionEquality().hash(record),swapCommit,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as RepoCreateRecordInput;
+  return Object.hash(runtimeType,_this.repo,_this.collection,_this.rkey,_this.validate,const DeepCollectionEquality().hash(_this.record),_this.swapCommit,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'RepoCreateRecordInput(repo: $repo, collection: $collection, rkey: $rkey, validate: $validate, record: $record, swapCommit: $swapCommit, \$unknown: ${$unknown})';
+  final _this = this as RepoCreateRecordInput;
+  return 'RepoCreateRecordInput(repo: ${_this.repo}, collection: ${_this.collection}, rkey: ${_this.rkey}, validate: ${_this.validate}, record: ${_this.record}, swapCommit: ${_this.swapCommit}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -71,7 +77,7 @@ class _$RepoCreateRecordInputCopyWithImpl<$Res>
 /// Create a copy of RepoCreateRecordInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? repo = null,Object? collection = null,Object? rkey = freezed,Object? validate = freezed,Object? record = null,Object? swapCommit = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(RepoCreateRecordInput(
 repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,collection: null == collection ? _self.collection : collection // ignore: cast_nullable_to_non_nullable
 as String,rkey: freezed == rkey ? _self.rkey : rkey // ignore: cast_nullable_to_non_nullable
@@ -220,7 +226,7 @@ return $default(_that.repo,_that.collection,_that.rkey,_that.validate,_that.reco
 
 @JsonSerializable(includeIfNull: false)
 class _RepoCreateRecordInput implements RepoCreateRecordInput {
-  const _RepoCreateRecordInput({required this.repo, required this.collection, this.rkey, this.validate, required final  Map<String, dynamic> record, this.swapCommit, final  Map<String, dynamic>? $unknown}): _record = record,_$unknown = $unknown;
+  const _RepoCreateRecordInput({required this.repo, required this.collection, this.rkey, this.validate, required  Map<String, dynamic> record, this.swapCommit,  Map<String, dynamic>? $unknown}): _record = record,_$unknown = $unknown;
   factory _RepoCreateRecordInput.fromJson(Map<String, dynamic> json) => _$RepoCreateRecordInputFromJson(json);
 
 /// The handle or DID of the repo (aka, current account).
@@ -263,16 +269,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepoCreateRecordInput&&(identical(other.repo, repo) || other.repo == repo)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.rkey, rkey) || other.rkey == rkey)&&(identical(other.validate, validate) || other.validate == validate)&&const DeepCollectionEquality().equals(other._record, _record)&&(identical(other.swapCommit, swapCommit) || other.swapCommit == swapCommit)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepoCreateRecordInput&&(identical(other.repo, repo) || other.repo == repo)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.rkey, rkey) || other.rkey == rkey)&&(identical(other.validate, validate) || other.validate == validate)&&const DeepCollectionEquality().equals(other.record, _record)&&(identical(other.swapCommit, swapCommit) || other.swapCommit == swapCommit)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,repo,collection,rkey,validate,const DeepCollectionEquality().hash(_record),swapCommit,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,repo,collection,rkey,validate,const DeepCollectionEquality().hash(_record),swapCommit,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'RepoCreateRecordInput(repo: $repo, collection: $collection, rkey: $rkey, validate: $validate, record: $record, swapCommit: $swapCommit, \$unknown: ${$unknown})';
+    return 'RepoCreateRecordInput(repo: $repo, collection: $collection, rkey: $rkey, validate: $validate, record: $record, swapCommit: $swapCommit, \$unknown: ${$unknown})';
 }
 
 

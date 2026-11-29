@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $GraphGetRelationshipsInputCopyWith<GraphGetRelationshipsInput> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetRelationshipsInput&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other.others, others)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GraphGetRelationshipsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GraphGetRelationshipsInput&&(identical(other.actor, _this.actor) || other.actor == _this.actor)&&const DeepCollectionEquality().equals(other.others, _this.others)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,actor,const DeepCollectionEquality().hash(others),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GraphGetRelationshipsInput;
+  return Object.hash(runtimeType,_this.actor,const DeepCollectionEquality().hash(_this.others),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphGetRelationshipsInput(actor: $actor, others: $others, \$unknown: ${$unknown})';
+  final _this = this as GraphGetRelationshipsInput;
+  return 'GraphGetRelationshipsInput(actor: ${_this.actor}, others: ${_this.others}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$GraphGetRelationshipsInputCopyWithImpl<$Res>
 /// Create a copy of GraphGetRelationshipsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? actor = null,Object? others = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GraphGetRelationshipsInput(
 actor: null == actor ? _self.actor : actor // ignore: cast_nullable_to_non_nullable
 as String,others: freezed == others ? _self.others : others // ignore: cast_nullable_to_non_nullable
 as List<String>?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.actor,_that.others,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _GraphGetRelationshipsInput implements GraphGetRelationshipsInput {
-  const _GraphGetRelationshipsInput({required this.actor, final  List<String>? others, final  Map<String, dynamic>? $unknown}): _others = others,_$unknown = $unknown;
+  const _GraphGetRelationshipsInput({required this.actor,  List<String>? others,  Map<String, dynamic>? $unknown}): _others = others,_$unknown = $unknown;
   factory _GraphGetRelationshipsInput.fromJson(Map<String, dynamic> json) => _$GraphGetRelationshipsInputFromJson(json);
 
 /// Primary account requesting relationships for.
@@ -249,16 +255,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphGetRelationshipsInput&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other._others, _others)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GraphGetRelationshipsInput&&(identical(other.actor, actor) || other.actor == actor)&&const DeepCollectionEquality().equals(other.others, _others)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,actor,const DeepCollectionEquality().hash(_others),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,actor,const DeepCollectionEquality().hash(_others),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GraphGetRelationshipsInput(actor: $actor, others: $others, \$unknown: ${$unknown})';
+    return 'GraphGetRelationshipsInput(actor: $actor, others: $others, \$unknown: ${$unknown})';
 }
 
 

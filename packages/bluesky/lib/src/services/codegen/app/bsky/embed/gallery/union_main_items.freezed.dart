@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_main_items.dart';
@@ -9,6 +9,7 @@ part of 'union_main_items.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UEmbedGalleryItems {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedGalleryItems&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UEmbedGalleryItems;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedGalleryItems&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UEmbedGalleryItems;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UEmbedGalleryItems(data: $data)';
+  final _this = this as UEmbedGalleryItems;
+  return 'UEmbedGalleryItems(data: ${_this.data})';
 }
 
 
@@ -190,16 +196,18 @@ $UEmbedGalleryItemsEmbedGalleryImageCopyWith<UEmbedGalleryItemsEmbedGalleryImage
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedGalleryItemsEmbedGalleryImage&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedGalleryItemsEmbedGalleryImage&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UEmbedGalleryItems.embedGalleryImage(data: $data)';
+    return 'UEmbedGalleryItems.embedGalleryImage(data: $data)';
 }
 
 
@@ -250,7 +258,7 @@ $EmbedGalleryImageCopyWith<$Res> get data {
 
 
 class UEmbedGalleryItemsUnknown extends UEmbedGalleryItems {
-  const UEmbedGalleryItemsUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UEmbedGalleryItemsUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -271,16 +279,18 @@ $UEmbedGalleryItemsUnknownCopyWith<UEmbedGalleryItemsUnknown> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedGalleryItemsUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UEmbedGalleryItemsUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UEmbedGalleryItems.unknown(data: $data)';
+    return 'UEmbedGalleryItems.unknown(data: $data)';
 }
 
 

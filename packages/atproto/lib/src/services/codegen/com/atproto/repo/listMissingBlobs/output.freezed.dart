@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $RepoListMissingBlobsOutputCopyWith<RepoListMissingBlobsOutput> get copyWith => 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepoListMissingBlobsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.blobs, blobs)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as RepoListMissingBlobsOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepoListMissingBlobsOutput&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.blobs, _this.blobs)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(blobs),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as RepoListMissingBlobsOutput;
+  return Object.hash(runtimeType,_this.cursor,const DeepCollectionEquality().hash(_this.blobs),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'RepoListMissingBlobsOutput(cursor: $cursor, blobs: $blobs, \$unknown: ${$unknown})';
+  final _this = this as RepoListMissingBlobsOutput;
+  return 'RepoListMissingBlobsOutput(cursor: ${_this.cursor}, blobs: ${_this.blobs}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$RepoListMissingBlobsOutputCopyWithImpl<$Res>
 /// Create a copy of RepoListMissingBlobsOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? cursor = freezed,Object? blobs = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(RepoListMissingBlobsOutput(
 cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,blobs: null == blobs ? _self.blobs : blobs // ignore: cast_nullable_to_non_nullable
 as List<RecordBlob>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.cursor,_that.blobs,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _RepoListMissingBlobsOutput implements RepoListMissingBlobsOutput {
-  const _RepoListMissingBlobsOutput({this.cursor, @RecordBlobConverter() required final  List<RecordBlob> blobs, final  Map<String, dynamic>? $unknown}): _blobs = blobs,_$unknown = $unknown;
+  const _RepoListMissingBlobsOutput({this.cursor, @RecordBlobConverter() required  List<RecordBlob> blobs,  Map<String, dynamic>? $unknown}): _blobs = blobs,_$unknown = $unknown;
   factory _RepoListMissingBlobsOutput.fromJson(Map<String, dynamic> json) => _$RepoListMissingBlobsOutputFromJson(json);
 
 @override final  String? cursor;
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepoListMissingBlobsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._blobs, _blobs)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepoListMissingBlobsOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.blobs, _blobs)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(_blobs),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(_blobs),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'RepoListMissingBlobsOutput(cursor: $cursor, blobs: $blobs, \$unknown: ${$unknown})';
+    return 'RepoListMissingBlobsOutput(cursor: $cursor, blobs: $blobs, \$unknown: ${$unknown})';
 }
 
 

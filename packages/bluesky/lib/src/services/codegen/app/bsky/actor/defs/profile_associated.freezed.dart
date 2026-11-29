@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'profile_associated.dart';
@@ -9,6 +9,7 @@ part of 'profile_associated.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ProfileAssociatedCopyWith<ProfileAssociated> get copyWith => _$ProfileAssociate
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProfileAssociated&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.lists, lists) || other.lists == lists)&&(identical(other.feedgens, feedgens) || other.feedgens == feedgens)&&(identical(other.starterPacks, starterPacks) || other.starterPacks == starterPacks)&&(identical(other.labeler, labeler) || other.labeler == labeler)&&(identical(other.chat, chat) || other.chat == chat)&&(identical(other.activitySubscription, activitySubscription) || other.activitySubscription == activitySubscription)&&(identical(other.germ, germ) || other.germ == germ)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ProfileAssociated;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProfileAssociated&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.lists, _this.lists) || other.lists == _this.lists)&&(identical(other.feedgens, _this.feedgens) || other.feedgens == _this.feedgens)&&(identical(other.starterPacks, _this.starterPacks) || other.starterPacks == _this.starterPacks)&&(identical(other.labeler, _this.labeler) || other.labeler == _this.labeler)&&(identical(other.chat, _this.chat) || other.chat == _this.chat)&&(identical(other.activitySubscription, _this.activitySubscription) || other.activitySubscription == _this.activitySubscription)&&(identical(other.germ, _this.germ) || other.germ == _this.germ)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,lists,feedgens,starterPacks,labeler,chat,activitySubscription,germ,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ProfileAssociated;
+  return Object.hash(runtimeType,_this.$type,_this.lists,_this.feedgens,_this.starterPacks,_this.labeler,_this.chat,_this.activitySubscription,_this.germ,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ProfileAssociated(\$type: ${$type}, lists: $lists, feedgens: $feedgens, starterPacks: $starterPacks, labeler: $labeler, chat: $chat, activitySubscription: $activitySubscription, germ: $germ, \$unknown: ${$unknown})';
+  final _this = this as ProfileAssociated;
+  return 'ProfileAssociated(\$type: ${_this.$type}, lists: ${_this.lists}, feedgens: ${_this.feedgens}, starterPacks: ${_this.starterPacks}, labeler: ${_this.labeler}, chat: ${_this.chat}, activitySubscription: ${_this.activitySubscription}, germ: ${_this.germ}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ProfileAssociatedCopyWithImpl<$Res>
 /// Create a copy of ProfileAssociated
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? lists = freezed,Object? feedgens = freezed,Object? starterPacks = freezed,Object? labeler = freezed,Object? chat = freezed,Object? activitySubscription = freezed,Object? germ = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ProfileAssociated(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,lists: freezed == lists ? _self.lists : lists // ignore: cast_nullable_to_non_nullable
 as int?,feedgens: freezed == feedgens ? _self.feedgens : feedgens // ignore: cast_nullable_to_non_nullable
@@ -253,7 +259,7 @@ return $default(_that.$type,_that.lists,_that.feedgens,_that.starterPacks,_that.
 
 @JsonSerializable(includeIfNull: false)
 class _ProfileAssociated implements ProfileAssociated {
-  const _ProfileAssociated({this.$type = 'app.bsky.actor.defs#profileAssociated', this.lists, this.feedgens, this.starterPacks, this.labeler, @ProfileAssociatedChatConverter() this.chat, @ProfileAssociatedActivitySubscriptionConverter() this.activitySubscription, @ProfileAssociatedGermConverter() this.germ, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ProfileAssociated({this.$type = 'app.bsky.actor.defs#profileAssociated', this.lists, this.feedgens, this.starterPacks, this.labeler, @ProfileAssociatedChatConverter() this.chat, @ProfileAssociatedActivitySubscriptionConverter() this.activitySubscription, @ProfileAssociatedGermConverter() this.germ,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ProfileAssociated.fromJson(Map<String, dynamic> json) => _$ProfileAssociatedFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -287,16 +293,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProfileAssociated&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.lists, lists) || other.lists == lists)&&(identical(other.feedgens, feedgens) || other.feedgens == feedgens)&&(identical(other.starterPacks, starterPacks) || other.starterPacks == starterPacks)&&(identical(other.labeler, labeler) || other.labeler == labeler)&&(identical(other.chat, chat) || other.chat == chat)&&(identical(other.activitySubscription, activitySubscription) || other.activitySubscription == activitySubscription)&&(identical(other.germ, germ) || other.germ == germ)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProfileAssociated&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.lists, lists) || other.lists == lists)&&(identical(other.feedgens, feedgens) || other.feedgens == feedgens)&&(identical(other.starterPacks, starterPacks) || other.starterPacks == starterPacks)&&(identical(other.labeler, labeler) || other.labeler == labeler)&&(identical(other.chat, chat) || other.chat == chat)&&(identical(other.activitySubscription, activitySubscription) || other.activitySubscription == activitySubscription)&&(identical(other.germ, germ) || other.germ == germ)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,lists,feedgens,starterPacks,labeler,chat,activitySubscription,germ,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,lists,feedgens,starterPacks,labeler,chat,activitySubscription,germ,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ProfileAssociated(\$type: ${$type}, lists: $lists, feedgens: $feedgens, starterPacks: $starterPacks, labeler: $labeler, chat: $chat, activitySubscription: $activitySubscription, germ: $germ, \$unknown: ${$unknown})';
+    return 'ProfileAssociated(\$type: ${$type}, lists: $lists, feedgens: $feedgens, starterPacks: $starterPacks, labeler: $labeler, chat: $chat, activitySubscription: $activitySubscription, germ: $germ, \$unknown: ${$unknown})';
 }
 
 

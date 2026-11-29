@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $TempCheckHandleAvailabilityInputCopyWith<TempCheckHandleAvailabilityInput> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is TempCheckHandleAvailabilityInput&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.email, email) || other.email == email)&&(identical(other.birthDate, birthDate) || other.birthDate == birthDate)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as TempCheckHandleAvailabilityInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TempCheckHandleAvailabilityInput&&(identical(other.handle, _this.handle) || other.handle == _this.handle)&&(identical(other.email, _this.email) || other.email == _this.email)&&(identical(other.birthDate, _this.birthDate) || other.birthDate == _this.birthDate)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,handle,email,birthDate,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as TempCheckHandleAvailabilityInput;
+  return Object.hash(runtimeType,_this.handle,_this.email,_this.birthDate,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'TempCheckHandleAvailabilityInput(handle: $handle, email: $email, birthDate: $birthDate, \$unknown: ${$unknown})';
+  final _this = this as TempCheckHandleAvailabilityInput;
+  return 'TempCheckHandleAvailabilityInput(handle: ${_this.handle}, email: ${_this.email}, birthDate: ${_this.birthDate}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$TempCheckHandleAvailabilityInputCopyWithImpl<$Res>
 /// Create a copy of TempCheckHandleAvailabilityInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? handle = null,Object? email = freezed,Object? birthDate = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(TempCheckHandleAvailabilityInput(
 handle: null == handle ? _self.handle : handle // ignore: cast_nullable_to_non_nullable
 as String,email: freezed == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
 as String?,birthDate: freezed == birthDate ? _self.birthDate : birthDate // ignore: cast_nullable_to_non_nullable
@@ -215,7 +221,7 @@ return $default(_that.handle,_that.email,_that.birthDate,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _TempCheckHandleAvailabilityInput implements TempCheckHandleAvailabilityInput {
-  const _TempCheckHandleAvailabilityInput({required this.handle, this.email, @JsonKey(toJson: iso8601) this.birthDate, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _TempCheckHandleAvailabilityInput({required this.handle, this.email, @JsonKey(toJson: iso8601) this.birthDate,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _TempCheckHandleAvailabilityInput.fromJson(Map<String, dynamic> json) => _$TempCheckHandleAvailabilityInputFromJson(json);
 
 /// Tentative handle. Will be checked for availability or used to build handle suggestions.
@@ -247,16 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TempCheckHandleAvailabilityInput&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.email, email) || other.email == email)&&(identical(other.birthDate, birthDate) || other.birthDate == birthDate)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _TempCheckHandleAvailabilityInput&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.email, email) || other.email == email)&&(identical(other.birthDate, birthDate) || other.birthDate == birthDate)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,handle,email,birthDate,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,handle,email,birthDate,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'TempCheckHandleAvailabilityInput(handle: $handle, email: $email, birthDate: $birthDate, \$unknown: ${$unknown})';
+    return 'TempCheckHandleAvailabilityInput(handle: $handle, email: $email, birthDate: $birthDate, \$unknown: ${$unknown})';
 }
 
 

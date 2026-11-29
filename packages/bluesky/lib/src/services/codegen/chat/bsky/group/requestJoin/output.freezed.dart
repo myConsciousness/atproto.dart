@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $GroupRequestJoinOutputCopyWith<GroupRequestJoinOutput> get copyWith => _$GroupR
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GroupRequestJoinOutput&&(identical(other.status, status) || other.status == status)&&(identical(other.convo, convo) || other.convo == convo)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GroupRequestJoinOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GroupRequestJoinOutput&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.convo, _this.convo) || other.convo == _this.convo)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,status,convo,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GroupRequestJoinOutput;
+  return Object.hash(runtimeType,_this.status,_this.convo,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GroupRequestJoinOutput(status: $status, convo: $convo, \$unknown: ${$unknown})';
+  final _this = this as GroupRequestJoinOutput;
+  return 'GroupRequestJoinOutput(status: ${_this.status}, convo: ${_this.convo}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$GroupRequestJoinOutputCopyWithImpl<$Res>
 /// Create a copy of GroupRequestJoinOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? status = null,Object? convo = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GroupRequestJoinOutput(
 status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
 as GroupRequestJoinStatus,convo: freezed == convo ? _self.convo : convo // ignore: cast_nullable_to_non_nullable
 as ConvoView?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -233,7 +239,7 @@ return $default(_that.status,_that.convo,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _GroupRequestJoinOutput implements GroupRequestJoinOutput {
-  const _GroupRequestJoinOutput({@GroupRequestJoinStatusConverter() required this.status, @ConvoViewConverter() this.convo, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _GroupRequestJoinOutput({@GroupRequestJoinStatusConverter() required this.status, @ConvoViewConverter() this.convo,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _GroupRequestJoinOutput.fromJson(Map<String, dynamic> json) => _$GroupRequestJoinOutputFromJson(json);
 
 @override@GroupRequestJoinStatusConverter() final  GroupRequestJoinStatus status;
@@ -262,16 +268,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GroupRequestJoinOutput&&(identical(other.status, status) || other.status == status)&&(identical(other.convo, convo) || other.convo == convo)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GroupRequestJoinOutput&&(identical(other.status, status) || other.status == status)&&(identical(other.convo, convo) || other.convo == convo)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,status,convo,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,status,convo,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GroupRequestJoinOutput(status: $status, convo: $convo, \$unknown: ${$unknown})';
+    return 'GroupRequestJoinOutput(status: $status, convo: $convo, \$unknown: ${$unknown})';
 }
 
 

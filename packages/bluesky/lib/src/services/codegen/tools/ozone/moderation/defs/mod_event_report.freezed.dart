@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'mod_event_report.dart';
@@ -9,6 +9,7 @@ part of 'mod_event_report.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $ModEventReportCopyWith<ModEventReport> get copyWith => _$ModEventReportCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventReport&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.appealSubmittedBy, appealSubmittedBy) || other.appealSubmittedBy == appealSubmittedBy)&&(identical(other.appealActionType, appealActionType) || other.appealActionType == appealActionType)&&(identical(other.appealActionId, appealActionId) || other.appealActionId == appealActionId)&&(identical(other.appealLabel, appealLabel) || other.appealLabel == appealLabel)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.isReporterMuted, isReporterMuted) || other.isReporterMuted == isReporterMuted)&&(identical(other.reportType, reportType) || other.reportType == reportType)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModEventReport;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventReport&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.appealSubmittedBy, _this.appealSubmittedBy) || other.appealSubmittedBy == _this.appealSubmittedBy)&&(identical(other.appealActionType, _this.appealActionType) || other.appealActionType == _this.appealActionType)&&(identical(other.appealActionId, _this.appealActionId) || other.appealActionId == _this.appealActionId)&&(identical(other.appealLabel, _this.appealLabel) || other.appealLabel == _this.appealLabel)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&(identical(other.isReporterMuted, _this.isReporterMuted) || other.isReporterMuted == _this.isReporterMuted)&&(identical(other.reportType, _this.reportType) || other.reportType == _this.reportType)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,appealSubmittedBy,appealActionType,appealActionId,appealLabel,comment,isReporterMuted,reportType,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModEventReport;
+  return Object.hash(runtimeType,_this.$type,_this.appealSubmittedBy,_this.appealActionType,_this.appealActionId,_this.appealLabel,_this.comment,_this.isReporterMuted,_this.reportType,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventReport(\$type: ${$type}, appealSubmittedBy: $appealSubmittedBy, appealActionType: $appealActionType, appealActionId: $appealActionId, appealLabel: $appealLabel, comment: $comment, isReporterMuted: $isReporterMuted, reportType: $reportType, \$unknown: ${$unknown})';
+  final _this = this as ModEventReport;
+  return 'ModEventReport(\$type: ${_this.$type}, appealSubmittedBy: ${_this.appealSubmittedBy}, appealActionType: ${_this.appealActionType}, appealActionId: ${_this.appealActionId}, appealLabel: ${_this.appealLabel}, comment: ${_this.comment}, isReporterMuted: ${_this.isReporterMuted}, reportType: ${_this.reportType}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -69,7 +75,7 @@ class _$ModEventReportCopyWithImpl<$Res>
 /// Create a copy of ModEventReport
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? appealSubmittedBy = freezed,Object? appealActionType = freezed,Object? appealActionId = freezed,Object? appealLabel = freezed,Object? comment = freezed,Object? isReporterMuted = freezed,Object? reportType = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModEventReport(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,appealSubmittedBy: freezed == appealSubmittedBy ? _self.appealSubmittedBy : appealSubmittedBy // ignore: cast_nullable_to_non_nullable
 as String?,appealActionType: freezed == appealActionType ? _self.appealActionType : appealActionType // ignore: cast_nullable_to_non_nullable
@@ -229,7 +235,7 @@ return $default(_that.$type,_that.appealSubmittedBy,_that.appealActionType,_that
 
 @JsonSerializable(includeIfNull: false)
 class _ModEventReport implements ModEventReport {
-  const _ModEventReport({this.$type = 'tools.ozone.moderation.defs#modEventReport', this.appealSubmittedBy, this.appealActionType, this.appealActionId, this.appealLabel, this.comment, this.isReporterMuted, @ReasonTypeConverter() required this.reportType, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ModEventReport({this.$type = 'tools.ozone.moderation.defs#modEventReport', this.appealSubmittedBy, this.appealActionType, this.appealActionId, this.appealLabel, this.comment, this.isReporterMuted, @ReasonTypeConverter() required this.reportType,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ModEventReport.fromJson(Map<String, dynamic> json) => _$ModEventReportFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -266,16 +272,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventReport&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.appealSubmittedBy, appealSubmittedBy) || other.appealSubmittedBy == appealSubmittedBy)&&(identical(other.appealActionType, appealActionType) || other.appealActionType == appealActionType)&&(identical(other.appealActionId, appealActionId) || other.appealActionId == appealActionId)&&(identical(other.appealLabel, appealLabel) || other.appealLabel == appealLabel)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.isReporterMuted, isReporterMuted) || other.isReporterMuted == isReporterMuted)&&(identical(other.reportType, reportType) || other.reportType == reportType)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventReport&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.appealSubmittedBy, appealSubmittedBy) || other.appealSubmittedBy == appealSubmittedBy)&&(identical(other.appealActionType, appealActionType) || other.appealActionType == appealActionType)&&(identical(other.appealActionId, appealActionId) || other.appealActionId == appealActionId)&&(identical(other.appealLabel, appealLabel) || other.appealLabel == appealLabel)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.isReporterMuted, isReporterMuted) || other.isReporterMuted == isReporterMuted)&&(identical(other.reportType, reportType) || other.reportType == reportType)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,appealSubmittedBy,appealActionType,appealActionId,appealLabel,comment,isReporterMuted,reportType,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,appealSubmittedBy,appealActionType,appealActionId,appealLabel,comment,isReporterMuted,reportType,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventReport(\$type: ${$type}, appealSubmittedBy: $appealSubmittedBy, appealActionType: $appealActionType, appealActionId: $appealActionId, appealLabel: $appealLabel, comment: $comment, isReporterMuted: $isReporterMuted, reportType: $reportType, \$unknown: ${$unknown})';
+    return 'ModEventReport(\$type: ${$type}, appealSubmittedBy: $appealSubmittedBy, appealActionType: $appealActionType, appealActionId: $appealActionId, appealLabel: $appealLabel, comment: $comment, isReporterMuted: $isReporterMuted, reportType: $reportType, \$unknown: ${$unknown})';
 }
 
 

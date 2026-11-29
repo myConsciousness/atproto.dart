@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $UnspeccedSearchStarterPacksSkeletonOutputCopyWith<UnspeccedSearchStarterPacksSk
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedSearchStarterPacksSkeletonOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.hitsTotal, hitsTotal) || other.hitsTotal == hitsTotal)&&const DeepCollectionEquality().equals(other.starterPacks, starterPacks)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as UnspeccedSearchStarterPacksSkeletonOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedSearchStarterPacksSkeletonOutput&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&(identical(other.hitsTotal, _this.hitsTotal) || other.hitsTotal == _this.hitsTotal)&&const DeepCollectionEquality().equals(other.starterPacks, _this.starterPacks)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,hitsTotal,const DeepCollectionEquality().hash(starterPacks),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as UnspeccedSearchStarterPacksSkeletonOutput;
+  return Object.hash(runtimeType,_this.cursor,_this.hitsTotal,const DeepCollectionEquality().hash(_this.starterPacks),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedSearchStarterPacksSkeletonOutput(cursor: $cursor, hitsTotal: $hitsTotal, starterPacks: $starterPacks, \$unknown: ${$unknown})';
+  final _this = this as UnspeccedSearchStarterPacksSkeletonOutput;
+  return 'UnspeccedSearchStarterPacksSkeletonOutput(cursor: ${_this.cursor}, hitsTotal: ${_this.hitsTotal}, starterPacks: ${_this.starterPacks}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$UnspeccedSearchStarterPacksSkeletonOutputCopyWithImpl<$Res>
 /// Create a copy of UnspeccedSearchStarterPacksSkeletonOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? cursor = freezed,Object? hitsTotal = freezed,Object? starterPacks = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UnspeccedSearchStarterPacksSkeletonOutput(
 cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,hitsTotal: freezed == hitsTotal ? _self.hitsTotal : hitsTotal // ignore: cast_nullable_to_non_nullable
 as int?,starterPacks: null == starterPacks ? _self.starterPacks : starterPacks // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.cursor,_that.hitsTotal,_that.starterPacks,_that.$unknown);
 
 @JsonSerializable(includeIfNull: false)
 class _UnspeccedSearchStarterPacksSkeletonOutput implements UnspeccedSearchStarterPacksSkeletonOutput {
-  const _UnspeccedSearchStarterPacksSkeletonOutput({this.cursor, this.hitsTotal, @SkeletonSearchStarterPackConverter() required final  List<SkeletonSearchStarterPack> starterPacks, final  Map<String, dynamic>? $unknown}): _starterPacks = starterPacks,_$unknown = $unknown;
+  const _UnspeccedSearchStarterPacksSkeletonOutput({this.cursor, this.hitsTotal, @SkeletonSearchStarterPackConverter() required  List<SkeletonSearchStarterPack> starterPacks,  Map<String, dynamic>? $unknown}): _starterPacks = starterPacks,_$unknown = $unknown;
   factory _UnspeccedSearchStarterPacksSkeletonOutput.fromJson(Map<String, dynamic> json) => _$UnspeccedSearchStarterPacksSkeletonOutputFromJson(json);
 
 @override final  String? cursor;
@@ -249,16 +255,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedSearchStarterPacksSkeletonOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.hitsTotal, hitsTotal) || other.hitsTotal == hitsTotal)&&const DeepCollectionEquality().equals(other._starterPacks, _starterPacks)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedSearchStarterPacksSkeletonOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.hitsTotal, hitsTotal) || other.hitsTotal == hitsTotal)&&const DeepCollectionEquality().equals(other.starterPacks, _starterPacks)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,hitsTotal,const DeepCollectionEquality().hash(_starterPacks),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,cursor,hitsTotal,const DeepCollectionEquality().hash(_starterPacks),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedSearchStarterPacksSkeletonOutput(cursor: $cursor, hitsTotal: $hitsTotal, starterPacks: $starterPacks, \$unknown: ${$unknown})';
+    return 'UnspeccedSearchStarterPacksSkeletonOutput(cursor: $cursor, hitsTotal: $hitsTotal, starterPacks: $starterPacks, \$unknown: ${$unknown})';
 }
 
 

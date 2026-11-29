@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $UnspeccedGetAtmosphereRecordViewsInputCopyWith<UnspeccedGetAtmosphereRecordView
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedGetAtmosphereRecordViewsInput&&const DeepCollectionEquality().equals(other.records, records)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as UnspeccedGetAtmosphereRecordViewsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedGetAtmosphereRecordViewsInput&&const DeepCollectionEquality().equals(other.records, _this.records)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(records),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as UnspeccedGetAtmosphereRecordViewsInput;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.records),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedGetAtmosphereRecordViewsInput(records: $records, \$unknown: ${$unknown})';
+  final _this = this as UnspeccedGetAtmosphereRecordViewsInput;
+  return 'UnspeccedGetAtmosphereRecordViewsInput(records: ${_this.records}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$UnspeccedGetAtmosphereRecordViewsInputCopyWithImpl<$Res>
 /// Create a copy of UnspeccedGetAtmosphereRecordViewsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? records = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(UnspeccedGetAtmosphereRecordViewsInput(
 records: null == records ? _self.records : records // ignore: cast_nullable_to_non_nullable
 as List<RecordRef>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -210,7 +216,7 @@ return $default(_that.records,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _UnspeccedGetAtmosphereRecordViewsInput implements UnspeccedGetAtmosphereRecordViewsInput {
-  const _UnspeccedGetAtmosphereRecordViewsInput({@RecordRefConverter() required final  List<RecordRef> records, final  Map<String, dynamic>? $unknown}): _records = records,_$unknown = $unknown;
+  const _UnspeccedGetAtmosphereRecordViewsInput({@RecordRefConverter() required  List<RecordRef> records,  Map<String, dynamic>? $unknown}): _records = records,_$unknown = $unknown;
   factory _UnspeccedGetAtmosphereRecordViewsInput.fromJson(Map<String, dynamic> json) => _$UnspeccedGetAtmosphereRecordViewsInputFromJson(json);
 
  final  List<RecordRef> _records;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedGetAtmosphereRecordViewsInput&&const DeepCollectionEquality().equals(other._records, _records)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedGetAtmosphereRecordViewsInput&&const DeepCollectionEquality().equals(other.records, _records)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_records),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_records),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'UnspeccedGetAtmosphereRecordViewsInput(records: $records, \$unknown: ${$unknown})';
+    return 'UnspeccedGetAtmosphereRecordViewsInput(records: $records, \$unknown: ${$unknown})';
 }
 
 

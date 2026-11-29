@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'mod_event_acknowledge.dart';
@@ -9,6 +9,7 @@ part of 'mod_event_acknowledge.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ModEventAcknowledgeCopyWith<ModEventAcknowledge> get copyWith => _$ModEventAckn
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventAcknowledge&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.acknowledgeAccountSubjects, acknowledgeAccountSubjects) || other.acknowledgeAccountSubjects == acknowledgeAccountSubjects)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModEventAcknowledge;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModEventAcknowledge&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.comment, _this.comment) || other.comment == _this.comment)&&(identical(other.acknowledgeAccountSubjects, _this.acknowledgeAccountSubjects) || other.acknowledgeAccountSubjects == _this.acknowledgeAccountSubjects)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,acknowledgeAccountSubjects,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModEventAcknowledge;
+  return Object.hash(runtimeType,_this.$type,_this.comment,_this.acknowledgeAccountSubjects,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventAcknowledge(\$type: ${$type}, comment: $comment, acknowledgeAccountSubjects: $acknowledgeAccountSubjects, \$unknown: ${$unknown})';
+  final _this = this as ModEventAcknowledge;
+  return 'ModEventAcknowledge(\$type: ${_this.$type}, comment: ${_this.comment}, acknowledgeAccountSubjects: ${_this.acknowledgeAccountSubjects}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ModEventAcknowledgeCopyWithImpl<$Res>
 /// Create a copy of ModEventAcknowledge
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? comment = freezed,Object? acknowledgeAccountSubjects = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModEventAcknowledge(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,comment: freezed == comment ? _self.comment : comment // ignore: cast_nullable_to_non_nullable
 as String?,acknowledgeAccountSubjects: freezed == acknowledgeAccountSubjects ? _self.acknowledgeAccountSubjects : acknowledgeAccountSubjects // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.$type,_that.comment,_that.acknowledgeAccountSubjects,_that
 
 @JsonSerializable(includeIfNull: false)
 class _ModEventAcknowledge implements ModEventAcknowledge {
-  const _ModEventAcknowledge({this.$type = 'tools.ozone.moderation.defs#modEventAcknowledge', this.comment, this.acknowledgeAccountSubjects, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ModEventAcknowledge({this.$type = 'tools.ozone.moderation.defs#modEventAcknowledge', this.comment, this.acknowledgeAccountSubjects,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ModEventAcknowledge.fromJson(Map<String, dynamic> json) => _$ModEventAcknowledgeFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventAcknowledge&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.acknowledgeAccountSubjects, acknowledgeAccountSubjects) || other.acknowledgeAccountSubjects == acknowledgeAccountSubjects)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModEventAcknowledge&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.comment, comment) || other.comment == comment)&&(identical(other.acknowledgeAccountSubjects, acknowledgeAccountSubjects) || other.acknowledgeAccountSubjects == acknowledgeAccountSubjects)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,comment,acknowledgeAccountSubjects,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,comment,acknowledgeAccountSubjects,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModEventAcknowledge(\$type: ${$type}, comment: $comment, acknowledgeAccountSubjects: $acknowledgeAccountSubjects, \$unknown: ${$unknown})';
+    return 'ModEventAcknowledge(\$type: ${$type}, comment: $comment, acknowledgeAccountSubjects: $acknowledgeAccountSubjects, \$unknown: ${$unknown})';
 }
 
 

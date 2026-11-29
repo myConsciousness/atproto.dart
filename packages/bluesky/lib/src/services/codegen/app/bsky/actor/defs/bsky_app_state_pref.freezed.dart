@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'bsky_app_state_pref.dart';
@@ -9,6 +9,7 @@ part of 'bsky_app_state_pref.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $BskyAppStatePrefCopyWith<BskyAppStatePref> get copyWith => _$BskyAppStatePrefCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BskyAppStatePref&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.activeProgressGuide, activeProgressGuide) || other.activeProgressGuide == activeProgressGuide)&&(identical(other.isBetaUser, isBetaUser) || other.isBetaUser == isBetaUser)&&const DeepCollectionEquality().equals(other.queuedNudges, queuedNudges)&&const DeepCollectionEquality().equals(other.nuxs, nuxs)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as BskyAppStatePref;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is BskyAppStatePref&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.activeProgressGuide, _this.activeProgressGuide) || other.activeProgressGuide == _this.activeProgressGuide)&&(identical(other.isBetaUser, _this.isBetaUser) || other.isBetaUser == _this.isBetaUser)&&const DeepCollectionEquality().equals(other.queuedNudges, _this.queuedNudges)&&const DeepCollectionEquality().equals(other.nuxs, _this.nuxs)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,activeProgressGuide,isBetaUser,const DeepCollectionEquality().hash(queuedNudges),const DeepCollectionEquality().hash(nuxs),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as BskyAppStatePref;
+  return Object.hash(runtimeType,_this.$type,_this.activeProgressGuide,_this.isBetaUser,const DeepCollectionEquality().hash(_this.queuedNudges),const DeepCollectionEquality().hash(_this.nuxs),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'BskyAppStatePref(\$type: ${$type}, activeProgressGuide: $activeProgressGuide, isBetaUser: $isBetaUser, queuedNudges: $queuedNudges, nuxs: $nuxs, \$unknown: ${$unknown})';
+  final _this = this as BskyAppStatePref;
+  return 'BskyAppStatePref(\$type: ${_this.$type}, activeProgressGuide: ${_this.activeProgressGuide}, isBetaUser: ${_this.isBetaUser}, queuedNudges: ${_this.queuedNudges}, nuxs: ${_this.nuxs}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$BskyAppStatePrefCopyWithImpl<$Res>
 /// Create a copy of BskyAppStatePref
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? activeProgressGuide = freezed,Object? isBetaUser = freezed,Object? queuedNudges = freezed,Object? nuxs = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(BskyAppStatePref(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,activeProgressGuide: freezed == activeProgressGuide ? _self.activeProgressGuide : activeProgressGuide // ignore: cast_nullable_to_non_nullable
 as BskyAppProgressGuide?,isBetaUser: freezed == isBetaUser ? _self.isBetaUser : isBetaUser // ignore: cast_nullable_to_non_nullable
@@ -227,7 +233,7 @@ return $default(_that.$type,_that.activeProgressGuide,_that.isBetaUser,_that.que
 
 @JsonSerializable(includeIfNull: false)
 class _BskyAppStatePref implements BskyAppStatePref {
-  const _BskyAppStatePref({this.$type = 'app.bsky.actor.defs#bskyAppStatePref', @BskyAppProgressGuideConverter() this.activeProgressGuide, this.isBetaUser, final  List<String>? queuedNudges, @NuxConverter() final  List<Nux>? nuxs, final  Map<String, dynamic>? $unknown}): _queuedNudges = queuedNudges,_nuxs = nuxs,_$unknown = $unknown;
+  const _BskyAppStatePref({this.$type = 'app.bsky.actor.defs#bskyAppStatePref', @BskyAppProgressGuideConverter() this.activeProgressGuide, this.isBetaUser,  List<String>? queuedNudges, @NuxConverter()  List<Nux>? nuxs,  Map<String, dynamic>? $unknown}): _queuedNudges = queuedNudges,_nuxs = nuxs,_$unknown = $unknown;
   factory _BskyAppStatePref.fromJson(Map<String, dynamic> json) => _$BskyAppStatePrefFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -275,16 +281,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _BskyAppStatePref&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.activeProgressGuide, activeProgressGuide) || other.activeProgressGuide == activeProgressGuide)&&(identical(other.isBetaUser, isBetaUser) || other.isBetaUser == isBetaUser)&&const DeepCollectionEquality().equals(other._queuedNudges, _queuedNudges)&&const DeepCollectionEquality().equals(other._nuxs, _nuxs)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _BskyAppStatePref&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.activeProgressGuide, activeProgressGuide) || other.activeProgressGuide == activeProgressGuide)&&(identical(other.isBetaUser, isBetaUser) || other.isBetaUser == isBetaUser)&&const DeepCollectionEquality().equals(other.queuedNudges, _queuedNudges)&&const DeepCollectionEquality().equals(other.nuxs, _nuxs)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,activeProgressGuide,isBetaUser,const DeepCollectionEquality().hash(_queuedNudges),const DeepCollectionEquality().hash(_nuxs),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,activeProgressGuide,isBetaUser,const DeepCollectionEquality().hash(_queuedNudges),const DeepCollectionEquality().hash(_nuxs),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'BskyAppStatePref(\$type: ${$type}, activeProgressGuide: $activeProgressGuide, isBetaUser: $isBetaUser, queuedNudges: $queuedNudges, nuxs: $nuxs, \$unknown: ${$unknown})';
+    return 'BskyAppStatePref(\$type: ${$type}, activeProgressGuide: $activeProgressGuide, isBetaUser: $isBetaUser, queuedNudges: $queuedNudges, nuxs: $nuxs, \$unknown: ${$unknown})';
 }
 
 

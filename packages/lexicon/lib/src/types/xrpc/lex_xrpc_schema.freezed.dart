@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lex_xrpc_schema.dart';
@@ -9,6 +9,7 @@ part of 'lex_xrpc_schema.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$LexXrpcSchema {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexXrpcSchema&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as LexXrpcSchema;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexXrpcSchema&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as LexXrpcSchema;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'LexXrpcSchema(data: $data)';
+  final _this = this as LexXrpcSchema;
+  return 'LexXrpcSchema(data: ${_this.data})';
 }
 
 
@@ -190,16 +196,18 @@ $ULexXrpcSchemaRefVariantCopyWith<ULexXrpcSchemaRefVariant> get copyWith => _$UL
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexXrpcSchemaRefVariant&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexXrpcSchemaRefVariant&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexXrpcSchema.refVariant(data: $data)';
+    return 'LexXrpcSchema.refVariant(data: $data)';
 }
 
 
@@ -265,16 +273,18 @@ $ULexXrpcSchemaObjectCopyWith<ULexXrpcSchemaObject> get copyWith => _$ULexXrpcSc
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexXrpcSchemaObject&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexXrpcSchemaObject&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'LexXrpcSchema.object(data: $data)';
+    return 'LexXrpcSchema.object(data: $data)';
 }
 
 

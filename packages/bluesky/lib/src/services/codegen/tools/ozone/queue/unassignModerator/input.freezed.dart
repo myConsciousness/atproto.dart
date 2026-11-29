@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $QueueUnassignModeratorInputCopyWith<QueueUnassignModeratorInput> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is QueueUnassignModeratorInput&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as QueueUnassignModeratorInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is QueueUnassignModeratorInput&&(identical(other.queueId, _this.queueId) || other.queueId == _this.queueId)&&(identical(other.did, _this.did) || other.did == _this.did)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,queueId,did,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as QueueUnassignModeratorInput;
+  return Object.hash(runtimeType,_this.queueId,_this.did,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'QueueUnassignModeratorInput(queueId: $queueId, did: $did, \$unknown: ${$unknown})';
+  final _this = this as QueueUnassignModeratorInput;
+  return 'QueueUnassignModeratorInput(queueId: ${_this.queueId}, did: ${_this.did}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$QueueUnassignModeratorInputCopyWithImpl<$Res>
 /// Create a copy of QueueUnassignModeratorInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? queueId = null,Object? did = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(QueueUnassignModeratorInput(
 queueId: null == queueId ? _self.queueId : queueId // ignore: cast_nullable_to_non_nullable
 as int,did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.queueId,_that.did,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _QueueUnassignModeratorInput implements QueueUnassignModeratorInput {
-  const _QueueUnassignModeratorInput({required this.queueId, required this.did, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _QueueUnassignModeratorInput({required this.queueId, required this.did,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _QueueUnassignModeratorInput.fromJson(Map<String, dynamic> json) => _$QueueUnassignModeratorInputFromJson(json);
 
 /// The ID of the queue to unassign the user from.
@@ -243,16 +249,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _QueueUnassignModeratorInput&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _QueueUnassignModeratorInput&&(identical(other.queueId, queueId) || other.queueId == queueId)&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,queueId,did,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,queueId,did,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'QueueUnassignModeratorInput(queueId: $queueId, did: $did, \$unknown: ${$unknown})';
+    return 'QueueUnassignModeratorInput(queueId: $queueId, did: $did, \$unknown: ${$unknown})';
 }
 
 

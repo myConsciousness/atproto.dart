@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'match_and_contact_index.dart';
@@ -9,6 +9,7 @@ part of 'match_and_contact_index.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $MatchAndContactIndexCopyWith<MatchAndContactIndex> get copyWith => _$MatchAndCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MatchAndContactIndex&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.match, match) || other.match == match)&&(identical(other.contactIndex, contactIndex) || other.contactIndex == contactIndex)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as MatchAndContactIndex;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MatchAndContactIndex&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.match, _this.match) || other.match == _this.match)&&(identical(other.contactIndex, _this.contactIndex) || other.contactIndex == _this.contactIndex)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,match,contactIndex,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as MatchAndContactIndex;
+  return Object.hash(runtimeType,_this.$type,_this.match,_this.contactIndex,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'MatchAndContactIndex(\$type: ${$type}, match: $match, contactIndex: $contactIndex, \$unknown: ${$unknown})';
+  final _this = this as MatchAndContactIndex;
+  return 'MatchAndContactIndex(\$type: ${_this.$type}, match: ${_this.match}, contactIndex: ${_this.contactIndex}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$MatchAndContactIndexCopyWithImpl<$Res>
 /// Create a copy of MatchAndContactIndex
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? match = null,Object? contactIndex = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(MatchAndContactIndex(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,match: null == match ? _self.match : match // ignore: cast_nullable_to_non_nullable
 as ProfileView,contactIndex: null == contactIndex ? _self.contactIndex : contactIndex // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.$type,_that.match,_that.contactIndex,_that.$unknown);case 
 
 @JsonSerializable(includeIfNull: false)
 class _MatchAndContactIndex implements MatchAndContactIndex {
-  const _MatchAndContactIndex({this.$type = 'app.bsky.contact.defs#matchAndContactIndex', @ProfileViewConverter() required this.match, required this.contactIndex, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _MatchAndContactIndex({this.$type = 'app.bsky.contact.defs#matchAndContactIndex', @ProfileViewConverter() required this.match, required this.contactIndex,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _MatchAndContactIndex.fromJson(Map<String, dynamic> json) => _$MatchAndContactIndexFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -254,16 +260,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MatchAndContactIndex&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.match, match) || other.match == match)&&(identical(other.contactIndex, contactIndex) || other.contactIndex == contactIndex)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MatchAndContactIndex&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.match, match) || other.match == match)&&(identical(other.contactIndex, contactIndex) || other.contactIndex == contactIndex)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,match,contactIndex,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,match,contactIndex,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'MatchAndContactIndex(\$type: ${$type}, match: $match, contactIndex: $contactIndex, \$unknown: ${$unknown})';
+    return 'MatchAndContactIndex(\$type: ${$type}, match: $match, contactIndex: $contactIndex, \$unknown: ${$unknown})';
 }
 
 

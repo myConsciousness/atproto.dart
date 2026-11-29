@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ConvoGetMessagesOutputCopyWith<ConvoGetMessagesOutput> get copyWith => _$ConvoG
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConvoGetMessagesOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.messages, messages)&&const DeepCollectionEquality().equals(other.relatedProfiles, relatedProfiles)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ConvoGetMessagesOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ConvoGetMessagesOutput&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&const DeepCollectionEquality().equals(other.messages, _this.messages)&&const DeepCollectionEquality().equals(other.relatedProfiles, _this.relatedProfiles)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(messages),const DeepCollectionEquality().hash(relatedProfiles),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ConvoGetMessagesOutput;
+  return Object.hash(runtimeType,_this.cursor,const DeepCollectionEquality().hash(_this.messages),const DeepCollectionEquality().hash(_this.relatedProfiles),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ConvoGetMessagesOutput(cursor: $cursor, messages: $messages, relatedProfiles: $relatedProfiles, \$unknown: ${$unknown})';
+  final _this = this as ConvoGetMessagesOutput;
+  return 'ConvoGetMessagesOutput(cursor: ${_this.cursor}, messages: ${_this.messages}, relatedProfiles: ${_this.relatedProfiles}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ConvoGetMessagesOutputCopyWithImpl<$Res>
 /// Create a copy of ConvoGetMessagesOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? cursor = freezed,Object? messages = null,Object? relatedProfiles = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ConvoGetMessagesOutput(
 cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,messages: null == messages ? _self.messages : messages // ignore: cast_nullable_to_non_nullable
 as List<UConvoGetMessagesMessages>,relatedProfiles: freezed == relatedProfiles ? _self.relatedProfiles : relatedProfiles // ignore: cast_nullable_to_non_nullable
@@ -212,7 +218,7 @@ return $default(_that.cursor,_that.messages,_that.relatedProfiles,_that.$unknown
 
 @JsonSerializable(includeIfNull: false)
 class _ConvoGetMessagesOutput implements ConvoGetMessagesOutput {
-  const _ConvoGetMessagesOutput({this.cursor, @UConvoGetMessagesMessagesConverter() required final  List<UConvoGetMessagesMessages> messages, @ProfileViewBasicConverter() final  List<ProfileViewBasic>? relatedProfiles, final  Map<String, dynamic>? $unknown}): _messages = messages,_relatedProfiles = relatedProfiles,_$unknown = $unknown;
+  const _ConvoGetMessagesOutput({this.cursor, @UConvoGetMessagesMessagesConverter() required  List<UConvoGetMessagesMessages> messages, @ProfileViewBasicConverter()  List<ProfileViewBasic>? relatedProfiles,  Map<String, dynamic>? $unknown}): _messages = messages,_relatedProfiles = relatedProfiles,_$unknown = $unknown;
   factory _ConvoGetMessagesOutput.fromJson(Map<String, dynamic> json) => _$ConvoGetMessagesOutputFromJson(json);
 
 @override final  String? cursor;
@@ -255,16 +261,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConvoGetMessagesOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other._messages, _messages)&&const DeepCollectionEquality().equals(other._relatedProfiles, _relatedProfiles)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ConvoGetMessagesOutput&&(identical(other.cursor, cursor) || other.cursor == cursor)&&const DeepCollectionEquality().equals(other.messages, _messages)&&const DeepCollectionEquality().equals(other.relatedProfiles, _relatedProfiles)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(_messages),const DeepCollectionEquality().hash(_relatedProfiles),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,cursor,const DeepCollectionEquality().hash(_messages),const DeepCollectionEquality().hash(_relatedProfiles),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ConvoGetMessagesOutput(cursor: $cursor, messages: $messages, relatedProfiles: $relatedProfiles, \$unknown: ${$unknown})';
+    return 'ConvoGetMessagesOutput(cursor: $cursor, messages: $messages, relatedProfiles: $relatedProfiles, \$unknown: ${$unknown})';
 }
 
 

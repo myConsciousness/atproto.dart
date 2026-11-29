@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'mod_tool.dart';
@@ -9,6 +9,7 @@ part of 'mod_tool.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $ModToolCopyWith<ModTool> get copyWith => _$ModToolCopyWithImpl<ModTool>(this as
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModTool&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.name, name) || other.name == name)&&const DeepCollectionEquality().equals(other.meta, meta)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ModTool;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModTool&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.name, _this.name) || other.name == _this.name)&&const DeepCollectionEquality().equals(other.meta, _this.meta)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,name,const DeepCollectionEquality().hash(meta),const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ModTool;
+  return Object.hash(runtimeType,_this.$type,_this.name,const DeepCollectionEquality().hash(_this.meta),const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ModTool(\$type: ${$type}, name: $name, meta: $meta, \$unknown: ${$unknown})';
+  final _this = this as ModTool;
+  return 'ModTool(\$type: ${_this.$type}, name: ${_this.name}, meta: ${_this.meta}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$ModToolCopyWithImpl<$Res>
 /// Create a copy of ModTool
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? name = null,Object? meta = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ModTool(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
 as String,meta: freezed == meta ? _self.meta : meta // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.$type,_that.name,_that.meta,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ModTool implements ModTool {
-  const _ModTool({this.$type = 'com.atproto.moderation.createReport#modTool', required this.name, final  Map<String, dynamic>? meta, final  Map<String, dynamic>? $unknown}): _meta = meta,_$unknown = $unknown;
+  const _ModTool({this.$type = 'com.atproto.moderation.createReport#modTool', required this.name,  Map<String, dynamic>? meta,  Map<String, dynamic>? $unknown}): _meta = meta,_$unknown = $unknown;
   factory _ModTool.fromJson(Map<String, dynamic> json) => _$ModToolFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -251,16 +257,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModTool&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.name, name) || other.name == name)&&const DeepCollectionEquality().equals(other._meta, _meta)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModTool&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.name, name) || other.name == name)&&const DeepCollectionEquality().equals(other.meta, _meta)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,name,const DeepCollectionEquality().hash(_meta),const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,name,const DeepCollectionEquality().hash(_meta),const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ModTool(\$type: ${$type}, name: $name, meta: $meta, \$unknown: ${$unknown})';
+    return 'ModTool(\$type: ${$type}, name: $name, meta: $meta, \$unknown: ${$unknown})';
 }
 
 

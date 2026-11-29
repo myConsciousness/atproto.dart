@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_main_message.dart';
@@ -9,6 +9,7 @@ part of 'union_main_message.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$ULabelSubscribeLabelsMessage {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelSubscribeLabelsMessage&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as ULabelSubscribeLabelsMessage;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelSubscribeLabelsMessage&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as ULabelSubscribeLabelsMessage;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'ULabelSubscribeLabelsMessage(data: $data)';
+  final _this = this as ULabelSubscribeLabelsMessage;
+  return 'ULabelSubscribeLabelsMessage(data: ${_this.data})';
 }
 
 
@@ -196,16 +202,18 @@ $ULabelSubscribeLabelsMessageLabelsCopyWith<ULabelSubscribeLabelsMessageLabels> 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelSubscribeLabelsMessageLabels&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelSubscribeLabelsMessageLabels&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ULabelSubscribeLabelsMessage.labels(data: $data)';
+    return 'ULabelSubscribeLabelsMessage.labels(data: $data)';
 }
 
 
@@ -271,16 +279,18 @@ $ULabelSubscribeLabelsMessageInfoCopyWith<ULabelSubscribeLabelsMessageInfo> get 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelSubscribeLabelsMessageInfo&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelSubscribeLabelsMessageInfo&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'ULabelSubscribeLabelsMessage.info(data: $data)';
+    return 'ULabelSubscribeLabelsMessage.info(data: $data)';
 }
 
 
@@ -331,7 +341,7 @@ $InfoCopyWith<$Res> get data {
 
 
 class ULabelSubscribeLabelsMessageUnknown extends ULabelSubscribeLabelsMessage {
-  const ULabelSubscribeLabelsMessageUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const ULabelSubscribeLabelsMessageUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -352,16 +362,18 @@ $ULabelSubscribeLabelsMessageUnknownCopyWith<ULabelSubscribeLabelsMessageUnknown
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelSubscribeLabelsMessageUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULabelSubscribeLabelsMessageUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'ULabelSubscribeLabelsMessage.unknown(data: $data)';
+    return 'ULabelSubscribeLabelsMessage.unknown(data: $data)';
 }
 
 

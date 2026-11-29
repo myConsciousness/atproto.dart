@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'group_convo.dart';
@@ -9,6 +9,7 @@ part of 'group_convo.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -35,16 +36,21 @@ $GroupConvoCopyWith<GroupConvo> get copyWith => _$GroupConvoCopyWithImpl<GroupCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is GroupConvo&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.joinLink, joinLink) || other.joinLink == joinLink)&&(identical(other.joinRequestCount, joinRequestCount) || other.joinRequestCount == joinRequestCount)&&(identical(other.lockStatus, lockStatus) || other.lockStatus == lockStatus)&&(identical(other.lockStatusModerationOverride, lockStatusModerationOverride) || other.lockStatusModerationOverride == lockStatusModerationOverride)&&(identical(other.memberCount, memberCount) || other.memberCount == memberCount)&&(identical(other.memberLimit, memberLimit) || other.memberLimit == memberLimit)&&(identical(other.name, name) || other.name == name)&&(identical(other.unreadJoinRequestCount, unreadJoinRequestCount) || other.unreadJoinRequestCount == unreadJoinRequestCount)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as GroupConvo;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GroupConvo&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.joinLink, _this.joinLink) || other.joinLink == _this.joinLink)&&(identical(other.joinRequestCount, _this.joinRequestCount) || other.joinRequestCount == _this.joinRequestCount)&&(identical(other.lockStatus, _this.lockStatus) || other.lockStatus == _this.lockStatus)&&(identical(other.lockStatusModerationOverride, _this.lockStatusModerationOverride) || other.lockStatusModerationOverride == _this.lockStatusModerationOverride)&&(identical(other.memberCount, _this.memberCount) || other.memberCount == _this.memberCount)&&(identical(other.memberLimit, _this.memberLimit) || other.memberLimit == _this.memberLimit)&&(identical(other.name, _this.name) || other.name == _this.name)&&(identical(other.unreadJoinRequestCount, _this.unreadJoinRequestCount) || other.unreadJoinRequestCount == _this.unreadJoinRequestCount)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,createdAt,joinLink,joinRequestCount,lockStatus,lockStatusModerationOverride,memberCount,memberLimit,name,unreadJoinRequestCount,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as GroupConvo;
+  return Object.hash(runtimeType,_this.$type,_this.createdAt,_this.joinLink,_this.joinRequestCount,_this.lockStatus,_this.lockStatusModerationOverride,_this.memberCount,_this.memberLimit,_this.name,_this.unreadJoinRequestCount,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'GroupConvo(\$type: ${$type}, createdAt: $createdAt, joinLink: $joinLink, joinRequestCount: $joinRequestCount, lockStatus: $lockStatus, lockStatusModerationOverride: $lockStatusModerationOverride, memberCount: $memberCount, memberLimit: $memberLimit, name: $name, unreadJoinRequestCount: $unreadJoinRequestCount, \$unknown: ${$unknown})';
+  final _this = this as GroupConvo;
+  return 'GroupConvo(\$type: ${_this.$type}, createdAt: ${_this.createdAt}, joinLink: ${_this.joinLink}, joinRequestCount: ${_this.joinRequestCount}, lockStatus: ${_this.lockStatus}, lockStatusModerationOverride: ${_this.lockStatusModerationOverride}, memberCount: ${_this.memberCount}, memberLimit: ${_this.memberLimit}, name: ${_this.name}, unreadJoinRequestCount: ${_this.unreadJoinRequestCount}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -73,7 +79,7 @@ class _$GroupConvoCopyWithImpl<$Res>
 /// Create a copy of GroupConvo
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? createdAt = null,Object? joinLink = freezed,Object? joinRequestCount = freezed,Object? lockStatus = null,Object? lockStatusModerationOverride = null,Object? memberCount = null,Object? memberLimit = null,Object? name = null,Object? unreadJoinRequestCount = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(GroupConvo(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
 as DateTime,joinLink: freezed == joinLink ? _self.joinLink : joinLink // ignore: cast_nullable_to_non_nullable
@@ -247,7 +253,7 @@ return $default(_that.$type,_that.createdAt,_that.joinLink,_that.joinRequestCoun
 
 @JsonSerializable(includeIfNull: false)
 class _GroupConvo implements GroupConvo {
-  const _GroupConvo({this.$type = 'chat.bsky.convo.defs#groupConvo', @JsonKey(toJson: iso8601) required this.createdAt, @JoinLinkViewConverter() this.joinLink, this.joinRequestCount, @ConvoLockStatusConverter() required this.lockStatus, required this.lockStatusModerationOverride, required this.memberCount, required this.memberLimit, required this.name, this.unreadJoinRequestCount, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _GroupConvo({this.$type = 'chat.bsky.convo.defs#groupConvo', @JsonKey(toJson: iso8601) required this.createdAt, @JoinLinkViewConverter() this.joinLink, this.joinRequestCount, @ConvoLockStatusConverter() required this.lockStatus, required this.lockStatusModerationOverride, required this.memberCount, required this.memberLimit, required this.name, this.unreadJoinRequestCount,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _GroupConvo.fromJson(Map<String, dynamic> json) => _$GroupConvoFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -290,16 +296,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GroupConvo&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.joinLink, joinLink) || other.joinLink == joinLink)&&(identical(other.joinRequestCount, joinRequestCount) || other.joinRequestCount == joinRequestCount)&&(identical(other.lockStatus, lockStatus) || other.lockStatus == lockStatus)&&(identical(other.lockStatusModerationOverride, lockStatusModerationOverride) || other.lockStatusModerationOverride == lockStatusModerationOverride)&&(identical(other.memberCount, memberCount) || other.memberCount == memberCount)&&(identical(other.memberLimit, memberLimit) || other.memberLimit == memberLimit)&&(identical(other.name, name) || other.name == name)&&(identical(other.unreadJoinRequestCount, unreadJoinRequestCount) || other.unreadJoinRequestCount == unreadJoinRequestCount)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _GroupConvo&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.joinLink, joinLink) || other.joinLink == joinLink)&&(identical(other.joinRequestCount, joinRequestCount) || other.joinRequestCount == joinRequestCount)&&(identical(other.lockStatus, lockStatus) || other.lockStatus == lockStatus)&&(identical(other.lockStatusModerationOverride, lockStatusModerationOverride) || other.lockStatusModerationOverride == lockStatusModerationOverride)&&(identical(other.memberCount, memberCount) || other.memberCount == memberCount)&&(identical(other.memberLimit, memberLimit) || other.memberLimit == memberLimit)&&(identical(other.name, name) || other.name == name)&&(identical(other.unreadJoinRequestCount, unreadJoinRequestCount) || other.unreadJoinRequestCount == unreadJoinRequestCount)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,createdAt,joinLink,joinRequestCount,lockStatus,lockStatusModerationOverride,memberCount,memberLimit,name,unreadJoinRequestCount,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,createdAt,joinLink,joinRequestCount,lockStatus,lockStatusModerationOverride,memberCount,memberLimit,name,unreadJoinRequestCount,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'GroupConvo(\$type: ${$type}, createdAt: $createdAt, joinLink: $joinLink, joinRequestCount: $joinRequestCount, lockStatus: $lockStatus, lockStatusModerationOverride: $lockStatusModerationOverride, memberCount: $memberCount, memberLimit: $memberLimit, name: $name, unreadJoinRequestCount: $unreadJoinRequestCount, \$unknown: ${$unknown})';
+    return 'GroupConvo(\$type: ${$type}, createdAt: $createdAt, joinLink: $joinLink, joinRequestCount: $joinRequestCount, lockStatus: $lockStatus, lockStatusModerationOverride: $lockStatusModerationOverride, memberCount: $memberCount, memberLimit: $memberLimit, name: $name, unreadJoinRequestCount: $unreadJoinRequestCount, \$unknown: ${$unknown})';
 }
 
 

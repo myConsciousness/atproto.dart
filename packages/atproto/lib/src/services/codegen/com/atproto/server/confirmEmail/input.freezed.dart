@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $ServerConfirmEmailInputCopyWith<ServerConfirmEmailInput> get copyWith => _$Serv
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerConfirmEmailInput&&(identical(other.email, email) || other.email == email)&&(identical(other.token, token) || other.token == token)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ServerConfirmEmailInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServerConfirmEmailInput&&(identical(other.email, _this.email) || other.email == _this.email)&&(identical(other.token, _this.token) || other.token == _this.token)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,email,token,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ServerConfirmEmailInput;
+  return Object.hash(runtimeType,_this.email,_this.token,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerConfirmEmailInput(email: $email, token: $token, \$unknown: ${$unknown})';
+  final _this = this as ServerConfirmEmailInput;
+  return 'ServerConfirmEmailInput(email: ${_this.email}, token: ${_this.token}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$ServerConfirmEmailInputCopyWithImpl<$Res>
 /// Create a copy of ServerConfirmEmailInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? email = null,Object? token = null,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ServerConfirmEmailInput(
 email: null == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
 as String,token: null == token ? _self.token : token // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.email,_that.token,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ServerConfirmEmailInput implements ServerConfirmEmailInput {
-  const _ServerConfirmEmailInput({required this.email, required this.token, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ServerConfirmEmailInput({required this.email, required this.token,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ServerConfirmEmailInput.fromJson(Map<String, dynamic> json) => _$ServerConfirmEmailInputFromJson(json);
 
 @override final  String email;
@@ -239,16 +245,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerConfirmEmailInput&&(identical(other.email, email) || other.email == email)&&(identical(other.token, token) || other.token == token)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServerConfirmEmailInput&&(identical(other.email, email) || other.email == email)&&(identical(other.token, token) || other.token == token)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,email,token,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,email,token,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ServerConfirmEmailInput(email: $email, token: $token, \$unknown: ${$unknown})';
+    return 'ServerConfirmEmailInput(email: $email, token: $token, \$unknown: ${$unknown})';
 }
 
 

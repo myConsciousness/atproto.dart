@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'input.dart';
@@ -9,6 +9,7 @@ part of 'input.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -29,16 +30,21 @@ $InboxListNotificationsInputCopyWith<InboxListNotificationsInput> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is InboxListNotificationsInput&&(identical(other.section, section) || other.section == section)&&const DeepCollectionEquality().equals(other.reasons, reasons)&&(identical(other.unreadOnly, unreadOnly) || other.unreadOnly == unreadOnly)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as InboxListNotificationsInput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is InboxListNotificationsInput&&(identical(other.section, _this.section) || other.section == _this.section)&&const DeepCollectionEquality().equals(other.reasons, _this.reasons)&&(identical(other.unreadOnly, _this.unreadOnly) || other.unreadOnly == _this.unreadOnly)&&(identical(other.limit, _this.limit) || other.limit == _this.limit)&&(identical(other.cursor, _this.cursor) || other.cursor == _this.cursor)&&(identical(other.did, _this.did) || other.did == _this.did)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,section,const DeepCollectionEquality().hash(reasons),unreadOnly,limit,cursor,did,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as InboxListNotificationsInput;
+  return Object.hash(runtimeType,_this.section,const DeepCollectionEquality().hash(_this.reasons),_this.unreadOnly,_this.limit,_this.cursor,_this.did,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'InboxListNotificationsInput(section: $section, reasons: $reasons, unreadOnly: $unreadOnly, limit: $limit, cursor: $cursor, did: $did, \$unknown: ${$unknown})';
+  final _this = this as InboxListNotificationsInput;
+  return 'InboxListNotificationsInput(section: ${_this.section}, reasons: ${_this.reasons}, unreadOnly: ${_this.unreadOnly}, limit: ${_this.limit}, cursor: ${_this.cursor}, did: ${_this.did}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -67,7 +73,7 @@ class _$InboxListNotificationsInputCopyWithImpl<$Res>
 /// Create a copy of InboxListNotificationsInput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? section = freezed,Object? reasons = freezed,Object? unreadOnly = null,Object? limit = null,Object? cursor = freezed,Object? did = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(InboxListNotificationsInput(
 section: freezed == section ? _self.section : section // ignore: cast_nullable_to_non_nullable
 as InboxListNotificationsSection?,reasons: freezed == reasons ? _self.reasons : reasons // ignore: cast_nullable_to_non_nullable
 as List<InboxListNotificationsReasons>?,unreadOnly: null == unreadOnly ? _self.unreadOnly : unreadOnly // ignore: cast_nullable_to_non_nullable
@@ -228,7 +234,7 @@ return $default(_that.section,_that.reasons,_that.unreadOnly,_that.limit,_that.c
 
 @JsonSerializable(includeIfNull: false)
 class _InboxListNotificationsInput implements InboxListNotificationsInput {
-  const _InboxListNotificationsInput({@InboxListNotificationsSectionConverter() this.section, @InboxListNotificationsReasonsConverter() final  List<InboxListNotificationsReasons>? reasons, this.unreadOnly = false, this.limit = 50, this.cursor, this.did, final  Map<String, dynamic>? $unknown}): _reasons = reasons,_$unknown = $unknown;
+  const _InboxListNotificationsInput({@InboxListNotificationsSectionConverter() this.section, @InboxListNotificationsReasonsConverter()  List<InboxListNotificationsReasons>? reasons, this.unreadOnly = false, this.limit = 50, this.cursor, this.did,  Map<String, dynamic>? $unknown}): _reasons = reasons,_$unknown = $unknown;
   factory _InboxListNotificationsInput.fromJson(Map<String, dynamic> json) => _$InboxListNotificationsInputFromJson(json);
 
 @override@InboxListNotificationsSectionConverter() final  InboxListNotificationsSection? section;
@@ -269,16 +275,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InboxListNotificationsInput&&(identical(other.section, section) || other.section == section)&&const DeepCollectionEquality().equals(other._reasons, _reasons)&&(identical(other.unreadOnly, unreadOnly) || other.unreadOnly == unreadOnly)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _InboxListNotificationsInput&&(identical(other.section, section) || other.section == section)&&const DeepCollectionEquality().equals(other.reasons, _reasons)&&(identical(other.unreadOnly, unreadOnly) || other.unreadOnly == unreadOnly)&&(identical(other.limit, limit) || other.limit == limit)&&(identical(other.cursor, cursor) || other.cursor == cursor)&&(identical(other.did, did) || other.did == did)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,section,const DeepCollectionEquality().hash(_reasons),unreadOnly,limit,cursor,did,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,section,const DeepCollectionEquality().hash(_reasons),unreadOnly,limit,cursor,did,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'InboxListNotificationsInput(section: $section, reasons: $reasons, unreadOnly: $unreadOnly, limit: $limit, cursor: $cursor, did: $did, \$unknown: ${$unknown})';
+    return 'InboxListNotificationsInput(section: $section, reasons: $reasons, unreadOnly: $unreadOnly, limit: $limit, cursor: $cursor, did: $did, \$unknown: ${$unknown})';
 }
 
 

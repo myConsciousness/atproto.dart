@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'lexicon_doc.dart';
@@ -9,6 +9,7 @@ part of 'lexicon_doc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $LexiconDocCopyWith<LexiconDoc> get copyWith => _$LexiconDocCopyWithImpl<Lexicon
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexiconDoc&&(identical(other.lexicon, lexicon) || other.lexicon == lexicon)&&(identical(other.id, id) || other.id == id)&&(identical(other.revision, revision) || other.revision == revision)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.defs, defs));
+  final _this = this as LexiconDoc;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is LexiconDoc&&(identical(other.lexicon, _this.lexicon) || other.lexicon == _this.lexicon)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.revision, _this.revision) || other.revision == _this.revision)&&(identical(other.description, _this.description) || other.description == _this.description)&&const DeepCollectionEquality().equals(other.defs, _this.defs));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,lexicon,id,revision,description,const DeepCollectionEquality().hash(defs));
+int get hashCode {
+  final _this = this as LexiconDoc;
+  return Object.hash(runtimeType,_this.lexicon,_this.id,_this.revision,_this.description,const DeepCollectionEquality().hash(_this.defs));
+}
 
 @override
 String toString() {
-  return 'LexiconDoc(lexicon: $lexicon, id: $id, revision: $revision, description: $description, defs: $defs)';
+  final _this = this as LexiconDoc;
+  return 'LexiconDoc(lexicon: ${_this.lexicon}, id: ${_this.id}, revision: ${_this.revision}, description: ${_this.description}, defs: ${_this.defs})';
 }
 
 
@@ -66,7 +72,7 @@ class _$LexiconDocCopyWithImpl<$Res>
 /// Create a copy of LexiconDoc
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? lexicon = null,Object? id = null,Object? revision = freezed,Object? description = freezed,Object? defs = null,}) {
-  return _then(_self.copyWith(
+  return _then(LexiconDoc(
 lexicon: null == lexicon ? _self.lexicon : lexicon // ignore: cast_nullable_to_non_nullable
 as int,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as NSID,revision: freezed == revision ? _self.revision : revision // ignore: cast_nullable_to_non_nullable
@@ -213,7 +219,7 @@ return $default(_that.lexicon,_that.id,_that.revision,_that.description,_that.de
 
 @JsonSerializable(includeIfNull: false)
 class _LexiconDoc implements LexiconDoc {
-  const _LexiconDoc({required this.lexicon, @nsidConverter required this.id, this.revision, this.description, @LexUserTypeConverter() required final  Map<String, LexUserType> defs}): _defs = defs;
+  const _LexiconDoc({required this.lexicon, @nsidConverter required this.id, this.revision, this.description, @LexUserTypeConverter() required  Map<String, LexUserType> defs}): _defs = defs;
   factory _LexiconDoc.fromJson(Map<String, dynamic> json) => _$LexiconDocFromJson(json);
 
 @override final  int lexicon;
@@ -241,16 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexiconDoc&&(identical(other.lexicon, lexicon) || other.lexicon == lexicon)&&(identical(other.id, id) || other.id == id)&&(identical(other.revision, revision) || other.revision == revision)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other._defs, _defs));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LexiconDoc&&(identical(other.lexicon, lexicon) || other.lexicon == lexicon)&&(identical(other.id, id) || other.id == id)&&(identical(other.revision, revision) || other.revision == revision)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.defs, _defs));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,lexicon,id,revision,description,const DeepCollectionEquality().hash(_defs));
+int get hashCode {
+    return Object.hash(runtimeType,lexicon,id,revision,description,const DeepCollectionEquality().hash(_defs));
+}
 
 @override
 String toString() {
-  return 'LexiconDoc(lexicon: $lexicon, id: $id, revision: $revision, description: $description, defs: $defs)';
+    return 'LexiconDoc(lexicon: $lexicon, id: $id, revision: $revision, description: $description, defs: $defs)';
 }
 
 

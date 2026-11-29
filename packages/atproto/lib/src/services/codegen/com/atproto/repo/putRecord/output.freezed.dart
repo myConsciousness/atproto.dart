@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'output.dart';
@@ -9,6 +9,7 @@ part of 'output.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $RepoPutRecordOutputCopyWith<RepoPutRecordOutput> get copyWith => _$RepoPutRecor
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepoPutRecordOutput&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.commit, commit) || other.commit == commit)&&(identical(other.validationStatus, validationStatus) || other.validationStatus == validationStatus)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as RepoPutRecordOutput;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RepoPutRecordOutput&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.cid, _this.cid) || other.cid == _this.cid)&&(identical(other.commit, _this.commit) || other.commit == _this.commit)&&(identical(other.validationStatus, _this.validationStatus) || other.validationStatus == _this.validationStatus)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,uri,cid,commit,validationStatus,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as RepoPutRecordOutput;
+  return Object.hash(runtimeType,_this.uri,_this.cid,_this.commit,_this.validationStatus,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'RepoPutRecordOutput(uri: $uri, cid: $cid, commit: $commit, validationStatus: $validationStatus, \$unknown: ${$unknown})';
+  final _this = this as RepoPutRecordOutput;
+  return 'RepoPutRecordOutput(uri: ${_this.uri}, cid: ${_this.cid}, commit: ${_this.commit}, validationStatus: ${_this.validationStatus}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -66,7 +72,7 @@ class _$RepoPutRecordOutputCopyWithImpl<$Res>
 /// Create a copy of RepoPutRecordOutput
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? uri = null,Object? cid = null,Object? commit = freezed,Object? validationStatus = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(RepoPutRecordOutput(
 uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
 as AtUri,cid: null == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
 as String,commit: freezed == commit ? _self.commit : commit // ignore: cast_nullable_to_non_nullable
@@ -237,7 +243,7 @@ return $default(_that.uri,_that.cid,_that.commit,_that.validationStatus,_that.$u
 
 @JsonSerializable(includeIfNull: false)
 class _RepoPutRecordOutput implements RepoPutRecordOutput {
-  const _RepoPutRecordOutput({@AtUriConverter() required this.uri, required this.cid, @CommitMetaConverter() this.commit, @RepoPutRecordValidationStatusConverter() this.validationStatus, final  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _RepoPutRecordOutput({@AtUriConverter() required this.uri, required this.cid, @CommitMetaConverter() this.commit, @RepoPutRecordValidationStatusConverter() this.validationStatus,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _RepoPutRecordOutput.fromJson(Map<String, dynamic> json) => _$RepoPutRecordOutputFromJson(json);
 
 @override@AtUriConverter() final  AtUri uri;
@@ -267,16 +273,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepoPutRecordOutput&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.commit, commit) || other.commit == commit)&&(identical(other.validationStatus, validationStatus) || other.validationStatus == validationStatus)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RepoPutRecordOutput&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.cid, cid) || other.cid == cid)&&(identical(other.commit, commit) || other.commit == commit)&&(identical(other.validationStatus, validationStatus) || other.validationStatus == validationStatus)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,uri,cid,commit,validationStatus,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,uri,cid,commit,validationStatus,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'RepoPutRecordOutput(uri: $uri, cid: $cid, commit: $commit, validationStatus: $validationStatus, \$unknown: ${$unknown})';
+    return 'RepoPutRecordOutput(uri: $uri, cid: $cid, commit: $commit, validationStatus: $validationStatus, \$unknown: ${$unknown})';
 }
 
 

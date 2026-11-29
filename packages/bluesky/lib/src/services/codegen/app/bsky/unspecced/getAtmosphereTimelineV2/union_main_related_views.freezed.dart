@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'union_main_related_views.dart';
@@ -9,6 +9,7 @@ part of 'union_main_related_views.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,16 +21,21 @@ mixin _$UUnspeccedGetAtmosphereTimelineV2RelatedViews {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UUnspeccedGetAtmosphereTimelineV2RelatedViews&&const DeepCollectionEquality().equals(other.data, data));
+  final _this = this as UUnspeccedGetAtmosphereTimelineV2RelatedViews;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UUnspeccedGetAtmosphereTimelineV2RelatedViews&&const DeepCollectionEquality().equals(other.data, _this.data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+  final _this = this as UUnspeccedGetAtmosphereTimelineV2RelatedViews;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.data));
+}
 
 @override
 String toString() {
-  return 'UUnspeccedGetAtmosphereTimelineV2RelatedViews(data: $data)';
+  final _this = this as UUnspeccedGetAtmosphereTimelineV2RelatedViews;
+  return 'UUnspeccedGetAtmosphereTimelineV2RelatedViews(data: ${_this.data})';
 }
 
 
@@ -190,16 +196,18 @@ $UUnspeccedGetAtmosphereTimelineV2RelatedViewsProfileViewBasicCopyWith<UUnspecce
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UUnspeccedGetAtmosphereTimelineV2RelatedViewsProfileViewBasic&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UUnspeccedGetAtmosphereTimelineV2RelatedViewsProfileViewBasic&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'UUnspeccedGetAtmosphereTimelineV2RelatedViews.profileViewBasic(data: $data)';
+    return 'UUnspeccedGetAtmosphereTimelineV2RelatedViews.profileViewBasic(data: $data)';
 }
 
 
@@ -250,7 +258,7 @@ $ProfileViewBasicCopyWith<$Res> get data {
 
 
 class UUnspeccedGetAtmosphereTimelineV2RelatedViewsUnknown extends UUnspeccedGetAtmosphereTimelineV2RelatedViews {
-  const UUnspeccedGetAtmosphereTimelineV2RelatedViewsUnknown({required final  Map<String, dynamic> data}): _data = data,super._();
+  const UUnspeccedGetAtmosphereTimelineV2RelatedViewsUnknown({required  Map<String, dynamic> data}): _data = data,super._();
   
 
  final  Map<String, dynamic> _data;
@@ -271,16 +279,18 @@ $UUnspeccedGetAtmosphereTimelineV2RelatedViewsUnknownCopyWith<UUnspeccedGetAtmos
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UUnspeccedGetAtmosphereTimelineV2RelatedViewsUnknown&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UUnspeccedGetAtmosphereTimelineV2RelatedViewsUnknown&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'UUnspeccedGetAtmosphereTimelineV2RelatedViews.unknown(data: $data)';
+    return 'UUnspeccedGetAtmosphereTimelineV2RelatedViews.unknown(data: $data)';
 }
 
 

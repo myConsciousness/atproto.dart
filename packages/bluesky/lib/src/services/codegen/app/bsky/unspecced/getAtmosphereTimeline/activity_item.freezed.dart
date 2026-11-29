@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'activity_item.dart';
@@ -9,6 +9,7 @@ part of 'activity_item.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -30,16 +31,21 @@ $ActivityItemCopyWith<ActivityItem> get copyWith => _$ActivityItemCopyWithImpl<A
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.record, record) || other.record == record)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.viewerState, viewerState) || other.viewerState == viewerState)&&const DeepCollectionEquality().equals(other.relatedActivity, relatedActivity)&&(identical(other.bskyPostRef, bskyPostRef) || other.bskyPostRef == bskyPostRef)&&(identical(other.viewBskyPost, viewBskyPost) || other.viewBskyPost == viewBskyPost)&&(identical(other.view, view) || other.view == view)&&const DeepCollectionEquality().equals(other.$unknown, $unknown));
+  final _this = this as ActivityItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityItem&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.record, _this.record) || other.record == _this.record)&&(identical(other.collection, _this.collection) || other.collection == _this.collection)&&(identical(other.viewerState, _this.viewerState) || other.viewerState == _this.viewerState)&&const DeepCollectionEquality().equals(other.relatedActivity, _this.relatedActivity)&&(identical(other.bskyPostRef, _this.bskyPostRef) || other.bskyPostRef == _this.bskyPostRef)&&(identical(other.viewBskyPost, _this.viewBskyPost) || other.viewBskyPost == _this.viewBskyPost)&&(identical(other.view, _this.view) || other.view == _this.view)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,record,collection,viewerState,const DeepCollectionEquality().hash(relatedActivity),bskyPostRef,viewBskyPost,view,const DeepCollectionEquality().hash($unknown));
+int get hashCode {
+  final _this = this as ActivityItem;
+  return Object.hash(runtimeType,_this.$type,_this.record,_this.collection,_this.viewerState,const DeepCollectionEquality().hash(_this.relatedActivity),_this.bskyPostRef,_this.viewBskyPost,_this.view,const DeepCollectionEquality().hash(_this.$unknown));
+}
 
 @override
 String toString() {
-  return 'ActivityItem(\$type: ${$type}, record: $record, collection: $collection, viewerState: $viewerState, relatedActivity: $relatedActivity, bskyPostRef: $bskyPostRef, viewBskyPost: $viewBskyPost, view: $view, \$unknown: ${$unknown})';
+  final _this = this as ActivityItem;
+  return 'ActivityItem(\$type: ${_this.$type}, record: ${_this.record}, collection: ${_this.collection}, viewerState: ${_this.viewerState}, relatedActivity: ${_this.relatedActivity}, bskyPostRef: ${_this.bskyPostRef}, viewBskyPost: ${_this.viewBskyPost}, view: ${_this.view}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -68,7 +74,7 @@ class _$ActivityItemCopyWithImpl<$Res>
 /// Create a copy of ActivityItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? record = null,Object? collection = null,Object? viewerState = null,Object? relatedActivity = freezed,Object? bskyPostRef = freezed,Object? viewBskyPost = freezed,Object? view = freezed,Object? $unknown = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ActivityItem(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,record: null == record ? _self.record : record // ignore: cast_nullable_to_non_nullable
 as ActivityRecord,collection: null == collection ? _self.collection : collection // ignore: cast_nullable_to_non_nullable
@@ -273,7 +279,7 @@ return $default(_that.$type,_that.record,_that.collection,_that.viewerState,_tha
 
 @JsonSerializable(includeIfNull: false)
 class _ActivityItem implements ActivityItem {
-  const _ActivityItem({this.$type = 'app.bsky.unspecced.getAtmosphereTimeline#activityItem', @ActivityRecordConverter() required this.record, required this.collection, @ViewerStateConverter() required this.viewerState, @ActivityRelatedGroupConverter() final  List<ActivityRelatedGroup>? relatedActivity, @RepoStrongRefConverter() this.bskyPostRef, @PostViewConverter() this.viewBskyPost, @UActivityItemViewConverter() this.view, final  Map<String, dynamic>? $unknown}): _relatedActivity = relatedActivity,_$unknown = $unknown;
+  const _ActivityItem({this.$type = 'app.bsky.unspecced.getAtmosphereTimeline#activityItem', @ActivityRecordConverter() required this.record, required this.collection, @ViewerStateConverter() required this.viewerState, @ActivityRelatedGroupConverter()  List<ActivityRelatedGroup>? relatedActivity, @RepoStrongRefConverter() this.bskyPostRef, @PostViewConverter() this.viewBskyPost, @UActivityItemViewConverter() this.view,  Map<String, dynamic>? $unknown}): _relatedActivity = relatedActivity,_$unknown = $unknown;
   factory _ActivityItem.fromJson(Map<String, dynamic> json) => _$ActivityItemFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -317,16 +323,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActivityItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.record, record) || other.record == record)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.viewerState, viewerState) || other.viewerState == viewerState)&&const DeepCollectionEquality().equals(other._relatedActivity, _relatedActivity)&&(identical(other.bskyPostRef, bskyPostRef) || other.bskyPostRef == bskyPostRef)&&(identical(other.viewBskyPost, viewBskyPost) || other.viewBskyPost == viewBskyPost)&&(identical(other.view, view) || other.view == view)&&const DeepCollectionEquality().equals(other._$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ActivityItem&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.record, record) || other.record == record)&&(identical(other.collection, collection) || other.collection == collection)&&(identical(other.viewerState, viewerState) || other.viewerState == viewerState)&&const DeepCollectionEquality().equals(other.relatedActivity, _relatedActivity)&&(identical(other.bskyPostRef, bskyPostRef) || other.bskyPostRef == bskyPostRef)&&(identical(other.viewBskyPost, viewBskyPost) || other.viewBskyPost == viewBskyPost)&&(identical(other.view, view) || other.view == view)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,$type,record,collection,viewerState,const DeepCollectionEquality().hash(_relatedActivity),bskyPostRef,viewBskyPost,view,const DeepCollectionEquality().hash(_$unknown));
+int get hashCode {
+    return Object.hash(runtimeType,$type,record,collection,viewerState,const DeepCollectionEquality().hash(_relatedActivity),bskyPostRef,viewBskyPost,view,const DeepCollectionEquality().hash(_$unknown));
+}
 
 @override
 String toString() {
-  return 'ActivityItem(\$type: ${$type}, record: $record, collection: $collection, viewerState: $viewerState, relatedActivity: $relatedActivity, bskyPostRef: $bskyPostRef, viewBskyPost: $viewBskyPost, view: $view, \$unknown: ${$unknown})';
+    return 'ActivityItem(\$type: ${$type}, record: $record, collection: $collection, viewerState: $viewerState, relatedActivity: $relatedActivity, bskyPostRef: $bskyPostRef, viewBskyPost: $viewBskyPost, view: $view, \$unknown: ${$unknown})';
 }
 
 
