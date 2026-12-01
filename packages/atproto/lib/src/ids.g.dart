@@ -164,6 +164,35 @@ const comAtprotoLexiconResolveLexicon = 'com.atproto.lexicon.resolveLexicon';
 /// `com.atproto.lexicon.schema`
 const comAtprotoLexiconSchema = 'com.atproto.lexicon.schema';
 
+/// `com.atproto.managedspace.checkAccess`
+const comAtprotoManagedspaceCheckAccess =
+    'com.atproto.managedspace.checkAccess';
+
+/// `com.atproto.managedspace.policy`
+const comAtprotoManagedspacePolicy = 'com.atproto.managedspace.policy';
+
+/// `com.atproto.memberspace.defs`
+const comAtprotoMemberspaceDefs = 'com.atproto.memberspace.defs';
+
+/// `com.atproto.memberspace.defs#member`
+const comAtprotoMemberspaceDefsMember = 'com.atproto.memberspace.defs#member';
+
+/// `com.atproto.memberspace.listMembers`
+const comAtprotoMemberspaceListMembers = 'com.atproto.memberspace.listMembers';
+
+/// `com.atproto.memberspace.member`
+const comAtprotoMemberspaceMember = 'com.atproto.memberspace.member';
+
+/// `com.atproto.memberspace.policy`
+const comAtprotoMemberspacePolicy = 'com.atproto.memberspace.policy';
+
+/// `com.atproto.memberspace.putMembers`
+const comAtprotoMemberspacePutMembers = 'com.atproto.memberspace.putMembers';
+
+/// `com.atproto.memberspace.removeMembers`
+const comAtprotoMemberspaceRemoveMembers =
+    'com.atproto.memberspace.removeMembers';
+
 /// `com.atproto.moderation.createReport`
 const comAtprotoModerationCreateReport = 'com.atproto.moderation.createReport';
 
@@ -209,6 +238,9 @@ const comAtprotoModerationDefsReasonViolation =
 /// `com.atproto.moderation.defs#subjectType`
 const comAtprotoModerationDefsSubjectType =
     'com.atproto.moderation.defs#subjectType';
+
+/// `com.atproto.personalspace.policy`
+const comAtprotoPersonalspacePolicy = 'com.atproto.personalspace.policy';
 
 /// `com.atproto.repo.applyWrites`
 const comAtprotoRepoApplyWrites = 'com.atproto.repo.applyWrites';
@@ -379,6 +411,9 @@ const comAtprotoServerRequestEmailUpdate =
 const comAtprotoServerRequestPasswordReset =
     'com.atproto.server.requestPasswordReset';
 
+/// `com.atproto.server.reserveKemKey`
+const comAtprotoServerReserveKemKey = 'com.atproto.server.reserveKemKey';
+
 /// `com.atproto.server.reserveSigningKey`
 const comAtprotoServerReserveSigningKey =
     'com.atproto.server.reserveSigningKey';
@@ -392,6 +427,153 @@ const comAtprotoServerRevokeAppPassword =
 
 /// `com.atproto.server.updateEmail`
 const comAtprotoServerUpdateEmail = 'com.atproto.server.updateEmail';
+
+/// `com.atproto.space.applyWrites`
+const comAtprotoSpaceApplyWrites = 'com.atproto.space.applyWrites';
+
+/// `com.atproto.space.applyWrites#create`
+const comAtprotoSpaceApplyWritesCreate = 'com.atproto.space.applyWrites#create';
+
+/// `com.atproto.space.applyWrites#createResult`
+const comAtprotoSpaceApplyWritesCreateResult =
+    'com.atproto.space.applyWrites#createResult';
+
+/// `com.atproto.space.applyWrites#delete`
+const comAtprotoSpaceApplyWritesDelete = 'com.atproto.space.applyWrites#delete';
+
+/// `com.atproto.space.applyWrites#deleteResult`
+const comAtprotoSpaceApplyWritesDeleteResult =
+    'com.atproto.space.applyWrites#deleteResult';
+
+/// `com.atproto.space.applyWrites#update`
+const comAtprotoSpaceApplyWritesUpdate = 'com.atproto.space.applyWrites#update';
+
+/// `com.atproto.space.applyWrites#updateResult`
+const comAtprotoSpaceApplyWritesUpdateResult =
+    'com.atproto.space.applyWrites#updateResult';
+
+/// `com.atproto.space.authorizeSpaceSync`
+const comAtprotoSpaceAuthorizeSpaceSync =
+    'com.atproto.space.authorizeSpaceSync';
+
+/// `com.atproto.space.authorizeSpaceSync#notify`
+const comAtprotoSpaceAuthorizeSpaceSyncNotify =
+    'com.atproto.space.authorizeSpaceSync#notify';
+
+/// `com.atproto.space.clearRecords`
+const comAtprotoSpaceClearRecords = 'com.atproto.space.clearRecords';
+
+/// `com.atproto.space.confirmRegistration`
+const comAtprotoSpaceConfirmRegistration =
+    'com.atproto.space.confirmRegistration';
+
+/// `com.atproto.space.createRecord`
+const comAtprotoSpaceCreateRecord = 'com.atproto.space.createRecord';
+
+/// `com.atproto.space.createSpace`
+const comAtprotoSpaceCreateSpace = 'com.atproto.space.createSpace';
+
+/// `com.atproto.space.defs`
+const comAtprotoSpaceDefs = 'com.atproto.space.defs';
+
+/// `com.atproto.space.defs#commit`
+const comAtprotoSpaceDefsCommit = 'com.atproto.space.defs#commit';
+
+/// `com.atproto.space.defs#repoRemoved`
+const comAtprotoSpaceDefsRepoRemoved = 'com.atproto.space.defs#repoRemoved';
+
+/// `com.atproto.space.defs#repoWrite`
+const comAtprotoSpaceDefsRepoWrite = 'com.atproto.space.defs#repoWrite';
+
+/// `com.atproto.space.deleteRecord`
+const comAtprotoSpaceDeleteRecord = 'com.atproto.space.deleteRecord';
+
+/// `com.atproto.space.deleteSpace`
+const comAtprotoSpaceDeleteSpace = 'com.atproto.space.deleteSpace';
+
+/// `com.atproto.space.exportSpaceMeta`
+const comAtprotoSpaceExportSpaceMeta = 'com.atproto.space.exportSpaceMeta';
+
+/// `com.atproto.space.getBlob`
+const comAtprotoSpaceGetBlob = 'com.atproto.space.getBlob';
+
+/// `com.atproto.space.getDelegationToken`
+const comAtprotoSpaceGetDelegationToken =
+    'com.atproto.space.getDelegationToken';
+
+/// `com.atproto.space.getLatestCommit`
+const comAtprotoSpaceGetLatestCommit = 'com.atproto.space.getLatestCommit';
+
+/// `com.atproto.space.getRecord`
+const comAtprotoSpaceGetRecord = 'com.atproto.space.getRecord';
+
+/// `com.atproto.space.getRepo`
+const comAtprotoSpaceGetRepo = 'com.atproto.space.getRepo';
+
+/// `com.atproto.space.getSpace`
+const comAtprotoSpaceGetSpace = 'com.atproto.space.getSpace';
+
+/// `com.atproto.space.importRepo`
+const comAtprotoSpaceImportRepo = 'com.atproto.space.importRepo';
+
+/// `com.atproto.space.importSpaceMeta`
+const comAtprotoSpaceImportSpaceMeta = 'com.atproto.space.importSpaceMeta';
+
+/// `com.atproto.space.listBlobs`
+const comAtprotoSpaceListBlobs = 'com.atproto.space.listBlobs';
+
+/// `com.atproto.space.listRecords`
+const comAtprotoSpaceListRecords = 'com.atproto.space.listRecords';
+
+/// `com.atproto.space.listRecords#record`
+const comAtprotoSpaceListRecordsRecord = 'com.atproto.space.listRecords#record';
+
+/// `com.atproto.space.listRepoOps`
+const comAtprotoSpaceListRepoOps = 'com.atproto.space.listRepoOps';
+
+/// `com.atproto.space.listRepoOps#opEntry`
+const comAtprotoSpaceListRepoOpsOpEntry =
+    'com.atproto.space.listRepoOps#opEntry';
+
+/// `com.atproto.space.listSpaces`
+const comAtprotoSpaceListSpaces = 'com.atproto.space.listSpaces';
+
+/// `com.atproto.space.listSpaces#spaceView`
+const comAtprotoSpaceListSpacesSpaceView =
+    'com.atproto.space.listSpaces#spaceView';
+
+/// `com.atproto.space.listWriters`
+const comAtprotoSpaceListWriters = 'com.atproto.space.listWriters';
+
+/// `com.atproto.space.notifyCredentialsRevoked`
+const comAtprotoSpaceNotifyCredentialsRevoked =
+    'com.atproto.space.notifyCredentialsRevoked';
+
+/// `com.atproto.space.notifyRepoUpdate`
+const comAtprotoSpaceNotifyRepoUpdate = 'com.atproto.space.notifyRepoUpdate';
+
+/// `com.atproto.space.notifySpaceUpdate`
+const comAtprotoSpaceNotifySpaceUpdate = 'com.atproto.space.notifySpaceUpdate';
+
+/// `com.atproto.space.notifySpaceUpdate#registrationExpired`
+const comAtprotoSpaceNotifySpaceUpdateRegistrationExpired =
+    'com.atproto.space.notifySpaceUpdate#registrationExpired';
+
+/// `com.atproto.space.notifySpaceUpdate#spaceDeleted`
+const comAtprotoSpaceNotifySpaceUpdateSpaceDeleted =
+    'com.atproto.space.notifySpaceUpdate#spaceDeleted';
+
+/// `com.atproto.space.policy`
+const comAtprotoSpacePolicy = 'com.atproto.space.policy';
+
+/// `com.atproto.space.putRecord`
+const comAtprotoSpacePutRecord = 'com.atproto.space.putRecord';
+
+/// `com.atproto.space.removeWriter`
+const comAtprotoSpaceRemoveWriter = 'com.atproto.space.removeWriter';
+
+/// `com.atproto.space.updateSpace`
+const comAtprotoSpaceUpdateSpace = 'com.atproto.space.updateSpace';
 
 /// `com.atproto.sync.defs`
 const comAtprotoSyncDefs = 'com.atproto.sync.defs';

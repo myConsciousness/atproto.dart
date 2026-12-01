@@ -1,5 +1,63 @@
 # Release Note
 
+## v2.5.2
+
+- feat: added `com.atproto.managedspace.checkAccess`
+- feat: added `com.atproto.managedspace.policy`
+- feat: added `com.atproto.memberspace.defs#member`
+- feat: added `com.atproto.memberspace.listMembers`
+- feat: added `com.atproto.memberspace.member`
+- feat: added `com.atproto.memberspace.policy`
+- feat: added `com.atproto.memberspace.putMembers`
+- feat: added `com.atproto.memberspace.removeMembers`
+- feat: added `com.atproto.personalspace.policy`
+- feat: added `com.atproto.server.reserveKemKey`
+- feat: added `com.atproto.space.applyWrites#create`
+- feat: added `com.atproto.space.applyWrites#createResult`
+- feat: added `com.atproto.space.applyWrites#delete`
+- feat: added `com.atproto.space.applyWrites#deleteResult`
+- feat: added `com.atproto.space.applyWrites`
+- feat: added `com.atproto.space.applyWrites#update`
+- feat: added `com.atproto.space.applyWrites#updateResult`
+- feat: added `com.atproto.space.authorizeSpaceSync`
+- feat: added `com.atproto.space.authorizeSpaceSync#notify`
+- feat: added `com.atproto.space.clearRecords`
+- feat: added `com.atproto.space.confirmRegistration`
+- feat: added `com.atproto.space.createRecord`
+- feat: added `com.atproto.space.createSpace`
+- feat: added `com.atproto.space.defs#commit`
+- feat: added `com.atproto.space.defs#repoRemoved`
+- feat: added `com.atproto.space.defs#repoWrite`
+- feat: added `com.atproto.space.deleteRecord`
+- feat: added `com.atproto.space.deleteSpace`
+- feat: added `com.atproto.space.exportSpaceMeta`
+- feat: added `com.atproto.space.getBlob`
+- feat: added `com.atproto.space.getDelegationToken`
+- feat: added `com.atproto.space.getLatestCommit`
+- feat: added `com.atproto.space.getRecord`
+- feat: added `com.atproto.space.getRepo`
+- feat: added `com.atproto.space.getSpace`
+- feat: added `com.atproto.space.importRepo`
+- feat: added `com.atproto.space.importSpaceMeta`
+- feat: added `com.atproto.space.listBlobs`
+- feat: added `com.atproto.space.listRecords`
+- feat: added `com.atproto.space.listRecords#record`
+- feat: added `com.atproto.space.listRepoOps`
+- feat: added `com.atproto.space.listRepoOps#opEntry`
+- feat: added `com.atproto.space.listSpaces`
+- feat: added `com.atproto.space.listSpaces#spaceView`
+- feat: added `com.atproto.space.listWriters`
+- feat: added `com.atproto.space.notifyCredentialsRevoked`
+- feat: added `com.atproto.space.notifyRepoUpdate`
+- feat: added `com.atproto.space.notifySpaceUpdate`
+- feat: added `com.atproto.space.notifySpaceUpdate#registrationExpired`
+- feat: added `com.atproto.space.notifySpaceUpdate#spaceDeleted`
+- feat: added `com.atproto.space.policy`
+- feat: added `com.atproto.space.putRecord`
+- feat: added `com.atproto.space.removeWriter`
+- feat: added `com.atproto.space.updateSpace`
+- chore: regenerated from synced lexicons
+
 ## v2.5.1
 
 - feat: added `com.atproto.label.record`

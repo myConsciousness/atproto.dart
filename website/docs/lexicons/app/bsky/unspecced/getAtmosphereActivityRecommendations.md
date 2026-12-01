@@ -30,3 +30,4 @@ Get an ordered skeleton of recommended Standard.site articles and Grain gallerie
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
 | **uri** | string ([at-uri](https://atproto.com/specs/at-uri-scheme)) | - | ✅ | - |
+| **feedContext** | string | - | ❌ | - |

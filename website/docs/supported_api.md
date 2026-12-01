@@ -57,6 +57,21 @@ sidebar_position: 4
 | **[com.atproto.lexicon.resolveLexicon](https://pub.dev/documentation/atproto/latest/com_atproto_services/LexiconService/resolveLexicon.html)** | [Reference](lexicons/com/atproto/lexicon/resolveLexicon.md) | ❌ |
 | **[com.atproto.lexicon.schema](https://pub.dev/documentation/atproto/latest/com_atproto_services/LexiconService/schema.html)** | [Reference](lexicons/com/atproto/lexicon/schema.md) | ❌ |
 
+### com.atproto.managedspace
+
+| Method | Docs | Paging (cursor) |
+| --- | --- | :---: |
+| **[com.atproto.managedspace.checkAccess](https://pub.dev/documentation/atproto/latest/com_atproto_services/ManagedspaceService/checkAccess.html)** | [Reference](lexicons/com/atproto/managedspace/checkAccess.md) | ❌ |
+
+### com.atproto.memberspace
+
+| Method | Docs | Paging (cursor) |
+| --- | --- | :---: |
+| **[com.atproto.memberspace.listMembers](https://pub.dev/documentation/atproto/latest/com_atproto_services/MemberspaceService/listMembers.html)** | [Reference](lexicons/com/atproto/memberspace/listMembers.md) | ✅ |
+| **[com.atproto.memberspace.member](https://pub.dev/documentation/atproto/latest/com_atproto_services/MemberspaceService/member.html)** | [Reference](lexicons/com/atproto/memberspace/member.md) | ❌ |
+| **[com.atproto.memberspace.putMembers](https://pub.dev/documentation/atproto/latest/com_atproto_services/MemberspaceService/putMembers.html)** | [Reference](lexicons/com/atproto/memberspace/putMembers.md) | ❌ |
+| **[com.atproto.memberspace.removeMembers](https://pub.dev/documentation/atproto/latest/com_atproto_services/MemberspaceService/removeMembers.html)** | [Reference](lexicons/com/atproto/memberspace/removeMembers.md) | ❌ |
+
 ### com.atproto.moderation
 
 | Method | Docs | Paging (cursor) |
@@ -103,10 +118,45 @@ sidebar_position: 4
 | **[com.atproto.server.requestEmailConfirmation](https://pub.dev/documentation/atproto/latest/com_atproto_services/ServerService/requestEmailConfirmation.html)** | [Reference](lexicons/com/atproto/server/requestEmailConfirmation.md) | ❌ |
 | **[com.atproto.server.requestEmailUpdate](https://pub.dev/documentation/atproto/latest/com_atproto_services/ServerService/requestEmailUpdate.html)** | [Reference](lexicons/com/atproto/server/requestEmailUpdate.md) | ❌ |
 | **[com.atproto.server.requestPasswordReset](https://pub.dev/documentation/atproto/latest/com_atproto_services/ServerService/requestPasswordReset.html)** | [Reference](lexicons/com/atproto/server/requestPasswordReset.md) | ❌ |
+| **[com.atproto.server.reserveKemKey](https://pub.dev/documentation/atproto/latest/com_atproto_services/ServerService/reserveKemKey.html)** | [Reference](lexicons/com/atproto/server/reserveKemKey.md) | ❌ |
 | **[com.atproto.server.reserveSigningKey](https://pub.dev/documentation/atproto/latest/com_atproto_services/ServerService/reserveSigningKey.html)** | [Reference](lexicons/com/atproto/server/reserveSigningKey.md) | ❌ |
 | **[com.atproto.server.resetPassword](https://pub.dev/documentation/atproto/latest/com_atproto_services/ServerService/resetPassword.html)** | [Reference](lexicons/com/atproto/server/resetPassword.md) | ❌ |
 | **[com.atproto.server.revokeAppPassword](https://pub.dev/documentation/atproto/latest/com_atproto_services/ServerService/revokeAppPassword.html)** | [Reference](lexicons/com/atproto/server/revokeAppPassword.md) | ❌ |
 | **[com.atproto.server.updateEmail](https://pub.dev/documentation/atproto/latest/com_atproto_services/ServerService/updateEmail.html)** | [Reference](lexicons/com/atproto/server/updateEmail.md) | ❌ |
+
+### com.atproto.space
+
+| Method | Docs | Paging (cursor) |
+| --- | --- | :---: |
+| **[com.atproto.space.applyWrites](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/applyWrites.html)** | [Reference](lexicons/com/atproto/space/applyWrites.md) | ❌ |
+| **[com.atproto.space.authorizeSpaceSync](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/authorizeSpaceSync.html)** | [Reference](lexicons/com/atproto/space/authorizeSpaceSync.md) | ❌ |
+| **[com.atproto.space.clearRecords](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/clearRecords.html)** | [Reference](lexicons/com/atproto/space/clearRecords.md) | ❌ |
+| **[com.atproto.space.confirmRegistration](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/confirmRegistration.html)** | [Reference](lexicons/com/atproto/space/confirmRegistration.md) | ❌ |
+| **[com.atproto.space.createRecord](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/createRecord.html)** | [Reference](lexicons/com/atproto/space/createRecord.md) | ❌ |
+| **[com.atproto.space.createSpace](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/createSpace.html)** | [Reference](lexicons/com/atproto/space/createSpace.md) | ❌ |
+| **[com.atproto.space.deleteRecord](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/deleteRecord.html)** | [Reference](lexicons/com/atproto/space/deleteRecord.md) | ❌ |
+| **[com.atproto.space.deleteSpace](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/deleteSpace.html)** | [Reference](lexicons/com/atproto/space/deleteSpace.md) | ❌ |
+| **[com.atproto.space.exportSpaceMeta](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/exportSpaceMeta.html)** | [Reference](lexicons/com/atproto/space/exportSpaceMeta.md) | ❌ |
+| **[com.atproto.space.getBlob](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/getBlob.html)** | [Reference](lexicons/com/atproto/space/getBlob.md) | ❌ |
+| **[com.atproto.space.getDelegationToken](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/getDelegationToken.html)** | [Reference](lexicons/com/atproto/space/getDelegationToken.md) | ❌ |
+| **[com.atproto.space.getLatestCommit](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/getLatestCommit.html)** | [Reference](lexicons/com/atproto/space/getLatestCommit.md) | ❌ |
+| **[com.atproto.space.getRecord](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/getRecord.html)** | [Reference](lexicons/com/atproto/space/getRecord.md) | ❌ |
+| **[com.atproto.space.getRepo](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/getRepo.html)** | [Reference](lexicons/com/atproto/space/getRepo.md) | ❌ |
+| **[com.atproto.space.getSpace](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/getSpace.html)** | [Reference](lexicons/com/atproto/space/getSpace.md) | ❌ |
+| **[com.atproto.space.importRepo](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/importRepo.html)** | [Reference](lexicons/com/atproto/space/importRepo.md) | ❌ |
+| **[com.atproto.space.importSpaceMeta](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/importSpaceMeta.html)** | [Reference](lexicons/com/atproto/space/importSpaceMeta.md) | ❌ |
+| **[com.atproto.space.listBlobs](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/listBlobs.html)** | [Reference](lexicons/com/atproto/space/listBlobs.md) | ✅ |
+| **[com.atproto.space.listRecords](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/listRecords.html)** | [Reference](lexicons/com/atproto/space/listRecords.md) | ✅ |
+| **[com.atproto.space.listRepoOps](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/listRepoOps.html)** | [Reference](lexicons/com/atproto/space/listRepoOps.md) | ✅ |
+| **[com.atproto.space.listSpaces](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/listSpaces.html)** | [Reference](lexicons/com/atproto/space/listSpaces.md) | ✅ |
+| **[com.atproto.space.listWriters](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/listWriters.html)** | [Reference](lexicons/com/atproto/space/listWriters.md) | ✅ |
+| **[com.atproto.space.notifyCredentialsRevoked](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/notifyCredentialsRevoked.html)** | [Reference](lexicons/com/atproto/space/notifyCredentialsRevoked.md) | ❌ |
+| **[com.atproto.space.notifyRepoUpdate](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/notifyRepoUpdate.html)** | [Reference](lexicons/com/atproto/space/notifyRepoUpdate.md) | ❌ |
+| **[com.atproto.space.notifySpaceUpdate](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/notifySpaceUpdate.html)** | [Reference](lexicons/com/atproto/space/notifySpaceUpdate.md) | ❌ |
+| **[com.atproto.space.policy](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/policy.html)** | [Reference](lexicons/com/atproto/space/policy.md) | ❌ |
+| **[com.atproto.space.putRecord](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/putRecord.html)** | [Reference](lexicons/com/atproto/space/putRecord.md) | ❌ |
+| **[com.atproto.space.removeWriter](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/removeWriter.html)** | [Reference](lexicons/com/atproto/space/removeWriter.md) | ❌ |
+| **[com.atproto.space.updateSpace](https://pub.dev/documentation/atproto/latest/com_atproto_services/SpaceService/updateSpace.html)** | [Reference](lexicons/com/atproto/space/updateSpace.md) | ❌ |
 
 ### com.atproto.sync
 

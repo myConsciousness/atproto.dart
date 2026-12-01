@@ -30,3 +30,4 @@ Get recommended Standard.site articles and Grain galleries for Atmosphere Activi
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
 | **view** | union of <br/>[app.bsky.embed.external#viewArticle](../../../../lexicons/app/bsky/embed/external.md#viewarticle)<br/>[app.bsky.embed.external#viewGallery](../../../../lexicons/app/bsky/embed/external.md#viewgallery) | - | ✅ | - |
+| **feedContext** | string | - | ❌ | - |
