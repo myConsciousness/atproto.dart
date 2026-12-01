@@ -27,6 +27,7 @@ import 'server/getSession/output.dart';
 import 'server/listAppPasswords/output.dart';
 import 'server/refreshSession/output.dart';
 import 'server/requestEmailUpdate/output.dart';
+import 'server/reserveKemKey/output.dart';
 import 'server/reserveSigningKey/output.dart';
 
 // **************************************************************************
@@ -388,6 +389,21 @@ Future<XRPCResponse<EmptyData>> comAtprotoServerRequestPasswordReset({
   service: $service,
   headers: {'Content-type': 'application/json', ...?$headers},
   body: {...?$unknown, 'email': email},
+);
+
+/// Reserve a KEM key, for use with account creation. Its public key is published as the account's #atproto_kem verification method, which is used to establish shared secrets for spaces. Necessary so that a DID PLC operation can be constructed before the account exists. Counterpart to com.atproto.server.reserveSigningKey. Implemented by PDS.
+Future<XRPCResponse<ServerReserveKemKeyOutput>> comAtprotoServerReserveKemKey({
+  String? did,
+  required ServiceContext $ctx,
+  String? $service,
+  Map<String, String>? $headers,
+  Map<String, String>? $unknown,
+}) async => await $ctx.post(
+  ns.comAtprotoServerReserveKemKey,
+  service: $service,
+  headers: {'Content-type': 'application/json', ...?$headers},
+  body: {...?$unknown, if (did != null) 'did': did},
+  to: const ServerReserveKemKeyOutputConverter().fromJson,
 );
 
 /// Reserve a repo signing key, for use with account creation. Necessary so that a DID PLC update operation can be constructed during an account migraiton. Public and does not require auth; implemented by PDS. NOTE: this endpoint may change when full account migration is implemented.
@@ -762,6 +778,20 @@ base class ServerService {
     Map<String, String>? $unknown,
   }) async => await comAtprotoServerRequestPasswordReset(
     email: email,
+    $ctx: ctx,
+    $service: $service,
+    $headers: $headers,
+    $unknown: $unknown,
+  );
+
+  /// Reserve a KEM key, for use with account creation. Its public key is published as the account's #atproto_kem verification method, which is used to establish shared secrets for spaces. Necessary so that a DID PLC operation can be constructed before the account exists. Counterpart to com.atproto.server.reserveSigningKey. Implemented by PDS.
+  Future<XRPCResponse<ServerReserveKemKeyOutput>> reserveKemKey({
+    String? did,
+    String? $service,
+    Map<String, String>? $headers,
+    Map<String, String>? $unknown,
+  }) async => await comAtprotoServerReserveKemKey(
+    did: did,
     $ctx: ctx,
     $service: $service,
     $headers: $headers,

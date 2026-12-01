@@ -32,6 +32,7 @@ import 'server/request_account_delete.dart';
 import 'server/request_email_confirmation.dart';
 import 'server/request_email_update.dart';
 import 'server/request_password_reset.dart';
+import 'server/reserve_kem_key.dart';
 import 'server/reserve_signing_key.dart';
 import 'server/reset_password.dart';
 import 'server/revoke_app_password.dart';
@@ -64,6 +65,7 @@ final class ComAtprotoServerCommand extends Command<void> {
     addSubcommand(RequestEmailConfirmationCommand());
     addSubcommand(RequestEmailUpdateCommand());
     addSubcommand(RequestPasswordResetCommand());
+    addSubcommand(ReserveKemKeyCommand());
     addSubcommand(ReserveSigningKeyCommand());
     addSubcommand(ResetPasswordCommand());
     addSubcommand(RevokeAppPasswordCommand());

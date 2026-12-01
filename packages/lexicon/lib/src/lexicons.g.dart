@@ -8424,6 +8424,7 @@ const appBskyUnspeccedGetAtmosphereActivityRecommendations = <String, dynamic>{
       "required": ["uri"],
       "properties": {
         "uri": {"type": "string", "format": "at-uri"},
+        "feedContext": {"type": "string", "maxLength": 2000},
       },
     },
   },
@@ -8905,6 +8906,7 @@ const appBskyUnspeccedGetAtmosphereRecommendedActivity = <String, dynamic>{
             "app.bsky.embed.external#viewGallery",
           ],
         },
+        "feedContext": {"type": "string", "maxLength": 2000},
       },
     },
   },
@@ -16829,6 +16831,281 @@ const comAtprotoLexiconSchema = <String, dynamic>{
   },
 };
 
+/// `com.atproto.managedspace.checkAccess`
+const comAtprotoManagedspaceCheckAccess = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.managedspace.checkAccess",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "Check an account's read and write access to a managed space. Called by the space host, implemented by the space's managing app. Requires service auth.",
+      "parameters": {
+        "type": "params",
+        "required": ["space"],
+        "properties": {
+          "space": {"type": "string", "format": "unknown"},
+          "repo": {"type": "string", "format": "did"},
+          "clientId": {
+            "type": "string",
+            "format": "uri",
+            "description":
+                "OAuth client ID of the requesting app, if attested.",
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["read", "write"],
+          "properties": {
+            "read": {"type": "boolean"},
+            "write": {"type": "boolean"},
+          },
+        },
+      },
+    },
+  },
+};
+
+/// `com.atproto.managedspace.policy`
+const comAtprotoManagedspacePolicy = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.managedspace.policy",
+  "defs": {
+    "main": {
+      "type": "object",
+      "description":
+          "Space policy that delegates access decisions to an external app through checkAccess.",
+      "required": ["managingApp"],
+      "properties": {
+        "managingApp": {
+          "type": "string",
+          "description": "The `did#serviceId` reference of the managing app.",
+        },
+        "publishPolicy": {
+          "type": "boolean",
+          "description":
+              "Publish the policy as a com.atproto.space.policy record in the space.",
+          "default": false,
+        },
+      },
+    },
+  },
+};
+
+/// `com.atproto.memberspace.defs`
+const comAtprotoMemberspaceDefs = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.memberspace.defs",
+  "defs": {
+    "member": {
+      "type": "object",
+      "required": ["did", "read", "write"],
+      "properties": {
+        "did": {"type": "string", "format": "did"},
+        "read": {"type": "boolean"},
+        "write": {"type": "boolean"},
+      },
+    },
+  },
+};
+
+/// `com.atproto.memberspace.listMembers`
+const comAtprotoMemberspaceListMembers = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.memberspace.listMembers",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "List the members of a space with a memberspace policy. Requires auth as the space authority, implemented by PDS.",
+      "parameters": {
+        "type": "params",
+        "required": ["space"],
+        "properties": {
+          "space": {"type": "string", "format": "unknown"},
+          "limit": {
+            "type": "integer",
+            "default": 100,
+            "minimum": 1,
+            "maximum": 1000,
+          },
+          "cursor": {"type": "string"},
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["members"],
+          "properties": {
+            "cursor": {"type": "string"},
+            "members": {
+              "type": "array",
+              "items": {
+                "type": "ref",
+                "ref": "com.atproto.memberspace.defs#member",
+              },
+            },
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+        {"name": "NotAuthorized"},
+        {
+          "name": "PolicyMismatch",
+          "description": "The space does not have a memberspace policy.",
+        },
+        {"name": "InvalidCursor"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.memberspace.member`
+const comAtprotoMemberspaceMember = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.memberspace.member",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description":
+          "A published entry in a space's member list, keyed by the member's DID. Only authoritative in the space authority's repo.",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["read", "write"],
+        "properties": {
+          "read": {"type": "boolean"},
+          "write": {"type": "boolean"},
+        },
+      },
+    },
+  },
+};
+
+/// `com.atproto.memberspace.policy`
+const comAtprotoMemberspacePolicy = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.memberspace.policy",
+  "defs": {
+    "main": {
+      "type": "object",
+      "description": "Space policy that grants access based on a member list.",
+      "properties": {
+        "publicRead": {
+          "type": "boolean",
+          "description":
+              "If true, anyone may read the space. Otherwise, only members with read access.",
+          "default": false,
+        },
+        "publicWrite": {
+          "type": "boolean",
+          "description":
+              "If true, any account's writes are tracked in the writer set, except members without write access. Otherwise, only members with write access.",
+          "default": false,
+        },
+        "allowedApps": {
+          "type": "array",
+          "description":
+              "If set, only these apps (by OAuth client ID) may read the space.",
+          "items": {"type": "string", "format": "uri"},
+        },
+        "publishPolicy": {
+          "type": "boolean",
+          "description":
+              "Publish the policy as a com.atproto.space.policy record in the space.",
+          "default": false,
+        },
+        "publishMembers": {
+          "type": "boolean",
+          "description":
+              "Publish the member list as com.atproto.memberspace.member records in the space.",
+          "default": false,
+        },
+      },
+    },
+  },
+};
+
+/// `com.atproto.memberspace.putMembers`
+const comAtprotoMemberspacePutMembers = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.memberspace.putMembers",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Add members to a space, or update existing members' access, in a single commit. Requires auth as the space authority, implemented by PDS.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "members"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "members": {
+              "type": "array",
+              "items": {
+                "type": "ref",
+                "ref": "com.atproto.memberspace.defs#member",
+              },
+              "maxLength": 100,
+            },
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+        {"name": "NotAuthorized"},
+        {
+          "name": "PolicyMismatch",
+          "description": "The space does not have a memberspace policy.",
+        },
+      ],
+    },
+  },
+};
+
+/// `com.atproto.memberspace.removeMembers`
+const comAtprotoMemberspaceRemoveMembers = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.memberspace.removeMembers",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Remove members from a space in a single commit. DIDs that are not members are ignored. Requires auth as the space authority, implemented by PDS.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "dids"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "dids": {
+              "type": "array",
+              "items": {"type": "string", "format": "did"},
+              "maxLength": 100,
+            },
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+        {"name": "NotAuthorized"},
+        {
+          "name": "PolicyMismatch",
+          "description": "The space does not have a memberspace policy.",
+        },
+      ],
+    },
+  },
+};
+
 /// `com.atproto.moderation.createReport`
 const comAtprotoModerationCreateReport = <String, dynamic>{
   "lexicon": 1,
@@ -17018,6 +17295,20 @@ const comAtprotoModerationDefs = <String, dynamic>{
       "type": "string",
       "description": "Tag describing a type of subject that might be reported.",
       "knownValues": ["account", "record", "chat"],
+    },
+  },
+};
+
+/// `com.atproto.personalspace.policy`
+const comAtprotoPersonalspacePolicy = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.personalspace.policy",
+  "defs": {
+    "main": {
+      "type": "object",
+      "description":
+          "Space policy for personal data that only the space authority and authorized apps can read, such as bookmarks or drafts.",
+      "properties": {},
     },
   },
 };
@@ -18498,6 +18789,46 @@ const comAtprotoServerRequestPasswordReset = <String, dynamic>{
   },
 };
 
+/// `com.atproto.server.reserveKemKey`
+const comAtprotoServerReserveKemKey = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.server.reserveKemKey",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Reserve a KEM key, for use with account creation. Its public key is published as the account's #atproto_kem verification method, which is used to establish shared secrets for spaces. Necessary so that a DID PLC operation can be constructed before the account exists. Counterpart to com.atproto.server.reserveSigningKey. Implemented by PDS.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "did": {
+              "type": "string",
+              "format": "did",
+              "description": "The DID to reserve a key for.",
+            },
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["kemKey"],
+          "properties": {
+            "kemKey": {
+              "type": "string",
+              "description":
+                  "The public key for the reserved KEM key, in did:key serialization.",
+            },
+          },
+        },
+      },
+    },
+  },
+};
+
 /// `com.atproto.server.reserveSigningKey`
 const comAtprotoServerReserveSigningKey = <String, dynamic>{
   "lexicon": 1,
@@ -18615,6 +18946,1435 @@ const comAtprotoServerUpdateEmail = <String, dynamic>{
         {"name": "ExpiredToken"},
         {"name": "InvalidToken"},
         {"name": "TokenRequired"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.applyWrites`
+const comAtprotoSpaceApplyWrites = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.applyWrites",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Apply a batch transaction of creates, updates, and deletes to a space repo. Requires auth, implemented by PDS.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "repo", "writes"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "repo": {"type": "string", "format": "did"},
+            "validate": {
+              "type": "boolean",
+              "description":
+                  "Can be set to 'false' to skip Lexicon schema validation of record data across all operations, 'true' to require it, or leave unset to validate only for known Lexicons.",
+            },
+            "writes": {
+              "type": "array",
+              "items": {
+                "type": "union",
+                "refs": ["#create", "#update", "#delete"],
+                "closed": true,
+              },
+            },
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "results": {
+              "type": "array",
+              "items": {
+                "type": "union",
+                "refs": ["#createResult", "#updateResult", "#deleteResult"],
+                "closed": true,
+              },
+            },
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+        {"name": "RecordNotFound"},
+        {"name": "RecordAlreadyExists"},
+      ],
+    },
+    "create": {
+      "type": "object",
+      "description": "Operation which creates a new record.",
+      "required": ["collection", "value"],
+      "properties": {
+        "collection": {"type": "string", "format": "nsid"},
+        "rkey": {"type": "string", "format": "record-key"},
+        "value": {"type": "unknown"},
+      },
+    },
+    "update": {
+      "type": "object",
+      "description": "Operation which updates an existing record.",
+      "required": ["collection", "rkey", "value"],
+      "properties": {
+        "collection": {"type": "string", "format": "nsid"},
+        "rkey": {"type": "string", "format": "record-key"},
+        "value": {"type": "unknown"},
+      },
+    },
+    "delete": {
+      "type": "object",
+      "description": "Operation which deletes an existing record.",
+      "required": ["collection", "rkey"],
+      "properties": {
+        "collection": {"type": "string", "format": "nsid"},
+        "rkey": {"type": "string", "format": "record-key"},
+      },
+    },
+    "createResult": {
+      "type": "object",
+      "required": ["uri", "cid"],
+      "properties": {
+        "uri": {"type": "string", "format": "at-uri"},
+        "cid": {"type": "string", "format": "cid"},
+        "validationStatus": {
+          "type": "string",
+          "knownValues": ["valid", "unknown"],
+        },
+      },
+    },
+    "updateResult": {
+      "type": "object",
+      "required": ["uri", "cid"],
+      "properties": {
+        "uri": {"type": "string", "format": "at-uri"},
+        "cid": {"type": "string", "format": "cid"},
+        "validationStatus": {
+          "type": "string",
+          "knownValues": ["valid", "unknown"],
+        },
+      },
+    },
+    "deleteResult": {"type": "object", "required": [], "properties": {}},
+  },
+};
+
+/// `com.atproto.space.authorizeSpaceSync`
+const comAtprotoSpaceAuthorizeSpaceSync = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.authorizeSpaceSync",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Authorize syncing a space, returning a new credential for reading data across it and the space's current revision, and optionally registering for notifications of updates to it. Depending on the space's policy, a delegation token and/or client attestation may be required. Implemented by the space host.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "credentialKey"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "credentialKey": {
+              "type": "string",
+              "description": "P-256 did:key that the credential is bound to.",
+            },
+            "delegationToken": {
+              "type": "string",
+              "description": "Obtained from getDelegationToken.",
+            },
+            "clientAttestation": {"type": "string"},
+            "notify": {
+              "type": "ref",
+              "description":
+                  "Register an endpoint to be notified of updates to the space via notifySpaceUpdate. The registration stays active while this credential is valid. After it expires, the endpoint receives only a prompt to reauthorize, or notice of the space's deletion.",
+              "ref": "#notify",
+            },
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["credential"],
+          "properties": {
+            "credential": {"type": "string"},
+            "spaceRev": {
+              "type": "string",
+              "format": "tid",
+              "description":
+                  "The space's current revision. Omitted before the space's first update.",
+            },
+          },
+        },
+      },
+      "errors": [
+        {
+          "name": "SpaceNotFound",
+          "description":
+              "May also be returned in place of AccountNotAuthorized, to avoid revealing that the space exists.",
+        },
+        {"name": "SpaceDeleted"},
+        {"name": "AccountNotAuthorized"},
+        {"name": "AppNotAuthorized"},
+        {
+          "name": "NotAuthorized",
+          "description":
+              "Generic refusal. May be returned in place of AccountNotAuthorized or AppNotAuthorized.",
+        },
+        {"name": "InvalidDelegationToken"},
+        {"name": "InvalidClientAttestation"},
+        {
+          "name": "RegistrationNotConfirmed",
+          "description":
+              "The notify endpoint did not confirm the registration.",
+        },
+        {
+          "name": "RepoTakendown",
+          "description": "The space authority has been taken down.",
+        },
+        {
+          "name": "RepoDeactivated",
+          "description": "The space authority has been deactivated.",
+        },
+      ],
+    },
+    "notify": {
+      "type": "object",
+      "required": ["endpoint", "token"],
+      "properties": {
+        "endpoint": {
+          "type": "string",
+          "format": "uri",
+          "description":
+              "Base HTTPS URL that notification methods are called against.",
+        },
+        "token": {
+          "type": "string",
+          "description":
+              "Opaque secret, included in the body of each request to the endpoint. The endpoint and token together identify the registration, so the token should stay the same across authorizations.",
+          "maxLength": 512,
+        },
+      },
+    },
+  },
+};
+
+/// `com.atproto.space.clearRecords`
+const comAtprotoSpaceClearRecords = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.clearRecords",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Delete all records in the authenticated account's space repo. In the space authority's repo, records published from the space's configuration (such as its policy) are kept. Requires auth, implemented by PDS.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "repo"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "repo": {"type": "string", "format": "did"},
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {"type": "object", "properties": {}},
+      },
+    },
+  },
+};
+
+/// `com.atproto.space.confirmRegistration`
+const comAtprotoSpaceConfirmRegistration = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.confirmRegistration",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Confirm a new notification registration. Called by the space host on an endpoint passed to authorizeSpaceSync, before registering it. The syncing service checks that it issued the token for the space, and echoes back the challenge.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "token", "challenge"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "token": {"type": "string", "maxLength": 512},
+            "challenge": {"type": "string", "maxLength": 512},
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["challenge"],
+          "properties": {
+            "challenge": {"type": "string", "maxLength": 512},
+          },
+        },
+      },
+    },
+  },
+};
+
+/// `com.atproto.space.createRecord`
+const comAtprotoSpaceCreateRecord = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.createRecord",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Create a single new record in a space repo. Requires auth, implemented by PDS.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "repo", "collection", "record"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "repo": {"type": "string", "format": "did"},
+            "collection": {"type": "string", "format": "nsid"},
+            "rkey": {"type": "string", "format": "record-key"},
+            "validate": {
+              "type": "boolean",
+              "description":
+                  "Can be set to 'false' to skip Lexicon schema validation of record data, 'true' to require it, or leave unset to validate only for known Lexicons.",
+            },
+            "record": {
+              "type": "unknown",
+              "description": "The record itself. Must contain a \$type field.",
+            },
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["uri", "cid"],
+          "properties": {
+            "uri": {"type": "string", "format": "at-uri"},
+            "cid": {"type": "string", "format": "cid"},
+            "validationStatus": {
+              "type": "string",
+              "knownValues": ["valid", "unknown"],
+            },
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+        {"name": "RecordAlreadyExists"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.createSpace`
+const comAtprotoSpaceCreateSpace = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.createSpace",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Create a new space, with the authenticated account as its authority. Requires auth, implemented by PDS.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["spaceType", "policy"],
+          "properties": {
+            "spaceType": {"type": "string", "format": "nsid"},
+            "skey": {
+              "type": "string",
+              "format": "record-key",
+              "description": "Space key. Generated as a TID if not provided.",
+            },
+            "policy": {
+              "type": "union",
+              "description":
+                  "PDSes must support all of the listed policies. Other space hosts may support only some of them, and any host may support policies beyond those listed.",
+              "refs": [
+                "com.atproto.personalspace.policy",
+                "com.atproto.memberspace.policy",
+                "com.atproto.managedspace.policy",
+              ],
+            },
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceAlreadyExists"},
+        {"name": "UnsupportedPolicy"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.defs`
+const comAtprotoSpaceDefs = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.defs",
+  "defs": {
+    "commit": {
+      "type": "object",
+      "description":
+          "Commit to the current state of a space repo. Not signed; authenticated by the repo host with a MAC instead.",
+      "required": ["ver", "repo", "space", "rev", "data"],
+      "properties": {
+        "ver": {
+          "type": "integer",
+          "description": "Commit format version, currently 1.",
+        },
+        "repo": {"type": "string", "format": "did"},
+        "space": {"type": "string", "format": "unknown"},
+        "rev": {"type": "string", "format": "tid"},
+        "data": {
+          "type": "bytes",
+          "description": "SHA-256 digest of the repo's LtHash state.",
+        },
+      },
+    },
+    "repoWrite": {
+      "type": "object",
+      "description": "A repo in the space advanced to a new revision.",
+      "required": ["repo", "repoRev", "data", "spaceRev"],
+      "properties": {
+        "repo": {"type": "string", "format": "did"},
+        "repoRev": {"type": "string", "format": "tid"},
+        "data": {
+          "type": "bytes",
+          "description": "SHA-256 digest of the repo's LtHash state.",
+        },
+        "spaceRev": {
+          "type": "string",
+          "format": "tid",
+          "description":
+              "The space revision at which this update was sequenced.",
+        },
+        "prevSpaceRev": {
+          "type": "string",
+          "format": "tid",
+          "description":
+              "The space revision before this update, if any. Set in notifySpaceUpdate, where a gap indicates missed notifications, which can be recovered with listWriters.",
+        },
+      },
+    },
+    "repoRemoved": {
+      "type": "object",
+      "description": "A repo was removed from the writer set.",
+      "required": ["repo", "spaceRev"],
+      "properties": {
+        "repo": {"type": "string", "format": "did"},
+        "spaceRev": {
+          "type": "string",
+          "format": "tid",
+          "description":
+              "The space revision at which this update was sequenced.",
+        },
+        "prevSpaceRev": {
+          "type": "string",
+          "format": "tid",
+          "description":
+              "The space revision before this update, if any. Set in notifySpaceUpdate, where a gap indicates missed notifications, which can be recovered with listWriters.",
+        },
+      },
+    },
+  },
+};
+
+/// `com.atproto.space.deleteRecord`
+const comAtprotoSpaceDeleteRecord = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.deleteRecord",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Delete a record from a space repo, or ensure it doesn't exist. Requires auth, implemented by PDS.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "repo", "collection", "rkey"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "repo": {"type": "string", "format": "did"},
+            "collection": {"type": "string", "format": "nsid"},
+            "rkey": {"type": "string", "format": "record-key"},
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {"type": "object", "properties": {}},
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.deleteSpace`
+const comAtprotoSpaceDeleteSpace = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.deleteSpace",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Delete a space, along with the authority's space repo. Requires auth as the space authority, implemented by PDS.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+        {"name": "NotAuthorized"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.exportSpaceMeta`
+const comAtprotoSpaceExportSpaceMeta = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.exportSpaceMeta",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "Export a space's state, such as its policy and member list, as a STAR file for account migration. Requires auth as the space authority, implemented by PDS.",
+      "parameters": {
+        "type": "params",
+        "required": ["space"],
+        "properties": {
+          "space": {"type": "string", "format": "unknown"},
+        },
+      },
+      "output": {"encoding": "application/vnd.dasl.star"},
+      "errors": [
+        {"name": "SpaceNotFound"},
+        {"name": "NotAuthorized"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.getBlob`
+const comAtprotoSpaceGetBlob = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.getBlob",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "Get a blob referenced by a record in a space repo. Returns the full blob as originally uploaded. Requires auth as the repo's account or with a space credential; implemented by PDS.",
+      "parameters": {
+        "type": "params",
+        "required": ["space", "repo", "cid"],
+        "properties": {
+          "space": {"type": "string", "format": "unknown"},
+          "repo": {"type": "string", "format": "did"},
+          "cid": {"type": "string", "format": "cid"},
+        },
+      },
+      "output": {"encoding": "*/*"},
+      "errors": [
+        {"name": "BlobNotFound"},
+        {"name": "SpaceNotFound"},
+        {"name": "RepoNotFound"},
+        {"name": "RepoTakendown"},
+        {"name": "RepoSuspended"},
+        {"name": "RepoDeactivated"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.getDelegationToken`
+const comAtprotoSpaceGetDelegationToken = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.getDelegationToken",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "Get a delegation token for a space, to exchange with the space host for a space credential. Requires auth, implemented by PDS.",
+      "parameters": {
+        "type": "params",
+        "required": ["space"],
+        "properties": {
+          "space": {"type": "string", "format": "unknown"},
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["token"],
+          "properties": {
+            "token": {"type": "string"},
+          },
+        },
+      },
+    },
+  },
+};
+
+/// `com.atproto.space.getLatestCommit`
+const comAtprotoSpaceGetLatestCommit = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.getLatestCommit",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "Get the current commit of a space repo. Responses are authenticated with a MAC. Requires auth as the repo's account or with a space credential; implemented by PDS.",
+      "parameters": {
+        "type": "params",
+        "required": ["space", "repo"],
+        "properties": {
+          "space": {"type": "string", "format": "unknown"},
+          "repo": {"type": "string", "format": "did"},
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["commit"],
+          "properties": {
+            "commit": {"type": "ref", "ref": "com.atproto.space.defs#commit"},
+          },
+        },
+      },
+      "errors": [
+        {
+          "name": "InvalidSpaceMac",
+          "description":
+              "The MAC requested in the Accept-Signature header is missing or invalid.",
+        },
+        {"name": "SpaceNotFound"},
+        {"name": "RepoNotFound"},
+        {"name": "RepoTakendown"},
+        {"name": "RepoSuspended"},
+        {"name": "RepoDeactivated"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.getRecord`
+const comAtprotoSpaceGetRecord = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.getRecord",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "Get a single record from a space repo. Responses are authenticated with a MAC. Requires auth as the repo's account or with a space credential; implemented by PDS.",
+      "parameters": {
+        "type": "params",
+        "required": ["space", "repo", "collection", "rkey"],
+        "properties": {
+          "space": {"type": "string", "format": "unknown"},
+          "repo": {"type": "string", "format": "did"},
+          "collection": {"type": "string", "format": "nsid"},
+          "rkey": {"type": "string", "format": "record-key"},
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["uri", "cid", "value"],
+          "properties": {
+            "uri": {"type": "string", "format": "at-uri"},
+            "cid": {"type": "string", "format": "cid"},
+            "value": {"type": "unknown"},
+          },
+        },
+      },
+      "errors": [
+        {
+          "name": "InvalidSpaceMac",
+          "description":
+              "The MAC requested in the Accept-Signature header is missing or invalid.",
+        },
+        {"name": "RecordNotFound"},
+        {"name": "SpaceNotFound"},
+        {"name": "RepoNotFound"},
+        {"name": "RepoTakendown"},
+        {"name": "RepoSuspended"},
+        {"name": "RepoDeactivated"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.getRepo`
+const comAtprotoSpaceGetRepo = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.getRepo",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "Download a space repo as a STAR file. Responses are authenticated with a MAC. Requires auth as the repo's account or with a space credential; implemented by PDS.",
+      "parameters": {
+        "type": "params",
+        "required": ["space", "repo"],
+        "properties": {
+          "space": {"type": "string", "format": "unknown"},
+          "repo": {"type": "string", "format": "did"},
+        },
+      },
+      "output": {"encoding": "application/vnd.dasl.star"},
+      "errors": [
+        {
+          "name": "InvalidSpaceMac",
+          "description":
+              "The MAC requested in the Accept-Signature header is missing or invalid.",
+        },
+        {"name": "SpaceNotFound"},
+        {"name": "RepoNotFound"},
+        {"name": "RepoTakendown"},
+        {"name": "RepoSuspended"},
+        {"name": "RepoDeactivated"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.getSpace`
+const comAtprotoSpaceGetSpace = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.getSpace",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "Get a space and its policy. Requires auth as the space authority, implemented by PDS.",
+      "parameters": {
+        "type": "params",
+        "required": ["space"],
+        "properties": {
+          "space": {"type": "string", "format": "unknown"},
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "policy"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "policy": {
+              "type": "union",
+              "description":
+                  "PDSes must support all of the listed policies. Other space hosts may support only some of them, and any host may support policies beyond those listed.",
+              "refs": [
+                "com.atproto.personalspace.policy",
+                "com.atproto.memberspace.policy",
+                "com.atproto.managedspace.policy",
+              ],
+            },
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+        {"name": "NotAuthorized"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.importRepo`
+const comAtprotoSpaceImportRepo = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.importRepo",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Import the authenticated account's space repo from a STAR file, for account migration. If the account is the space's authority, the space must first be imported with importSpaceMeta. Requires auth, implemented by PDS.",
+      "input": {"encoding": "application/vnd.dasl.star"},
+      "errors": [
+        {
+          "name": "SpaceNotFound",
+          "description":
+              "The account is the space's authority, and the space has not been imported yet.",
+        },
+        {
+          "name": "InvalidRepoFile",
+          "description": "The STAR file is malformed or fails verification.",
+        },
+        {
+          "name": "RepoMismatch",
+          "description":
+              "The repo in the STAR file does not belong to the authenticated account.",
+        },
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.importSpaceMeta`
+const comAtprotoSpaceImportSpaceMeta = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.importSpaceMeta",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Import a space's state from an archive produced by exportSpaceMeta, for account migration. Must be called before importing the authority's space repo with importRepo. Requires auth as the space authority, implemented by PDS.",
+      "input": {"encoding": "application/vnd.dasl.star"},
+      "errors": [
+        {"name": "NotAuthorized"},
+        {"name": "UnsupportedPolicy"},
+        {
+          "name": "InvalidSpaceMeta",
+          "description": "The STAR file is malformed or fails verification.",
+        },
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.listBlobs`
+const comAtprotoSpaceListBlobs = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.listBlobs",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "List blob CIDs referenced by records in a space repo. Requires auth as the repo's account or with a space credential; implemented by PDS.",
+      "parameters": {
+        "type": "params",
+        "required": ["space", "repo"],
+        "properties": {
+          "space": {"type": "string", "format": "unknown"},
+          "repo": {"type": "string", "format": "did"},
+          "limit": {
+            "type": "integer",
+            "default": 500,
+            "minimum": 1,
+            "maximum": 1000,
+          },
+          "cursor": {"type": "string"},
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["cids"],
+          "properties": {
+            "cursor": {"type": "string"},
+            "cids": {
+              "type": "array",
+              "items": {"type": "string", "format": "cid"},
+            },
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+        {"name": "RepoNotFound"},
+        {"name": "RepoTakendown"},
+        {"name": "RepoSuspended"},
+        {"name": "RepoDeactivated"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.listRecords`
+const comAtprotoSpaceListRecords = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.listRecords",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "List records in a space repo, optionally filtered by collection. Requires auth as the repo's account or with a space credential; implemented by PDS.",
+      "parameters": {
+        "type": "params",
+        "required": ["space", "repo"],
+        "properties": {
+          "space": {"type": "string", "format": "unknown"},
+          "repo": {"type": "string", "format": "did"},
+          "collection": {
+            "type": "string",
+            "format": "nsid",
+            "description": "If omitted, lists records across all collections.",
+          },
+          "limit": {
+            "type": "integer",
+            "default": 50,
+            "minimum": 1,
+            "maximum": 1000,
+          },
+          "cursor": {"type": "string"},
+          "excludeValues": {"type": "boolean", "default": false},
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["records"],
+          "properties": {
+            "cursor": {"type": "string"},
+            "records": {
+              "type": "array",
+              "items": {"type": "ref", "ref": "#record"},
+            },
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+        {"name": "RepoNotFound"},
+        {"name": "RepoTakendown"},
+        {"name": "RepoSuspended"},
+        {"name": "RepoDeactivated"},
+        {"name": "InvalidCursor"},
+      ],
+    },
+    "record": {
+      "type": "object",
+      "required": ["collection", "rkey", "cid"],
+      "properties": {
+        "collection": {"type": "string", "format": "nsid"},
+        "rkey": {"type": "string", "format": "record-key"},
+        "cid": {"type": "string", "format": "cid"},
+        "value": {"type": "unknown"},
+      },
+    },
+  },
+};
+
+/// `com.atproto.space.listRepoOps`
+const comAtprotoSpaceListRepoOps = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.listRepoOps",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "List operations on a space repo after a given revision. Used for incremental sync. Hosts may truncate the log, so use getRepo for a full sync. Responses are authenticated with a MAC. Requires auth as the repo's account or with a space credential; implemented by PDS.",
+      "parameters": {
+        "type": "params",
+        "required": ["space", "repo"],
+        "properties": {
+          "space": {"type": "string", "format": "unknown"},
+          "repo": {"type": "string", "format": "did"},
+          "since": {"type": "string", "format": "tid"},
+          "limit": {
+            "type": "integer",
+            "default": 100,
+            "minimum": 1,
+            "maximum": 1000,
+          },
+          "cursor": {"type": "string"},
+          "excludeValues": {"type": "boolean", "default": false},
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["ops", "commit"],
+          "properties": {
+            "ops": {
+              "type": "array",
+              "items": {"type": "ref", "ref": "#opEntry"},
+            },
+            "commit": {
+              "type": "ref",
+              "description":
+                  "The repo's current commit. A syncer compares it against its own set hash once it has applied the last page, which has no cursor.",
+              "ref": "com.atproto.space.defs#commit",
+            },
+            "cursor": {"type": "string"},
+          },
+        },
+      },
+      "errors": [
+        {
+          "name": "InvalidSpaceMac",
+          "description":
+              "The MAC requested in the Accept-Signature header is missing or invalid.",
+        },
+        {"name": "SpaceNotFound"},
+        {"name": "RepoNotFound"},
+        {"name": "RepoTakendown"},
+        {"name": "RepoSuspended"},
+        {"name": "RepoDeactivated"},
+        {"name": "InvalidCursor"},
+      ],
+    },
+    "opEntry": {
+      "type": "object",
+      "description":
+          "Operations that share a rev were applied in the same commit.",
+      "required": ["rev", "collection", "rkey", "cid", "prev"],
+      "nullable": ["cid", "prev"],
+      "properties": {
+        "rev": {"type": "string", "format": "tid"},
+        "collection": {"type": "string", "format": "nsid"},
+        "rkey": {"type": "string", "format": "record-key"},
+        "cid": {
+          "type": "string",
+          "format": "cid",
+          "description":
+              "CID of the record after the operation. Null for deletes.",
+        },
+        "prev": {
+          "type": "string",
+          "format": "cid",
+          "description":
+              "CID of the record before the operation. Null for creates.",
+        },
+        "value": {
+          "type": "unknown",
+          "description":
+              "Omitted for deletes, if excludeValues is set, or if the record has since changed.",
+        },
+      },
+    },
+  },
+};
+
+/// `com.atproto.space.listSpaces`
+const comAtprotoSpaceListSpaces = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.listSpaces",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "List spaces that the authenticated account has written to or is the authority for. Requires auth, implemented by PDS.",
+      "parameters": {
+        "type": "params",
+        "properties": {
+          "spaceDid": {
+            "type": "string",
+            "format": "did",
+            "description": "Filter to spaces with this DID as their authority.",
+          },
+          "spaceType": {"type": "string", "format": "nsid"},
+          "limit": {
+            "type": "integer",
+            "default": 50,
+            "minimum": 1,
+            "maximum": 100,
+          },
+          "cursor": {"type": "string"},
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["spaces"],
+          "properties": {
+            "cursor": {"type": "string"},
+            "spaces": {
+              "type": "array",
+              "items": {"type": "ref", "ref": "#spaceView"},
+            },
+          },
+        },
+      },
+      "errors": [
+        {"name": "InvalidCursor"},
+      ],
+    },
+    "spaceView": {
+      "type": "object",
+      "required": ["space"],
+      "properties": {
+        "space": {"type": "string", "format": "unknown"},
+        "repoRev": {
+          "type": "string",
+          "format": "tid",
+          "description":
+              "The current revision of the account's repo in the space, if it has one.",
+        },
+        "data": {
+          "type": "bytes",
+          "description":
+              "The current commit data of the account's repo in the space, if it has one.",
+        },
+        "spaceRev": {
+          "type": "string",
+          "format": "tid",
+          "description":
+              "The current revision of the space. Only included if the account is the space's authority.",
+        },
+      },
+    },
+  },
+};
+
+/// `com.atproto.space.listWriters`
+const comAtprotoSpaceListWriters = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.listWriters",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "List the repos in a space's writer set, with the latest known state of each: its current revision, or its removal from the writer set. Requires a space credential, implemented by the space host.",
+      "parameters": {
+        "type": "params",
+        "required": ["space"],
+        "properties": {
+          "space": {"type": "string", "format": "unknown"},
+          "limit": {
+            "type": "integer",
+            "default": 100,
+            "minimum": 1,
+            "maximum": 1000,
+          },
+          "cursor": {
+            "type": "string",
+            "description":
+                "Return repos updated after this space revision. Removed repos may be garbage collected after 72 hrs, so a syncer whose last seen space revision is older should list the whole writer set instead.",
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["repos"],
+          "properties": {
+            "repos": {
+              "type": "array",
+              "description":
+                  "The latest update to each repo, ordered by spaceRev, ascending. prevSpaceRev is not set.",
+              "items": {
+                "type": "union",
+                "refs": [
+                  "com.atproto.space.defs#repoWrite",
+                  "com.atproto.space.defs#repoRemoved",
+                ],
+              },
+            },
+            "cursor": {"type": "string"},
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+        {
+          "name": "RepoTakendown",
+          "description": "The space authority has been taken down.",
+        },
+        {
+          "name": "RepoDeactivated",
+          "description": "The space authority has been deactivated.",
+        },
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.notifyCredentialsRevoked`
+const comAtprotoSpaceNotifyCredentialsRevoked = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.notifyCredentialsRevoked",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Notify a repo host that space credentials have been revoked. Sent by the space host. Requires service auth, implemented by PDS.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "credentials"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "credentials": {
+              "type": "array",
+              "description": "The IDs (jti) of the revoked credentials.",
+              "items": {"type": "string", "minLength": 1},
+              "minLength": 1,
+              "maxLength": 100,
+            },
+          },
+        },
+      },
+    },
+  },
+};
+
+/// `com.atproto.space.notifyRepoUpdate`
+const comAtprotoSpaceNotifyRepoUpdate = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.notifyRepoUpdate",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Notify the space host that a space repo has been updated. Sent by repo hosts, with service auth.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "repo", "repoRev", "data"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "repo": {"type": "string", "format": "did"},
+            "repoRev": {"type": "string", "format": "tid"},
+            "data": {
+              "type": "bytes",
+              "description": "SHA-256 digest of the repo's LtHash state.",
+            },
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+        {
+          "name": "FutureRev",
+          "description": "The repo revision is too far in the future.",
+        },
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.notifySpaceUpdate`
+const comAtprotoSpaceNotifySpaceUpdate = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.notifySpaceUpdate",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Notify a syncing service of an update to a space. Sent by the space host to the notification endpoint registered through authorizeSpaceSync.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "token", "update"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "token": {
+              "type": "string",
+              "description": "The token the endpoint was registered with.",
+              "maxLength": 512,
+            },
+            "update": {
+              "type": "union",
+              "refs": [
+                "com.atproto.space.defs#repoWrite",
+                "com.atproto.space.defs#repoRemoved",
+                "#spaceDeleted",
+                "#registrationExpired",
+              ],
+            },
+          },
+        },
+      },
+    },
+    "spaceDeleted": {
+      "type": "object",
+      "description":
+          "The space has been deleted. Confirm with authorizeSpaceSync before dropping its data.",
+      "properties": {},
+    },
+    "registrationExpired": {
+      "type": "object",
+      "description":
+          "The endpoint's registration has expired. Sent in place of the first update after expiry. Call authorizeSpaceSync to keep receiving notifications.",
+      "required": ["spaceRev"],
+      "properties": {
+        "spaceRev": {"type": "string", "format": "tid"},
+      },
+    },
+  },
+};
+
+/// `com.atproto.space.policy`
+const comAtprotoSpacePolicy = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.policy",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description":
+          "A published copy of a space's policy. Only authoritative in the space authority's repo.",
+      "key": "literal:self",
+      "record": {
+        "type": "object",
+        "required": ["policy"],
+        "properties": {
+          "policy": {
+            "type": "union",
+            "description":
+                "PDSes must support all of the listed policies. Other space hosts may support only some of them, and any host may support policies beyond those listed.",
+            "refs": [
+              "com.atproto.personalspace.policy",
+              "com.atproto.memberspace.policy",
+              "com.atproto.managedspace.policy",
+            ],
+          },
+        },
+      },
+    },
+  },
+};
+
+/// `com.atproto.space.putRecord`
+const comAtprotoSpacePutRecord = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.putRecord",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Write a record in a space repo, creating or updating it as needed. Requires auth, implemented by PDS.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "repo", "collection", "rkey", "record"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "repo": {"type": "string", "format": "did"},
+            "collection": {"type": "string", "format": "nsid"},
+            "rkey": {"type": "string", "format": "record-key"},
+            "validate": {
+              "type": "boolean",
+              "description":
+                  "Can be set to 'false' to skip Lexicon schema validation of record data, 'true' to require it, or leave unset to validate only for known Lexicons.",
+            },
+            "record": {"type": "unknown"},
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["uri", "cid"],
+          "properties": {
+            "uri": {"type": "string", "format": "at-uri"},
+            "cid": {"type": "string", "format": "cid"},
+            "validationStatus": {
+              "type": "string",
+              "knownValues": ["valid", "unknown"],
+            },
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.removeWriter`
+const comAtprotoSpaceRemoveWriter = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.removeWriter",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Remove an account from a space's writer set, as returned by listWriters. The removal is sent to registered syncers. The account is added back if it makes another authorized write to the space. Does nothing if the account is not in the writer set. Requires auth as the space authority, implemented by PDS.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "repo"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "repo": {"type": "string", "format": "did"},
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+        {"name": "NotAuthorized"},
+      ],
+    },
+  },
+};
+
+/// `com.atproto.space.updateSpace`
+const comAtprotoSpaceUpdateSpace = <String, dynamic>{
+  "lexicon": 1,
+  "id": "com.atproto.space.updateSpace",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Replace the policy of a space. Changing to a different policy type discards state held by the previous policy, such as a member list. Requires auth as the space authority, implemented by PDS.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["space", "policy"],
+          "properties": {
+            "space": {"type": "string", "format": "unknown"},
+            "policy": {
+              "type": "union",
+              "description":
+                  "PDSes must support all of the listed policies. Other space hosts may support only some of them, and any host may support policies beyond those listed.",
+              "refs": [
+                "com.atproto.personalspace.policy",
+                "com.atproto.memberspace.policy",
+                "com.atproto.managedspace.policy",
+              ],
+            },
+          },
+        },
+      },
+      "errors": [
+        {"name": "SpaceNotFound"},
+        {"name": "NotAuthorized"},
+        {"name": "UnsupportedPolicy"},
       ],
     },
   },
@@ -29628,8 +31388,17 @@ const lexicons = <Map<String, dynamic>>[
   comAtprotoLabelSubscribeLabels,
   comAtprotoLexiconResolveLexicon,
   comAtprotoLexiconSchema,
+  comAtprotoManagedspaceCheckAccess,
+  comAtprotoManagedspacePolicy,
+  comAtprotoMemberspaceDefs,
+  comAtprotoMemberspaceListMembers,
+  comAtprotoMemberspaceMember,
+  comAtprotoMemberspacePolicy,
+  comAtprotoMemberspacePutMembers,
+  comAtprotoMemberspaceRemoveMembers,
   comAtprotoModerationCreateReport,
   comAtprotoModerationDefs,
+  comAtprotoPersonalspacePolicy,
   comAtprotoRepoApplyWrites,
   comAtprotoRepoCreateRecord,
   comAtprotoRepoDefs,
@@ -29664,10 +31433,41 @@ const lexicons = <Map<String, dynamic>>[
   comAtprotoServerRequestEmailConfirmation,
   comAtprotoServerRequestEmailUpdate,
   comAtprotoServerRequestPasswordReset,
+  comAtprotoServerReserveKemKey,
   comAtprotoServerReserveSigningKey,
   comAtprotoServerResetPassword,
   comAtprotoServerRevokeAppPassword,
   comAtprotoServerUpdateEmail,
+  comAtprotoSpaceApplyWrites,
+  comAtprotoSpaceAuthorizeSpaceSync,
+  comAtprotoSpaceClearRecords,
+  comAtprotoSpaceConfirmRegistration,
+  comAtprotoSpaceCreateRecord,
+  comAtprotoSpaceCreateSpace,
+  comAtprotoSpaceDefs,
+  comAtprotoSpaceDeleteRecord,
+  comAtprotoSpaceDeleteSpace,
+  comAtprotoSpaceExportSpaceMeta,
+  comAtprotoSpaceGetBlob,
+  comAtprotoSpaceGetDelegationToken,
+  comAtprotoSpaceGetLatestCommit,
+  comAtprotoSpaceGetRecord,
+  comAtprotoSpaceGetRepo,
+  comAtprotoSpaceGetSpace,
+  comAtprotoSpaceImportRepo,
+  comAtprotoSpaceImportSpaceMeta,
+  comAtprotoSpaceListBlobs,
+  comAtprotoSpaceListRecords,
+  comAtprotoSpaceListRepoOps,
+  comAtprotoSpaceListSpaces,
+  comAtprotoSpaceListWriters,
+  comAtprotoSpaceNotifyCredentialsRevoked,
+  comAtprotoSpaceNotifyRepoUpdate,
+  comAtprotoSpaceNotifySpaceUpdate,
+  comAtprotoSpacePolicy,
+  comAtprotoSpacePutRecord,
+  comAtprotoSpaceRemoveWriter,
+  comAtprotoSpaceUpdateSpace,
   comAtprotoSyncDefs,
   comAtprotoSyncGetBlob,
   comAtprotoSyncGetBlocks,

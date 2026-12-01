@@ -13,6 +13,8 @@ import 'dart:async';
 // Package imports:
 import 'package:atproto/com_atproto_label_record.dart';
 import 'package:atproto/com_atproto_lexicon_schema.dart';
+import 'package:atproto/com_atproto_memberspace_member.dart';
+import 'package:atproto/com_atproto_space_policy.dart';
 import 'package:atproto/com_atproto_sync_subscriberepos.dart';
 import 'package:atproto/com_germnetwork_declaration.dart';
 import 'package:atproto_core/atproto_core.dart';
@@ -129,6 +131,12 @@ final class RepoCommitHandler {
   final RepoCommitOnCreate<LexiconSchemaRecord>? _onCreateLexiconSchema;
   final RepoCommitOnUpdate<LexiconSchemaRecord>? _onUpdateLexiconSchema;
   final RepoCommitOnDelete? _onDeleteLexiconSchema;
+  final RepoCommitOnCreate<MemberspaceMemberRecord>? _onCreateMemberspaceMember;
+  final RepoCommitOnUpdate<MemberspaceMemberRecord>? _onUpdateMemberspaceMember;
+  final RepoCommitOnDelete? _onDeleteMemberspaceMember;
+  final RepoCommitOnCreate<SpacePolicyRecord>? _onCreateSpacePolicy;
+  final RepoCommitOnUpdate<SpacePolicyRecord>? _onUpdateSpacePolicy;
+  final RepoCommitOnDelete? _onDeleteSpacePolicy;
   final RepoCommitOnCreate<DeclarationRecord>? _onCreateDeclaration;
   final RepoCommitOnUpdate<DeclarationRecord>? _onUpdateDeclaration;
   final RepoCommitOnDelete? _onDeleteDeclaration;
@@ -215,6 +223,14 @@ final class RepoCommitHandler {
     final RepoCommitOnCreate<LexiconSchemaRecord>? onCreateLexiconSchema,
     final RepoCommitOnUpdate<LexiconSchemaRecord>? onUpdateLexiconSchema,
     final RepoCommitOnDelete? onDeleteLexiconSchema,
+    final RepoCommitOnCreate<MemberspaceMemberRecord>?
+    onCreateMemberspaceMember,
+    final RepoCommitOnUpdate<MemberspaceMemberRecord>?
+    onUpdateMemberspaceMember,
+    final RepoCommitOnDelete? onDeleteMemberspaceMember,
+    final RepoCommitOnCreate<SpacePolicyRecord>? onCreateSpacePolicy,
+    final RepoCommitOnUpdate<SpacePolicyRecord>? onUpdateSpacePolicy,
+    final RepoCommitOnDelete? onDeleteSpacePolicy,
     final RepoCommitOnCreate<DeclarationRecord>? onCreateDeclaration,
     final RepoCommitOnUpdate<DeclarationRecord>? onUpdateDeclaration,
     final RepoCommitOnDelete? onDeleteDeclaration,
@@ -294,6 +310,12 @@ final class RepoCommitHandler {
        _onCreateLexiconSchema = onCreateLexiconSchema,
        _onUpdateLexiconSchema = onUpdateLexiconSchema,
        _onDeleteLexiconSchema = onDeleteLexiconSchema,
+       _onCreateMemberspaceMember = onCreateMemberspaceMember,
+       _onUpdateMemberspaceMember = onUpdateMemberspaceMember,
+       _onDeleteMemberspaceMember = onDeleteMemberspaceMember,
+       _onCreateSpacePolicy = onCreateSpacePolicy,
+       _onUpdateSpacePolicy = onUpdateSpacePolicy,
+       _onDeleteSpacePolicy = onDeleteSpacePolicy,
        _onCreateDeclaration = onCreateDeclaration,
        _onUpdateDeclaration = onUpdateDeclaration,
        _onDeleteDeclaration = onDeleteDeclaration,
@@ -607,6 +629,30 @@ final class RepoCommitHandler {
       await _onCreateLexiconSchema?.call(
         RepoCommitCreate<LexiconSchemaRecord>(
           record: const LexiconSchemaRecordConverter().fromJson(record),
+          uri: uri,
+          cid: op.cid,
+          author: data.repo,
+          cursor: data.seq,
+        ),
+      );
+      return;
+    }
+    if (uri.isMemberspaceMember && MemberspaceMemberRecord.validate(record)) {
+      await _onCreateMemberspaceMember?.call(
+        RepoCommitCreate<MemberspaceMemberRecord>(
+          record: const MemberspaceMemberRecordConverter().fromJson(record),
+          uri: uri,
+          cid: op.cid,
+          author: data.repo,
+          cursor: data.seq,
+        ),
+      );
+      return;
+    }
+    if (uri.isSpacePolicy && SpacePolicyRecord.validate(record)) {
+      await _onCreateSpacePolicy?.call(
+        RepoCommitCreate<SpacePolicyRecord>(
+          record: const SpacePolicyRecordConverter().fromJson(record),
           uri: uri,
           cid: op.cid,
           author: data.repo,
@@ -954,6 +1000,32 @@ final class RepoCommitHandler {
       );
       return;
     }
+    if (uri.isMemberspaceMember && MemberspaceMemberRecord.validate(record)) {
+      await _onUpdateMemberspaceMember?.call(
+        RepoCommitUpdate<MemberspaceMemberRecord>(
+          record: const MemberspaceMemberRecordConverter().fromJson(record),
+          uri: uri,
+          cid: op.cid,
+          author: data.repo,
+          cursor: data.seq,
+          createdAt: data.time,
+        ),
+      );
+      return;
+    }
+    if (uri.isSpacePolicy && SpacePolicyRecord.validate(record)) {
+      await _onUpdateSpacePolicy?.call(
+        RepoCommitUpdate<SpacePolicyRecord>(
+          record: const SpacePolicyRecordConverter().fromJson(record),
+          uri: uri,
+          cid: op.cid,
+          author: data.repo,
+          cursor: data.seq,
+          createdAt: data.time,
+        ),
+      );
+      return;
+    }
     if (uri.isDeclaration && DeclarationRecord.validate(record)) {
       await _onUpdateDeclaration?.call(
         RepoCommitUpdate<DeclarationRecord>(
@@ -1227,6 +1299,28 @@ final class RepoCommitHandler {
     }
     if (uri.isLexiconSchema) {
       await _onDeleteLexiconSchema?.call(
+        RepoCommitDelete(
+          uri: uri,
+          author: data.repo,
+          cursor: data.seq,
+          createdAt: data.time,
+        ),
+      );
+      return;
+    }
+    if (uri.isMemberspaceMember) {
+      await _onDeleteMemberspaceMember?.call(
+        RepoCommitDelete(
+          uri: uri,
+          author: data.repo,
+          cursor: data.seq,
+          createdAt: data.time,
+        ),
+      );
+      return;
+    }
+    if (uri.isSpacePolicy) {
+      await _onDeleteSpacePolicy?.call(
         RepoCommitDelete(
           uri: uri,
           author: data.repo,

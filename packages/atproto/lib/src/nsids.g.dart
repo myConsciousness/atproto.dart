@@ -143,6 +143,35 @@ const comAtprotoLexiconResolveLexicon = NSID(
 /// `com.atproto.lexicon.schema`
 const comAtprotoLexiconSchema = NSID(ids.comAtprotoLexiconSchema);
 
+/// `com.atproto.managedspace.checkAccess`
+const comAtprotoManagedspaceCheckAccess = NSID(
+  ids.comAtprotoManagedspaceCheckAccess,
+);
+
+/// `com.atproto.managedspace.policy`
+const comAtprotoManagedspacePolicy = NSID(ids.comAtprotoManagedspacePolicy);
+
+/// `com.atproto.memberspace.listMembers`
+const comAtprotoMemberspaceListMembers = NSID(
+  ids.comAtprotoMemberspaceListMembers,
+);
+
+/// `com.atproto.memberspace.member`
+const comAtprotoMemberspaceMember = NSID(ids.comAtprotoMemberspaceMember);
+
+/// `com.atproto.memberspace.policy`
+const comAtprotoMemberspacePolicy = NSID(ids.comAtprotoMemberspacePolicy);
+
+/// `com.atproto.memberspace.putMembers`
+const comAtprotoMemberspacePutMembers = NSID(
+  ids.comAtprotoMemberspacePutMembers,
+);
+
+/// `com.atproto.memberspace.removeMembers`
+const comAtprotoMemberspaceRemoveMembers = NSID(
+  ids.comAtprotoMemberspaceRemoveMembers,
+);
+
 /// `com.atproto.moderation.createReport`
 const comAtprotoModerationCreateReport = NSID(
   ids.comAtprotoModerationCreateReport,
@@ -152,6 +181,9 @@ const comAtprotoModerationCreateReport = NSID(
 const comAtprotoModerationCreateReportModTool = NSID(
   ids.comAtprotoModerationCreateReportModTool,
 );
+
+/// `com.atproto.personalspace.policy`
+const comAtprotoPersonalspacePolicy = NSID(ids.comAtprotoPersonalspacePolicy);
 
 /// `com.atproto.repo.applyWrites`
 const comAtprotoRepoApplyWrites = NSID(ids.comAtprotoRepoApplyWrites);
@@ -338,6 +370,9 @@ const comAtprotoServerRequestPasswordReset = NSID(
   ids.comAtprotoServerRequestPasswordReset,
 );
 
+/// `com.atproto.server.reserveKemKey`
+const comAtprotoServerReserveKemKey = NSID(ids.comAtprotoServerReserveKemKey);
+
 /// `com.atproto.server.reserveSigningKey`
 const comAtprotoServerReserveSigningKey = NSID(
   ids.comAtprotoServerReserveSigningKey,
@@ -353,6 +388,165 @@ const comAtprotoServerRevokeAppPassword = NSID(
 
 /// `com.atproto.server.updateEmail`
 const comAtprotoServerUpdateEmail = NSID(ids.comAtprotoServerUpdateEmail);
+
+/// `com.atproto.space.applyWrites`
+const comAtprotoSpaceApplyWrites = NSID(ids.comAtprotoSpaceApplyWrites);
+
+/// `com.atproto.space.applyWrites#create`
+const comAtprotoSpaceApplyWritesCreate = NSID(
+  ids.comAtprotoSpaceApplyWritesCreate,
+);
+
+/// `com.atproto.space.applyWrites#createResult`
+const comAtprotoSpaceApplyWritesCreateResult = NSID(
+  ids.comAtprotoSpaceApplyWritesCreateResult,
+);
+
+/// `com.atproto.space.applyWrites#delete`
+const comAtprotoSpaceApplyWritesDelete = NSID(
+  ids.comAtprotoSpaceApplyWritesDelete,
+);
+
+/// `com.atproto.space.applyWrites#deleteResult`
+const comAtprotoSpaceApplyWritesDeleteResult = NSID(
+  ids.comAtprotoSpaceApplyWritesDeleteResult,
+);
+
+/// `com.atproto.space.applyWrites#update`
+const comAtprotoSpaceApplyWritesUpdate = NSID(
+  ids.comAtprotoSpaceApplyWritesUpdate,
+);
+
+/// `com.atproto.space.applyWrites#updateResult`
+const comAtprotoSpaceApplyWritesUpdateResult = NSID(
+  ids.comAtprotoSpaceApplyWritesUpdateResult,
+);
+
+/// `com.atproto.space.authorizeSpaceSync`
+const comAtprotoSpaceAuthorizeSpaceSync = NSID(
+  ids.comAtprotoSpaceAuthorizeSpaceSync,
+);
+
+/// `com.atproto.space.authorizeSpaceSync#notify`
+const comAtprotoSpaceAuthorizeSpaceSyncNotify = NSID(
+  ids.comAtprotoSpaceAuthorizeSpaceSyncNotify,
+);
+
+/// `com.atproto.space.clearRecords`
+const comAtprotoSpaceClearRecords = NSID(ids.comAtprotoSpaceClearRecords);
+
+/// `com.atproto.space.confirmRegistration`
+const comAtprotoSpaceConfirmRegistration = NSID(
+  ids.comAtprotoSpaceConfirmRegistration,
+);
+
+/// `com.atproto.space.createRecord`
+const comAtprotoSpaceCreateRecord = NSID(ids.comAtprotoSpaceCreateRecord);
+
+/// `com.atproto.space.createSpace`
+const comAtprotoSpaceCreateSpace = NSID(ids.comAtprotoSpaceCreateSpace);
+
+/// `com.atproto.space.deleteRecord`
+const comAtprotoSpaceDeleteRecord = NSID(ids.comAtprotoSpaceDeleteRecord);
+
+/// `com.atproto.space.deleteSpace`
+const comAtprotoSpaceDeleteSpace = NSID(ids.comAtprotoSpaceDeleteSpace);
+
+/// `com.atproto.space.exportSpaceMeta`
+const comAtprotoSpaceExportSpaceMeta = NSID(ids.comAtprotoSpaceExportSpaceMeta);
+
+/// `com.atproto.space.getBlob`
+const comAtprotoSpaceGetBlob = NSID(ids.comAtprotoSpaceGetBlob);
+
+/// `com.atproto.space.getDelegationToken`
+const comAtprotoSpaceGetDelegationToken = NSID(
+  ids.comAtprotoSpaceGetDelegationToken,
+);
+
+/// `com.atproto.space.getLatestCommit`
+const comAtprotoSpaceGetLatestCommit = NSID(ids.comAtprotoSpaceGetLatestCommit);
+
+/// `com.atproto.space.getRecord`
+const comAtprotoSpaceGetRecord = NSID(ids.comAtprotoSpaceGetRecord);
+
+/// `com.atproto.space.getRepo`
+const comAtprotoSpaceGetRepo = NSID(ids.comAtprotoSpaceGetRepo);
+
+/// `com.atproto.space.getSpace`
+const comAtprotoSpaceGetSpace = NSID(ids.comAtprotoSpaceGetSpace);
+
+/// `com.atproto.space.importRepo`
+const comAtprotoSpaceImportRepo = NSID(ids.comAtprotoSpaceImportRepo);
+
+/// `com.atproto.space.importSpaceMeta`
+const comAtprotoSpaceImportSpaceMeta = NSID(ids.comAtprotoSpaceImportSpaceMeta);
+
+/// `com.atproto.space.listBlobs`
+const comAtprotoSpaceListBlobs = NSID(ids.comAtprotoSpaceListBlobs);
+
+/// `com.atproto.space.listRecords`
+const comAtprotoSpaceListRecords = NSID(ids.comAtprotoSpaceListRecords);
+
+/// `com.atproto.space.listRecords#record`
+const comAtprotoSpaceListRecordsRecord = NSID(
+  ids.comAtprotoSpaceListRecordsRecord,
+);
+
+/// `com.atproto.space.listRepoOps`
+const comAtprotoSpaceListRepoOps = NSID(ids.comAtprotoSpaceListRepoOps);
+
+/// `com.atproto.space.listRepoOps#opEntry`
+const comAtprotoSpaceListRepoOpsOpEntry = NSID(
+  ids.comAtprotoSpaceListRepoOpsOpEntry,
+);
+
+/// `com.atproto.space.listSpaces`
+const comAtprotoSpaceListSpaces = NSID(ids.comAtprotoSpaceListSpaces);
+
+/// `com.atproto.space.listSpaces#spaceView`
+const comAtprotoSpaceListSpacesSpaceView = NSID(
+  ids.comAtprotoSpaceListSpacesSpaceView,
+);
+
+/// `com.atproto.space.listWriters`
+const comAtprotoSpaceListWriters = NSID(ids.comAtprotoSpaceListWriters);
+
+/// `com.atproto.space.notifyCredentialsRevoked`
+const comAtprotoSpaceNotifyCredentialsRevoked = NSID(
+  ids.comAtprotoSpaceNotifyCredentialsRevoked,
+);
+
+/// `com.atproto.space.notifyRepoUpdate`
+const comAtprotoSpaceNotifyRepoUpdate = NSID(
+  ids.comAtprotoSpaceNotifyRepoUpdate,
+);
+
+/// `com.atproto.space.notifySpaceUpdate`
+const comAtprotoSpaceNotifySpaceUpdate = NSID(
+  ids.comAtprotoSpaceNotifySpaceUpdate,
+);
+
+/// `com.atproto.space.notifySpaceUpdate#registrationExpired`
+const comAtprotoSpaceNotifySpaceUpdateRegistrationExpired = NSID(
+  ids.comAtprotoSpaceNotifySpaceUpdateRegistrationExpired,
+);
+
+/// `com.atproto.space.notifySpaceUpdate#spaceDeleted`
+const comAtprotoSpaceNotifySpaceUpdateSpaceDeleted = NSID(
+  ids.comAtprotoSpaceNotifySpaceUpdateSpaceDeleted,
+);
+
+/// `com.atproto.space.policy`
+const comAtprotoSpacePolicy = NSID(ids.comAtprotoSpacePolicy);
+
+/// `com.atproto.space.putRecord`
+const comAtprotoSpacePutRecord = NSID(ids.comAtprotoSpacePutRecord);
+
+/// `com.atproto.space.removeWriter`
+const comAtprotoSpaceRemoveWriter = NSID(ids.comAtprotoSpaceRemoveWriter);
+
+/// `com.atproto.space.updateSpace`
+const comAtprotoSpaceUpdateSpace = NSID(ids.comAtprotoSpaceUpdateSpace);
 
 /// `com.atproto.sync.getBlob`
 const comAtprotoSyncGetBlob = NSID(ids.comAtprotoSyncGetBlob);

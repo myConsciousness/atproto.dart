@@ -21,6 +21,7 @@ _Item _$ItemFromJson(Map json) =>
           'uri',
           (v) => const AtUriConverter().fromJson(v as String),
         ),
+        feedContext: $checkedConvert('feedContext', (v) => v as String?),
         $unknown: $checkedConvert(
           r'$unknown',
           (v) => (v as Map?)?.map((k, e) => MapEntry(k as String, e)),
@@ -32,5 +33,6 @@ _Item _$ItemFromJson(Map json) =>
 Map<String, dynamic> _$ItemToJson(_Item instance) => <String, dynamic>{
   r'$type': instance.$type,
   'uri': const AtUriConverter().toJson(instance.uri),
+  'feedContext': ?instance.feedContext,
   r'$unknown': ?instance.$unknown,
 };

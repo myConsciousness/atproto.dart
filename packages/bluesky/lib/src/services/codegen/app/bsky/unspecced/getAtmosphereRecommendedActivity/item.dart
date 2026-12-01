@@ -23,13 +23,14 @@ part 'item.g.dart';
 
 @freezed
 abstract class Item with _$Item {
-  static const knownProps = <String>['view'];
+  static const knownProps = <String>['view', 'feedContext'];
 
   @JsonSerializable(includeIfNull: false)
   const factory Item({
     @Default('app.bsky.unspecced.getAtmosphereRecommendedActivity#item')
     String $type,
     @UItemViewConverter() required UItemView view,
+    String? feedContext,
 
     Map<String, dynamic>? $unknown,
   }) = _Item;
@@ -41,6 +42,11 @@ abstract class Item with _$Item {
     return object['\$type'] ==
         'app.bsky.unspecced.getAtmosphereRecommendedActivity#item';
   }
+}
+
+extension ItemExtension on Item {
+  bool get hasFeedContext => feedContext != null;
+  bool get hasNotFeedContext => !hasFeedContext;
 }
 
 final class ItemConverter extends JsonConverter<Item, Map<String, dynamic>> {

@@ -166,6 +166,19 @@ extension AtUriExtension on AtUri {
   /// Returns true if this uri is not `com.atproto.lexicon.schema`, otherwise false.
   bool get isNotLexiconSchema => !isLexiconSchema;
 
+  /// Returns true if this uri is `com.atproto.memberspace.member`, otherwise false.
+  bool get isMemberspaceMember =>
+      collection.toString() == 'com.atproto.memberspace.member';
+
+  /// Returns true if this uri is not `com.atproto.memberspace.member`, otherwise false.
+  bool get isNotMemberspaceMember => !isMemberspaceMember;
+
+  /// Returns true if this uri is `com.atproto.space.policy`, otherwise false.
+  bool get isSpacePolicy => collection.toString() == 'com.atproto.space.policy';
+
+  /// Returns true if this uri is not `com.atproto.space.policy`, otherwise false.
+  bool get isNotSpacePolicy => !isSpacePolicy;
+
   /// Returns true if this uri is `com.germnetwork.declaration`, otherwise false.
   bool get isDeclaration =>
       collection.toString() == 'com.germnetwork.declaration';

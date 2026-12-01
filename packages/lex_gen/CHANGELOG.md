@@ -1,5 +1,9 @@
 # Release Note
 
+## v0.4.52
+
+- chore: bump `lexicon` to `^1.2.48`
+
 ## v0.4.51
 
 - fix: generate unions with no refs as `@Freezed(copyWith: false)` so the output compiles with freezed 4 (rrousselGit/freezed#1376)

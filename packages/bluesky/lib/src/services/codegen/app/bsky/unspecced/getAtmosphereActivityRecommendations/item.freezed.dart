@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$Item {
 
- String get $type;@AtUriConverter() AtUri get uri; Map<String, dynamic>? get $unknown;
+ String get $type;@AtUriConverter() AtUri get uri; String? get feedContext; Map<String, dynamic>? get $unknown;
 /// Create a copy of Item
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -30,20 +30,20 @@ $ItemCopyWith<Item> get copyWith => _$ItemCopyWithImpl<Item>(this as Item, _$ide
 @override
 bool operator ==(Object other) {
   final _this = this as Item;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Item&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Item&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.uri, _this.uri) || other.uri == _this.uri)&&(identical(other.feedContext, _this.feedContext) || other.feedContext == _this.feedContext)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as Item;
-  return Object.hash(runtimeType,_this.$type,_this.uri,const DeepCollectionEquality().hash(_this.$unknown));
+  return Object.hash(runtimeType,_this.$type,_this.uri,_this.feedContext,const DeepCollectionEquality().hash(_this.$unknown));
 }
 
 @override
 String toString() {
   final _this = this as Item;
-  return 'Item(\$type: ${_this.$type}, uri: ${_this.uri}, \$unknown: ${_this.$unknown})';
+  return 'Item(\$type: ${_this.$type}, uri: ${_this.uri}, feedContext: ${_this.feedContext}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -54,7 +54,7 @@ abstract mixin class $ItemCopyWith<$Res>  {
   factory $ItemCopyWith(Item value, $Res Function(Item) _then) = _$ItemCopyWithImpl;
 @useResult
 $Res call({
- String $type,@AtUriConverter() AtUri uri, Map<String, dynamic>? $unknown
+ String $type,@AtUriConverter() AtUri uri, String? feedContext, Map<String, dynamic>? $unknown
 });
 
 
@@ -71,11 +71,12 @@ class _$ItemCopyWithImpl<$Res>
 
 /// Create a copy of Item
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = null,Object? $unknown = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? uri = null,Object? feedContext = freezed,Object? $unknown = freezed,}) {
   return _then(Item(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
-as AtUri,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
+as AtUri,feedContext: freezed == feedContext ? _self.feedContext : feedContext // ignore: cast_nullable_to_non_nullable
+as String?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
 }
@@ -161,10 +162,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String $type, @AtUriConverter()  AtUri uri,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String $type, @AtUriConverter()  AtUri uri,  String? feedContext,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _Item() when $default != null:
-return $default(_that.$type,_that.uri,_that.$unknown);case _:
+return $default(_that.$type,_that.uri,_that.feedContext,_that.$unknown);case _:
   return orElse();
 
 }
@@ -182,10 +183,10 @@ return $default(_that.$type,_that.uri,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String $type, @AtUriConverter()  AtUri uri,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String $type, @AtUriConverter()  AtUri uri,  String? feedContext,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _Item():
-return $default(_that.$type,_that.uri,_that.$unknown);case _:
+return $default(_that.$type,_that.uri,_that.feedContext,_that.$unknown);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -202,10 +203,10 @@ return $default(_that.$type,_that.uri,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String $type, @AtUriConverter()  AtUri uri,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String $type, @AtUriConverter()  AtUri uri,  String? feedContext,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _Item() when $default != null:
-return $default(_that.$type,_that.uri,_that.$unknown);case _:
+return $default(_that.$type,_that.uri,_that.feedContext,_that.$unknown);case _:
   return null;
 
 }
@@ -217,11 +218,12 @@ return $default(_that.$type,_that.uri,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _Item implements Item {
-  const _Item({this.$type = 'app.bsky.unspecced.getAtmosphereActivityRecommendations#item', @AtUriConverter() required this.uri,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _Item({this.$type = 'app.bsky.unspecced.getAtmosphereActivityRecommendations#item', @AtUriConverter() required this.uri, this.feedContext,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _Item.fromJson(Map<String, dynamic> json) => _$ItemFromJson(json);
 
 @override@JsonKey() final  String $type;
 @override@AtUriConverter() final  AtUri uri;
+@override final  String? feedContext;
  final  Map<String, dynamic>? _$unknown;
 @override Map<String, dynamic>? get $unknown {
   final value = _$unknown;
@@ -245,18 +247,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Item&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Item&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.feedContext, feedContext) || other.feedContext == feedContext)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,$type,uri,const DeepCollectionEquality().hash(_$unknown));
+    return Object.hash(runtimeType,$type,uri,feedContext,const DeepCollectionEquality().hash(_$unknown));
 }
 
 @override
 String toString() {
-    return 'Item(\$type: ${$type}, uri: $uri, \$unknown: ${$unknown})';
+    return 'Item(\$type: ${$type}, uri: $uri, feedContext: $feedContext, \$unknown: ${$unknown})';
 }
 
 
@@ -267,7 +269,7 @@ abstract mixin class _$ItemCopyWith<$Res> implements $ItemCopyWith<$Res> {
   factory _$ItemCopyWith(_Item value, $Res Function(_Item) _then) = __$ItemCopyWithImpl;
 @override @useResult
 $Res call({
- String $type,@AtUriConverter() AtUri uri, Map<String, dynamic>? $unknown
+ String $type,@AtUriConverter() AtUri uri, String? feedContext, Map<String, dynamic>? $unknown
 });
 
 
@@ -284,11 +286,12 @@ class __$ItemCopyWithImpl<$Res>
 
 /// Create a copy of Item
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? $type = null,Object? uri = null,Object? $unknown = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? $type = null,Object? uri = null,Object? feedContext = freezed,Object? $unknown = freezed,}) {
   return _then(_Item(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
-as AtUri,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
+as AtUri,feedContext: freezed == feedContext ? _self.feedContext : feedContext // ignore: cast_nullable_to_non_nullable
+as String?,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
 }

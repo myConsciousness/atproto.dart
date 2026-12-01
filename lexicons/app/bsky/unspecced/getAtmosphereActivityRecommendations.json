@@ -44,7 +44,8 @@
       "type": "object",
       "required": ["uri"],
       "properties": {
-        "uri": { "type": "string", "format": "at-uri" }
+        "uri": { "type": "string", "format": "at-uri" },
+        "feedContext": { "type": "string", "maxLength": 2000 }
       }
     }
   }

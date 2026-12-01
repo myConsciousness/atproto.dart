@@ -32,9 +32,12 @@ import 'com/atproto/admin.dart';
 import 'com/atproto/identity.dart';
 import 'com/atproto/label.dart';
 import 'com/atproto/lexicon.dart';
+import 'com/atproto/managedspace.dart';
+import 'com/atproto/memberspace.dart';
 import 'com/atproto/moderation.dart';
 import 'com/atproto/repo.dart';
 import 'com/atproto/server.dart';
+import 'com/atproto/space.dart';
 import 'com/atproto/sync.dart';
 import 'com/atproto/temp.dart';
 import 'com/germnetwork/declaration.dart';
@@ -83,9 +86,12 @@ List<Command<void>> get lexCommands => [
   ComAtprotoIdentityCommand(),
   ComAtprotoLabelCommand(),
   ComAtprotoLexiconCommand(),
+  ComAtprotoManagedspaceCommand(),
+  ComAtprotoMemberspaceCommand(),
   ComAtprotoModerationCommand(),
   ComAtprotoRepoCommand(),
   ComAtprotoServerCommand(),
+  ComAtprotoSpaceCommand(),
   ComAtprotoSyncCommand(),
   ComAtprotoTempCommand(),
   ComGermnetworkDeclarationCommand(),
