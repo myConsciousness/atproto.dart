@@ -36,4 +36,5 @@ description: tools.ozone.inbox.claimPushNotifications
 | **reason** | string | - | ✅ | - |
 | **category** | string | reports<br/>account<br/>labels | ✅ | - |
 | **target** | union of <br/>[tools.ozone.inbox.defs#reportRef](../../../../lexicons/tools/ozone/inbox/defs.md#reportref)<br/>[tools.ozone.inbox.defs#subjectRef](../../../../lexicons/tools/ozone/inbox/defs.md#subjectref)<br/>[tools.ozone.inbox.defs#standingRef](../../../../lexicons/tools/ozone/inbox/defs.md#standingref) | - | ✅ | - |
+| **suspensionDurationHours** | integer | - | ❌ | Original duration of an account suspension, when available. |
 | **createdAt** | string ([datetime](https://atproto.com/specs/lexicon#datetime)) | - | ✅ | - |

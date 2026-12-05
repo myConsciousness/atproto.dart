@@ -31,6 +31,7 @@ abstract class Item with _$Item {
     'reason',
     'category',
     'target',
+    'suspensionDurationHours',
     'createdAt',
   ];
 
@@ -43,6 +44,9 @@ abstract class Item with _$Item {
     required String reason,
     @ItemCategoryConverter() required ItemCategory category,
     @UItemTargetConverter() required UItemTarget target,
+
+    /// Original duration of an account suspension, when available.
+    int? suspensionDurationHours,
     @JsonKey(toJson: iso8601) required DateTime createdAt,
 
     Map<String, dynamic>? $unknown,
@@ -54,6 +58,11 @@ abstract class Item with _$Item {
     if (!object.containsKey('\$type')) return false;
     return object['\$type'] == 'tools.ozone.inbox.claimPushNotifications#item';
   }
+}
+
+extension ItemExtension on Item {
+  bool get hasSuspensionDurationHours => suspensionDurationHours != null;
+  bool get hasNotSuspensionDurationHours => !hasSuspensionDurationHours;
 }
 
 final class ItemConverter extends JsonConverter<Item, Map<String, dynamic>> {

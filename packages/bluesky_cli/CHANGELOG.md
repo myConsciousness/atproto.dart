@@ -1,5 +1,9 @@
 # Release Note
 
+## v0.6.52
+
+- chore: regenerated from synced lexicons
+
 ## v0.6.51
 
 - chore: regenerated from synced lexicons

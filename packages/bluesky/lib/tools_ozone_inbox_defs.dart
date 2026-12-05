@@ -20,6 +20,8 @@ export 'package:bluesky/src/services/codegen/tools/ozone/inbox/defs/enforcement_
 export 'package:bluesky/src/services/codegen/tools/ozone/inbox/defs/appeal_view.dart';
 export 'package:bluesky/src/services/codegen/tools/ozone/inbox/defs/appeal_view_state.dart';
 export 'package:bluesky/src/services/codegen/tools/ozone/inbox/defs/appeal_view_outcome.dart';
+export 'package:bluesky/src/services/codegen/tools/ozone/inbox/defs/appeal_view_appealed_action.dart';
+export 'package:bluesky/src/services/codegen/tools/ozone/inbox/defs/appeal_view_resolution_action.dart';
 export 'package:bluesky/src/services/codegen/tools/ozone/inbox/defs/action_view.dart';
 export 'package:bluesky/src/services/codegen/tools/ozone/inbox/defs/action_view_scope.dart';
 export 'package:bluesky/src/services/codegen/tools/ozone/inbox/defs/policy_view.dart';

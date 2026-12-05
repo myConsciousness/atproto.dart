@@ -12,7 +12,9 @@ import 'package:atproto_core/internals.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 // Project imports:
+import './appeal_view_appealed_action.dart';
 import './appeal_view_outcome.dart';
+import './appeal_view_resolution_action.dart';
 import './appeal_view_state.dart';
 
 part 'appeal_view.freezed.dart';
@@ -30,6 +32,8 @@ abstract class AppealView with _$AppealView {
     'appealedAt',
     'resolvedAt',
     'outcome',
+    'appealedAction',
+    'resolutionAction',
     'appealableUntil',
   ];
 
@@ -44,6 +48,14 @@ abstract class AppealView with _$AppealView {
 
     /// Decision on a resolved appeal.
     @AppealViewOutcomeConverter() AppealViewOutcome? outcome,
+
+    /// The action linked when the appeal was filed, when known.
+    @AppealViewAppealedActionConverter()
+    AppealViewAppealedAction? appealedAction,
+
+    /// The corrective action linked to an approved appeal, when known.
+    @AppealViewResolutionActionConverter()
+    AppealViewResolutionAction? resolutionAction,
     @JsonKey(toJson: iso8601) DateTime? appealableUntil,
 
     Map<String, dynamic>? $unknown,
@@ -65,6 +77,10 @@ extension AppealViewExtension on AppealView {
   bool get hasNotResolvedAt => !hasResolvedAt;
   bool get hasOutcome => outcome != null;
   bool get hasNotOutcome => !hasOutcome;
+  bool get hasAppealedAction => appealedAction != null;
+  bool get hasNotAppealedAction => !hasAppealedAction;
+  bool get hasResolutionAction => resolutionAction != null;
+  bool get hasNotResolutionAction => !hasResolutionAction;
   bool get hasAppealableUntil => appealableUntil != null;
   bool get hasNotAppealableUntil => !hasAppealableUntil;
 }
