@@ -43,6 +43,8 @@ The state of the viewer's appeal against the actions on a subject.
 | **appealedAt** | string ([datetime](https://atproto.com/specs/lexicon#datetime)) | - | ❌ | - |
 | **resolvedAt** | string ([datetime](https://atproto.com/specs/lexicon#datetime)) | - | ❌ | When the appeal's report was closed. |
 | **outcome** | string | approved<br/>denied | ❌ | Decision on a resolved appeal. |
+| **appealedAction** | string | takedown<br/>label | ❌ | The action linked when the appeal was filed, when known. |
+| **resolutionAction** | string | takedownReversed<br/>labelRemoved | ❌ | The corrective action linked to an approved appeal, when known. |
 | **appealableUntil** | string ([datetime](https://atproto.com/specs/lexicon#datetime)) | - | ❌ | - |
 
 ## #actionView

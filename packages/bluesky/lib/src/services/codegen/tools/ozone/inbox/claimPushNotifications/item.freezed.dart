@@ -16,7 +16,8 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$Item {
 
- String get $type; int get id; String get leaseToken; String get recipientDid; String get reason;@ItemCategoryConverter() ItemCategory get category;@UItemTargetConverter() UItemTarget get target;@JsonKey(toJson: iso8601) DateTime get createdAt; Map<String, dynamic>? get $unknown;
+ String get $type; int get id; String get leaseToken; String get recipientDid; String get reason;@ItemCategoryConverter() ItemCategory get category;@UItemTargetConverter() UItemTarget get target;/// Original duration of an account suspension, when available.
+ int? get suspensionDurationHours;@JsonKey(toJson: iso8601) DateTime get createdAt; Map<String, dynamic>? get $unknown;
 /// Create a copy of Item
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -30,20 +31,20 @@ $ItemCopyWith<Item> get copyWith => _$ItemCopyWithImpl<Item>(this as Item, _$ide
 @override
 bool operator ==(Object other) {
   final _this = this as Item;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Item&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.leaseToken, _this.leaseToken) || other.leaseToken == _this.leaseToken)&&(identical(other.recipientDid, _this.recipientDid) || other.recipientDid == _this.recipientDid)&&(identical(other.reason, _this.reason) || other.reason == _this.reason)&&(identical(other.category, _this.category) || other.category == _this.category)&&(identical(other.target, _this.target) || other.target == _this.target)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Item&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.leaseToken, _this.leaseToken) || other.leaseToken == _this.leaseToken)&&(identical(other.recipientDid, _this.recipientDid) || other.recipientDid == _this.recipientDid)&&(identical(other.reason, _this.reason) || other.reason == _this.reason)&&(identical(other.category, _this.category) || other.category == _this.category)&&(identical(other.target, _this.target) || other.target == _this.target)&&(identical(other.suspensionDurationHours, _this.suspensionDurationHours) || other.suspensionDurationHours == _this.suspensionDurationHours)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as Item;
-  return Object.hash(runtimeType,_this.$type,_this.id,_this.leaseToken,_this.recipientDid,_this.reason,_this.category,_this.target,_this.createdAt,const DeepCollectionEquality().hash(_this.$unknown));
+  return Object.hash(runtimeType,_this.$type,_this.id,_this.leaseToken,_this.recipientDid,_this.reason,_this.category,_this.target,_this.suspensionDurationHours,_this.createdAt,const DeepCollectionEquality().hash(_this.$unknown));
 }
 
 @override
 String toString() {
   final _this = this as Item;
-  return 'Item(\$type: ${_this.$type}, id: ${_this.id}, leaseToken: ${_this.leaseToken}, recipientDid: ${_this.recipientDid}, reason: ${_this.reason}, category: ${_this.category}, target: ${_this.target}, createdAt: ${_this.createdAt}, \$unknown: ${_this.$unknown})';
+  return 'Item(\$type: ${_this.$type}, id: ${_this.id}, leaseToken: ${_this.leaseToken}, recipientDid: ${_this.recipientDid}, reason: ${_this.reason}, category: ${_this.category}, target: ${_this.target}, suspensionDurationHours: ${_this.suspensionDurationHours}, createdAt: ${_this.createdAt}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -54,7 +55,7 @@ abstract mixin class $ItemCopyWith<$Res>  {
   factory $ItemCopyWith(Item value, $Res Function(Item) _then) = _$ItemCopyWithImpl;
 @useResult
 $Res call({
- String $type, int id, String leaseToken, String recipientDid, String reason,@ItemCategoryConverter() ItemCategory category,@UItemTargetConverter() UItemTarget target,@JsonKey(toJson: iso8601) DateTime createdAt, Map<String, dynamic>? $unknown
+ String $type, int id, String leaseToken, String recipientDid, String reason,@ItemCategoryConverter() ItemCategory category,@UItemTargetConverter() UItemTarget target, int? suspensionDurationHours,@JsonKey(toJson: iso8601) DateTime createdAt, Map<String, dynamic>? $unknown
 });
 
 
@@ -71,7 +72,7 @@ class _$ItemCopyWithImpl<$Res>
 
 /// Create a copy of Item
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = null,Object? leaseToken = null,Object? recipientDid = null,Object? reason = null,Object? category = null,Object? target = null,Object? createdAt = null,Object? $unknown = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? id = null,Object? leaseToken = null,Object? recipientDid = null,Object? reason = null,Object? category = null,Object? target = null,Object? suspensionDurationHours = freezed,Object? createdAt = null,Object? $unknown = freezed,}) {
   return _then(Item(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
@@ -80,7 +81,8 @@ as String,recipientDid: null == recipientDid ? _self.recipientDid : recipientDid
 as String,reason: null == reason ? _self.reason : reason // ignore: cast_nullable_to_non_nullable
 as String,category: null == category ? _self.category : category // ignore: cast_nullable_to_non_nullable
 as ItemCategory,target: null == target ? _self.target : target // ignore: cast_nullable_to_non_nullable
-as UItemTarget,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
+as UItemTarget,suspensionDurationHours: freezed == suspensionDurationHours ? _self.suspensionDurationHours : suspensionDurationHours // ignore: cast_nullable_to_non_nullable
+as int?,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
 as DateTime,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
@@ -185,10 +187,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String $type,  int id,  String leaseToken,  String recipientDid,  String reason, @ItemCategoryConverter()  ItemCategory category, @UItemTargetConverter()  UItemTarget target, @JsonKey(toJson: iso8601)  DateTime createdAt,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String $type,  int id,  String leaseToken,  String recipientDid,  String reason, @ItemCategoryConverter()  ItemCategory category, @UItemTargetConverter()  UItemTarget target,  int? suspensionDurationHours, @JsonKey(toJson: iso8601)  DateTime createdAt,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _Item() when $default != null:
-return $default(_that.$type,_that.id,_that.leaseToken,_that.recipientDid,_that.reason,_that.category,_that.target,_that.createdAt,_that.$unknown);case _:
+return $default(_that.$type,_that.id,_that.leaseToken,_that.recipientDid,_that.reason,_that.category,_that.target,_that.suspensionDurationHours,_that.createdAt,_that.$unknown);case _:
   return orElse();
 
 }
@@ -206,10 +208,10 @@ return $default(_that.$type,_that.id,_that.leaseToken,_that.recipientDid,_that.r
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String $type,  int id,  String leaseToken,  String recipientDid,  String reason, @ItemCategoryConverter()  ItemCategory category, @UItemTargetConverter()  UItemTarget target, @JsonKey(toJson: iso8601)  DateTime createdAt,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String $type,  int id,  String leaseToken,  String recipientDid,  String reason, @ItemCategoryConverter()  ItemCategory category, @UItemTargetConverter()  UItemTarget target,  int? suspensionDurationHours, @JsonKey(toJson: iso8601)  DateTime createdAt,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _Item():
-return $default(_that.$type,_that.id,_that.leaseToken,_that.recipientDid,_that.reason,_that.category,_that.target,_that.createdAt,_that.$unknown);case _:
+return $default(_that.$type,_that.id,_that.leaseToken,_that.recipientDid,_that.reason,_that.category,_that.target,_that.suspensionDurationHours,_that.createdAt,_that.$unknown);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -226,10 +228,10 @@ return $default(_that.$type,_that.id,_that.leaseToken,_that.recipientDid,_that.r
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String $type,  int id,  String leaseToken,  String recipientDid,  String reason, @ItemCategoryConverter()  ItemCategory category, @UItemTargetConverter()  UItemTarget target, @JsonKey(toJson: iso8601)  DateTime createdAt,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String $type,  int id,  String leaseToken,  String recipientDid,  String reason, @ItemCategoryConverter()  ItemCategory category, @UItemTargetConverter()  UItemTarget target,  int? suspensionDurationHours, @JsonKey(toJson: iso8601)  DateTime createdAt,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _Item() when $default != null:
-return $default(_that.$type,_that.id,_that.leaseToken,_that.recipientDid,_that.reason,_that.category,_that.target,_that.createdAt,_that.$unknown);case _:
+return $default(_that.$type,_that.id,_that.leaseToken,_that.recipientDid,_that.reason,_that.category,_that.target,_that.suspensionDurationHours,_that.createdAt,_that.$unknown);case _:
   return null;
 
 }
@@ -241,7 +243,7 @@ return $default(_that.$type,_that.id,_that.leaseToken,_that.recipientDid,_that.r
 
 @JsonSerializable(includeIfNull: false)
 class _Item implements Item {
-  const _Item({this.$type = 'tools.ozone.inbox.claimPushNotifications#item', required this.id, required this.leaseToken, required this.recipientDid, required this.reason, @ItemCategoryConverter() required this.category, @UItemTargetConverter() required this.target, @JsonKey(toJson: iso8601) required this.createdAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _Item({this.$type = 'tools.ozone.inbox.claimPushNotifications#item', required this.id, required this.leaseToken, required this.recipientDid, required this.reason, @ItemCategoryConverter() required this.category, @UItemTargetConverter() required this.target, this.suspensionDurationHours, @JsonKey(toJson: iso8601) required this.createdAt,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _Item.fromJson(Map<String, dynamic> json) => _$ItemFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -251,6 +253,8 @@ class _Item implements Item {
 @override final  String reason;
 @override@ItemCategoryConverter() final  ItemCategory category;
 @override@UItemTargetConverter() final  UItemTarget target;
+/// Original duration of an account suspension, when available.
+@override final  int? suspensionDurationHours;
 @override@JsonKey(toJson: iso8601) final  DateTime createdAt;
  final  Map<String, dynamic>? _$unknown;
 @override Map<String, dynamic>? get $unknown {
@@ -275,18 +279,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Item&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.leaseToken, leaseToken) || other.leaseToken == leaseToken)&&(identical(other.recipientDid, recipientDid) || other.recipientDid == recipientDid)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.category, category) || other.category == category)&&(identical(other.target, target) || other.target == target)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Item&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.id, id) || other.id == id)&&(identical(other.leaseToken, leaseToken) || other.leaseToken == leaseToken)&&(identical(other.recipientDid, recipientDid) || other.recipientDid == recipientDid)&&(identical(other.reason, reason) || other.reason == reason)&&(identical(other.category, category) || other.category == category)&&(identical(other.target, target) || other.target == target)&&(identical(other.suspensionDurationHours, suspensionDurationHours) || other.suspensionDurationHours == suspensionDurationHours)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,$type,id,leaseToken,recipientDid,reason,category,target,createdAt,const DeepCollectionEquality().hash(_$unknown));
+    return Object.hash(runtimeType,$type,id,leaseToken,recipientDid,reason,category,target,suspensionDurationHours,createdAt,const DeepCollectionEquality().hash(_$unknown));
 }
 
 @override
 String toString() {
-    return 'Item(\$type: ${$type}, id: $id, leaseToken: $leaseToken, recipientDid: $recipientDid, reason: $reason, category: $category, target: $target, createdAt: $createdAt, \$unknown: ${$unknown})';
+    return 'Item(\$type: ${$type}, id: $id, leaseToken: $leaseToken, recipientDid: $recipientDid, reason: $reason, category: $category, target: $target, suspensionDurationHours: $suspensionDurationHours, createdAt: $createdAt, \$unknown: ${$unknown})';
 }
 
 
@@ -297,7 +301,7 @@ abstract mixin class _$ItemCopyWith<$Res> implements $ItemCopyWith<$Res> {
   factory _$ItemCopyWith(_Item value, $Res Function(_Item) _then) = __$ItemCopyWithImpl;
 @override @useResult
 $Res call({
- String $type, int id, String leaseToken, String recipientDid, String reason,@ItemCategoryConverter() ItemCategory category,@UItemTargetConverter() UItemTarget target,@JsonKey(toJson: iso8601) DateTime createdAt, Map<String, dynamic>? $unknown
+ String $type, int id, String leaseToken, String recipientDid, String reason,@ItemCategoryConverter() ItemCategory category,@UItemTargetConverter() UItemTarget target, int? suspensionDurationHours,@JsonKey(toJson: iso8601) DateTime createdAt, Map<String, dynamic>? $unknown
 });
 
 
@@ -314,7 +318,7 @@ class __$ItemCopyWithImpl<$Res>
 
 /// Create a copy of Item
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? $type = null,Object? id = null,Object? leaseToken = null,Object? recipientDid = null,Object? reason = null,Object? category = null,Object? target = null,Object? createdAt = null,Object? $unknown = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? $type = null,Object? id = null,Object? leaseToken = null,Object? recipientDid = null,Object? reason = null,Object? category = null,Object? target = null,Object? suspensionDurationHours = freezed,Object? createdAt = null,Object? $unknown = freezed,}) {
   return _then(_Item(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
@@ -323,7 +327,8 @@ as String,recipientDid: null == recipientDid ? _self.recipientDid : recipientDid
 as String,reason: null == reason ? _self.reason : reason // ignore: cast_nullable_to_non_nullable
 as String,category: null == category ? _self.category : category // ignore: cast_nullable_to_non_nullable
 as ItemCategory,target: null == target ? _self.target : target // ignore: cast_nullable_to_non_nullable
-as UItemTarget,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
+as UItemTarget,suspensionDurationHours: freezed == suspensionDurationHours ? _self.suspensionDurationHours : suspensionDurationHours // ignore: cast_nullable_to_non_nullable
+as int?,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
 as DateTime,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));

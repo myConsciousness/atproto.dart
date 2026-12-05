@@ -1,5 +1,12 @@
 # Release Note
 
+## v2.20.2
+
+- feat: added `tools.ozone.inbox.claimPushNotifications#item.suspensionDurationHours`
+- feat: added `tools.ozone.inbox.defs#appealView.appealedAction`
+- feat: added `tools.ozone.inbox.defs#appealView.resolutionAction`
+- chore: regenerated from synced lexicons
+
 ## v2.20.1
 
 - feat: added `app.bsky.unspecced.getAtmosphereActivityRecommendations#item.feedContext`

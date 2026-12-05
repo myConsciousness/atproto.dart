@@ -28,6 +28,10 @@ _Item _$ItemFromJson(Map json) => $checkedCreate('_Item', json, (
       'target',
       (v) => const UItemTargetConverter().fromJson(v as Map<String, dynamic>),
     ),
+    suspensionDurationHours: $checkedConvert(
+      'suspensionDurationHours',
+      (v) => (v as num?)?.toInt(),
+    ),
     createdAt: $checkedConvert('createdAt', (v) => DateTime.parse(v as String)),
     $unknown: $checkedConvert(
       r'$unknown',
@@ -45,6 +49,7 @@ Map<String, dynamic> _$ItemToJson(_Item instance) => <String, dynamic>{
   'reason': instance.reason,
   'category': const ItemCategoryConverter().toJson(instance.category),
   'target': const UItemTargetConverter().toJson(instance.target),
+  'suspensionDurationHours': ?instance.suspensionDurationHours,
   'createdAt': iso8601(instance.createdAt),
   r'$unknown': ?instance.$unknown,
 };

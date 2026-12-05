@@ -23139,6 +23139,12 @@ const toolsOzoneInboxClaimPushNotifications = <String, dynamic>{
             "tools.ozone.inbox.defs#standingRef",
           ],
         },
+        "suspensionDurationHours": {
+          "type": "integer",
+          "description":
+              "Original duration of an account suspension, when available.",
+          "minimum": 1,
+        },
         "createdAt": {"type": "string", "format": "datetime"},
       },
     },
@@ -23245,6 +23251,18 @@ const toolsOzoneInboxDefs = <String, dynamic>{
           "type": "string",
           "description": "Decision on a resolved appeal.",
           "knownValues": ["approved", "denied"],
+        },
+        "appealedAction": {
+          "type": "string",
+          "description":
+              "The action linked when the appeal was filed, when known.",
+          "knownValues": ["takedown", "label"],
+        },
+        "resolutionAction": {
+          "type": "string",
+          "description":
+              "The corrective action linked to an approved appeal, when known.",
+          "knownValues": ["takedownReversed", "labelRemoved"],
         },
         "appealableUntil": {"type": "string", "format": "datetime"},
       },
