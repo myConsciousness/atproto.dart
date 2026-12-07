@@ -38,8 +38,8 @@
     "sass": "^1.108.2"
   },
   "devDependencies": {
-    "@babel/preset-env": "^7.29.14",
-    "@babel/preset-react": "^7.29.7",
+    "@babel/preset-env": "^7.29.17",
+    "@babel/preset-react": "^7.29.17",
     "@docusaurus/module-type-aliases": "^3.0.0",
     "@docusaurus/types": "^3.0.0",
     "@testing-library/jest-dom": "^8.0.0",
