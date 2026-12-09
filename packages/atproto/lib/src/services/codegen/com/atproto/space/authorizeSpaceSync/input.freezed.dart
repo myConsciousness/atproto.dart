@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceAuthorizeSpaceSyncInput {
 
- String get space;/// P-256 did:key that the credential is bound to.
+@SpaceRefConverter() SpaceRef get space;/// P-256 did:key that the credential is bound to.
  String get credentialKey;/// Obtained from getDelegationToken.
  String? get delegationToken; String? get clientAttestation;/// Register an endpoint to be notified of updates to the space via notifySpaceUpdate. The registration stays active while this credential is valid. After it expires, the endpoint receives only a prompt to reauthorize, or notice of the space's deletion.
 @NotifyConverter() Notify? get notify; Map<String, dynamic>? get $unknown;
@@ -57,7 +57,7 @@ abstract mixin class $SpaceAuthorizeSpaceSyncInputCopyWith<$Res>  {
   factory $SpaceAuthorizeSpaceSyncInputCopyWith(SpaceAuthorizeSpaceSyncInput value, $Res Function(SpaceAuthorizeSpaceSyncInput) _then) = _$SpaceAuthorizeSpaceSyncInputCopyWithImpl;
 @useResult
 $Res call({
- String space, String credentialKey, String? delegationToken, String? clientAttestation,@NotifyConverter() Notify? notify, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String credentialKey, String? delegationToken, String? clientAttestation,@NotifyConverter() Notify? notify, Map<String, dynamic>? $unknown
 });
 
 
@@ -77,7 +77,7 @@ class _$SpaceAuthorizeSpaceSyncInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? credentialKey = null,Object? delegationToken = freezed,Object? clientAttestation = freezed,Object? notify = freezed,Object? $unknown = freezed,}) {
   return _then(SpaceAuthorizeSpaceSyncInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,credentialKey: null == credentialKey ? _self.credentialKey : credentialKey // ignore: cast_nullable_to_non_nullable
+as SpaceRef,credentialKey: null == credentialKey ? _self.credentialKey : credentialKey // ignore: cast_nullable_to_non_nullable
 as String,delegationToken: freezed == delegationToken ? _self.delegationToken : delegationToken // ignore: cast_nullable_to_non_nullable
 as String?,clientAttestation: freezed == clientAttestation ? _self.clientAttestation : clientAttestation // ignore: cast_nullable_to_non_nullable
 as String?,notify: freezed == notify ? _self.notify : notify // ignore: cast_nullable_to_non_nullable
@@ -179,7 +179,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  String credentialKey,  String? delegationToken,  String? clientAttestation, @NotifyConverter()  Notify? notify,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String credentialKey,  String? delegationToken,  String? clientAttestation, @NotifyConverter()  Notify? notify,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceAuthorizeSpaceSyncInput() when $default != null:
 return $default(_that.space,_that.credentialKey,_that.delegationToken,_that.clientAttestation,_that.notify,_that.$unknown);case _:
@@ -200,7 +200,7 @@ return $default(_that.space,_that.credentialKey,_that.delegationToken,_that.clie
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  String credentialKey,  String? delegationToken,  String? clientAttestation, @NotifyConverter()  Notify? notify,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String credentialKey,  String? delegationToken,  String? clientAttestation, @NotifyConverter()  Notify? notify,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceAuthorizeSpaceSyncInput():
 return $default(_that.space,_that.credentialKey,_that.delegationToken,_that.clientAttestation,_that.notify,_that.$unknown);case _:
@@ -220,7 +220,7 @@ return $default(_that.space,_that.credentialKey,_that.delegationToken,_that.clie
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  String credentialKey,  String? delegationToken,  String? clientAttestation, @NotifyConverter()  Notify? notify,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  String credentialKey,  String? delegationToken,  String? clientAttestation, @NotifyConverter()  Notify? notify,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceAuthorizeSpaceSyncInput() when $default != null:
 return $default(_that.space,_that.credentialKey,_that.delegationToken,_that.clientAttestation,_that.notify,_that.$unknown);case _:
@@ -235,10 +235,10 @@ return $default(_that.space,_that.credentialKey,_that.delegationToken,_that.clie
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceAuthorizeSpaceSyncInput implements SpaceAuthorizeSpaceSyncInput {
-  const _SpaceAuthorizeSpaceSyncInput({required this.space, required this.credentialKey, this.delegationToken, this.clientAttestation, @NotifyConverter() this.notify,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SpaceAuthorizeSpaceSyncInput({@SpaceRefConverter() required this.space, required this.credentialKey, this.delegationToken, this.clientAttestation, @NotifyConverter() this.notify,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SpaceAuthorizeSpaceSyncInput.fromJson(Map<String, dynamic> json) => _$SpaceAuthorizeSpaceSyncInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 /// P-256 did:key that the credential is bound to.
 @override final  String credentialKey;
 /// Obtained from getDelegationToken.
@@ -291,7 +291,7 @@ abstract mixin class _$SpaceAuthorizeSpaceSyncInputCopyWith<$Res> implements $Sp
   factory _$SpaceAuthorizeSpaceSyncInputCopyWith(_SpaceAuthorizeSpaceSyncInput value, $Res Function(_SpaceAuthorizeSpaceSyncInput) _then) = __$SpaceAuthorizeSpaceSyncInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, String credentialKey, String? delegationToken, String? clientAttestation,@NotifyConverter() Notify? notify, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String credentialKey, String? delegationToken, String? clientAttestation,@NotifyConverter() Notify? notify, Map<String, dynamic>? $unknown
 });
 
 
@@ -311,7 +311,7 @@ class __$SpaceAuthorizeSpaceSyncInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? credentialKey = null,Object? delegationToken = freezed,Object? clientAttestation = freezed,Object? notify = freezed,Object? $unknown = freezed,}) {
   return _then(_SpaceAuthorizeSpaceSyncInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,credentialKey: null == credentialKey ? _self.credentialKey : credentialKey // ignore: cast_nullable_to_non_nullable
+as SpaceRef,credentialKey: null == credentialKey ? _self.credentialKey : credentialKey // ignore: cast_nullable_to_non_nullable
 as String,delegationToken: freezed == delegationToken ? _self.delegationToken : delegationToken // ignore: cast_nullable_to_non_nullable
 as String?,clientAttestation: freezed == clientAttestation ? _self.clientAttestation : clientAttestation // ignore: cast_nullable_to_non_nullable
 as String?,notify: freezed == notify ? _self.notify : notify // ignore: cast_nullable_to_non_nullable

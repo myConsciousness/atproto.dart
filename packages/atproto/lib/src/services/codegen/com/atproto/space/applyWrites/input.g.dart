@@ -11,7 +11,10 @@ part of 'input.dart';
 _SpaceApplyWritesInput _$SpaceApplyWritesInputFromJson(Map json) =>
     $checkedCreate('_SpaceApplyWritesInput', json, ($checkedConvert) {
       final val = _SpaceApplyWritesInput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         repo: $checkedConvert('repo', (v) => v as String),
         validate: $checkedConvert('validate', (v) => v as bool?),
         writes: $checkedConvert(
@@ -35,7 +38,7 @@ _SpaceApplyWritesInput _$SpaceApplyWritesInputFromJson(Map json) =>
 Map<String, dynamic> _$SpaceApplyWritesInputToJson(
   _SpaceApplyWritesInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'repo': instance.repo,
   'validate': ?instance.validate,
   'writes': instance.writes

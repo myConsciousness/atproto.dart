@@ -11,7 +11,10 @@ part of 'input.dart';
 _SpaceRemoveWriterInput _$SpaceRemoveWriterInputFromJson(Map json) =>
     $checkedCreate('_SpaceRemoveWriterInput', json, ($checkedConvert) {
       final val = _SpaceRemoveWriterInput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         repo: $checkedConvert('repo', (v) => v as String),
         $unknown: $checkedConvert(
           r'$unknown',
@@ -24,7 +27,7 @@ _SpaceRemoveWriterInput _$SpaceRemoveWriterInputFromJson(Map json) =>
 Map<String, dynamic> _$SpaceRemoveWriterInputToJson(
   _SpaceRemoveWriterInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'repo': instance.repo,
   r'$unknown': ?instance.$unknown,
 };

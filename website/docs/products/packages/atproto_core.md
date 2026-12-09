@@ -67,7 +67,7 @@ Future<core.Session> _restoreSession() async => throw UnimplementedError();
 ```
 <!-- /snippet -->
 
-That library exposes `ServiceContext`, `Session` (plus `SessionExtension`), `Jwt`, `decodeJwt`, `isValidAppPassword`, `XRPCResponse`, `XRPCRequest`, `XRPCError`, `RateLimit`, `RateLimitPolicy`, `Subscription`, `Protocol`, `HttpMethod`, `HttpStatus`, `EmptyData`, `Serializable`, `ResponseDataBuilder`, `ResponseDataAdaptor`, `GetClient`, `PostClient`, `NSID`, `AtUri`, `CID`, `Multicodec`, `InvalidCidError`, `Blob`, `BlobRef`, `BlobConverter`, the retry types, and the XRPC exception hierarchy. If your type is in that list, you do not need a direct dependency.
+That library exposes `ServiceContext`, `Session` (plus `SessionExtension`), `Jwt`, `decodeJwt`, `isValidAppPassword`, `XRPCResponse`, `XRPCRequest`, `XRPCError`, `RateLimit`, `RateLimitPolicy`, `Subscription`, `Protocol`, `HttpMethod`, `HttpStatus`, `EmptyData`, `Serializable`, `ResponseDataBuilder`, `ResponseDataAdaptor`, `GetClient`, `PostClient`, `NSID`, `AtUri`, `SpaceRef`, `CID`, `Multicodec`, `InvalidCidError`, `Blob`, `BlobRef`, `BlobConverter`, the retry types, and the XRPC exception hierarchy. If your type is in that list, you do not need a direct dependency.
 
 ## What is actually in the package
 
@@ -109,7 +109,7 @@ The XRPC exception hierarchy (`XRPCException`, `UnauthorizedException`, `Invalid
 
 ### Data model helpers
 
-`Blob` and `BlobRef` model the [blob type](https://atproto.com/specs/data-model#blob-type); `BlobConverter` also accepts the legacy `{cid, mimeType}` shape and normalizes it. `AtUriConverter` and `NsidConverter` are `JsonConverter`s used by generated code. `objectType` is the `$type` key constant. `NSIDConverter` is a deprecated alias of `NsidConverter`.
+`Blob` and `BlobRef` model the [blob type](https://atproto.com/specs/data-model#blob-type); `BlobConverter` also accepts the legacy `{cid, mimeType}` shape and normalizes it. `AtUriConverter`, `NsidConverter` and `SpaceRefConverter` are `JsonConverter`s used by generated code. `SpaceRefConverter` is strict: a `space-ref` that is not a space reference in canonical form fails decoding. `objectType` is the `$type` key constant. `NSIDConverter` is a deprecated alias of `NsidConverter`.
 
 ## Decoding CAR files
 
@@ -155,5 +155,5 @@ For firehose frames you almost never need this directly — the adaptors in `pac
 | **[atproto](./atproto.md)** | `com.atproto.*` endpoints; re-exports this package's public types via `package:atproto/core.dart` |
 | **[bluesky](./bluesky.md)** | `app.bsky.*` and `chat.bsky.*` endpoints |
 | **[xrpc](./xrpc.md)** | The XRPC layer below this package: requests, responses, and the exception hierarchy |
-| **[at_primitives](./at_primitives.md)** | `AtUri` and `NSID`, re-exported here |
+| **[at_primitives](./at_primitives.md)** | `AtUri`, `SpaceRef` and `NSID`, re-exported here |
 | **[atproto_oauth](./atproto_oauth.md)** | OAuth sessions and DPoP, re-exported here |

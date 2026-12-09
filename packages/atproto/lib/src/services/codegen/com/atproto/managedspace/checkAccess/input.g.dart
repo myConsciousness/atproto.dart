@@ -12,7 +12,10 @@ _ManagedspaceCheckAccessInput _$ManagedspaceCheckAccessInputFromJson(
   Map json,
 ) => $checkedCreate('_ManagedspaceCheckAccessInput', json, ($checkedConvert) {
   final val = _ManagedspaceCheckAccessInput(
-    space: $checkedConvert('space', (v) => v as String),
+    space: $checkedConvert(
+      'space',
+      (v) => const SpaceRefConverter().fromJson(v as String),
+    ),
     repo: $checkedConvert('repo', (v) => v as String?),
     clientId: $checkedConvert('clientId', (v) => v as String?),
     $unknown: $checkedConvert(
@@ -26,7 +29,7 @@ _ManagedspaceCheckAccessInput _$ManagedspaceCheckAccessInputFromJson(
 Map<String, dynamic> _$ManagedspaceCheckAccessInputToJson(
   _ManagedspaceCheckAccessInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'repo': ?instance.repo,
   'clientId': ?instance.clientId,
   r'$unknown': ?instance.$unknown,

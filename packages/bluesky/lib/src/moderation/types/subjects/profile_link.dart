@@ -10,6 +10,7 @@ import '../../decision.dart';
 import '../behaviors/moderation_opts.dart';
 import '../labels.dart';
 import 'moderation_subject_profile_link.dart';
+import 'record_owner.dart';
 
 ModerationDecision decideProfileLink(
   final ModerationSubjectProfileLink subject,
@@ -21,9 +22,9 @@ ModerationDecision decideProfileLink(
 
   // A link view carries no owner profile. The repo holding the link record is
   // the owner, so take it from the record URI, never from the destination URL
-  // or a label's source. A handle-based URI names no owner.
-  final host = data.uri.hostname;
-  final ownerDid = host.startsWith('did:') ? host : null;
+  // or a label's source. A handle-based URI names no owner, and a space URI
+  // names its record author after the space, not in its authority.
+  final ownerDid = recordOwnerDid(data.uri);
 
   final decision = ModerationDecision.init(
     did: ownerDid ?? '',

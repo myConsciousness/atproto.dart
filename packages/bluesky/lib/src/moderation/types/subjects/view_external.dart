@@ -10,6 +10,7 @@ import '../../decision.dart';
 import '../behaviors/moderation_opts.dart';
 import '../labels.dart';
 import 'moderation_subject_external_view.dart';
+import 'record_owner.dart';
 
 ModerationDecision decideViewExternal(
   final ModerationSubjectExternalView subject,
@@ -41,7 +42,9 @@ ModerationDecision decideViewExternal(
   // When the view is backed by records, the owner of the first (primary)
   // backing record is the closest analog to an author. Later records and
   // associated profiles are never used, and a handle-based URI names no owner.
-  final ownerDid = _didOrNull(associatedRefs?.firstOrNull?.uri.hostname);
+  // A space URI names its record author after the space, not in its authority.
+  final ownerRef = associatedRefs?.firstOrNull;
+  final ownerDid = ownerRef == null ? null : recordOwnerDid(ownerRef.uri);
 
   final decision = ModerationDecision.init(
     did: ownerDid ?? '',
@@ -55,6 +58,3 @@ ModerationDecision decideViewExternal(
 
   return decision;
 }
-
-String? _didOrNull(final String? identifier) =>
-    identifier != null && identifier.startsWith('did:') ? identifier : null;

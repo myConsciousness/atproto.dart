@@ -13,7 +13,7 @@ List blob CIDs referenced by records in a space repo. Requires auth as the repo'
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **repo** | string ([did](https://atproto.com/specs/did)) | - | ✅ | - |
 | **limit** | integer | - | ❌ | - |
 | **cursor** | string | - | ❌ | - |

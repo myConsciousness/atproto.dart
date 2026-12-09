@@ -25,4 +25,4 @@ Create a new space, with the authenticated account as its authority. Requires au
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |

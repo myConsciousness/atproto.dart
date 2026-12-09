@@ -12,6 +12,7 @@ import '../complex/lex_object.dart';
 import '../complex/lex_token.dart';
 import '../core/lex_user_type.dart';
 import '../database/lex_record.dart';
+import '../database/lex_space.dart';
 import '../ipld/lex_bytes.dart';
 import '../ipld/lex_cid_link.dart';
 import '../primitives/lex_boolean.dart';
@@ -35,6 +36,8 @@ final class LexUserTypeConverter
         return LexUserType.object(data: LexObject.fromJson(json));
       case 'record':
         return LexUserType.record(data: LexRecord.fromJson(json));
+      case 'space':
+        return LexUserType.space(data: LexSpace.fromJson(json));
       case 'array':
         return LexUserType.array(data: LexArray.fromJson(json));
       case 'blob':
@@ -80,6 +83,7 @@ final class LexUserTypeConverter
   @override
   Map<String, dynamic> toJson(LexUserType object) => switch (object) {
     ULexUserTypeRecord(:final data) => data.toJson(),
+    ULexUserTypeSpace(:final data) => data.toJson(),
     ULexUserTypeXrpcQuery(:final data) => data.toJson(),
     ULexUserTypeXrpcProcedure(:final data) => data.toJson(),
     ULexUserTypeXrpcSubscription(:final data) => data.toJson(),

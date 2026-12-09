@@ -15,4 +15,4 @@ Delete a space, along with the authority's space repo. Requires auth as the spac
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |

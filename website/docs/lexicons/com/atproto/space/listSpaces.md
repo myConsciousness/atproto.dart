@@ -31,7 +31,7 @@ List spaces that the authenticated account has written to or is the authority fo
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **repoRev** | string (tid) | - | ❌ | The current revision of the account's repo in the space, if it has one. |
 | **data** | bytes | - | ❌ | The current commit data of the account's repo in the space, if it has one. |
 | **spaceRev** | string (tid) | - | ❌ | The current revision of the space. Only included if the account is the space's authority. |

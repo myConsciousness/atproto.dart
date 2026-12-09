@@ -11,7 +11,10 @@ part of 'input.dart';
 _SpaceListBlobsInput _$SpaceListBlobsInputFromJson(Map json) =>
     $checkedCreate('_SpaceListBlobsInput', json, ($checkedConvert) {
       final val = _SpaceListBlobsInput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         repo: $checkedConvert('repo', (v) => v as String),
         limit: $checkedConvert('limit', (v) => (v as num?)?.toInt() ?? 500),
         cursor: $checkedConvert('cursor', (v) => v as String?),
@@ -26,7 +29,7 @@ _SpaceListBlobsInput _$SpaceListBlobsInputFromJson(Map json) =>
 Map<String, dynamic> _$SpaceListBlobsInputToJson(
   _SpaceListBlobsInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'repo': instance.repo,
   'limit': instance.limit,
   'cursor': ?instance.cursor,

@@ -77,7 +77,9 @@ final class LexParameter {
       } else {
         buffer.write('$converter.toJson($name)');
       }
-    } else if (type.isAtUri) {
+    } else if (type.isAtUri || type.isSpaceRef) {
+      // Typed strings must be stringified: procedure bodies and record maps
+      // are JSON-encoded, which cannot serialize an `AtUri` / `SpaceRef`.
       if (type.isArray) {
         buffer.write('$name.map((e) => e.toString()).toList()');
       } else {

@@ -15,7 +15,7 @@ Notify a syncing service of an update to a space. Sent by the space host to the 
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **token** | string | - | ✅ | The token the endpoint was registered with. |
 | **update** | union of <br/>[com.atproto.space.defs#repoWrite](../../../../lexicons/com/atproto/space/defs.md#repowrite)<br/>[com.atproto.space.defs#repoRemoved](../../../../lexicons/com/atproto/space/defs.md#reporemoved)<br/>[#spaceDeleted](#spacedeleted)<br/>[#registrationExpired](#registrationexpired) | - | ✅ | - |
 

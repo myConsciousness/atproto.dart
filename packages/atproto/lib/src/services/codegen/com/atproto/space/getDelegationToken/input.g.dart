@@ -12,7 +12,10 @@ _SpaceGetDelegationTokenInput _$SpaceGetDelegationTokenInputFromJson(
   Map json,
 ) => $checkedCreate('_SpaceGetDelegationTokenInput', json, ($checkedConvert) {
   final val = _SpaceGetDelegationTokenInput(
-    space: $checkedConvert('space', (v) => v as String),
+    space: $checkedConvert(
+      'space',
+      (v) => const SpaceRefConverter().fromJson(v as String),
+    ),
     $unknown: $checkedConvert(
       r'$unknown',
       (v) => (v as Map?)?.map((k, e) => MapEntry(k as String, e)),
@@ -24,6 +27,6 @@ _SpaceGetDelegationTokenInput _$SpaceGetDelegationTokenInputFromJson(
 Map<String, dynamic> _$SpaceGetDelegationTokenInputToJson(
   _SpaceGetDelegationTokenInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   r'$unknown': ?instance.$unknown,
 };

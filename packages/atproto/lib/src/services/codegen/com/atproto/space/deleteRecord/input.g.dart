@@ -11,7 +11,10 @@ part of 'input.dart';
 _SpaceDeleteRecordInput _$SpaceDeleteRecordInputFromJson(Map json) =>
     $checkedCreate('_SpaceDeleteRecordInput', json, ($checkedConvert) {
       final val = _SpaceDeleteRecordInput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         repo: $checkedConvert('repo', (v) => v as String),
         collection: $checkedConvert('collection', (v) => v as String),
         rkey: $checkedConvert('rkey', (v) => v as String),
@@ -26,7 +29,7 @@ _SpaceDeleteRecordInput _$SpaceDeleteRecordInputFromJson(Map json) =>
 Map<String, dynamic> _$SpaceDeleteRecordInputToJson(
   _SpaceDeleteRecordInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'repo': instance.repo,
   'collection': instance.collection,
   'rkey': instance.rkey,

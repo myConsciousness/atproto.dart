@@ -18,7 +18,10 @@ _Commit _$CommitFromJson(Map json) => $checkedCreate('_Commit', json, (
     ),
     ver: $checkedConvert('ver', (v) => (v as num).toInt()),
     repo: $checkedConvert('repo', (v) => v as String),
-    space: $checkedConvert('space', (v) => v as String),
+    space: $checkedConvert(
+      'space',
+      (v) => const SpaceRefConverter().fromJson(v as String),
+    ),
     rev: $checkedConvert('rev', (v) => v as String),
     data: $checkedConvert('data', (v) => Map<String, dynamic>.from(v as Map)),
     $unknown: $checkedConvert(
@@ -33,7 +36,7 @@ Map<String, dynamic> _$CommitToJson(_Commit instance) => <String, dynamic>{
   r'$type': instance.$type,
   'ver': instance.ver,
   'repo': instance.repo,
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'rev': instance.rev,
   'data': instance.data,
   r'$unknown': ?instance.$unknown,

@@ -13,7 +13,7 @@ Commit to the current state of a space repo. Not signed; authenticated by the re
 | --- | --- | --- | :---: | --- |
 | **ver** | integer | - | ✅ | Commit format version, currently 1. |
 | **repo** | string ([did](https://atproto.com/specs/did)) | - | ✅ | - |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **rev** | string (tid) | - | ✅ | - |
 | **data** | bytes | - | ✅ | SHA-256 digest of the repo's LtHash state. |
 

@@ -11,7 +11,10 @@ part of 'input.dart';
 _SpaceListRepoOpsInput _$SpaceListRepoOpsInputFromJson(Map json) =>
     $checkedCreate('_SpaceListRepoOpsInput', json, ($checkedConvert) {
       final val = _SpaceListRepoOpsInput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         repo: $checkedConvert('repo', (v) => v as String),
         since: $checkedConvert('since', (v) => v as String?),
         limit: $checkedConvert('limit', (v) => (v as num?)?.toInt() ?? 100),
@@ -31,7 +34,7 @@ _SpaceListRepoOpsInput _$SpaceListRepoOpsInputFromJson(Map json) =>
 Map<String, dynamic> _$SpaceListRepoOpsInputToJson(
   _SpaceListRepoOpsInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'repo': instance.repo,
   'since': ?instance.since,
   'limit': instance.limit,

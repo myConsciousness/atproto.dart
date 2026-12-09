@@ -1,5 +1,13 @@
 # Release Note
 
+## v2.5.0
+
+- feat: added `SpaceRefConverter`, which converts a `space-ref` string to and from `SpaceRef`. Decoding is strict: anything but a space reference in canonical form throws `InvalidAtUriError`.
+- feat: `SpaceRef` is exported alongside `AtUri`.
+- chore: bump `at_primitives` to `^1.3.0`.
+- chore: bump `atproto_oauth` to `^0.8.3`.
+- chore: regenerated sources with freezed 4.
+
 ## v2.4.1
 
 - chore: bump `atproto_oauth` to `^0.8.0`.

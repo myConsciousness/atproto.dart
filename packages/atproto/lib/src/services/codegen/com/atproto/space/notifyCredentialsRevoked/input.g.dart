@@ -14,7 +14,10 @@ _$SpaceNotifyCredentialsRevokedInputFromJson(Map json) => $checkedCreate(
   json,
   ($checkedConvert) {
     final val = _SpaceNotifyCredentialsRevokedInput(
-      space: $checkedConvert('space', (v) => v as String),
+      space: $checkedConvert(
+        'space',
+        (v) => const SpaceRefConverter().fromJson(v as String),
+      ),
       credentials: $checkedConvert(
         'credentials',
         (v) => (v as List<dynamic>).map((e) => e as String).toList(),
@@ -31,7 +34,7 @@ _$SpaceNotifyCredentialsRevokedInputFromJson(Map json) => $checkedCreate(
 Map<String, dynamic> _$SpaceNotifyCredentialsRevokedInputToJson(
   _SpaceNotifyCredentialsRevokedInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'credentials': instance.credentials,
   r'$unknown': ?instance.$unknown,
 };

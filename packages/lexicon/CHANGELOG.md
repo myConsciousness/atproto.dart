@@ -1,5 +1,12 @@
 # Release Note
 
+## v1.3.0
+
+- feat!: added the `space` def type as `LexUserType.space` (`ULexUserTypeSpace`, carrying a `LexSpace`) (BREAKING). It previously decoded to `LexUserType.unknown`. An exhaustive `switch` over `LexUserType` must handle the new variant, so `lex_gen` 0.4.2 and later 0.4.x releases do not compile against this version; use `lex_gen` 0.5.0.
+- feat: added `LexStringFormat.spaceRef` for the `space-ref` string format, which previously decoded to `LexStringFormat.unknown`.
+- fix: the bundled lexicon documents keep `"format": "space-ref"` on the 32 `space` properties of `com.atproto.space`, `com.atproto.memberspace` and `com.atproto.managedspace` instead of `"unknown"`.
+- chore: bump `at_primitives` to `^1.3.0`.
+
 ## v1.2.50
 
 - chore: regenerated from synced lexicons

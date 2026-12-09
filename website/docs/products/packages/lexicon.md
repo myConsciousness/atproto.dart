@@ -79,6 +79,7 @@ void main() {
 | `"type"` in JSON | Variant | `data` type |
 | --- | --- | --- |
 | `record` | `ULexUserTypeRecord` | `LexRecord` |
+| `space` | `ULexUserTypeSpace` | `LexSpace` |
 | `query` / `procedure` / `subscription` | `ULexUserTypeXrpcQuery` / `…XrpcProcedure` / `…XrpcSubscription` | `LexXrpcQuery` / `LexXrpcProcedure` / `LexXrpcSubscription` |
 | `object` / `array` / `token` / `blob` | `ULexUserTypeObject` / `…Array` / `…Token` / `…Blob` | `LexObject` / `LexArray` / `LexToken` / `LexBlob` |
 | `string` / `integer` / `boolean` | `ULexUserTypeString` / `…Integer` / `…Boolean` | `LexString` / `LexInteger` / `LexBoolean` |
@@ -120,7 +121,7 @@ void main() {
 
 Nested positions each get their own sealed union, so what is legal at that position is closed by the type system: `LexObjectProperty` for object properties, `LexArrayItem` for array items, `LexXrpcParametersProperty` for query-string parameters, `LexPrimitive` for `string`/`integer`/`boolean`/`unknown`, `LexIpld` for `bytes`/`cid-link`, and `LexXrpcSchema` for a body schema.
 
-Two fields are renamed to dodge Dart keywords: JSON `required` reads as `requiredProperties` and JSON `nullable` as `nullableProperties`, on both `LexObject` and `LexXrpcParameters`.
+Two fields are renamed to dodge Dart keywords: JSON `required` reads as `requiredProperties` and JSON `nullable` as `nullableProperties`, on both `LexObject` and `LexXrpcParameters`. On `LexSpace`, JSON `title:lang` reads as `titleLang`.
 
 ## Refs and unions 🔗
 
@@ -135,7 +136,7 @@ A `ref` or `union` appears as `LexRefVariant`, a sealed union of `ULexRefVariant
 Two places accept input the parser does not recognize rather than failing:
 
 - An unrecognized **top-level def type** becomes `LexUserType.unknown`, preserving `description`. This is what lets a document containing a newer def kind — `permission-set` from granular OAuth, say — parse today instead of aborting an unattended generation run.
-- An unrecognized string **`format`** decodes to `LexStringFormat.unknown`. The known values are `datetime`, `uri`, `at-uri`, `did`, `handle`, `at-identifier`, `nsid`, `cid`, `language`, `tid`, and `record-key`.
+- An unrecognized string **`format`** decodes to `LexStringFormat.unknown`. The known values are `datetime`, `uri`, `at-uri`, `did`, `handle`, `at-identifier`, `nsid`, `cid`, `language`, `tid`, `record-key`, and `space-ref`.
 
 Nested dispatch is stricter. A `LexRefVariant` whose `type` is neither `ref` nor `union` throws `UnsupportedError`, because the spec leaves no room for an unknown alternative there.
 

@@ -61,11 +61,12 @@ extension LexUserTypePatterns on LexUserType {
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( ULexUserTypeRecord value)?  record,TResult Function( ULexUserTypeXrpcQuery value)?  xrpcQuery,TResult Function( ULexUserTypeXrpcProcedure value)?  xrpcProcedure,TResult Function( ULexUserTypeXrpcSubscription value)?  xrpcSubscription,TResult Function( ULexUserTypeBlob value)?  blob,TResult Function( ULexUserTypeArray value)?  array,TResult Function( ULexUserTypeToken value)?  token,TResult Function( ULexUserTypeObject value)?  object,TResult Function( ULexUserTypeBoolean value)?  boolean,TResult Function( ULexUserTypeInteger value)?  integer,TResult Function( ULexUserTypeString value)?  string,TResult Function( ULexUserTypeBytes value)?  bytes,TResult Function( ULexUserTypeCidLink value)?  cidLink,TResult Function( ULexUserTypeUnknown value)?  unknown,required TResult orElse(),}){
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( ULexUserTypeRecord value)?  record,TResult Function( ULexUserTypeSpace value)?  space,TResult Function( ULexUserTypeXrpcQuery value)?  xrpcQuery,TResult Function( ULexUserTypeXrpcProcedure value)?  xrpcProcedure,TResult Function( ULexUserTypeXrpcSubscription value)?  xrpcSubscription,TResult Function( ULexUserTypeBlob value)?  blob,TResult Function( ULexUserTypeArray value)?  array,TResult Function( ULexUserTypeToken value)?  token,TResult Function( ULexUserTypeObject value)?  object,TResult Function( ULexUserTypeBoolean value)?  boolean,TResult Function( ULexUserTypeInteger value)?  integer,TResult Function( ULexUserTypeString value)?  string,TResult Function( ULexUserTypeBytes value)?  bytes,TResult Function( ULexUserTypeCidLink value)?  cidLink,TResult Function( ULexUserTypeUnknown value)?  unknown,required TResult orElse(),}){
 final _that = this;
 switch (_that) {
 case ULexUserTypeRecord() when record != null:
-return record(_that);case ULexUserTypeXrpcQuery() when xrpcQuery != null:
+return record(_that);case ULexUserTypeSpace() when space != null:
+return space(_that);case ULexUserTypeXrpcQuery() when xrpcQuery != null:
 return xrpcQuery(_that);case ULexUserTypeXrpcProcedure() when xrpcProcedure != null:
 return xrpcProcedure(_that);case ULexUserTypeXrpcSubscription() when xrpcSubscription != null:
 return xrpcSubscription(_that);case ULexUserTypeBlob() when blob != null:
@@ -96,11 +97,12 @@ return unknown(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( ULexUserTypeRecord value)  record,required TResult Function( ULexUserTypeXrpcQuery value)  xrpcQuery,required TResult Function( ULexUserTypeXrpcProcedure value)  xrpcProcedure,required TResult Function( ULexUserTypeXrpcSubscription value)  xrpcSubscription,required TResult Function( ULexUserTypeBlob value)  blob,required TResult Function( ULexUserTypeArray value)  array,required TResult Function( ULexUserTypeToken value)  token,required TResult Function( ULexUserTypeObject value)  object,required TResult Function( ULexUserTypeBoolean value)  boolean,required TResult Function( ULexUserTypeInteger value)  integer,required TResult Function( ULexUserTypeString value)  string,required TResult Function( ULexUserTypeBytes value)  bytes,required TResult Function( ULexUserTypeCidLink value)  cidLink,required TResult Function( ULexUserTypeUnknown value)  unknown,}){
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( ULexUserTypeRecord value)  record,required TResult Function( ULexUserTypeSpace value)  space,required TResult Function( ULexUserTypeXrpcQuery value)  xrpcQuery,required TResult Function( ULexUserTypeXrpcProcedure value)  xrpcProcedure,required TResult Function( ULexUserTypeXrpcSubscription value)  xrpcSubscription,required TResult Function( ULexUserTypeBlob value)  blob,required TResult Function( ULexUserTypeArray value)  array,required TResult Function( ULexUserTypeToken value)  token,required TResult Function( ULexUserTypeObject value)  object,required TResult Function( ULexUserTypeBoolean value)  boolean,required TResult Function( ULexUserTypeInteger value)  integer,required TResult Function( ULexUserTypeString value)  string,required TResult Function( ULexUserTypeBytes value)  bytes,required TResult Function( ULexUserTypeCidLink value)  cidLink,required TResult Function( ULexUserTypeUnknown value)  unknown,}){
 final _that = this;
 switch (_that) {
 case ULexUserTypeRecord():
-return record(_that);case ULexUserTypeXrpcQuery():
+return record(_that);case ULexUserTypeSpace():
+return space(_that);case ULexUserTypeXrpcQuery():
 return xrpcQuery(_that);case ULexUserTypeXrpcProcedure():
 return xrpcProcedure(_that);case ULexUserTypeXrpcSubscription():
 return xrpcSubscription(_that);case ULexUserTypeBlob():
@@ -127,11 +129,12 @@ return unknown(_that);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( ULexUserTypeRecord value)?  record,TResult? Function( ULexUserTypeXrpcQuery value)?  xrpcQuery,TResult? Function( ULexUserTypeXrpcProcedure value)?  xrpcProcedure,TResult? Function( ULexUserTypeXrpcSubscription value)?  xrpcSubscription,TResult? Function( ULexUserTypeBlob value)?  blob,TResult? Function( ULexUserTypeArray value)?  array,TResult? Function( ULexUserTypeToken value)?  token,TResult? Function( ULexUserTypeObject value)?  object,TResult? Function( ULexUserTypeBoolean value)?  boolean,TResult? Function( ULexUserTypeInteger value)?  integer,TResult? Function( ULexUserTypeString value)?  string,TResult? Function( ULexUserTypeBytes value)?  bytes,TResult? Function( ULexUserTypeCidLink value)?  cidLink,TResult? Function( ULexUserTypeUnknown value)?  unknown,}){
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( ULexUserTypeRecord value)?  record,TResult? Function( ULexUserTypeSpace value)?  space,TResult? Function( ULexUserTypeXrpcQuery value)?  xrpcQuery,TResult? Function( ULexUserTypeXrpcProcedure value)?  xrpcProcedure,TResult? Function( ULexUserTypeXrpcSubscription value)?  xrpcSubscription,TResult? Function( ULexUserTypeBlob value)?  blob,TResult? Function( ULexUserTypeArray value)?  array,TResult? Function( ULexUserTypeToken value)?  token,TResult? Function( ULexUserTypeObject value)?  object,TResult? Function( ULexUserTypeBoolean value)?  boolean,TResult? Function( ULexUserTypeInteger value)?  integer,TResult? Function( ULexUserTypeString value)?  string,TResult? Function( ULexUserTypeBytes value)?  bytes,TResult? Function( ULexUserTypeCidLink value)?  cidLink,TResult? Function( ULexUserTypeUnknown value)?  unknown,}){
 final _that = this;
 switch (_that) {
 case ULexUserTypeRecord() when record != null:
-return record(_that);case ULexUserTypeXrpcQuery() when xrpcQuery != null:
+return record(_that);case ULexUserTypeSpace() when space != null:
+return space(_that);case ULexUserTypeXrpcQuery() when xrpcQuery != null:
 return xrpcQuery(_that);case ULexUserTypeXrpcProcedure() when xrpcProcedure != null:
 return xrpcProcedure(_that);case ULexUserTypeXrpcSubscription() when xrpcSubscription != null:
 return xrpcSubscription(_that);case ULexUserTypeBlob() when blob != null:
@@ -161,10 +164,11 @@ return unknown(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( LexRecord data)?  record,TResult Function( LexXrpcQuery data)?  xrpcQuery,TResult Function( LexXrpcProcedure data)?  xrpcProcedure,TResult Function( LexXrpcSubscription data)?  xrpcSubscription,TResult Function( LexBlob data)?  blob,TResult Function( LexArray data)?  array,TResult Function( LexToken data)?  token,TResult Function( LexObject data)?  object,TResult Function( LexBoolean data)?  boolean,TResult Function( LexInteger data)?  integer,TResult Function( LexString data)?  string,TResult Function( LexBytes data)?  bytes,TResult Function( LexCidLink data)?  cidLink,TResult Function( LexUnknown data)?  unknown,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( LexRecord data)?  record,TResult Function( LexSpace data)?  space,TResult Function( LexXrpcQuery data)?  xrpcQuery,TResult Function( LexXrpcProcedure data)?  xrpcProcedure,TResult Function( LexXrpcSubscription data)?  xrpcSubscription,TResult Function( LexBlob data)?  blob,TResult Function( LexArray data)?  array,TResult Function( LexToken data)?  token,TResult Function( LexObject data)?  object,TResult Function( LexBoolean data)?  boolean,TResult Function( LexInteger data)?  integer,TResult Function( LexString data)?  string,TResult Function( LexBytes data)?  bytes,TResult Function( LexCidLink data)?  cidLink,TResult Function( LexUnknown data)?  unknown,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case ULexUserTypeRecord() when record != null:
-return record(_that.data);case ULexUserTypeXrpcQuery() when xrpcQuery != null:
+return record(_that.data);case ULexUserTypeSpace() when space != null:
+return space(_that.data);case ULexUserTypeXrpcQuery() when xrpcQuery != null:
 return xrpcQuery(_that.data);case ULexUserTypeXrpcProcedure() when xrpcProcedure != null:
 return xrpcProcedure(_that.data);case ULexUserTypeXrpcSubscription() when xrpcSubscription != null:
 return xrpcSubscription(_that.data);case ULexUserTypeBlob() when blob != null:
@@ -195,10 +199,11 @@ return unknown(_that.data);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( LexRecord data)  record,required TResult Function( LexXrpcQuery data)  xrpcQuery,required TResult Function( LexXrpcProcedure data)  xrpcProcedure,required TResult Function( LexXrpcSubscription data)  xrpcSubscription,required TResult Function( LexBlob data)  blob,required TResult Function( LexArray data)  array,required TResult Function( LexToken data)  token,required TResult Function( LexObject data)  object,required TResult Function( LexBoolean data)  boolean,required TResult Function( LexInteger data)  integer,required TResult Function( LexString data)  string,required TResult Function( LexBytes data)  bytes,required TResult Function( LexCidLink data)  cidLink,required TResult Function( LexUnknown data)  unknown,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( LexRecord data)  record,required TResult Function( LexSpace data)  space,required TResult Function( LexXrpcQuery data)  xrpcQuery,required TResult Function( LexXrpcProcedure data)  xrpcProcedure,required TResult Function( LexXrpcSubscription data)  xrpcSubscription,required TResult Function( LexBlob data)  blob,required TResult Function( LexArray data)  array,required TResult Function( LexToken data)  token,required TResult Function( LexObject data)  object,required TResult Function( LexBoolean data)  boolean,required TResult Function( LexInteger data)  integer,required TResult Function( LexString data)  string,required TResult Function( LexBytes data)  bytes,required TResult Function( LexCidLink data)  cidLink,required TResult Function( LexUnknown data)  unknown,}) {final _that = this;
 switch (_that) {
 case ULexUserTypeRecord():
-return record(_that.data);case ULexUserTypeXrpcQuery():
+return record(_that.data);case ULexUserTypeSpace():
+return space(_that.data);case ULexUserTypeXrpcQuery():
 return xrpcQuery(_that.data);case ULexUserTypeXrpcProcedure():
 return xrpcProcedure(_that.data);case ULexUserTypeXrpcSubscription():
 return xrpcSubscription(_that.data);case ULexUserTypeBlob():
@@ -225,10 +230,11 @@ return unknown(_that.data);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( LexRecord data)?  record,TResult? Function( LexXrpcQuery data)?  xrpcQuery,TResult? Function( LexXrpcProcedure data)?  xrpcProcedure,TResult? Function( LexXrpcSubscription data)?  xrpcSubscription,TResult? Function( LexBlob data)?  blob,TResult? Function( LexArray data)?  array,TResult? Function( LexToken data)?  token,TResult? Function( LexObject data)?  object,TResult? Function( LexBoolean data)?  boolean,TResult? Function( LexInteger data)?  integer,TResult? Function( LexString data)?  string,TResult? Function( LexBytes data)?  bytes,TResult? Function( LexCidLink data)?  cidLink,TResult? Function( LexUnknown data)?  unknown,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( LexRecord data)?  record,TResult? Function( LexSpace data)?  space,TResult? Function( LexXrpcQuery data)?  xrpcQuery,TResult? Function( LexXrpcProcedure data)?  xrpcProcedure,TResult? Function( LexXrpcSubscription data)?  xrpcSubscription,TResult? Function( LexBlob data)?  blob,TResult? Function( LexArray data)?  array,TResult? Function( LexToken data)?  token,TResult? Function( LexObject data)?  object,TResult? Function( LexBoolean data)?  boolean,TResult? Function( LexInteger data)?  integer,TResult? Function( LexString data)?  string,TResult? Function( LexBytes data)?  bytes,TResult? Function( LexCidLink data)?  cidLink,TResult? Function( LexUnknown data)?  unknown,}) {final _that = this;
 switch (_that) {
 case ULexUserTypeRecord() when record != null:
-return record(_that.data);case ULexUserTypeXrpcQuery() when xrpcQuery != null:
+return record(_that.data);case ULexUserTypeSpace() when space != null:
+return space(_that.data);case ULexUserTypeXrpcQuery() when xrpcQuery != null:
 return xrpcQuery(_that.data);case ULexUserTypeXrpcProcedure() when xrpcProcedure != null:
 return xrpcProcedure(_that.data);case ULexUserTypeXrpcSubscription() when xrpcSubscription != null:
 return xrpcSubscription(_that.data);case ULexUserTypeBlob() when blob != null:
@@ -321,6 +327,83 @@ as LexRecord,
 $LexRecordCopyWith<$Res> get data {
   
   return $LexRecordCopyWith<$Res>(_self.data, (value) {
+    return _then(_self.copyWith(data: value));
+  });
+}
+}
+
+/// @nodoc
+
+
+class ULexUserTypeSpace extends LexUserType {
+  const ULexUserTypeSpace({required this.data}): super._();
+  
+
+@override final  LexSpace data;
+
+/// Create a copy of LexUserType
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ULexUserTypeSpaceCopyWith<ULexUserTypeSpace> get copyWith => _$ULexUserTypeSpaceCopyWithImpl<ULexUserTypeSpace>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ULexUserTypeSpace&&(identical(other.data, data) || other.data == data));
+}
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
+
+@override
+String toString() {
+    return 'LexUserType.space(data: $data)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $ULexUserTypeSpaceCopyWith<$Res> implements $LexUserTypeCopyWith<$Res> {
+  factory $ULexUserTypeSpaceCopyWith(ULexUserTypeSpace value, $Res Function(ULexUserTypeSpace) _then) = _$ULexUserTypeSpaceCopyWithImpl;
+@useResult
+$Res call({
+ LexSpace data
+});
+
+
+$LexSpaceCopyWith<$Res> get data;
+
+}
+/// @nodoc
+class _$ULexUserTypeSpaceCopyWithImpl<$Res>
+    implements $ULexUserTypeSpaceCopyWith<$Res> {
+  _$ULexUserTypeSpaceCopyWithImpl(this._self, this._then);
+
+  final ULexUserTypeSpace _self;
+  final $Res Function(ULexUserTypeSpace) _then;
+
+/// Create a copy of LexUserType
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? data = null,}) {
+  return _then(ULexUserTypeSpace(
+data: null == data ? _self.data : data // ignore: cast_nullable_to_non_nullable
+as LexSpace,
+  ));
+}
+
+/// Create a copy of LexUserType
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$LexSpaceCopyWith<$Res> get data {
+  
+  return $LexSpaceCopyWith<$Res>(_self.data, (value) {
     return _then(_self.copyWith(data: value));
   });
 }

@@ -13,7 +13,7 @@ List operations on a space repo after a given revision. Used for incremental syn
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **repo** | string ([did](https://atproto.com/specs/did)) | - | ✅ | - |
 | **since** | string (tid) | - | ❌ | - |
 | **limit** | integer | - | ❌ | - |

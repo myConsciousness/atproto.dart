@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceNotifyRepoUpdateInput {
 
- String get space; String get repo; String get repoRev;/// SHA-256 digest of the repo's LtHash state.
+@SpaceRefConverter() SpaceRef get space; String get repo; String get repoRev;/// SHA-256 digest of the repo's LtHash state.
  Map<String, dynamic> get data; Map<String, dynamic>? get $unknown;
 /// Create a copy of SpaceNotifyRepoUpdateInput
 /// with the given fields replaced by the non-null parameter values.
@@ -55,7 +55,7 @@ abstract mixin class $SpaceNotifyRepoUpdateInputCopyWith<$Res>  {
   factory $SpaceNotifyRepoUpdateInputCopyWith(SpaceNotifyRepoUpdateInput value, $Res Function(SpaceNotifyRepoUpdateInput) _then) = _$SpaceNotifyRepoUpdateInputCopyWithImpl;
 @useResult
 $Res call({
- String space, String repo, String repoRev, Map<String, dynamic> data, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String repo, String repoRev, Map<String, dynamic> data, Map<String, dynamic>? $unknown
 });
 
 
@@ -75,7 +75,7 @@ class _$SpaceNotifyRepoUpdateInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? repo = null,Object? repoRev = null,Object? data = null,Object? $unknown = freezed,}) {
   return _then(SpaceNotifyRepoUpdateInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,repoRev: null == repoRev ? _self.repoRev : repoRev // ignore: cast_nullable_to_non_nullable
 as String,data: null == data ? _self.data : data // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -164,7 +164,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  String repo,  String repoRev,  Map<String, dynamic> data,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String repo,  String repoRev,  Map<String, dynamic> data,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceNotifyRepoUpdateInput() when $default != null:
 return $default(_that.space,_that.repo,_that.repoRev,_that.data,_that.$unknown);case _:
@@ -185,7 +185,7 @@ return $default(_that.space,_that.repo,_that.repoRev,_that.data,_that.$unknown);
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  String repo,  String repoRev,  Map<String, dynamic> data,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String repo,  String repoRev,  Map<String, dynamic> data,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceNotifyRepoUpdateInput():
 return $default(_that.space,_that.repo,_that.repoRev,_that.data,_that.$unknown);case _:
@@ -205,7 +205,7 @@ return $default(_that.space,_that.repo,_that.repoRev,_that.data,_that.$unknown);
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  String repo,  String repoRev,  Map<String, dynamic> data,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  String repo,  String repoRev,  Map<String, dynamic> data,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceNotifyRepoUpdateInput() when $default != null:
 return $default(_that.space,_that.repo,_that.repoRev,_that.data,_that.$unknown);case _:
@@ -220,10 +220,10 @@ return $default(_that.space,_that.repo,_that.repoRev,_that.data,_that.$unknown);
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceNotifyRepoUpdateInput implements SpaceNotifyRepoUpdateInput {
-  const _SpaceNotifyRepoUpdateInput({required this.space, required this.repo, required this.repoRev, required  Map<String, dynamic> data,  Map<String, dynamic>? $unknown}): _data = data,_$unknown = $unknown;
+  const _SpaceNotifyRepoUpdateInput({@SpaceRefConverter() required this.space, required this.repo, required this.repoRev, required  Map<String, dynamic> data,  Map<String, dynamic>? $unknown}): _data = data,_$unknown = $unknown;
   factory _SpaceNotifyRepoUpdateInput.fromJson(Map<String, dynamic> json) => _$SpaceNotifyRepoUpdateInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 @override final  String repo;
 @override final  String repoRev;
 /// SHA-256 digest of the repo's LtHash state.
@@ -280,7 +280,7 @@ abstract mixin class _$SpaceNotifyRepoUpdateInputCopyWith<$Res> implements $Spac
   factory _$SpaceNotifyRepoUpdateInputCopyWith(_SpaceNotifyRepoUpdateInput value, $Res Function(_SpaceNotifyRepoUpdateInput) _then) = __$SpaceNotifyRepoUpdateInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, String repo, String repoRev, Map<String, dynamic> data, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String repo, String repoRev, Map<String, dynamic> data, Map<String, dynamic>? $unknown
 });
 
 
@@ -300,7 +300,7 @@ class __$SpaceNotifyRepoUpdateInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? repo = null,Object? repoRev = null,Object? data = null,Object? $unknown = freezed,}) {
   return _then(_SpaceNotifyRepoUpdateInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,repoRev: null == repoRev ? _self.repoRev : repoRev // ignore: cast_nullable_to_non_nullable
 as String,data: null == data ? _self._data : data // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable

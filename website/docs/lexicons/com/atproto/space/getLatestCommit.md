@@ -13,7 +13,7 @@ Get the current commit of a space repo. Responses are authenticated with a MAC. 
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **repo** | string ([did](https://atproto.com/specs/did)) | - | ✅ | - |
 
 ### Output

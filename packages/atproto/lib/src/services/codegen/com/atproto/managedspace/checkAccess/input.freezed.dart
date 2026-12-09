@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$ManagedspaceCheckAccessInput {
 
- String get space; String? get repo;/// OAuth client ID of the requesting app, if attested.
+@SpaceRefConverter() SpaceRef get space; String? get repo;/// OAuth client ID of the requesting app, if attested.
  String? get clientId; Map<String, dynamic>? get $unknown;
 /// Create a copy of ManagedspaceCheckAccessInput
 /// with the given fields replaced by the non-null parameter values.
@@ -55,7 +55,7 @@ abstract mixin class $ManagedspaceCheckAccessInputCopyWith<$Res>  {
   factory $ManagedspaceCheckAccessInputCopyWith(ManagedspaceCheckAccessInput value, $Res Function(ManagedspaceCheckAccessInput) _then) = _$ManagedspaceCheckAccessInputCopyWithImpl;
 @useResult
 $Res call({
- String space, String? repo, String? clientId, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String? repo, String? clientId, Map<String, dynamic>? $unknown
 });
 
 
@@ -75,7 +75,7 @@ class _$ManagedspaceCheckAccessInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? repo = freezed,Object? clientId = freezed,Object? $unknown = freezed,}) {
   return _then(ManagedspaceCheckAccessInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: freezed == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: freezed == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String?,clientId: freezed == clientId ? _self.clientId : clientId // ignore: cast_nullable_to_non_nullable
 as String?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -163,7 +163,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  String? repo,  String? clientId,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String? repo,  String? clientId,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _ManagedspaceCheckAccessInput() when $default != null:
 return $default(_that.space,_that.repo,_that.clientId,_that.$unknown);case _:
@@ -184,7 +184,7 @@ return $default(_that.space,_that.repo,_that.clientId,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  String? repo,  String? clientId,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String? repo,  String? clientId,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _ManagedspaceCheckAccessInput():
 return $default(_that.space,_that.repo,_that.clientId,_that.$unknown);case _:
@@ -204,7 +204,7 @@ return $default(_that.space,_that.repo,_that.clientId,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  String? repo,  String? clientId,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  String? repo,  String? clientId,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _ManagedspaceCheckAccessInput() when $default != null:
 return $default(_that.space,_that.repo,_that.clientId,_that.$unknown);case _:
@@ -219,10 +219,10 @@ return $default(_that.space,_that.repo,_that.clientId,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _ManagedspaceCheckAccessInput implements ManagedspaceCheckAccessInput {
-  const _ManagedspaceCheckAccessInput({required this.space, this.repo, this.clientId,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _ManagedspaceCheckAccessInput({@SpaceRefConverter() required this.space, this.repo, this.clientId,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _ManagedspaceCheckAccessInput.fromJson(Map<String, dynamic> json) => _$ManagedspaceCheckAccessInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 @override final  String? repo;
 /// OAuth client ID of the requesting app, if attested.
 @override final  String? clientId;
@@ -271,7 +271,7 @@ abstract mixin class _$ManagedspaceCheckAccessInputCopyWith<$Res> implements $Ma
   factory _$ManagedspaceCheckAccessInputCopyWith(_ManagedspaceCheckAccessInput value, $Res Function(_ManagedspaceCheckAccessInput) _then) = __$ManagedspaceCheckAccessInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, String? repo, String? clientId, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String? repo, String? clientId, Map<String, dynamic>? $unknown
 });
 
 
@@ -291,7 +291,7 @@ class __$ManagedspaceCheckAccessInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? repo = freezed,Object? clientId = freezed,Object? $unknown = freezed,}) {
   return _then(_ManagedspaceCheckAccessInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: freezed == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: freezed == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String?,clientId: freezed == clientId ? _self.clientId : clientId // ignore: cast_nullable_to_non_nullable
 as String?,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,

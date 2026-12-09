@@ -11,7 +11,10 @@ part of 'input.dart';
 _SpaceUpdateSpaceInput _$SpaceUpdateSpaceInputFromJson(Map json) =>
     $checkedCreate('_SpaceUpdateSpaceInput', json, ($checkedConvert) {
       final val = _SpaceUpdateSpaceInput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         policy: $checkedConvert(
           'policy',
           (v) => const USpaceUpdateSpacePolicyConverter().fromJson(
@@ -29,7 +32,7 @@ _SpaceUpdateSpaceInput _$SpaceUpdateSpaceInputFromJson(Map json) =>
 Map<String, dynamic> _$SpaceUpdateSpaceInputToJson(
   _SpaceUpdateSpaceInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'policy': const USpaceUpdateSpacePolicyConverter().toJson(instance.policy),
   r'$unknown': ?instance.$unknown,
 };

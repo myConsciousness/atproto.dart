@@ -22,7 +22,7 @@ topics:
 
 dependencies:
   xrpc: ^1.1.3
-  at_primitives: ^1.2.0
+  at_primitives: ^1.3.0
   ansi_styles: ^0.3.1
   args: ^2.7.0
   cli_launcher: ^0.3.1

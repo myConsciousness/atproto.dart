@@ -13,7 +13,7 @@ List records in a space repo, optionally filtered by collection. Requires auth a
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **repo** | string ([did](https://atproto.com/specs/did)) | - | ✅ | - |
 | **collection** | string ([nsid](https://atproto.com/specs/nsid)) | - | ❌ | If omitted, lists records across all collections. |
 | **limit** | integer | - | ❌ | - |

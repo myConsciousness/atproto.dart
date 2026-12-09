@@ -15,7 +15,7 @@ Apply a batch transaction of creates, updates, and deletes to a space repo. Requ
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **repo** | string ([did](https://atproto.com/specs/did)) | - | ✅ | - |
 | **validate** | boolean | - | ❌ | Can be set to 'false' to skip Lexicon schema validation of record data across all operations, 'true' to require it, or leave unset to validate only for known Lexicons. |
 | **writes** | array of union<br/>[#create](#create)<br/>[#update](#update)<br/>[#delete](#delete) | - | ✅ | - |

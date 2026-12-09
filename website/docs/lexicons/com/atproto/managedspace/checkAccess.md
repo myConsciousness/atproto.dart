@@ -13,7 +13,7 @@ Check an account's read and write access to a managed space. Called by the space
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **repo** | string ([did](https://atproto.com/specs/did)) | - | ❌ | - |
 | **clientId** | string ([uri](https://atproto.com/specs/lexicon#uri)) | - | ❌ | OAuth client ID of the requesting app, if attested. |
 

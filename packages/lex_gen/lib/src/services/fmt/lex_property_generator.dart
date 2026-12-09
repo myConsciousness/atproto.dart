@@ -286,6 +286,8 @@ DartType _getLexPrimitiveType(
         return DartType.dateTime(description: string.data.description);
       } else if (string.data.format?.value == 'at-uri') {
         return DartType.uri(description: string.data.description);
+      } else if (string.data.format == lex.LexStringFormat.spaceRef) {
+        return DartType.spaceRef(description: string.data.description);
       }
 
       if (string.data.knownValues != null) {

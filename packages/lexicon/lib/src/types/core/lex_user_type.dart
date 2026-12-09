@@ -14,6 +14,7 @@ import '../complex/lex_object.dart';
 import '../complex/lex_token.dart';
 import '../converter/lex_user_type_converter.dart';
 import '../database/lex_record.dart';
+import '../database/lex_space.dart';
 import '../ipld/lex_bytes.dart';
 import '../ipld/lex_cid_link.dart';
 import '../primitives/lex_boolean.dart';
@@ -33,6 +34,8 @@ sealed class LexUserType with _$LexUserType {
 
   const factory LexUserType.record({required LexRecord data}) =
       ULexUserTypeRecord;
+
+  const factory LexUserType.space({required LexSpace data}) = ULexUserTypeSpace;
 
   const factory LexUserType.xrpcQuery({required LexXrpcQuery data}) =
       ULexUserTypeXrpcQuery;

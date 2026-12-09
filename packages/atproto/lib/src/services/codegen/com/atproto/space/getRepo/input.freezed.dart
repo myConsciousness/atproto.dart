@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceGetRepoInput {
 
- String get space; String get repo; Map<String, dynamic>? get $unknown;
+@SpaceRefConverter() SpaceRef get space; String get repo; Map<String, dynamic>? get $unknown;
 /// Create a copy of SpaceGetRepoInput
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -54,7 +54,7 @@ abstract mixin class $SpaceGetRepoInputCopyWith<$Res>  {
   factory $SpaceGetRepoInputCopyWith(SpaceGetRepoInput value, $Res Function(SpaceGetRepoInput) _then) = _$SpaceGetRepoInputCopyWithImpl;
 @useResult
 $Res call({
- String space, String repo, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String repo, Map<String, dynamic>? $unknown
 });
 
 
@@ -74,7 +74,7 @@ class _$SpaceGetRepoInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? repo = null,Object? $unknown = freezed,}) {
   return _then(SpaceGetRepoInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
@@ -161,7 +161,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  String repo,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String repo,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceGetRepoInput() when $default != null:
 return $default(_that.space,_that.repo,_that.$unknown);case _:
@@ -182,7 +182,7 @@ return $default(_that.space,_that.repo,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  String repo,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String repo,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceGetRepoInput():
 return $default(_that.space,_that.repo,_that.$unknown);case _:
@@ -202,7 +202,7 @@ return $default(_that.space,_that.repo,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  String repo,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  String repo,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceGetRepoInput() when $default != null:
 return $default(_that.space,_that.repo,_that.$unknown);case _:
@@ -217,10 +217,10 @@ return $default(_that.space,_that.repo,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceGetRepoInput implements SpaceGetRepoInput {
-  const _SpaceGetRepoInput({required this.space, required this.repo,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SpaceGetRepoInput({@SpaceRefConverter() required this.space, required this.repo,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SpaceGetRepoInput.fromJson(Map<String, dynamic> json) => _$SpaceGetRepoInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 @override final  String repo;
  final  Map<String, dynamic>? _$unknown;
 @override Map<String, dynamic>? get $unknown {
@@ -267,7 +267,7 @@ abstract mixin class _$SpaceGetRepoInputCopyWith<$Res> implements $SpaceGetRepoI
   factory _$SpaceGetRepoInputCopyWith(_SpaceGetRepoInput value, $Res Function(_SpaceGetRepoInput) _then) = __$SpaceGetRepoInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, String repo, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String repo, Map<String, dynamic>? $unknown
 });
 
 
@@ -287,7 +287,7 @@ class __$SpaceGetRepoInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? repo = null,Object? $unknown = freezed,}) {
   return _then(_SpaceGetRepoInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));

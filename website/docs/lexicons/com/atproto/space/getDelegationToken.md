@@ -13,7 +13,7 @@ Get a delegation token for a space, to exchange with the space host for a space 
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 
 ### Output
 

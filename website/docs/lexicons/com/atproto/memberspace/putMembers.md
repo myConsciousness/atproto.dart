@@ -15,5 +15,5 @@ Add members to a space, or update existing members' access, in a single commit. 
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **members** | array of [com.atproto.memberspace.defs#member](../../../../lexicons/com/atproto/memberspace/defs.md#member) | - | ✅ | - |

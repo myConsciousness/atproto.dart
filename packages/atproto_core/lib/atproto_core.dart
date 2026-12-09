@@ -2,7 +2,7 @@
 // All rights reserved. Use of this source code is governed by a
 // BSD-style license that can be found in the LICENSE file.
 
-export 'package:at_primitives/at_uri.dart' show AtUri;
+export 'package:at_primitives/at_uri.dart' show AtUri, SpaceRef;
 export 'package:at_primitives/nsid.dart' show NSID;
 export 'package:at_primitives/tid.dart' show TidGenerator;
 
@@ -31,6 +31,7 @@ export 'package:atproto_core/src/types/blob_ref.dart';
 export 'package:atproto_core/src/utils/at_uri_converter.dart';
 export 'package:atproto_core/src/utils/nsid_converter.dart';
 export 'package:atproto_core/src/converters/nsid_converter.dart';
+export 'package:atproto_core/src/converters/space_ref_converter.dart';
 
 export 'package:cbor/simple.dart' show cbor;
 export 'package:multiformats/multiformats.dart';

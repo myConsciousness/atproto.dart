@@ -15,7 +15,7 @@ Authorize syncing a space, returning a new credential for reading data across it
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **credentialKey** | string | - | ✅ | P-256 did:key that the credential is bound to. |
 | **delegationToken** | string | - | ❌ | Obtained from getDelegationToken. |
 | **clientAttestation** | string | - | ❌ | - |

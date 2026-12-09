@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceApplyWritesInput {
 
- String get space; String get repo;/// Can be set to 'false' to skip Lexicon schema validation of record data across all operations, 'true' to require it, or leave unset to validate only for known Lexicons.
+@SpaceRefConverter() SpaceRef get space; String get repo;/// Can be set to 'false' to skip Lexicon schema validation of record data across all operations, 'true' to require it, or leave unset to validate only for known Lexicons.
  bool? get validate;@USpaceApplyWritesWritesConverter() List<USpaceApplyWritesWrites> get writes; Map<String, dynamic>? get $unknown;
 /// Create a copy of SpaceApplyWritesInput
 /// with the given fields replaced by the non-null parameter values.
@@ -55,7 +55,7 @@ abstract mixin class $SpaceApplyWritesInputCopyWith<$Res>  {
   factory $SpaceApplyWritesInputCopyWith(SpaceApplyWritesInput value, $Res Function(SpaceApplyWritesInput) _then) = _$SpaceApplyWritesInputCopyWithImpl;
 @useResult
 $Res call({
- String space, String repo, bool? validate,@USpaceApplyWritesWritesConverter() List<USpaceApplyWritesWrites> writes, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String repo, bool? validate,@USpaceApplyWritesWritesConverter() List<USpaceApplyWritesWrites> writes, Map<String, dynamic>? $unknown
 });
 
 
@@ -75,7 +75,7 @@ class _$SpaceApplyWritesInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? repo = null,Object? validate = freezed,Object? writes = null,Object? $unknown = freezed,}) {
   return _then(SpaceApplyWritesInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,validate: freezed == validate ? _self.validate : validate // ignore: cast_nullable_to_non_nullable
 as bool?,writes: null == writes ? _self.writes : writes // ignore: cast_nullable_to_non_nullable
 as List<USpaceApplyWritesWrites>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -164,7 +164,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  String repo,  bool? validate, @USpaceApplyWritesWritesConverter()  List<USpaceApplyWritesWrites> writes,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String repo,  bool? validate, @USpaceApplyWritesWritesConverter()  List<USpaceApplyWritesWrites> writes,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceApplyWritesInput() when $default != null:
 return $default(_that.space,_that.repo,_that.validate,_that.writes,_that.$unknown);case _:
@@ -185,7 +185,7 @@ return $default(_that.space,_that.repo,_that.validate,_that.writes,_that.$unknow
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  String repo,  bool? validate, @USpaceApplyWritesWritesConverter()  List<USpaceApplyWritesWrites> writes,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String repo,  bool? validate, @USpaceApplyWritesWritesConverter()  List<USpaceApplyWritesWrites> writes,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceApplyWritesInput():
 return $default(_that.space,_that.repo,_that.validate,_that.writes,_that.$unknown);case _:
@@ -205,7 +205,7 @@ return $default(_that.space,_that.repo,_that.validate,_that.writes,_that.$unknow
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  String repo,  bool? validate, @USpaceApplyWritesWritesConverter()  List<USpaceApplyWritesWrites> writes,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  String repo,  bool? validate, @USpaceApplyWritesWritesConverter()  List<USpaceApplyWritesWrites> writes,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceApplyWritesInput() when $default != null:
 return $default(_that.space,_that.repo,_that.validate,_that.writes,_that.$unknown);case _:
@@ -220,10 +220,10 @@ return $default(_that.space,_that.repo,_that.validate,_that.writes,_that.$unknow
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceApplyWritesInput implements SpaceApplyWritesInput {
-  const _SpaceApplyWritesInput({required this.space, required this.repo, this.validate, @USpaceApplyWritesWritesConverter() required  List<USpaceApplyWritesWrites> writes,  Map<String, dynamic>? $unknown}): _writes = writes,_$unknown = $unknown;
+  const _SpaceApplyWritesInput({@SpaceRefConverter() required this.space, required this.repo, this.validate, @USpaceApplyWritesWritesConverter() required  List<USpaceApplyWritesWrites> writes,  Map<String, dynamic>? $unknown}): _writes = writes,_$unknown = $unknown;
   factory _SpaceApplyWritesInput.fromJson(Map<String, dynamic> json) => _$SpaceApplyWritesInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 @override final  String repo;
 /// Can be set to 'false' to skip Lexicon schema validation of record data across all operations, 'true' to require it, or leave unset to validate only for known Lexicons.
 @override final  bool? validate;
@@ -279,7 +279,7 @@ abstract mixin class _$SpaceApplyWritesInputCopyWith<$Res> implements $SpaceAppl
   factory _$SpaceApplyWritesInputCopyWith(_SpaceApplyWritesInput value, $Res Function(_SpaceApplyWritesInput) _then) = __$SpaceApplyWritesInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, String repo, bool? validate,@USpaceApplyWritesWritesConverter() List<USpaceApplyWritesWrites> writes, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String repo, bool? validate,@USpaceApplyWritesWritesConverter() List<USpaceApplyWritesWrites> writes, Map<String, dynamic>? $unknown
 });
 
 
@@ -299,7 +299,7 @@ class __$SpaceApplyWritesInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? repo = null,Object? validate = freezed,Object? writes = null,Object? $unknown = freezed,}) {
   return _then(_SpaceApplyWritesInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,validate: freezed == validate ? _self.validate : validate // ignore: cast_nullable_to_non_nullable
 as bool?,writes: null == writes ? _self._writes : writes // ignore: cast_nullable_to_non_nullable
 as List<USpaceApplyWritesWrites>,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable

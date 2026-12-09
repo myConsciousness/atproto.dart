@@ -17,7 +17,7 @@ T _$identity<T>(T value) => value;
 mixin _$Commit {
 
  String get $type;/// Commit format version, currently 1.
- int get ver; String get repo; String get space; String get rev;/// SHA-256 digest of the repo's LtHash state.
+ int get ver; String get repo;@SpaceRefConverter() SpaceRef get space; String get rev;/// SHA-256 digest of the repo's LtHash state.
  Map<String, dynamic> get data; Map<String, dynamic>? get $unknown;
 /// Create a copy of Commit
 /// with the given fields replaced by the non-null parameter values.
@@ -56,7 +56,7 @@ abstract mixin class $CommitCopyWith<$Res>  {
   factory $CommitCopyWith(Commit value, $Res Function(Commit) _then) = _$CommitCopyWithImpl;
 @useResult
 $Res call({
- String $type, int ver, String repo, String space, String rev, Map<String, dynamic> data, Map<String, dynamic>? $unknown
+ String $type, int ver, String repo,@SpaceRefConverter() SpaceRef space, String rev, Map<String, dynamic> data, Map<String, dynamic>? $unknown
 });
 
 
@@ -79,7 +79,7 @@ $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nulla
 as String,ver: null == ver ? _self.ver : ver // ignore: cast_nullable_to_non_nullable
 as int,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,rev: null == rev ? _self.rev : rev // ignore: cast_nullable_to_non_nullable
+as SpaceRef,rev: null == rev ? _self.rev : rev // ignore: cast_nullable_to_non_nullable
 as String,data: null == data ? _self.data : data // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -167,7 +167,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String $type,  int ver,  String repo,  String space,  String rev,  Map<String, dynamic> data,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String $type,  int ver,  String repo, @SpaceRefConverter()  SpaceRef space,  String rev,  Map<String, dynamic> data,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _Commit() when $default != null:
 return $default(_that.$type,_that.ver,_that.repo,_that.space,_that.rev,_that.data,_that.$unknown);case _:
@@ -188,7 +188,7 @@ return $default(_that.$type,_that.ver,_that.repo,_that.space,_that.rev,_that.dat
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String $type,  int ver,  String repo,  String space,  String rev,  Map<String, dynamic> data,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String $type,  int ver,  String repo, @SpaceRefConverter()  SpaceRef space,  String rev,  Map<String, dynamic> data,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _Commit():
 return $default(_that.$type,_that.ver,_that.repo,_that.space,_that.rev,_that.data,_that.$unknown);case _:
@@ -208,7 +208,7 @@ return $default(_that.$type,_that.ver,_that.repo,_that.space,_that.rev,_that.dat
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String $type,  int ver,  String repo,  String space,  String rev,  Map<String, dynamic> data,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String $type,  int ver,  String repo, @SpaceRefConverter()  SpaceRef space,  String rev,  Map<String, dynamic> data,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _Commit() when $default != null:
 return $default(_that.$type,_that.ver,_that.repo,_that.space,_that.rev,_that.data,_that.$unknown);case _:
@@ -223,14 +223,14 @@ return $default(_that.$type,_that.ver,_that.repo,_that.space,_that.rev,_that.dat
 
 @JsonSerializable(includeIfNull: false)
 class _Commit implements Commit {
-  const _Commit({this.$type = 'com.atproto.space.defs#commit', required this.ver, required this.repo, required this.space, required this.rev, required  Map<String, dynamic> data,  Map<String, dynamic>? $unknown}): _data = data,_$unknown = $unknown;
+  const _Commit({this.$type = 'com.atproto.space.defs#commit', required this.ver, required this.repo, @SpaceRefConverter() required this.space, required this.rev, required  Map<String, dynamic> data,  Map<String, dynamic>? $unknown}): _data = data,_$unknown = $unknown;
   factory _Commit.fromJson(Map<String, dynamic> json) => _$CommitFromJson(json);
 
 @override@JsonKey() final  String $type;
 /// Commit format version, currently 1.
 @override final  int ver;
 @override final  String repo;
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 @override final  String rev;
 /// SHA-256 digest of the repo's LtHash state.
  final  Map<String, dynamic> _data;
@@ -286,7 +286,7 @@ abstract mixin class _$CommitCopyWith<$Res> implements $CommitCopyWith<$Res> {
   factory _$CommitCopyWith(_Commit value, $Res Function(_Commit) _then) = __$CommitCopyWithImpl;
 @override @useResult
 $Res call({
- String $type, int ver, String repo, String space, String rev, Map<String, dynamic> data, Map<String, dynamic>? $unknown
+ String $type, int ver, String repo,@SpaceRefConverter() SpaceRef space, String rev, Map<String, dynamic> data, Map<String, dynamic>? $unknown
 });
 
 
@@ -309,7 +309,7 @@ $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nulla
 as String,ver: null == ver ? _self.ver : ver // ignore: cast_nullable_to_non_nullable
 as int,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,rev: null == rev ? _self.rev : rev // ignore: cast_nullable_to_non_nullable
+as SpaceRef,rev: null == rev ? _self.rev : rev // ignore: cast_nullable_to_non_nullable
 as String,data: null == data ? _self._data : data // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,

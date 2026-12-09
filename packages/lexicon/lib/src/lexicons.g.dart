@@ -16848,7 +16848,7 @@ const comAtprotoManagedspaceCheckAccess = <String, dynamic>{
         "type": "params",
         "required": ["space"],
         "properties": {
-          "space": {"type": "string", "format": "unknown"},
+          "space": {"type": "string", "format": "space-ref"},
           "repo": {"type": "string", "format": "did"},
           "clientId": {
             "type": "string",
@@ -16929,7 +16929,7 @@ const comAtprotoMemberspaceListMembers = <String, dynamic>{
         "type": "params",
         "required": ["space"],
         "properties": {
-          "space": {"type": "string", "format": "unknown"},
+          "space": {"type": "string", "format": "space-ref"},
           "limit": {
             "type": "integer",
             "default": 100,
@@ -17050,7 +17050,7 @@ const comAtprotoMemberspacePutMembers = <String, dynamic>{
           "type": "object",
           "required": ["space", "members"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "members": {
               "type": "array",
               "items": {
@@ -17089,7 +17089,7 @@ const comAtprotoMemberspaceRemoveMembers = <String, dynamic>{
           "type": "object",
           "required": ["space", "dids"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "dids": {
               "type": "array",
               "items": {"type": "string", "format": "did"},
@@ -18970,7 +18970,7 @@ const comAtprotoSpaceApplyWrites = <String, dynamic>{
           "type": "object",
           "required": ["space", "repo", "writes"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "repo": {"type": "string", "format": "did"},
             "validate": {
               "type": "boolean",
@@ -19082,7 +19082,7 @@ const comAtprotoSpaceAuthorizeSpaceSync = <String, dynamic>{
           "type": "object",
           "required": ["space", "credentialKey"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "credentialKey": {
               "type": "string",
               "description": "P-256 did:key that the credential is bound to.",
@@ -19184,7 +19184,7 @@ const comAtprotoSpaceClearRecords = <String, dynamic>{
           "type": "object",
           "required": ["space", "repo"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "repo": {"type": "string", "format": "did"},
           },
         },
@@ -19212,7 +19212,7 @@ const comAtprotoSpaceConfirmRegistration = <String, dynamic>{
           "type": "object",
           "required": ["space", "token", "challenge"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "token": {"type": "string", "maxLength": 512},
             "challenge": {"type": "string", "maxLength": 512},
           },
@@ -19247,7 +19247,7 @@ const comAtprotoSpaceCreateRecord = <String, dynamic>{
           "type": "object",
           "required": ["space", "repo", "collection", "record"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "repo": {"type": "string", "format": "did"},
             "collection": {"type": "string", "format": "nsid"},
             "rkey": {"type": "string", "format": "record-key"},
@@ -19326,7 +19326,7 @@ const comAtprotoSpaceCreateSpace = <String, dynamic>{
           "type": "object",
           "required": ["space"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
           },
         },
       },
@@ -19354,7 +19354,7 @@ const comAtprotoSpaceDefs = <String, dynamic>{
           "description": "Commit format version, currently 1.",
         },
         "repo": {"type": "string", "format": "did"},
-        "space": {"type": "string", "format": "unknown"},
+        "space": {"type": "string", "format": "space-ref"},
         "rev": {"type": "string", "format": "tid"},
         "data": {
           "type": "bytes",
@@ -19425,7 +19425,7 @@ const comAtprotoSpaceDeleteRecord = <String, dynamic>{
           "type": "object",
           "required": ["space", "repo", "collection", "rkey"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "repo": {"type": "string", "format": "did"},
             "collection": {"type": "string", "format": "nsid"},
             "rkey": {"type": "string", "format": "record-key"},
@@ -19458,7 +19458,7 @@ const comAtprotoSpaceDeleteSpace = <String, dynamic>{
           "type": "object",
           "required": ["space"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
           },
         },
       },
@@ -19483,7 +19483,7 @@ const comAtprotoSpaceExportSpaceMeta = <String, dynamic>{
         "type": "params",
         "required": ["space"],
         "properties": {
-          "space": {"type": "string", "format": "unknown"},
+          "space": {"type": "string", "format": "space-ref"},
         },
       },
       "output": {"encoding": "application/vnd.dasl.star"},
@@ -19508,7 +19508,7 @@ const comAtprotoSpaceGetBlob = <String, dynamic>{
         "type": "params",
         "required": ["space", "repo", "cid"],
         "properties": {
-          "space": {"type": "string", "format": "unknown"},
+          "space": {"type": "string", "format": "space-ref"},
           "repo": {"type": "string", "format": "did"},
           "cid": {"type": "string", "format": "cid"},
         },
@@ -19539,7 +19539,7 @@ const comAtprotoSpaceGetDelegationToken = <String, dynamic>{
         "type": "params",
         "required": ["space"],
         "properties": {
-          "space": {"type": "string", "format": "unknown"},
+          "space": {"type": "string", "format": "space-ref"},
         },
       },
       "output": {
@@ -19569,7 +19569,7 @@ const comAtprotoSpaceGetLatestCommit = <String, dynamic>{
         "type": "params",
         "required": ["space", "repo"],
         "properties": {
-          "space": {"type": "string", "format": "unknown"},
+          "space": {"type": "string", "format": "space-ref"},
           "repo": {"type": "string", "format": "did"},
         },
       },
@@ -19612,7 +19612,7 @@ const comAtprotoSpaceGetRecord = <String, dynamic>{
         "type": "params",
         "required": ["space", "repo", "collection", "rkey"],
         "properties": {
-          "space": {"type": "string", "format": "unknown"},
+          "space": {"type": "string", "format": "space-ref"},
           "repo": {"type": "string", "format": "did"},
           "collection": {"type": "string", "format": "nsid"},
           "rkey": {"type": "string", "format": "record-key"},
@@ -19660,7 +19660,7 @@ const comAtprotoSpaceGetRepo = <String, dynamic>{
         "type": "params",
         "required": ["space", "repo"],
         "properties": {
-          "space": {"type": "string", "format": "unknown"},
+          "space": {"type": "string", "format": "space-ref"},
           "repo": {"type": "string", "format": "did"},
         },
       },
@@ -19694,7 +19694,7 @@ const comAtprotoSpaceGetSpace = <String, dynamic>{
         "type": "params",
         "required": ["space"],
         "properties": {
-          "space": {"type": "string", "format": "unknown"},
+          "space": {"type": "string", "format": "space-ref"},
         },
       },
       "output": {
@@ -19703,7 +19703,7 @@ const comAtprotoSpaceGetSpace = <String, dynamic>{
           "type": "object",
           "required": ["space", "policy"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "policy": {
               "type": "union",
               "description":
@@ -19790,7 +19790,7 @@ const comAtprotoSpaceListBlobs = <String, dynamic>{
         "type": "params",
         "required": ["space", "repo"],
         "properties": {
-          "space": {"type": "string", "format": "unknown"},
+          "space": {"type": "string", "format": "space-ref"},
           "repo": {"type": "string", "format": "did"},
           "limit": {
             "type": "integer",
@@ -19839,7 +19839,7 @@ const comAtprotoSpaceListRecords = <String, dynamic>{
         "type": "params",
         "required": ["space", "repo"],
         "properties": {
-          "space": {"type": "string", "format": "unknown"},
+          "space": {"type": "string", "format": "space-ref"},
           "repo": {"type": "string", "format": "did"},
           "collection": {
             "type": "string",
@@ -19905,7 +19905,7 @@ const comAtprotoSpaceListRepoOps = <String, dynamic>{
         "type": "params",
         "required": ["space", "repo"],
         "properties": {
-          "space": {"type": "string", "format": "unknown"},
+          "space": {"type": "string", "format": "space-ref"},
           "repo": {"type": "string", "format": "did"},
           "since": {"type": "string", "format": "tid"},
           "limit": {
@@ -20033,7 +20033,7 @@ const comAtprotoSpaceListSpaces = <String, dynamic>{
       "type": "object",
       "required": ["space"],
       "properties": {
-        "space": {"type": "string", "format": "unknown"},
+        "space": {"type": "string", "format": "space-ref"},
         "repoRev": {
           "type": "string",
           "format": "tid",
@@ -20069,7 +20069,7 @@ const comAtprotoSpaceListWriters = <String, dynamic>{
         "type": "params",
         "required": ["space"],
         "properties": {
-          "space": {"type": "string", "format": "unknown"},
+          "space": {"type": "string", "format": "space-ref"},
           "limit": {
             "type": "integer",
             "default": 100,
@@ -20135,7 +20135,7 @@ const comAtprotoSpaceNotifyCredentialsRevoked = <String, dynamic>{
           "type": "object",
           "required": ["space", "credentials"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "credentials": {
               "type": "array",
               "description": "The IDs (jti) of the revoked credentials.",
@@ -20165,7 +20165,7 @@ const comAtprotoSpaceNotifyRepoUpdate = <String, dynamic>{
           "type": "object",
           "required": ["space", "repo", "repoRev", "data"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "repo": {"type": "string", "format": "did"},
             "repoRev": {"type": "string", "format": "tid"},
             "data": {
@@ -20201,7 +20201,7 @@ const comAtprotoSpaceNotifySpaceUpdate = <String, dynamic>{
           "type": "object",
           "required": ["space", "token", "update"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "token": {
               "type": "string",
               "description": "The token the endpoint was registered with.",
@@ -20283,7 +20283,7 @@ const comAtprotoSpacePutRecord = <String, dynamic>{
           "type": "object",
           "required": ["space", "repo", "collection", "rkey", "record"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "repo": {"type": "string", "format": "did"},
             "collection": {"type": "string", "format": "nsid"},
             "rkey": {"type": "string", "format": "record-key"},
@@ -20333,7 +20333,7 @@ const comAtprotoSpaceRemoveWriter = <String, dynamic>{
           "type": "object",
           "required": ["space", "repo"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "repo": {"type": "string", "format": "did"},
           },
         },
@@ -20361,7 +20361,7 @@ const comAtprotoSpaceUpdateSpace = <String, dynamic>{
           "type": "object",
           "required": ["space", "policy"],
           "properties": {
-            "space": {"type": "string", "format": "unknown"},
+            "space": {"type": "string", "format": "space-ref"},
             "policy": {
               "type": "union",
               "description":

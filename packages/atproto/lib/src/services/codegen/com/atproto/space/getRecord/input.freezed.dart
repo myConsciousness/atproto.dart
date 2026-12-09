@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceGetRecordInput {
 
- String get space; String get repo; String get collection; String get rkey; Map<String, dynamic>? get $unknown;
+@SpaceRefConverter() SpaceRef get space; String get repo; String get collection; String get rkey; Map<String, dynamic>? get $unknown;
 /// Create a copy of SpaceGetRecordInput
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -54,7 +54,7 @@ abstract mixin class $SpaceGetRecordInputCopyWith<$Res>  {
   factory $SpaceGetRecordInputCopyWith(SpaceGetRecordInput value, $Res Function(SpaceGetRecordInput) _then) = _$SpaceGetRecordInputCopyWithImpl;
 @useResult
 $Res call({
- String space, String repo, String collection, String rkey, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String repo, String collection, String rkey, Map<String, dynamic>? $unknown
 });
 
 
@@ -74,7 +74,7 @@ class _$SpaceGetRecordInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? repo = null,Object? collection = null,Object? rkey = null,Object? $unknown = freezed,}) {
   return _then(SpaceGetRecordInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,collection: null == collection ? _self.collection : collection // ignore: cast_nullable_to_non_nullable
 as String,rkey: null == rkey ? _self.rkey : rkey // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -163,7 +163,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  String repo,  String collection,  String rkey,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String repo,  String collection,  String rkey,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceGetRecordInput() when $default != null:
 return $default(_that.space,_that.repo,_that.collection,_that.rkey,_that.$unknown);case _:
@@ -184,7 +184,7 @@ return $default(_that.space,_that.repo,_that.collection,_that.rkey,_that.$unknow
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  String repo,  String collection,  String rkey,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String repo,  String collection,  String rkey,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceGetRecordInput():
 return $default(_that.space,_that.repo,_that.collection,_that.rkey,_that.$unknown);case _:
@@ -204,7 +204,7 @@ return $default(_that.space,_that.repo,_that.collection,_that.rkey,_that.$unknow
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  String repo,  String collection,  String rkey,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  String repo,  String collection,  String rkey,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceGetRecordInput() when $default != null:
 return $default(_that.space,_that.repo,_that.collection,_that.rkey,_that.$unknown);case _:
@@ -219,10 +219,10 @@ return $default(_that.space,_that.repo,_that.collection,_that.rkey,_that.$unknow
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceGetRecordInput implements SpaceGetRecordInput {
-  const _SpaceGetRecordInput({required this.space, required this.repo, required this.collection, required this.rkey,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SpaceGetRecordInput({@SpaceRefConverter() required this.space, required this.repo, required this.collection, required this.rkey,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SpaceGetRecordInput.fromJson(Map<String, dynamic> json) => _$SpaceGetRecordInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 @override final  String repo;
 @override final  String collection;
 @override final  String rkey;
@@ -271,7 +271,7 @@ abstract mixin class _$SpaceGetRecordInputCopyWith<$Res> implements $SpaceGetRec
   factory _$SpaceGetRecordInputCopyWith(_SpaceGetRecordInput value, $Res Function(_SpaceGetRecordInput) _then) = __$SpaceGetRecordInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, String repo, String collection, String rkey, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String repo, String collection, String rkey, Map<String, dynamic>? $unknown
 });
 
 
@@ -291,7 +291,7 @@ class __$SpaceGetRecordInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? repo = null,Object? collection = null,Object? rkey = null,Object? $unknown = freezed,}) {
   return _then(_SpaceGetRecordInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,collection: null == collection ? _self.collection : collection // ignore: cast_nullable_to_non_nullable
 as String,rkey: null == rkey ? _self.rkey : rkey // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
