@@ -1,5 +1,10 @@
 # Release Note
 
+## v2.20.3
+
+- feat: added `app.bsky.actor.defs#bskyAppStatePref.hidePostViewCounts`
+- chore: regenerated from synced lexicons
+
 ## v2.20.2
 
 - feat: added `tools.ozone.inbox.claimPushNotifications#item.suspensionDurationHours`

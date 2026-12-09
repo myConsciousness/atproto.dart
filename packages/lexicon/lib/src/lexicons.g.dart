@@ -612,6 +612,10 @@ const appBskyActorDefs = <String, dynamic>{
           "A grab bag of state that's specific to the bsky.app program. Third-party apps shouldn't use this.",
       "properties": {
         "activeProgressGuide": {"type": "ref", "ref": "#bskyAppProgressGuide"},
+        "hidePostViewCounts": {
+          "type": "boolean",
+          "description": "Hide post view counts in the app. Defaults to false.",
+        },
         "isBetaUser": {
           "type": "boolean",
           "description":

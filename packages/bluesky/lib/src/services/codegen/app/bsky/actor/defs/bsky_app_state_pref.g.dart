@@ -24,6 +24,10 @@ _BskyAppStatePref _$BskyAppStatePrefFromJson(
             const BskyAppProgressGuideConverter().fromJson,
           ),
     ),
+    hidePostViewCounts: $checkedConvert(
+      'hidePostViewCounts',
+      (v) => v as bool?,
+    ),
     isBetaUser: $checkedConvert('isBetaUser', (v) => v as bool?),
     queuedNudges: $checkedConvert(
       'queuedNudges',
@@ -51,6 +55,7 @@ Map<String, dynamic> _$BskyAppStatePrefToJson(_BskyAppStatePref instance) =>
             instance.activeProgressGuide,
             const BskyAppProgressGuideConverter().toJson,
           ),
+      'hidePostViewCounts': ?instance.hidePostViewCounts,
       'isBetaUser': ?instance.isBetaUser,
       'queuedNudges': ?instance.queuedNudges,
       'nuxs': ?instance.nuxs?.map(const NuxConverter().toJson).toList(),
