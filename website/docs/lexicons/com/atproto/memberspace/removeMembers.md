@@ -15,5 +15,5 @@ Remove members from a space in a single commit. DIDs that are not members are ig
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **dids** | array of string | - | ✅ | - |

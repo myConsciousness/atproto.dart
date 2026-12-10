@@ -13,7 +13,7 @@ Export a space's state, such as its policy and member list, as a STAR file for a
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 
 ### Output
 

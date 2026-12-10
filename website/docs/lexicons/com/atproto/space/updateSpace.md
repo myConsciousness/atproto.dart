@@ -15,5 +15,5 @@ Replace the policy of a space. Changing to a different policy type discards stat
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **policy** | union of <br/>[com.atproto.personalspace.policy](../../../../lexicons/com/atproto/personalspace/policy.md#main)<br/>[com.atproto.memberspace.policy](../../../../lexicons/com/atproto/memberspace/policy.md#main)<br/>[com.atproto.managedspace.policy](../../../../lexicons/com/atproto/managedspace/policy.md#main) | - | ✅ | - |

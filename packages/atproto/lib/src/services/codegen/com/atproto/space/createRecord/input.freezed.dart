@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceCreateRecordInput {
 
- String get space; String get repo; String get collection; String? get rkey;/// Can be set to 'false' to skip Lexicon schema validation of record data, 'true' to require it, or leave unset to validate only for known Lexicons.
+@SpaceRefConverter() SpaceRef get space; String get repo; String get collection; String? get rkey;/// Can be set to 'false' to skip Lexicon schema validation of record data, 'true' to require it, or leave unset to validate only for known Lexicons.
  bool? get validate; Map<String, dynamic> get record; Map<String, dynamic>? get $unknown;
 /// Create a copy of SpaceCreateRecordInput
 /// with the given fields replaced by the non-null parameter values.
@@ -55,7 +55,7 @@ abstract mixin class $SpaceCreateRecordInputCopyWith<$Res>  {
   factory $SpaceCreateRecordInputCopyWith(SpaceCreateRecordInput value, $Res Function(SpaceCreateRecordInput) _then) = _$SpaceCreateRecordInputCopyWithImpl;
 @useResult
 $Res call({
- String space, String repo, String collection, String? rkey, bool? validate, Map<String, dynamic> record, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String repo, String collection, String? rkey, bool? validate, Map<String, dynamic> record, Map<String, dynamic>? $unknown
 });
 
 
@@ -75,7 +75,7 @@ class _$SpaceCreateRecordInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? repo = null,Object? collection = null,Object? rkey = freezed,Object? validate = freezed,Object? record = null,Object? $unknown = freezed,}) {
   return _then(SpaceCreateRecordInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,collection: null == collection ? _self.collection : collection // ignore: cast_nullable_to_non_nullable
 as String,rkey: freezed == rkey ? _self.rkey : rkey // ignore: cast_nullable_to_non_nullable
 as String?,validate: freezed == validate ? _self.validate : validate // ignore: cast_nullable_to_non_nullable
@@ -166,7 +166,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  String repo,  String collection,  String? rkey,  bool? validate,  Map<String, dynamic> record,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String repo,  String collection,  String? rkey,  bool? validate,  Map<String, dynamic> record,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceCreateRecordInput() when $default != null:
 return $default(_that.space,_that.repo,_that.collection,_that.rkey,_that.validate,_that.record,_that.$unknown);case _:
@@ -187,7 +187,7 @@ return $default(_that.space,_that.repo,_that.collection,_that.rkey,_that.validat
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  String repo,  String collection,  String? rkey,  bool? validate,  Map<String, dynamic> record,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String repo,  String collection,  String? rkey,  bool? validate,  Map<String, dynamic> record,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceCreateRecordInput():
 return $default(_that.space,_that.repo,_that.collection,_that.rkey,_that.validate,_that.record,_that.$unknown);case _:
@@ -207,7 +207,7 @@ return $default(_that.space,_that.repo,_that.collection,_that.rkey,_that.validat
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  String repo,  String collection,  String? rkey,  bool? validate,  Map<String, dynamic> record,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  String repo,  String collection,  String? rkey,  bool? validate,  Map<String, dynamic> record,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceCreateRecordInput() when $default != null:
 return $default(_that.space,_that.repo,_that.collection,_that.rkey,_that.validate,_that.record,_that.$unknown);case _:
@@ -222,10 +222,10 @@ return $default(_that.space,_that.repo,_that.collection,_that.rkey,_that.validat
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceCreateRecordInput implements SpaceCreateRecordInput {
-  const _SpaceCreateRecordInput({required this.space, required this.repo, required this.collection, this.rkey, this.validate, required  Map<String, dynamic> record,  Map<String, dynamic>? $unknown}): _record = record,_$unknown = $unknown;
+  const _SpaceCreateRecordInput({@SpaceRefConverter() required this.space, required this.repo, required this.collection, this.rkey, this.validate, required  Map<String, dynamic> record,  Map<String, dynamic>? $unknown}): _record = record,_$unknown = $unknown;
   factory _SpaceCreateRecordInput.fromJson(Map<String, dynamic> json) => _$SpaceCreateRecordInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 @override final  String repo;
 @override final  String collection;
 @override final  String? rkey;
@@ -283,7 +283,7 @@ abstract mixin class _$SpaceCreateRecordInputCopyWith<$Res> implements $SpaceCre
   factory _$SpaceCreateRecordInputCopyWith(_SpaceCreateRecordInput value, $Res Function(_SpaceCreateRecordInput) _then) = __$SpaceCreateRecordInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, String repo, String collection, String? rkey, bool? validate, Map<String, dynamic> record, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String repo, String collection, String? rkey, bool? validate, Map<String, dynamic> record, Map<String, dynamic>? $unknown
 });
 
 
@@ -303,7 +303,7 @@ class __$SpaceCreateRecordInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? repo = null,Object? collection = null,Object? rkey = freezed,Object? validate = freezed,Object? record = null,Object? $unknown = freezed,}) {
   return _then(_SpaceCreateRecordInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,collection: null == collection ? _self.collection : collection // ignore: cast_nullable_to_non_nullable
 as String,rkey: freezed == rkey ? _self.rkey : rkey // ignore: cast_nullable_to_non_nullable
 as String?,validate: freezed == validate ? _self.validate : validate // ignore: cast_nullable_to_non_nullable

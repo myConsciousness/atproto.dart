@@ -135,6 +135,10 @@ final class _LexTypeGenerator {
           case lex.ULexUserTypeBytes():
           case lex.ULexUserTypeCidLink():
           case lex.ULexUserTypeUnknown():
+          // A `space` def only declares a kind of permissioned space; it has no
+          // data shape of its own (its records are generated from their own
+          // record defs).
+          case lex.ULexUserTypeSpace():
           // These def kinds carry no top-level type to generate; skip them.
         }
       }

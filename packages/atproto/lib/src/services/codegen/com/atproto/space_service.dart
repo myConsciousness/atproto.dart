@@ -58,7 +58,7 @@ import 'package:atproto/com_atproto_services.dart'
 
 /// Apply a batch transaction of creates, updates, and deletes to a space repo. Requires auth, implemented by PDS.
 Future<XRPCResponse<SpaceApplyWritesOutput>> comAtprotoSpaceApplyWrites({
-  required String space,
+  required SpaceRef space,
   required String repo,
   bool? validate,
   required List<USpaceApplyWritesWrites> writes,
@@ -72,7 +72,7 @@ Future<XRPCResponse<SpaceApplyWritesOutput>> comAtprotoSpaceApplyWrites({
   headers: {'Content-type': 'application/json', ...?$headers},
   body: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     'repo': repo,
     if (validate != null) 'validate': validate,
     'writes': writes.map((e) => e.toJson()).toList(),
@@ -83,7 +83,7 @@ Future<XRPCResponse<SpaceApplyWritesOutput>> comAtprotoSpaceApplyWrites({
 /// Authorize syncing a space, returning a new credential for reading data across it and the space's current revision, and optionally registering for notifications of updates to it. Depending on the space's policy, a delegation token and/or client attestation may be required. Implemented by the space host.
 Future<XRPCResponse<SpaceAuthorizeSpaceSyncOutput>>
 comAtprotoSpaceAuthorizeSpaceSync({
-  required String space,
+  required SpaceRef space,
   required String credentialKey,
   String? delegationToken,
   String? clientAttestation,
@@ -98,7 +98,7 @@ comAtprotoSpaceAuthorizeSpaceSync({
   headers: {'Content-type': 'application/json', ...?$headers},
   body: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     'credentialKey': credentialKey,
     if (delegationToken != null) 'delegationToken': delegationToken,
     if (clientAttestation != null) 'clientAttestation': clientAttestation,
@@ -109,7 +109,7 @@ comAtprotoSpaceAuthorizeSpaceSync({
 
 /// Delete all records in the authenticated account's space repo. In the space authority's repo, records published from the space's configuration (such as its policy) are kept. Requires auth, implemented by PDS.
 Future<XRPCResponse<EmptyData>> comAtprotoSpaceClearRecords({
-  required String space,
+  required SpaceRef space,
   required String repo,
   required ServiceContext $ctx,
   String? $service,
@@ -119,13 +119,13 @@ Future<XRPCResponse<EmptyData>> comAtprotoSpaceClearRecords({
   ns.comAtprotoSpaceClearRecords,
   service: $service,
   headers: {'Content-type': 'application/json', ...?$headers},
-  body: {...?$unknown, 'space': space, 'repo': repo},
+  body: {...?$unknown, 'space': space.toString(), 'repo': repo},
 );
 
 /// Confirm a new notification registration. Called by the space host on an endpoint passed to authorizeSpaceSync, before registering it. The syncing service checks that it issued the token for the space, and echoes back the challenge.
 Future<XRPCResponse<SpaceConfirmRegistrationOutput>>
 comAtprotoSpaceConfirmRegistration({
-  required String space,
+  required SpaceRef space,
   required String token,
   required String challenge,
   required ServiceContext $ctx,
@@ -136,13 +136,18 @@ comAtprotoSpaceConfirmRegistration({
   ns.comAtprotoSpaceConfirmRegistration,
   service: $service,
   headers: {'Content-type': 'application/json', ...?$headers},
-  body: {...?$unknown, 'space': space, 'token': token, 'challenge': challenge},
+  body: {
+    ...?$unknown,
+    'space': space.toString(),
+    'token': token,
+    'challenge': challenge,
+  },
   to: const SpaceConfirmRegistrationOutputConverter().fromJson,
 );
 
 /// Create a single new record in a space repo. Requires auth, implemented by PDS.
 Future<XRPCResponse<SpaceCreateRecordOutput>> comAtprotoSpaceCreateRecord({
-  required String space,
+  required SpaceRef space,
   required String repo,
   required String collection,
   String? rkey,
@@ -158,7 +163,7 @@ Future<XRPCResponse<SpaceCreateRecordOutput>> comAtprotoSpaceCreateRecord({
   headers: {'Content-type': 'application/json', ...?$headers},
   body: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     'repo': repo,
     'collection': collection,
     if (rkey != null) 'rkey': rkey,
@@ -192,7 +197,7 @@ Future<XRPCResponse<SpaceCreateSpaceOutput>> comAtprotoSpaceCreateSpace({
 
 /// Delete a record from a space repo, or ensure it doesn't exist. Requires auth, implemented by PDS.
 Future<XRPCResponse<EmptyData>> comAtprotoSpaceDeleteRecord({
-  required String space,
+  required SpaceRef space,
   required String repo,
   required String collection,
   required String rkey,
@@ -206,7 +211,7 @@ Future<XRPCResponse<EmptyData>> comAtprotoSpaceDeleteRecord({
   headers: {'Content-type': 'application/json', ...?$headers},
   body: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     'repo': repo,
     'collection': collection,
     'rkey': rkey,
@@ -215,7 +220,7 @@ Future<XRPCResponse<EmptyData>> comAtprotoSpaceDeleteRecord({
 
 /// Delete a space, along with the authority's space repo. Requires auth as the space authority, implemented by PDS.
 Future<XRPCResponse<EmptyData>> comAtprotoSpaceDeleteSpace({
-  required String space,
+  required SpaceRef space,
   required ServiceContext $ctx,
   String? $service,
   Map<String, String>? $headers,
@@ -224,12 +229,12 @@ Future<XRPCResponse<EmptyData>> comAtprotoSpaceDeleteSpace({
   ns.comAtprotoSpaceDeleteSpace,
   service: $service,
   headers: {'Content-type': 'application/json', ...?$headers},
-  body: {...?$unknown, 'space': space},
+  body: {...?$unknown, 'space': space.toString()},
 );
 
 /// Export a space's state, such as its policy and member list, as a STAR file for account migration. Requires auth as the space authority, implemented by PDS.
 Future<XRPCResponse<Uint8List>> comAtprotoSpaceExportSpaceMeta({
-  required String space,
+  required SpaceRef space,
   required ServiceContext $ctx,
   String? $service,
   Map<String, String>? $headers,
@@ -238,12 +243,12 @@ Future<XRPCResponse<Uint8List>> comAtprotoSpaceExportSpaceMeta({
   ns.comAtprotoSpaceExportSpaceMeta,
   service: $service,
   headers: $headers,
-  parameters: {...?$unknown, 'space': space},
+  parameters: {...?$unknown, 'space': space.toString()},
 );
 
 /// Get a blob referenced by a record in a space repo. Returns the full blob as originally uploaded. Requires auth as the repo's account or with a space credential; implemented by PDS.
 Future<XRPCResponse<Uint8List>> comAtprotoSpaceGetBlob({
-  required String space,
+  required SpaceRef space,
   required String repo,
   required String cid,
   required ServiceContext $ctx,
@@ -254,13 +259,18 @@ Future<XRPCResponse<Uint8List>> comAtprotoSpaceGetBlob({
   ns.comAtprotoSpaceGetBlob,
   service: $service,
   headers: $headers,
-  parameters: {...?$unknown, 'space': space, 'repo': repo, 'cid': cid},
+  parameters: {
+    ...?$unknown,
+    'space': space.toString(),
+    'repo': repo,
+    'cid': cid,
+  },
 );
 
 /// Get a delegation token for a space, to exchange with the space host for a space credential. Requires auth, implemented by PDS.
 Future<XRPCResponse<SpaceGetDelegationTokenOutput>>
 comAtprotoSpaceGetDelegationToken({
-  required String space,
+  required SpaceRef space,
   required ServiceContext $ctx,
   String? $service,
   Map<String, String>? $headers,
@@ -269,14 +279,14 @@ comAtprotoSpaceGetDelegationToken({
   ns.comAtprotoSpaceGetDelegationToken,
   service: $service,
   headers: $headers,
-  parameters: {...?$unknown, 'space': space},
+  parameters: {...?$unknown, 'space': space.toString()},
   to: const SpaceGetDelegationTokenOutputConverter().fromJson,
 );
 
 /// Get the current commit of a space repo. Responses are authenticated with a MAC. Requires auth as the repo's account or with a space credential; implemented by PDS.
 Future<XRPCResponse<SpaceGetLatestCommitOutput>>
 comAtprotoSpaceGetLatestCommit({
-  required String space,
+  required SpaceRef space,
   required String repo,
   required ServiceContext $ctx,
   String? $service,
@@ -286,13 +296,13 @@ comAtprotoSpaceGetLatestCommit({
   ns.comAtprotoSpaceGetLatestCommit,
   service: $service,
   headers: $headers,
-  parameters: {...?$unknown, 'space': space, 'repo': repo},
+  parameters: {...?$unknown, 'space': space.toString(), 'repo': repo},
   to: const SpaceGetLatestCommitOutputConverter().fromJson,
 );
 
 /// Get a single record from a space repo. Responses are authenticated with a MAC. Requires auth as the repo's account or with a space credential; implemented by PDS.
 Future<XRPCResponse<SpaceGetRecordOutput>> comAtprotoSpaceGetRecord({
-  required String space,
+  required SpaceRef space,
   required String repo,
   required String collection,
   required String rkey,
@@ -306,7 +316,7 @@ Future<XRPCResponse<SpaceGetRecordOutput>> comAtprotoSpaceGetRecord({
   headers: $headers,
   parameters: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     'repo': repo,
     'collection': collection,
     'rkey': rkey,
@@ -316,7 +326,7 @@ Future<XRPCResponse<SpaceGetRecordOutput>> comAtprotoSpaceGetRecord({
 
 /// Download a space repo as a STAR file. Responses are authenticated with a MAC. Requires auth as the repo's account or with a space credential; implemented by PDS.
 Future<XRPCResponse<Uint8List>> comAtprotoSpaceGetRepo({
-  required String space,
+  required SpaceRef space,
   required String repo,
   required ServiceContext $ctx,
   String? $service,
@@ -326,12 +336,12 @@ Future<XRPCResponse<Uint8List>> comAtprotoSpaceGetRepo({
   ns.comAtprotoSpaceGetRepo,
   service: $service,
   headers: $headers,
-  parameters: {...?$unknown, 'space': space, 'repo': repo},
+  parameters: {...?$unknown, 'space': space.toString(), 'repo': repo},
 );
 
 /// Get a space and its policy. Requires auth as the space authority, implemented by PDS.
 Future<XRPCResponse<SpaceGetSpaceOutput>> comAtprotoSpaceGetSpace({
-  required String space,
+  required SpaceRef space,
   required ServiceContext $ctx,
   String? $service,
   Map<String, String>? $headers,
@@ -340,7 +350,7 @@ Future<XRPCResponse<SpaceGetSpaceOutput>> comAtprotoSpaceGetSpace({
   ns.comAtprotoSpaceGetSpace,
   service: $service,
   headers: $headers,
-  parameters: {...?$unknown, 'space': space},
+  parameters: {...?$unknown, 'space': space.toString()},
   to: const SpaceGetSpaceOutputConverter().fromJson,
 );
 
@@ -376,7 +386,7 @@ Future<XRPCResponse<EmptyData>> comAtprotoSpaceImportSpaceMeta({
 
 /// List blob CIDs referenced by records in a space repo. Requires auth as the repo's account or with a space credential; implemented by PDS.
 Future<XRPCResponse<SpaceListBlobsOutput>> comAtprotoSpaceListBlobs({
-  required String space,
+  required SpaceRef space,
   required String repo,
   int? limit,
   String? cursor,
@@ -390,7 +400,7 @@ Future<XRPCResponse<SpaceListBlobsOutput>> comAtprotoSpaceListBlobs({
   headers: $headers,
   parameters: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     'repo': repo,
     if (limit != null) 'limit': limit,
     if (cursor != null) 'cursor': cursor,
@@ -400,7 +410,7 @@ Future<XRPCResponse<SpaceListBlobsOutput>> comAtprotoSpaceListBlobs({
 
 /// List records in a space repo, optionally filtered by collection. Requires auth as the repo's account or with a space credential; implemented by PDS.
 Future<XRPCResponse<SpaceListRecordsOutput>> comAtprotoSpaceListRecords({
-  required String space,
+  required SpaceRef space,
   required String repo,
   String? collection,
   int? limit,
@@ -416,7 +426,7 @@ Future<XRPCResponse<SpaceListRecordsOutput>> comAtprotoSpaceListRecords({
   headers: $headers,
   parameters: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     'repo': repo,
     if (collection != null) 'collection': collection,
     if (limit != null) 'limit': limit,
@@ -428,7 +438,7 @@ Future<XRPCResponse<SpaceListRecordsOutput>> comAtprotoSpaceListRecords({
 
 /// List operations on a space repo after a given revision. Used for incremental sync. Hosts may truncate the log, so use getRepo for a full sync. Responses are authenticated with a MAC. Requires auth as the repo's account or with a space credential; implemented by PDS.
 Future<XRPCResponse<SpaceListRepoOpsOutput>> comAtprotoSpaceListRepoOps({
-  required String space,
+  required SpaceRef space,
   required String repo,
   String? since,
   int? limit,
@@ -444,7 +454,7 @@ Future<XRPCResponse<SpaceListRepoOpsOutput>> comAtprotoSpaceListRepoOps({
   headers: $headers,
   parameters: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     'repo': repo,
     if (since != null) 'since': since,
     if (limit != null) 'limit': limit,
@@ -480,7 +490,7 @@ Future<XRPCResponse<SpaceListSpacesOutput>> comAtprotoSpaceListSpaces({
 
 /// List the repos in a space's writer set, with the latest known state of each: its current revision, or its removal from the writer set. Requires a space credential, implemented by the space host.
 Future<XRPCResponse<SpaceListWritersOutput>> comAtprotoSpaceListWriters({
-  required String space,
+  required SpaceRef space,
   int? limit,
   String? cursor,
   required ServiceContext $ctx,
@@ -493,7 +503,7 @@ Future<XRPCResponse<SpaceListWritersOutput>> comAtprotoSpaceListWriters({
   headers: $headers,
   parameters: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     if (limit != null) 'limit': limit,
     if (cursor != null) 'cursor': cursor,
   },
@@ -502,7 +512,7 @@ Future<XRPCResponse<SpaceListWritersOutput>> comAtprotoSpaceListWriters({
 
 /// Notify a repo host that space credentials have been revoked. Sent by the space host. Requires service auth, implemented by PDS.
 Future<XRPCResponse<EmptyData>> comAtprotoSpaceNotifyCredentialsRevoked({
-  required String space,
+  required SpaceRef space,
   required List<String> credentials,
   required ServiceContext $ctx,
   String? $service,
@@ -512,12 +522,12 @@ Future<XRPCResponse<EmptyData>> comAtprotoSpaceNotifyCredentialsRevoked({
   ns.comAtprotoSpaceNotifyCredentialsRevoked,
   service: $service,
   headers: {'Content-type': 'application/json', ...?$headers},
-  body: {...?$unknown, 'space': space, 'credentials': credentials},
+  body: {...?$unknown, 'space': space.toString(), 'credentials': credentials},
 );
 
 /// Notify the space host that a space repo has been updated. Sent by repo hosts, with service auth.
 Future<XRPCResponse<EmptyData>> comAtprotoSpaceNotifyRepoUpdate({
-  required String space,
+  required SpaceRef space,
   required String repo,
   required String repoRev,
   required Map<String, dynamic> data,
@@ -531,7 +541,7 @@ Future<XRPCResponse<EmptyData>> comAtprotoSpaceNotifyRepoUpdate({
   headers: {'Content-type': 'application/json', ...?$headers},
   body: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     'repo': repo,
     'repoRev': repoRev,
     'data': data,
@@ -540,7 +550,7 @@ Future<XRPCResponse<EmptyData>> comAtprotoSpaceNotifyRepoUpdate({
 
 /// Notify a syncing service of an update to a space. Sent by the space host to the notification endpoint registered through authorizeSpaceSync.
 Future<XRPCResponse<EmptyData>> comAtprotoSpaceNotifySpaceUpdate({
-  required String space,
+  required SpaceRef space,
   required String token,
   required USpaceNotifySpaceUpdateUpdate update,
   required ServiceContext $ctx,
@@ -553,7 +563,7 @@ Future<XRPCResponse<EmptyData>> comAtprotoSpaceNotifySpaceUpdate({
   headers: {'Content-type': 'application/json', ...?$headers},
   body: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     'token': token,
     'update': update.toJson(),
   },
@@ -561,7 +571,7 @@ Future<XRPCResponse<EmptyData>> comAtprotoSpaceNotifySpaceUpdate({
 
 /// Write a record in a space repo, creating or updating it as needed. Requires auth, implemented by PDS.
 Future<XRPCResponse<SpacePutRecordOutput>> comAtprotoSpacePutRecord({
-  required String space,
+  required SpaceRef space,
   required String repo,
   required String collection,
   required String rkey,
@@ -577,7 +587,7 @@ Future<XRPCResponse<SpacePutRecordOutput>> comAtprotoSpacePutRecord({
   headers: {'Content-type': 'application/json', ...?$headers},
   body: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     'repo': repo,
     'collection': collection,
     'rkey': rkey,
@@ -589,7 +599,7 @@ Future<XRPCResponse<SpacePutRecordOutput>> comAtprotoSpacePutRecord({
 
 /// Remove an account from a space's writer set, as returned by listWriters. The removal is sent to registered syncers. The account is added back if it makes another authorized write to the space. Does nothing if the account is not in the writer set. Requires auth as the space authority, implemented by PDS.
 Future<XRPCResponse<EmptyData>> comAtprotoSpaceRemoveWriter({
-  required String space,
+  required SpaceRef space,
   required String repo,
   required ServiceContext $ctx,
   String? $service,
@@ -599,12 +609,12 @@ Future<XRPCResponse<EmptyData>> comAtprotoSpaceRemoveWriter({
   ns.comAtprotoSpaceRemoveWriter,
   service: $service,
   headers: {'Content-type': 'application/json', ...?$headers},
-  body: {...?$unknown, 'space': space, 'repo': repo},
+  body: {...?$unknown, 'space': space.toString(), 'repo': repo},
 );
 
 /// Replace the policy of a space. Changing to a different policy type discards state held by the previous policy, such as a member list. Requires auth as the space authority, implemented by PDS.
 Future<XRPCResponse<EmptyData>> comAtprotoSpaceUpdateSpace({
-  required String space,
+  required SpaceRef space,
   required USpaceUpdateSpacePolicy policy,
   required ServiceContext $ctx,
   String? $service,
@@ -614,7 +624,7 @@ Future<XRPCResponse<EmptyData>> comAtprotoSpaceUpdateSpace({
   ns.comAtprotoSpaceUpdateSpace,
   service: $service,
   headers: {'Content-type': 'application/json', ...?$headers},
-  body: {...?$unknown, 'space': space, 'policy': policy.toJson()},
+  body: {...?$unknown, 'space': space.toString(), 'policy': policy.toJson()},
 );
 
 /// `com.atproto.space.*`
@@ -628,7 +638,7 @@ base class SpaceService {
 
   /// Apply a batch transaction of creates, updates, and deletes to a space repo. Requires auth, implemented by PDS.
   Future<XRPCResponse<SpaceApplyWritesOutput>> applyWrites({
-    required String space,
+    required SpaceRef space,
     required String repo,
     bool? validate,
     required List<USpaceApplyWritesWrites> writes,
@@ -648,7 +658,7 @@ base class SpaceService {
 
   /// Authorize syncing a space, returning a new credential for reading data across it and the space's current revision, and optionally registering for notifications of updates to it. Depending on the space's policy, a delegation token and/or client attestation may be required. Implemented by the space host.
   Future<XRPCResponse<SpaceAuthorizeSpaceSyncOutput>> authorizeSpaceSync({
-    required String space,
+    required SpaceRef space,
     required String credentialKey,
     String? delegationToken,
     String? clientAttestation,
@@ -670,7 +680,7 @@ base class SpaceService {
 
   /// Delete all records in the authenticated account's space repo. In the space authority's repo, records published from the space's configuration (such as its policy) are kept. Requires auth, implemented by PDS.
   Future<XRPCResponse<EmptyData>> clearRecords({
-    required String space,
+    required SpaceRef space,
     required String repo,
     String? $service,
     Map<String, String>? $headers,
@@ -686,7 +696,7 @@ base class SpaceService {
 
   /// Confirm a new notification registration. Called by the space host on an endpoint passed to authorizeSpaceSync, before registering it. The syncing service checks that it issued the token for the space, and echoes back the challenge.
   Future<XRPCResponse<SpaceConfirmRegistrationOutput>> confirmRegistration({
-    required String space,
+    required SpaceRef space,
     required String token,
     required String challenge,
     String? $service,
@@ -704,7 +714,7 @@ base class SpaceService {
 
   /// Create a single new record in a space repo. Requires auth, implemented by PDS.
   Future<XRPCResponse<SpaceCreateRecordOutput>> createRecord({
-    required String space,
+    required SpaceRef space,
     required String repo,
     required String collection,
     String? rkey,
@@ -746,7 +756,7 @@ base class SpaceService {
 
   /// Delete a record from a space repo, or ensure it doesn't exist. Requires auth, implemented by PDS.
   Future<XRPCResponse<EmptyData>> deleteRecord({
-    required String space,
+    required SpaceRef space,
     required String repo,
     required String collection,
     required String rkey,
@@ -766,7 +776,7 @@ base class SpaceService {
 
   /// Delete a space, along with the authority's space repo. Requires auth as the space authority, implemented by PDS.
   Future<XRPCResponse<EmptyData>> deleteSpace({
-    required String space,
+    required SpaceRef space,
     String? $service,
     Map<String, String>? $headers,
     Map<String, String>? $unknown,
@@ -780,7 +790,7 @@ base class SpaceService {
 
   /// Export a space's state, such as its policy and member list, as a STAR file for account migration. Requires auth as the space authority, implemented by PDS.
   Future<XRPCResponse<Uint8List>> exportSpaceMeta({
-    required String space,
+    required SpaceRef space,
     String? $service,
     Map<String, String>? $headers,
     Map<String, String>? $unknown,
@@ -794,7 +804,7 @@ base class SpaceService {
 
   /// Get a blob referenced by a record in a space repo. Returns the full blob as originally uploaded. Requires auth as the repo's account or with a space credential; implemented by PDS.
   Future<XRPCResponse<Uint8List>> getBlob({
-    required String space,
+    required SpaceRef space,
     required String repo,
     required String cid,
     String? $service,
@@ -812,7 +822,7 @@ base class SpaceService {
 
   /// Get a delegation token for a space, to exchange with the space host for a space credential. Requires auth, implemented by PDS.
   Future<XRPCResponse<SpaceGetDelegationTokenOutput>> getDelegationToken({
-    required String space,
+    required SpaceRef space,
     String? $service,
     Map<String, String>? $headers,
     Map<String, String>? $unknown,
@@ -826,7 +836,7 @@ base class SpaceService {
 
   /// Get the current commit of a space repo. Responses are authenticated with a MAC. Requires auth as the repo's account or with a space credential; implemented by PDS.
   Future<XRPCResponse<SpaceGetLatestCommitOutput>> getLatestCommit({
-    required String space,
+    required SpaceRef space,
     required String repo,
     String? $service,
     Map<String, String>? $headers,
@@ -842,7 +852,7 @@ base class SpaceService {
 
   /// Get a single record from a space repo. Responses are authenticated with a MAC. Requires auth as the repo's account or with a space credential; implemented by PDS.
   Future<XRPCResponse<SpaceGetRecordOutput>> getRecord({
-    required String space,
+    required SpaceRef space,
     required String repo,
     required String collection,
     required String rkey,
@@ -862,7 +872,7 @@ base class SpaceService {
 
   /// Download a space repo as a STAR file. Responses are authenticated with a MAC. Requires auth as the repo's account or with a space credential; implemented by PDS.
   Future<XRPCResponse<Uint8List>> getRepo({
-    required String space,
+    required SpaceRef space,
     required String repo,
     String? $service,
     Map<String, String>? $headers,
@@ -878,7 +888,7 @@ base class SpaceService {
 
   /// Get a space and its policy. Requires auth as the space authority, implemented by PDS.
   Future<XRPCResponse<SpaceGetSpaceOutput>> getSpace({
-    required String space,
+    required SpaceRef space,
     String? $service,
     Map<String, String>? $headers,
     Map<String, String>? $unknown,
@@ -920,7 +930,7 @@ base class SpaceService {
 
   /// List blob CIDs referenced by records in a space repo. Requires auth as the repo's account or with a space credential; implemented by PDS.
   Future<XRPCResponse<SpaceListBlobsOutput>> listBlobs({
-    required String space,
+    required SpaceRef space,
     required String repo,
     int? limit,
     String? cursor,
@@ -940,7 +950,7 @@ base class SpaceService {
 
   /// List records in a space repo, optionally filtered by collection. Requires auth as the repo's account or with a space credential; implemented by PDS.
   Future<XRPCResponse<SpaceListRecordsOutput>> listRecords({
-    required String space,
+    required SpaceRef space,
     required String repo,
     String? collection,
     int? limit,
@@ -964,7 +974,7 @@ base class SpaceService {
 
   /// List operations on a space repo after a given revision. Used for incremental sync. Hosts may truncate the log, so use getRepo for a full sync. Responses are authenticated with a MAC. Requires auth as the repo's account or with a space credential; implemented by PDS.
   Future<XRPCResponse<SpaceListRepoOpsOutput>> listRepoOps({
-    required String space,
+    required SpaceRef space,
     required String repo,
     String? since,
     int? limit,
@@ -1008,7 +1018,7 @@ base class SpaceService {
 
   /// List the repos in a space's writer set, with the latest known state of each: its current revision, or its removal from the writer set. Requires a space credential, implemented by the space host.
   Future<XRPCResponse<SpaceListWritersOutput>> listWriters({
-    required String space,
+    required SpaceRef space,
     int? limit,
     String? cursor,
     String? $service,
@@ -1026,7 +1036,7 @@ base class SpaceService {
 
   /// Notify a repo host that space credentials have been revoked. Sent by the space host. Requires service auth, implemented by PDS.
   Future<XRPCResponse<EmptyData>> notifyCredentialsRevoked({
-    required String space,
+    required SpaceRef space,
     required List<String> credentials,
     String? $service,
     Map<String, String>? $headers,
@@ -1042,7 +1052,7 @@ base class SpaceService {
 
   /// Notify the space host that a space repo has been updated. Sent by repo hosts, with service auth.
   Future<XRPCResponse<EmptyData>> notifyRepoUpdate({
-    required String space,
+    required SpaceRef space,
     required String repo,
     required String repoRev,
     required Map<String, dynamic> data,
@@ -1062,7 +1072,7 @@ base class SpaceService {
 
   /// Notify a syncing service of an update to a space. Sent by the space host to the notification endpoint registered through authorizeSpaceSync.
   Future<XRPCResponse<EmptyData>> notifySpaceUpdate({
-    required String space,
+    required SpaceRef space,
     required String token,
     required USpaceNotifySpaceUpdateUpdate update,
     String? $service,
@@ -1083,7 +1093,7 @@ base class SpaceService {
 
   /// Write a record in a space repo, creating or updating it as needed. Requires auth, implemented by PDS.
   Future<XRPCResponse<SpacePutRecordOutput>> putRecord({
-    required String space,
+    required SpaceRef space,
     required String repo,
     required String collection,
     required String rkey,
@@ -1107,7 +1117,7 @@ base class SpaceService {
 
   /// Remove an account from a space's writer set, as returned by listWriters. The removal is sent to registered syncers. The account is added back if it makes another authorized write to the space. Does nothing if the account is not in the writer set. Requires auth as the space authority, implemented by PDS.
   Future<XRPCResponse<EmptyData>> removeWriter({
-    required String space,
+    required SpaceRef space,
     required String repo,
     String? $service,
     Map<String, String>? $headers,
@@ -1123,7 +1133,7 @@ base class SpaceService {
 
   /// Replace the policy of a space. Changing to a different policy type discards state held by the previous policy, such as a member list. Requires auth as the space authority, implemented by PDS.
   Future<XRPCResponse<EmptyData>> updateSpace({
-    required String space,
+    required SpaceRef space,
     required USpaceUpdateSpacePolicy policy,
     String? $service,
     Map<String, String>? $headers,

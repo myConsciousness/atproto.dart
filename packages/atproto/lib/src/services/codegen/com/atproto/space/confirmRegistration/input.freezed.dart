@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceConfirmRegistrationInput {
 
- String get space; String get token; String get challenge; Map<String, dynamic>? get $unknown;
+@SpaceRefConverter() SpaceRef get space; String get token; String get challenge; Map<String, dynamic>? get $unknown;
 /// Create a copy of SpaceConfirmRegistrationInput
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -54,7 +54,7 @@ abstract mixin class $SpaceConfirmRegistrationInputCopyWith<$Res>  {
   factory $SpaceConfirmRegistrationInputCopyWith(SpaceConfirmRegistrationInput value, $Res Function(SpaceConfirmRegistrationInput) _then) = _$SpaceConfirmRegistrationInputCopyWithImpl;
 @useResult
 $Res call({
- String space, String token, String challenge, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String token, String challenge, Map<String, dynamic>? $unknown
 });
 
 
@@ -74,7 +74,7 @@ class _$SpaceConfirmRegistrationInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? token = null,Object? challenge = null,Object? $unknown = freezed,}) {
   return _then(SpaceConfirmRegistrationInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,token: null == token ? _self.token : token // ignore: cast_nullable_to_non_nullable
+as SpaceRef,token: null == token ? _self.token : token // ignore: cast_nullable_to_non_nullable
 as String,challenge: null == challenge ? _self.challenge : challenge // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -162,7 +162,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  String token,  String challenge,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String token,  String challenge,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceConfirmRegistrationInput() when $default != null:
 return $default(_that.space,_that.token,_that.challenge,_that.$unknown);case _:
@@ -183,7 +183,7 @@ return $default(_that.space,_that.token,_that.challenge,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  String token,  String challenge,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String token,  String challenge,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceConfirmRegistrationInput():
 return $default(_that.space,_that.token,_that.challenge,_that.$unknown);case _:
@@ -203,7 +203,7 @@ return $default(_that.space,_that.token,_that.challenge,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  String token,  String challenge,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  String token,  String challenge,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceConfirmRegistrationInput() when $default != null:
 return $default(_that.space,_that.token,_that.challenge,_that.$unknown);case _:
@@ -218,10 +218,10 @@ return $default(_that.space,_that.token,_that.challenge,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceConfirmRegistrationInput implements SpaceConfirmRegistrationInput {
-  const _SpaceConfirmRegistrationInput({required this.space, required this.token, required this.challenge,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SpaceConfirmRegistrationInput({@SpaceRefConverter() required this.space, required this.token, required this.challenge,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SpaceConfirmRegistrationInput.fromJson(Map<String, dynamic> json) => _$SpaceConfirmRegistrationInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 @override final  String token;
 @override final  String challenge;
  final  Map<String, dynamic>? _$unknown;
@@ -269,7 +269,7 @@ abstract mixin class _$SpaceConfirmRegistrationInputCopyWith<$Res> implements $S
   factory _$SpaceConfirmRegistrationInputCopyWith(_SpaceConfirmRegistrationInput value, $Res Function(_SpaceConfirmRegistrationInput) _then) = __$SpaceConfirmRegistrationInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, String token, String challenge, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String token, String challenge, Map<String, dynamic>? $unknown
 });
 
 
@@ -289,7 +289,7 @@ class __$SpaceConfirmRegistrationInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? token = null,Object? challenge = null,Object? $unknown = freezed,}) {
   return _then(_SpaceConfirmRegistrationInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,token: null == token ? _self.token : token // ignore: cast_nullable_to_non_nullable
+as SpaceRef,token: null == token ? _self.token : token // ignore: cast_nullable_to_non_nullable
 as String,challenge: null == challenge ? _self.challenge : challenge // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,

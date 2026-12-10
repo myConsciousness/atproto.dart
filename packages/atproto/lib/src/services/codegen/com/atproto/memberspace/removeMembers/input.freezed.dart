@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$MemberspaceRemoveMembersInput {
 
- String get space; List<String> get dids; Map<String, dynamic>? get $unknown;
+@SpaceRefConverter() SpaceRef get space; List<String> get dids; Map<String, dynamic>? get $unknown;
 /// Create a copy of MemberspaceRemoveMembersInput
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -54,7 +54,7 @@ abstract mixin class $MemberspaceRemoveMembersInputCopyWith<$Res>  {
   factory $MemberspaceRemoveMembersInputCopyWith(MemberspaceRemoveMembersInput value, $Res Function(MemberspaceRemoveMembersInput) _then) = _$MemberspaceRemoveMembersInputCopyWithImpl;
 @useResult
 $Res call({
- String space, List<String> dids, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, List<String> dids, Map<String, dynamic>? $unknown
 });
 
 
@@ -74,7 +74,7 @@ class _$MemberspaceRemoveMembersInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? dids = null,Object? $unknown = freezed,}) {
   return _then(MemberspaceRemoveMembersInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,dids: null == dids ? _self.dids : dids // ignore: cast_nullable_to_non_nullable
+as SpaceRef,dids: null == dids ? _self.dids : dids // ignore: cast_nullable_to_non_nullable
 as List<String>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
@@ -161,7 +161,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  List<String> dids,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  List<String> dids,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _MemberspaceRemoveMembersInput() when $default != null:
 return $default(_that.space,_that.dids,_that.$unknown);case _:
@@ -182,7 +182,7 @@ return $default(_that.space,_that.dids,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  List<String> dids,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  List<String> dids,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _MemberspaceRemoveMembersInput():
 return $default(_that.space,_that.dids,_that.$unknown);case _:
@@ -202,7 +202,7 @@ return $default(_that.space,_that.dids,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  List<String> dids,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  List<String> dids,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _MemberspaceRemoveMembersInput() when $default != null:
 return $default(_that.space,_that.dids,_that.$unknown);case _:
@@ -217,10 +217,10 @@ return $default(_that.space,_that.dids,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _MemberspaceRemoveMembersInput implements MemberspaceRemoveMembersInput {
-  const _MemberspaceRemoveMembersInput({required this.space, required  List<String> dids,  Map<String, dynamic>? $unknown}): _dids = dids,_$unknown = $unknown;
+  const _MemberspaceRemoveMembersInput({@SpaceRefConverter() required this.space, required  List<String> dids,  Map<String, dynamic>? $unknown}): _dids = dids,_$unknown = $unknown;
   factory _MemberspaceRemoveMembersInput.fromJson(Map<String, dynamic> json) => _$MemberspaceRemoveMembersInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
  final  List<String> _dids;
 @override List<String> get dids {
   if (_dids is EqualUnmodifiableListView) return _dids;
@@ -273,7 +273,7 @@ abstract mixin class _$MemberspaceRemoveMembersInputCopyWith<$Res> implements $M
   factory _$MemberspaceRemoveMembersInputCopyWith(_MemberspaceRemoveMembersInput value, $Res Function(_MemberspaceRemoveMembersInput) _then) = __$MemberspaceRemoveMembersInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, List<String> dids, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, List<String> dids, Map<String, dynamic>? $unknown
 });
 
 
@@ -293,7 +293,7 @@ class __$MemberspaceRemoveMembersInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? dids = null,Object? $unknown = freezed,}) {
   return _then(_MemberspaceRemoveMembersInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,dids: null == dids ? _self._dids : dids // ignore: cast_nullable_to_non_nullable
+as SpaceRef,dids: null == dids ? _self._dids : dids // ignore: cast_nullable_to_non_nullable
 as List<String>,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));

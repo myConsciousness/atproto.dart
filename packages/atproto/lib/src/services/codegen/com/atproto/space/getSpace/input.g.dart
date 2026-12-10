@@ -11,7 +11,10 @@ part of 'input.dart';
 _SpaceGetSpaceInput _$SpaceGetSpaceInputFromJson(Map json) =>
     $checkedCreate('_SpaceGetSpaceInput', json, ($checkedConvert) {
       final val = _SpaceGetSpaceInput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         $unknown: $checkedConvert(
           r'$unknown',
           (v) => (v as Map?)?.map((k, e) => MapEntry(k as String, e)),
@@ -21,4 +24,7 @@ _SpaceGetSpaceInput _$SpaceGetSpaceInputFromJson(Map json) =>
     });
 
 Map<String, dynamic> _$SpaceGetSpaceInputToJson(_SpaceGetSpaceInput instance) =>
-    <String, dynamic>{'space': instance.space, r'$unknown': ?instance.$unknown};
+    <String, dynamic>{
+      'space': const SpaceRefConverter().toJson(instance.space),
+      r'$unknown': ?instance.$unknown,
+    };

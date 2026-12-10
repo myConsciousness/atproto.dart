@@ -11,7 +11,10 @@ part of 'input.dart';
 _SpaceNotifySpaceUpdateInput _$SpaceNotifySpaceUpdateInputFromJson(Map json) =>
     $checkedCreate('_SpaceNotifySpaceUpdateInput', json, ($checkedConvert) {
       final val = _SpaceNotifySpaceUpdateInput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         token: $checkedConvert('token', (v) => v as String),
         update: $checkedConvert(
           'update',
@@ -30,7 +33,7 @@ _SpaceNotifySpaceUpdateInput _$SpaceNotifySpaceUpdateInputFromJson(Map json) =>
 Map<String, dynamic> _$SpaceNotifySpaceUpdateInputToJson(
   _SpaceNotifySpaceUpdateInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'token': instance.token,
   'update': const USpaceNotifySpaceUpdateUpdateConverter().toJson(
     instance.update,

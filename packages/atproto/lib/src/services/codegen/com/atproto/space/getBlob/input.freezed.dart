@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceGetBlobInput {
 
- String get space; String get repo; String get cid; Map<String, dynamic>? get $unknown;
+@SpaceRefConverter() SpaceRef get space; String get repo; String get cid; Map<String, dynamic>? get $unknown;
 /// Create a copy of SpaceGetBlobInput
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -54,7 +54,7 @@ abstract mixin class $SpaceGetBlobInputCopyWith<$Res>  {
   factory $SpaceGetBlobInputCopyWith(SpaceGetBlobInput value, $Res Function(SpaceGetBlobInput) _then) = _$SpaceGetBlobInputCopyWithImpl;
 @useResult
 $Res call({
- String space, String repo, String cid, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String repo, String cid, Map<String, dynamic>? $unknown
 });
 
 
@@ -74,7 +74,7 @@ class _$SpaceGetBlobInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? repo = null,Object? cid = null,Object? $unknown = freezed,}) {
   return _then(SpaceGetBlobInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,cid: null == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -162,7 +162,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  String repo,  String cid,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String repo,  String cid,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceGetBlobInput() when $default != null:
 return $default(_that.space,_that.repo,_that.cid,_that.$unknown);case _:
@@ -183,7 +183,7 @@ return $default(_that.space,_that.repo,_that.cid,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  String repo,  String cid,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String repo,  String cid,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceGetBlobInput():
 return $default(_that.space,_that.repo,_that.cid,_that.$unknown);case _:
@@ -203,7 +203,7 @@ return $default(_that.space,_that.repo,_that.cid,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  String repo,  String cid,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  String repo,  String cid,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceGetBlobInput() when $default != null:
 return $default(_that.space,_that.repo,_that.cid,_that.$unknown);case _:
@@ -218,10 +218,10 @@ return $default(_that.space,_that.repo,_that.cid,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceGetBlobInput implements SpaceGetBlobInput {
-  const _SpaceGetBlobInput({required this.space, required this.repo, required this.cid,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SpaceGetBlobInput({@SpaceRefConverter() required this.space, required this.repo, required this.cid,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SpaceGetBlobInput.fromJson(Map<String, dynamic> json) => _$SpaceGetBlobInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 @override final  String repo;
 @override final  String cid;
  final  Map<String, dynamic>? _$unknown;
@@ -269,7 +269,7 @@ abstract mixin class _$SpaceGetBlobInputCopyWith<$Res> implements $SpaceGetBlobI
   factory _$SpaceGetBlobInputCopyWith(_SpaceGetBlobInput value, $Res Function(_SpaceGetBlobInput) _then) = __$SpaceGetBlobInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, String repo, String cid, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String repo, String cid, Map<String, dynamic>? $unknown
 });
 
 
@@ -289,7 +289,7 @@ class __$SpaceGetBlobInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? repo = null,Object? cid = null,Object? $unknown = freezed,}) {
   return _then(_SpaceGetBlobInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,cid: null == cid ? _self.cid : cid // ignore: cast_nullable_to_non_nullable
 as String,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,

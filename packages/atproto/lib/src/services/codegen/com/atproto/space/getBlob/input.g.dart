@@ -11,7 +11,10 @@ part of 'input.dart';
 _SpaceGetBlobInput _$SpaceGetBlobInputFromJson(Map json) =>
     $checkedCreate('_SpaceGetBlobInput', json, ($checkedConvert) {
       final val = _SpaceGetBlobInput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         repo: $checkedConvert('repo', (v) => v as String),
         cid: $checkedConvert('cid', (v) => v as String),
         $unknown: $checkedConvert(
@@ -24,7 +27,7 @@ _SpaceGetBlobInput _$SpaceGetBlobInputFromJson(Map json) =>
 
 Map<String, dynamic> _$SpaceGetBlobInputToJson(_SpaceGetBlobInput instance) =>
     <String, dynamic>{
-      'space': instance.space,
+      'space': const SpaceRefConverter().toJson(instance.space),
       'repo': instance.repo,
       'cid': instance.cid,
       r'$unknown': ?instance.$unknown,

@@ -73,6 +73,53 @@ void main() {
     });
   });
 
+  group('space-ref', () {
+    test('a space-ref property maps to SpaceRef with its converter', () {
+      final property = _one({'type': 'string', 'format': 'space-ref'});
+
+      expect(property.type.name, 'SpaceRef');
+      expect(property.type.annotation, '@SpaceRefConverter()');
+      expect(property.type.isSpaceRef, isTrue);
+      expect(property.type.isArray, isFalse);
+    });
+
+    test('a space-ref array keeps the converter per element', () {
+      final property = _one({
+        'type': 'array',
+        'items': {'type': 'string', 'format': 'space-ref'},
+      });
+
+      expect(property.type.isArray, isTrue);
+      expect(property.type.name, 'SpaceRef');
+      // json_serializable applies the converter element-wise.
+      expect(property.type.annotation, '@SpaceRefConverter()');
+    });
+
+    test('a space-ref query parameter maps to SpaceRef', () {
+      // XRPC parameters are round-tripped through JSON before generation, so
+      // this also guards the `space-ref` wire value of LexStringFormat.
+      final properties = generateLexPropertiesFromLexXrpcParameters(
+        buildTestGenContext(),
+        lex.NSID('com.atproto.space.getSpace'),
+        'main',
+        {
+          'space': const lex.LexXrpcParametersPropertyConverter().fromJson({
+            'type': 'string',
+            'format': 'space-ref',
+          }),
+        },
+        const ['space'],
+        null,
+        const [],
+      );
+
+      final property = properties.single;
+      expect(property.type.name, 'SpaceRef');
+      expect(property.type.annotation, '@SpaceRefConverter()');
+      expect(property.isRequired, isTrue);
+    });
+  });
+
   group('default value escaping (G-8)', () {
     test('backslash, dollar and single-quote are escaped', () {
       final property = _one({'type': 'string', 'default': r"a'b\c$d"});

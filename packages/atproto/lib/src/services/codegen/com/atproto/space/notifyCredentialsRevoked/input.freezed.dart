@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceNotifyCredentialsRevokedInput {
 
- String get space; List<String> get credentials; Map<String, dynamic>? get $unknown;
+@SpaceRefConverter() SpaceRef get space; List<String> get credentials; Map<String, dynamic>? get $unknown;
 /// Create a copy of SpaceNotifyCredentialsRevokedInput
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -54,7 +54,7 @@ abstract mixin class $SpaceNotifyCredentialsRevokedInputCopyWith<$Res>  {
   factory $SpaceNotifyCredentialsRevokedInputCopyWith(SpaceNotifyCredentialsRevokedInput value, $Res Function(SpaceNotifyCredentialsRevokedInput) _then) = _$SpaceNotifyCredentialsRevokedInputCopyWithImpl;
 @useResult
 $Res call({
- String space, List<String> credentials, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, List<String> credentials, Map<String, dynamic>? $unknown
 });
 
 
@@ -74,7 +74,7 @@ class _$SpaceNotifyCredentialsRevokedInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? credentials = null,Object? $unknown = freezed,}) {
   return _then(SpaceNotifyCredentialsRevokedInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,credentials: null == credentials ? _self.credentials : credentials // ignore: cast_nullable_to_non_nullable
+as SpaceRef,credentials: null == credentials ? _self.credentials : credentials // ignore: cast_nullable_to_non_nullable
 as List<String>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
@@ -161,7 +161,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  List<String> credentials,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  List<String> credentials,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceNotifyCredentialsRevokedInput() when $default != null:
 return $default(_that.space,_that.credentials,_that.$unknown);case _:
@@ -182,7 +182,7 @@ return $default(_that.space,_that.credentials,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  List<String> credentials,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  List<String> credentials,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceNotifyCredentialsRevokedInput():
 return $default(_that.space,_that.credentials,_that.$unknown);case _:
@@ -202,7 +202,7 @@ return $default(_that.space,_that.credentials,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  List<String> credentials,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  List<String> credentials,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceNotifyCredentialsRevokedInput() when $default != null:
 return $default(_that.space,_that.credentials,_that.$unknown);case _:
@@ -217,10 +217,10 @@ return $default(_that.space,_that.credentials,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceNotifyCredentialsRevokedInput implements SpaceNotifyCredentialsRevokedInput {
-  const _SpaceNotifyCredentialsRevokedInput({required this.space, required  List<String> credentials,  Map<String, dynamic>? $unknown}): _credentials = credentials,_$unknown = $unknown;
+  const _SpaceNotifyCredentialsRevokedInput({@SpaceRefConverter() required this.space, required  List<String> credentials,  Map<String, dynamic>? $unknown}): _credentials = credentials,_$unknown = $unknown;
   factory _SpaceNotifyCredentialsRevokedInput.fromJson(Map<String, dynamic> json) => _$SpaceNotifyCredentialsRevokedInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
  final  List<String> _credentials;
 @override List<String> get credentials {
   if (_credentials is EqualUnmodifiableListView) return _credentials;
@@ -273,7 +273,7 @@ abstract mixin class _$SpaceNotifyCredentialsRevokedInputCopyWith<$Res> implemen
   factory _$SpaceNotifyCredentialsRevokedInputCopyWith(_SpaceNotifyCredentialsRevokedInput value, $Res Function(_SpaceNotifyCredentialsRevokedInput) _then) = __$SpaceNotifyCredentialsRevokedInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, List<String> credentials, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, List<String> credentials, Map<String, dynamic>? $unknown
 });
 
 
@@ -293,7 +293,7 @@ class __$SpaceNotifyCredentialsRevokedInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? credentials = null,Object? $unknown = freezed,}) {
   return _then(_SpaceNotifyCredentialsRevokedInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,credentials: null == credentials ? _self._credentials : credentials // ignore: cast_nullable_to_non_nullable
+as SpaceRef,credentials: null == credentials ? _self._credentials : credentials // ignore: cast_nullable_to_non_nullable
 as List<String>,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));

@@ -34,6 +34,31 @@ const _uri = 'https://example.com/article';
 const _title = 'Example content';
 const _description = 'An example external view';
 
+const _invalidSpaceUrisNamingTheViewer = [
+  // Not even the shape of an AT URI: a handle in place of the space DID.
+  'at:space/alice.example.com/com.example.space/self/'
+      '$_viewerDid/com.example.content/self',
+  // Too few or too many segments.
+  'at:space/did:plc:space/com.example.space/self/$_viewerDid',
+  'at:space/did:plc:space/com.example.space/self/'
+      '$_viewerDid/com.example.content',
+  'at:space/did:plc:space/com.example.space/self/'
+      '$_viewerDid/com.example.content/self/extra',
+  // An empty segment, which would shift the parts.
+  'at:space/did:plc:space/com.example.space/'
+      '/$_viewerDid/com.example.content/self',
+  // A trailing slash or a query string.
+  'at:space/did:plc:space/com.example.space/self/'
+      '$_viewerDid/com.example.content/self/',
+  'at:space/did:plc:space/com.example.space/self/'
+      '$_viewerDid/com.example.content/self?x=1',
+  // An invalid collection or space key.
+  'at:space/did:plc:space/com.example.space/self/'
+      '$_viewerDid/not_an_nsid/self',
+  'at:space/did:plc:space/com.example.space/a@b/'
+      '$_viewerDid/com.example.content/self',
+];
+
 ModerationOpts _opts({final String? userDid = _viewerDid}) => ModerationOpts(
   userDid: userDid,
   prefs: const ModerationPrefs(
@@ -50,6 +75,17 @@ Label _label(final String val, [final String src = _labelerDid]) =>
 
 RepoStrongRef _ref(final String repo) =>
     RepoStrongRef(uri: AtUri('at://$repo/example.content/item'), cid: _fakeCid);
+
+/// Returns a reference to a record that [authorDid] wrote in the space of
+/// [spaceDid].
+RepoStrongRef _spaceRef(final String spaceDid, final String authorDid) =>
+    RepoStrongRef(
+      uri: AtUri(
+        'at:space/$spaceDid/com.example.space/self/'
+        '$authorDid/com.example.content/item',
+      ),
+      cid: _fakeCid,
+    );
 
 typedef _Build =
     ModerationSubjectExternalView Function({
@@ -389,6 +425,107 @@ void main() {
 
       expect(res.did, '');
       expect(res.me, isFalse);
+    });
+
+    group('space backing record', () {
+      test('takes the owner from the record author, not the space', () {
+        final res = moderateViewExternal(
+          _viewExternal(
+            labels: [_label('porn', _ownerDid), _label('porn', _viewerDid)],
+            associatedRefs: [_spaceRef(_viewerDid, _ownerDid)],
+          ),
+          _opts(userDid: _viewerDid),
+        );
+
+        expect(res.did, _ownerDid);
+        expect(res.me, isFalse);
+        // Only the author's label is a self-label, not the space owner's.
+        expect(res.causes, hasLength(1));
+        final cause = _labelCause(res.causes.first);
+        expect(cause.label.src, _ownerDid);
+        expect(cause.source, isA<UModerationCauseSourceUser>());
+        expect(res.getUI(ModerationBehaviorContext.contentList).filter, isTrue);
+      });
+
+      test('recognizes when the viewer authored the record in a space', () {
+        final res = moderateViewExternal(
+          _viewExternal(associatedRefs: [_spaceRef(_ownerDid, _viewerDid)]),
+          _opts(userDid: _viewerDid),
+        );
+
+        expect(res.did, _viewerDid);
+        expect(res.me, isTrue);
+      });
+
+      test('does not take an owner from a URI of the space itself', () {
+        final res = moderateViewExternal(
+          _viewExternal(
+            associatedRefs: [
+              RepoStrongRef(
+                uri: AtUri('at:space/$_viewerDid/com.example.space/self'),
+                cid: _fakeCid,
+              ),
+            ],
+          ),
+          _opts(userDid: _viewerDid),
+        );
+
+        expect(res.did, '');
+        expect(res.me, isFalse);
+      });
+
+      test('names no owner for an invalid space URI instead of throwing', () {
+        for (final uri in _invalidSpaceUrisNamingTheViewer) {
+          final res = moderateViewExternal(
+            _viewExternal(
+              associatedRefs: [RepoStrongRef(uri: AtUri(uri), cid: _fakeCid)],
+            ),
+            _opts(userDid: _viewerDid),
+          );
+
+          expect(res.did, '', reason: uri);
+          expect(res.me, isFalse, reason: uri);
+        }
+      });
+    });
+
+    group('public backing record', () {
+      test('takes an authority that starts with did: as the owner', () {
+        // Only the `did:` prefix is checked, as before space URIs were
+        // supported, so an authority that is not a valid DID still counts.
+        for (final host in ['did:plc', 'did:PLC:abc', 'did:plc:abc:']) {
+          final res = moderateViewExternal(
+            _viewExternal(associatedRefs: [_ref(host)]),
+            _opts(userDid: host),
+          );
+
+          expect(res.did, host, reason: host);
+          expect(res.me, isTrue, reason: host);
+        }
+      });
+
+      test('names no owner for a handle authority', () {
+        // A handle that merely starts with `did` is still a handle.
+        for (final handle in ['bob.test', 'did.test', 'didx.test']) {
+          final res = moderateViewExternal(
+            _viewExternal(associatedRefs: [_ref(handle)]),
+            _opts(userDid: handle),
+          );
+
+          expect(res.did, '', reason: handle);
+          expect(res.me, isFalse, reason: handle);
+        }
+      });
+
+      test('a logged-out viewer does not own a record with no owner', () {
+        final res = moderateViewExternal(
+          _viewExternal(associatedRefs: [_ref('bob.test')]),
+          _opts(userDid: null),
+        );
+
+        expect(res.did, '');
+        expect(res.me, isFalse);
+      });
     });
   });
 

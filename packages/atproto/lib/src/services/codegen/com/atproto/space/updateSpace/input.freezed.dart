@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceUpdateSpaceInput {
 
- String get space;@USpaceUpdateSpacePolicyConverter() USpaceUpdateSpacePolicy get policy; Map<String, dynamic>? get $unknown;
+@SpaceRefConverter() SpaceRef get space;@USpaceUpdateSpacePolicyConverter() USpaceUpdateSpacePolicy get policy; Map<String, dynamic>? get $unknown;
 /// Create a copy of SpaceUpdateSpaceInput
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -54,7 +54,7 @@ abstract mixin class $SpaceUpdateSpaceInputCopyWith<$Res>  {
   factory $SpaceUpdateSpaceInputCopyWith(SpaceUpdateSpaceInput value, $Res Function(SpaceUpdateSpaceInput) _then) = _$SpaceUpdateSpaceInputCopyWithImpl;
 @useResult
 $Res call({
- String space,@USpaceUpdateSpacePolicyConverter() USpaceUpdateSpacePolicy policy, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space,@USpaceUpdateSpacePolicyConverter() USpaceUpdateSpacePolicy policy, Map<String, dynamic>? $unknown
 });
 
 
@@ -74,7 +74,7 @@ class _$SpaceUpdateSpaceInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? policy = null,Object? $unknown = freezed,}) {
   return _then(SpaceUpdateSpaceInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,policy: null == policy ? _self.policy : policy // ignore: cast_nullable_to_non_nullable
+as SpaceRef,policy: null == policy ? _self.policy : policy // ignore: cast_nullable_to_non_nullable
 as USpaceUpdateSpacePolicy,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
@@ -170,7 +170,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space, @USpaceUpdateSpacePolicyConverter()  USpaceUpdateSpacePolicy policy,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space, @USpaceUpdateSpacePolicyConverter()  USpaceUpdateSpacePolicy policy,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceUpdateSpaceInput() when $default != null:
 return $default(_that.space,_that.policy,_that.$unknown);case _:
@@ -191,7 +191,7 @@ return $default(_that.space,_that.policy,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space, @USpaceUpdateSpacePolicyConverter()  USpaceUpdateSpacePolicy policy,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space, @USpaceUpdateSpacePolicyConverter()  USpaceUpdateSpacePolicy policy,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceUpdateSpaceInput():
 return $default(_that.space,_that.policy,_that.$unknown);case _:
@@ -211,7 +211,7 @@ return $default(_that.space,_that.policy,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space, @USpaceUpdateSpacePolicyConverter()  USpaceUpdateSpacePolicy policy,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space, @USpaceUpdateSpacePolicyConverter()  USpaceUpdateSpacePolicy policy,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceUpdateSpaceInput() when $default != null:
 return $default(_that.space,_that.policy,_that.$unknown);case _:
@@ -226,10 +226,10 @@ return $default(_that.space,_that.policy,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceUpdateSpaceInput implements SpaceUpdateSpaceInput {
-  const _SpaceUpdateSpaceInput({required this.space, @USpaceUpdateSpacePolicyConverter() required this.policy,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SpaceUpdateSpaceInput({@SpaceRefConverter() required this.space, @USpaceUpdateSpacePolicyConverter() required this.policy,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SpaceUpdateSpaceInput.fromJson(Map<String, dynamic> json) => _$SpaceUpdateSpaceInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 @override@USpaceUpdateSpacePolicyConverter() final  USpaceUpdateSpacePolicy policy;
  final  Map<String, dynamic>? _$unknown;
 @override Map<String, dynamic>? get $unknown {
@@ -276,7 +276,7 @@ abstract mixin class _$SpaceUpdateSpaceInputCopyWith<$Res> implements $SpaceUpda
   factory _$SpaceUpdateSpaceInputCopyWith(_SpaceUpdateSpaceInput value, $Res Function(_SpaceUpdateSpaceInput) _then) = __$SpaceUpdateSpaceInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space,@USpaceUpdateSpacePolicyConverter() USpaceUpdateSpacePolicy policy, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space,@USpaceUpdateSpacePolicyConverter() USpaceUpdateSpacePolicy policy, Map<String, dynamic>? $unknown
 });
 
 
@@ -296,7 +296,7 @@ class __$SpaceUpdateSpaceInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? policy = null,Object? $unknown = freezed,}) {
   return _then(_SpaceUpdateSpaceInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,policy: null == policy ? _self.policy : policy // ignore: cast_nullable_to_non_nullable
+as SpaceRef,policy: null == policy ? _self.policy : policy // ignore: cast_nullable_to_non_nullable
 as USpaceUpdateSpacePolicy,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));

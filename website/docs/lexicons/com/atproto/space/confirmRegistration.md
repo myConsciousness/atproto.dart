@@ -15,7 +15,7 @@ Confirm a new notification registration. Called by the space host on an endpoint
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **token** | string | - | ✅ | - |
 | **challenge** | string | - | ✅ | - |
 

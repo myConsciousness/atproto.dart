@@ -1,7 +1,7 @@
 name: bluesky
 resolution: workspace
 description: The most famous and powerful Dart/Flutter library for Bluesky Social.
-version: 2.20.3
+version: 2.21.0
 homepage: https://atprotodart.com
 documentation: https://atprotodart.com/docs/packages/bluesky
 repository: https://github.com/myConsciousness/atproto.dart/tree/main/packages/bluesky
@@ -18,8 +18,8 @@ topics:
   - api
 
 dependencies:
-  atproto_core: ^2.4.1
-  atproto: ^2.5.2
+  atproto_core: ^2.5.0
+  atproto: ^2.6.0
   bluesky_text: ^1.8.0
   freezed_annotation: ^3.1.0
   json_annotation: ^4.9.0

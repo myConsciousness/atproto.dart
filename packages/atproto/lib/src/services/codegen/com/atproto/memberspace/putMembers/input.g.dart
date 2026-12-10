@@ -11,7 +11,10 @@ part of 'input.dart';
 _MemberspacePutMembersInput _$MemberspacePutMembersInputFromJson(Map json) =>
     $checkedCreate('_MemberspacePutMembersInput', json, ($checkedConvert) {
       final val = _MemberspacePutMembersInput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         members: $checkedConvert(
           'members',
           (v) => (v as List<dynamic>)
@@ -32,7 +35,7 @@ _MemberspacePutMembersInput _$MemberspacePutMembersInputFromJson(Map json) =>
 Map<String, dynamic> _$MemberspacePutMembersInputToJson(
   _MemberspacePutMembersInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'members': instance.members.map(const MemberConverter().toJson).toList(),
   r'$unknown': ?instance.$unknown,
 };

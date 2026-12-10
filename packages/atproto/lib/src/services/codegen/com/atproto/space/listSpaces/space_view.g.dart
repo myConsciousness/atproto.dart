@@ -15,7 +15,10 @@ _SpaceView _$SpaceViewFromJson(Map json) =>
           r'$type',
           (v) => v as String? ?? 'com.atproto.space.listSpaces#spaceView',
         ),
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         repoRev: $checkedConvert('repoRev', (v) => v as String?),
         data: $checkedConvert(
           'data',
@@ -33,7 +36,7 @@ _SpaceView _$SpaceViewFromJson(Map json) =>
 Map<String, dynamic> _$SpaceViewToJson(_SpaceView instance) =>
     <String, dynamic>{
       r'$type': instance.$type,
-      'space': instance.space,
+      'space': const SpaceRefConverter().toJson(instance.space),
       'repoRev': ?instance.repoRev,
       'data': ?instance.data,
       'spaceRev': ?instance.spaceRev,

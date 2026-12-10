@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceView {
 
- String get $type; String get space;/// The current revision of the account's repo in the space, if it has one.
+ String get $type;@SpaceRefConverter() SpaceRef get space;/// The current revision of the account's repo in the space, if it has one.
  String? get repoRev;/// The current commit data of the account's repo in the space, if it has one.
  Map<String, dynamic>? get data;/// The current revision of the space. Only included if the account is the space's authority.
  String? get spaceRev; Map<String, dynamic>? get $unknown;
@@ -57,7 +57,7 @@ abstract mixin class $SpaceViewCopyWith<$Res>  {
   factory $SpaceViewCopyWith(SpaceView value, $Res Function(SpaceView) _then) = _$SpaceViewCopyWithImpl;
 @useResult
 $Res call({
- String $type, String space, String? repoRev, Map<String, dynamic>? data, String? spaceRev, Map<String, dynamic>? $unknown
+ String $type,@SpaceRefConverter() SpaceRef space, String? repoRev, Map<String, dynamic>? data, String? spaceRev, Map<String, dynamic>? $unknown
 });
 
 
@@ -78,7 +78,7 @@ class _$SpaceViewCopyWithImpl<$Res>
   return _then(SpaceView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repoRev: freezed == repoRev ? _self.repoRev : repoRev // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repoRev: freezed == repoRev ? _self.repoRev : repoRev // ignore: cast_nullable_to_non_nullable
 as String?,data: freezed == data ? _self.data : data // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,spaceRev: freezed == spaceRev ? _self.spaceRev : spaceRev // ignore: cast_nullable_to_non_nullable
 as String?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -167,7 +167,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String $type,  String space,  String? repoRev,  Map<String, dynamic>? data,  String? spaceRev,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String $type, @SpaceRefConverter()  SpaceRef space,  String? repoRev,  Map<String, dynamic>? data,  String? spaceRev,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceView() when $default != null:
 return $default(_that.$type,_that.space,_that.repoRev,_that.data,_that.spaceRev,_that.$unknown);case _:
@@ -188,7 +188,7 @@ return $default(_that.$type,_that.space,_that.repoRev,_that.data,_that.spaceRev,
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String $type,  String space,  String? repoRev,  Map<String, dynamic>? data,  String? spaceRev,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String $type, @SpaceRefConverter()  SpaceRef space,  String? repoRev,  Map<String, dynamic>? data,  String? spaceRev,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceView():
 return $default(_that.$type,_that.space,_that.repoRev,_that.data,_that.spaceRev,_that.$unknown);case _:
@@ -208,7 +208,7 @@ return $default(_that.$type,_that.space,_that.repoRev,_that.data,_that.spaceRev,
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String $type,  String space,  String? repoRev,  Map<String, dynamic>? data,  String? spaceRev,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String $type, @SpaceRefConverter()  SpaceRef space,  String? repoRev,  Map<String, dynamic>? data,  String? spaceRev,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceView() when $default != null:
 return $default(_that.$type,_that.space,_that.repoRev,_that.data,_that.spaceRev,_that.$unknown);case _:
@@ -223,11 +223,11 @@ return $default(_that.$type,_that.space,_that.repoRev,_that.data,_that.spaceRev,
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceView implements SpaceView {
-  const _SpaceView({this.$type = 'com.atproto.space.listSpaces#spaceView', required this.space, this.repoRev,  Map<String, dynamic>? data, this.spaceRev,  Map<String, dynamic>? $unknown}): _data = data,_$unknown = $unknown;
+  const _SpaceView({this.$type = 'com.atproto.space.listSpaces#spaceView', @SpaceRefConverter() required this.space, this.repoRev,  Map<String, dynamic>? data, this.spaceRev,  Map<String, dynamic>? $unknown}): _data = data,_$unknown = $unknown;
   factory _SpaceView.fromJson(Map<String, dynamic> json) => _$SpaceViewFromJson(json);
 
 @override@JsonKey() final  String $type;
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 /// The current revision of the account's repo in the space, if it has one.
 @override final  String? repoRev;
 /// The current commit data of the account's repo in the space, if it has one.
@@ -288,7 +288,7 @@ abstract mixin class _$SpaceViewCopyWith<$Res> implements $SpaceViewCopyWith<$Re
   factory _$SpaceViewCopyWith(_SpaceView value, $Res Function(_SpaceView) _then) = __$SpaceViewCopyWithImpl;
 @override @useResult
 $Res call({
- String $type, String space, String? repoRev, Map<String, dynamic>? data, String? spaceRev, Map<String, dynamic>? $unknown
+ String $type,@SpaceRefConverter() SpaceRef space, String? repoRev, Map<String, dynamic>? data, String? spaceRev, Map<String, dynamic>? $unknown
 });
 
 
@@ -309,7 +309,7 @@ class __$SpaceViewCopyWithImpl<$Res>
   return _then(_SpaceView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repoRev: freezed == repoRev ? _self.repoRev : repoRev // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repoRev: freezed == repoRev ? _self.repoRev : repoRev // ignore: cast_nullable_to_non_nullable
 as String?,data: freezed == data ? _self._data : data // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,spaceRev: freezed == spaceRev ? _self.spaceRev : spaceRev // ignore: cast_nullable_to_non_nullable
 as String?,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable

@@ -15,5 +15,5 @@ Remove an account from a space's writer set, as returned by listWriters. The rem
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **repo** | string ([did](https://atproto.com/specs/did)) | - | ✅ | - |

@@ -14,6 +14,7 @@ export 'package:lexicon/src/types/complex/lex_token.dart';
 export 'package:lexicon/src/types/core/lex_user_type.dart';
 export 'package:lexicon/src/types/core/lexicon_doc.dart';
 export 'package:lexicon/src/types/database/lex_record.dart';
+export 'package:lexicon/src/types/database/lex_space.dart';
 export 'package:lexicon/src/types/ipld/lex_bytes.dart';
 export 'package:lexicon/src/types/ipld/lex_cid_link.dart';
 export 'package:lexicon/src/types/ipld/lex_ipld.dart';

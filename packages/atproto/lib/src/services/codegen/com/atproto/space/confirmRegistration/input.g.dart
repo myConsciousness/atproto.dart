@@ -12,7 +12,10 @@ _SpaceConfirmRegistrationInput _$SpaceConfirmRegistrationInputFromJson(
   Map json,
 ) => $checkedCreate('_SpaceConfirmRegistrationInput', json, ($checkedConvert) {
   final val = _SpaceConfirmRegistrationInput(
-    space: $checkedConvert('space', (v) => v as String),
+    space: $checkedConvert(
+      'space',
+      (v) => const SpaceRefConverter().fromJson(v as String),
+    ),
     token: $checkedConvert('token', (v) => v as String),
     challenge: $checkedConvert('challenge', (v) => v as String),
     $unknown: $checkedConvert(
@@ -26,7 +29,7 @@ _SpaceConfirmRegistrationInput _$SpaceConfirmRegistrationInputFromJson(
 Map<String, dynamic> _$SpaceConfirmRegistrationInputToJson(
   _SpaceConfirmRegistrationInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'token': instance.token,
   'challenge': instance.challenge,
   r'$unknown': ?instance.$unknown,

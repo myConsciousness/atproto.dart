@@ -24,7 +24,7 @@ Or add it under `dev_dependencies` in `pubspec.yaml`:
 
 ```yaml
 dev_dependencies:
-  lex_gen: ^0.4.2
+  lex_gen: ^0.5.0
 ```
 
 ## Import

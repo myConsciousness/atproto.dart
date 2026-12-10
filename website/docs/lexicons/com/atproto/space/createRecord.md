@@ -15,7 +15,7 @@ Create a single new record in a space repo. Requires auth, implemented by PDS.
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **repo** | string ([did](https://atproto.com/specs/did)) | - | ✅ | - |
 | **collection** | string ([nsid](https://atproto.com/specs/nsid)) | - | ✅ | - |
 | **rkey** | string (record-key) | - | ❌ | - |

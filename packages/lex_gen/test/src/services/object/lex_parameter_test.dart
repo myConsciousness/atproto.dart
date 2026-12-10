@@ -100,6 +100,43 @@ void main() {
       );
     });
 
+    test('a required space-ref is stringified', () {
+      // Procedure bodies and record maps are JSON-encoded, which cannot
+      // serialize a raw `SpaceRef`.
+      final param = LexParameter(
+        name: 'space',
+        isRequired: true,
+        type: DartType.spaceRef(),
+      );
+
+      expect(param.getParamsRecord(), "'space': space.toString(),");
+    });
+
+    test('an optional space-ref is stringified when present', () {
+      final param = LexParameter(name: 'space', type: DartType.spaceRef());
+
+      expect(
+        param.getParamsRecord(),
+        "if (space != null) 'space': space.toString(),",
+      );
+    });
+
+    test('a space-ref list is stringified element-wise', () {
+      final param = LexParameter(
+        name: 'spaces',
+        type: DartType.array(
+          type: 'SpaceRef',
+          annotation: '@SpaceRefConverter()',
+        ),
+      );
+
+      expect(
+        param.getParamsRecord(),
+        "if (spaces != null) 'spaces': "
+        'spaces.map((e) => e.toString()).toList(),',
+      );
+    });
+
     test('a required primitive is emitted unconditionally', () {
       final param = LexParameter(
         name: 'text',

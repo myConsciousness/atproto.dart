@@ -22,7 +22,7 @@ import 'managedspace/checkAccess/output.dart';
 /// Check an account's read and write access to a managed space. Called by the space host, implemented by the space's managing app. Requires service auth.
 Future<XRPCResponse<ManagedspaceCheckAccessOutput>>
 comAtprotoManagedspaceCheckAccess({
-  required String space,
+  required SpaceRef space,
   String? repo,
   String? clientId,
   required ServiceContext $ctx,
@@ -35,7 +35,7 @@ comAtprotoManagedspaceCheckAccess({
   headers: $headers,
   parameters: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     if (repo != null) 'repo': repo,
     if (clientId != null) 'clientId': clientId,
   },
@@ -51,7 +51,7 @@ base class ManagedspaceService {
 
   /// Check an account's read and write access to a managed space. Called by the space host, implemented by the space's managing app. Requires service auth.
   Future<XRPCResponse<ManagedspaceCheckAccessOutput>> checkAccess({
-    required String space,
+    required SpaceRef space,
     String? repo,
     String? clientId,
     String? $service,

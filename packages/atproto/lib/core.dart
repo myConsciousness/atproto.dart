@@ -21,6 +21,7 @@ export 'package:atproto_core/atproto_core.dart'
         ResponseDataAdaptor,
         NSID,
         AtUri,
+        SpaceRef,
         CID,
         Blob,
         $BlobCopyWith,

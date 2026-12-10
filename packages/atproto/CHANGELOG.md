@@ -1,5 +1,11 @@
 # Release Note
 
+## v2.6.0
+
+- feat!: the `space` fields and parameters of `com.atproto.space`, `com.atproto.memberspace` and `com.atproto.managedspace` (`space-ref` in the lexicons) are typed `SpaceRef` instead of `String` (BREAKING). Build one with `SpaceRef.parse('at:space/...')` or `SpaceRef(spaceDid, spaceType, skey)`. A `space-ref` in a response is validated strictly: anything but a space reference in canonical form fails decoding with a `CheckedFromJsonException` wrapping an `InvalidAtUriError`, as with any other converter.
+- feat: `SpaceRef` is exported from `package:atproto/core.dart`.
+- chore: bump `atproto_core` to `^2.5.0`.
+
 ## v2.5.2
 
 - feat: added `com.atproto.managedspace.checkAccess`

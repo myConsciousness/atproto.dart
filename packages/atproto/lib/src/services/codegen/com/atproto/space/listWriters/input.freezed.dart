@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceListWritersInput {
 
- String get space; int get limit;/// Return repos updated after this space revision. Removed repos may be garbage collected after 72 hrs, so a syncer whose last seen space revision is older should list the whole writer set instead.
+@SpaceRefConverter() SpaceRef get space; int get limit;/// Return repos updated after this space revision. Removed repos may be garbage collected after 72 hrs, so a syncer whose last seen space revision is older should list the whole writer set instead.
  String? get cursor; Map<String, dynamic>? get $unknown;
 /// Create a copy of SpaceListWritersInput
 /// with the given fields replaced by the non-null parameter values.
@@ -55,7 +55,7 @@ abstract mixin class $SpaceListWritersInputCopyWith<$Res>  {
   factory $SpaceListWritersInputCopyWith(SpaceListWritersInput value, $Res Function(SpaceListWritersInput) _then) = _$SpaceListWritersInputCopyWithImpl;
 @useResult
 $Res call({
- String space, int limit, String? cursor, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, int limit, String? cursor, Map<String, dynamic>? $unknown
 });
 
 
@@ -75,7 +75,7 @@ class _$SpaceListWritersInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? limit = null,Object? cursor = freezed,Object? $unknown = freezed,}) {
   return _then(SpaceListWritersInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
+as SpaceRef,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
 as int,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -163,7 +163,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  int limit,  String? cursor,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  int limit,  String? cursor,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceListWritersInput() when $default != null:
 return $default(_that.space,_that.limit,_that.cursor,_that.$unknown);case _:
@@ -184,7 +184,7 @@ return $default(_that.space,_that.limit,_that.cursor,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  int limit,  String? cursor,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  int limit,  String? cursor,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceListWritersInput():
 return $default(_that.space,_that.limit,_that.cursor,_that.$unknown);case _:
@@ -204,7 +204,7 @@ return $default(_that.space,_that.limit,_that.cursor,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  int limit,  String? cursor,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  int limit,  String? cursor,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceListWritersInput() when $default != null:
 return $default(_that.space,_that.limit,_that.cursor,_that.$unknown);case _:
@@ -219,10 +219,10 @@ return $default(_that.space,_that.limit,_that.cursor,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceListWritersInput implements SpaceListWritersInput {
-  const _SpaceListWritersInput({required this.space, this.limit = 100, this.cursor,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SpaceListWritersInput({@SpaceRefConverter() required this.space, this.limit = 100, this.cursor,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SpaceListWritersInput.fromJson(Map<String, dynamic> json) => _$SpaceListWritersInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 @override@JsonKey() final  int limit;
 /// Return repos updated after this space revision. Removed repos may be garbage collected after 72 hrs, so a syncer whose last seen space revision is older should list the whole writer set instead.
 @override final  String? cursor;
@@ -271,7 +271,7 @@ abstract mixin class _$SpaceListWritersInputCopyWith<$Res> implements $SpaceList
   factory _$SpaceListWritersInputCopyWith(_SpaceListWritersInput value, $Res Function(_SpaceListWritersInput) _then) = __$SpaceListWritersInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, int limit, String? cursor, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, int limit, String? cursor, Map<String, dynamic>? $unknown
 });
 
 
@@ -291,7 +291,7 @@ class __$SpaceListWritersInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? limit = null,Object? cursor = freezed,Object? $unknown = freezed,}) {
   return _then(_SpaceListWritersInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
+as SpaceRef,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
 as int,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,

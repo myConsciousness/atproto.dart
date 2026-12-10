@@ -20,6 +20,8 @@ enum LexStringFormat {
   tid('tid'),
   @JsonValue('record-key')
   recordKey('record-key'),
+  @JsonValue('space-ref')
+  spaceRef('space-ref'),
 
   /// Fallback for `format` values not known to this version of the parser.
   ///

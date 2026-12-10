@@ -15,5 +15,5 @@ Notify a repo host that space credentials have been revoked. Sent by the space h
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **credentials** | array of string | - | ✅ | The IDs (jti) of the revoked credentials. |

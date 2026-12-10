@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceNotifySpaceUpdateInput {
 
- String get space;/// The token the endpoint was registered with.
+@SpaceRefConverter() SpaceRef get space;/// The token the endpoint was registered with.
  String get token;@USpaceNotifySpaceUpdateUpdateConverter() USpaceNotifySpaceUpdateUpdate get update; Map<String, dynamic>? get $unknown;
 /// Create a copy of SpaceNotifySpaceUpdateInput
 /// with the given fields replaced by the non-null parameter values.
@@ -55,7 +55,7 @@ abstract mixin class $SpaceNotifySpaceUpdateInputCopyWith<$Res>  {
   factory $SpaceNotifySpaceUpdateInputCopyWith(SpaceNotifySpaceUpdateInput value, $Res Function(SpaceNotifySpaceUpdateInput) _then) = _$SpaceNotifySpaceUpdateInputCopyWithImpl;
 @useResult
 $Res call({
- String space, String token,@USpaceNotifySpaceUpdateUpdateConverter() USpaceNotifySpaceUpdateUpdate update, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String token,@USpaceNotifySpaceUpdateUpdateConverter() USpaceNotifySpaceUpdateUpdate update, Map<String, dynamic>? $unknown
 });
 
 
@@ -75,7 +75,7 @@ class _$SpaceNotifySpaceUpdateInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? token = null,Object? update = null,Object? $unknown = freezed,}) {
   return _then(SpaceNotifySpaceUpdateInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,token: null == token ? _self.token : token // ignore: cast_nullable_to_non_nullable
+as SpaceRef,token: null == token ? _self.token : token // ignore: cast_nullable_to_non_nullable
 as String,update: null == update ? _self.update : update // ignore: cast_nullable_to_non_nullable
 as USpaceNotifySpaceUpdateUpdate,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
@@ -172,7 +172,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  String token, @USpaceNotifySpaceUpdateUpdateConverter()  USpaceNotifySpaceUpdateUpdate update,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String token, @USpaceNotifySpaceUpdateUpdateConverter()  USpaceNotifySpaceUpdateUpdate update,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceNotifySpaceUpdateInput() when $default != null:
 return $default(_that.space,_that.token,_that.update,_that.$unknown);case _:
@@ -193,7 +193,7 @@ return $default(_that.space,_that.token,_that.update,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  String token, @USpaceNotifySpaceUpdateUpdateConverter()  USpaceNotifySpaceUpdateUpdate update,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String token, @USpaceNotifySpaceUpdateUpdateConverter()  USpaceNotifySpaceUpdateUpdate update,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceNotifySpaceUpdateInput():
 return $default(_that.space,_that.token,_that.update,_that.$unknown);case _:
@@ -213,7 +213,7 @@ return $default(_that.space,_that.token,_that.update,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  String token, @USpaceNotifySpaceUpdateUpdateConverter()  USpaceNotifySpaceUpdateUpdate update,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  String token, @USpaceNotifySpaceUpdateUpdateConverter()  USpaceNotifySpaceUpdateUpdate update,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceNotifySpaceUpdateInput() when $default != null:
 return $default(_that.space,_that.token,_that.update,_that.$unknown);case _:
@@ -228,10 +228,10 @@ return $default(_that.space,_that.token,_that.update,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceNotifySpaceUpdateInput implements SpaceNotifySpaceUpdateInput {
-  const _SpaceNotifySpaceUpdateInput({required this.space, required this.token, @USpaceNotifySpaceUpdateUpdateConverter() required this.update,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SpaceNotifySpaceUpdateInput({@SpaceRefConverter() required this.space, required this.token, @USpaceNotifySpaceUpdateUpdateConverter() required this.update,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SpaceNotifySpaceUpdateInput.fromJson(Map<String, dynamic> json) => _$SpaceNotifySpaceUpdateInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 /// The token the endpoint was registered with.
 @override final  String token;
 @override@USpaceNotifySpaceUpdateUpdateConverter() final  USpaceNotifySpaceUpdateUpdate update;
@@ -280,7 +280,7 @@ abstract mixin class _$SpaceNotifySpaceUpdateInputCopyWith<$Res> implements $Spa
   factory _$SpaceNotifySpaceUpdateInputCopyWith(_SpaceNotifySpaceUpdateInput value, $Res Function(_SpaceNotifySpaceUpdateInput) _then) = __$SpaceNotifySpaceUpdateInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, String token,@USpaceNotifySpaceUpdateUpdateConverter() USpaceNotifySpaceUpdateUpdate update, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String token,@USpaceNotifySpaceUpdateUpdateConverter() USpaceNotifySpaceUpdateUpdate update, Map<String, dynamic>? $unknown
 });
 
 
@@ -300,7 +300,7 @@ class __$SpaceNotifySpaceUpdateInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? token = null,Object? update = null,Object? $unknown = freezed,}) {
   return _then(_SpaceNotifySpaceUpdateInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,token: null == token ? _self.token : token // ignore: cast_nullable_to_non_nullable
+as SpaceRef,token: null == token ? _self.token : token // ignore: cast_nullable_to_non_nullable
 as String,update: null == update ? _self.update : update // ignore: cast_nullable_to_non_nullable
 as USpaceNotifySpaceUpdateUpdate,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,

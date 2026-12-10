@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceListBlobsInput {
 
- String get space; String get repo; int get limit; String? get cursor; Map<String, dynamic>? get $unknown;
+@SpaceRefConverter() SpaceRef get space; String get repo; int get limit; String? get cursor; Map<String, dynamic>? get $unknown;
 /// Create a copy of SpaceListBlobsInput
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -54,7 +54,7 @@ abstract mixin class $SpaceListBlobsInputCopyWith<$Res>  {
   factory $SpaceListBlobsInputCopyWith(SpaceListBlobsInput value, $Res Function(SpaceListBlobsInput) _then) = _$SpaceListBlobsInputCopyWithImpl;
 @useResult
 $Res call({
- String space, String repo, int limit, String? cursor, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String repo, int limit, String? cursor, Map<String, dynamic>? $unknown
 });
 
 
@@ -74,7 +74,7 @@ class _$SpaceListBlobsInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? repo = null,Object? limit = null,Object? cursor = freezed,Object? $unknown = freezed,}) {
   return _then(SpaceListBlobsInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
 as int,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
@@ -163,7 +163,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  String repo,  int limit,  String? cursor,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String repo,  int limit,  String? cursor,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceListBlobsInput() when $default != null:
 return $default(_that.space,_that.repo,_that.limit,_that.cursor,_that.$unknown);case _:
@@ -184,7 +184,7 @@ return $default(_that.space,_that.repo,_that.limit,_that.cursor,_that.$unknown);
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  String repo,  int limit,  String? cursor,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  String repo,  int limit,  String? cursor,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceListBlobsInput():
 return $default(_that.space,_that.repo,_that.limit,_that.cursor,_that.$unknown);case _:
@@ -204,7 +204,7 @@ return $default(_that.space,_that.repo,_that.limit,_that.cursor,_that.$unknown);
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  String repo,  int limit,  String? cursor,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  String repo,  int limit,  String? cursor,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceListBlobsInput() when $default != null:
 return $default(_that.space,_that.repo,_that.limit,_that.cursor,_that.$unknown);case _:
@@ -219,10 +219,10 @@ return $default(_that.space,_that.repo,_that.limit,_that.cursor,_that.$unknown);
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceListBlobsInput implements SpaceListBlobsInput {
-  const _SpaceListBlobsInput({required this.space, required this.repo, this.limit = 500, this.cursor,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SpaceListBlobsInput({@SpaceRefConverter() required this.space, required this.repo, this.limit = 500, this.cursor,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SpaceListBlobsInput.fromJson(Map<String, dynamic> json) => _$SpaceListBlobsInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
 @override final  String repo;
 @override@JsonKey() final  int limit;
 @override final  String? cursor;
@@ -271,7 +271,7 @@ abstract mixin class _$SpaceListBlobsInputCopyWith<$Res> implements $SpaceListBl
   factory _$SpaceListBlobsInputCopyWith(_SpaceListBlobsInput value, $Res Function(_SpaceListBlobsInput) _then) = __$SpaceListBlobsInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, String repo, int limit, String? cursor, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, String repo, int limit, String? cursor, Map<String, dynamic>? $unknown
 });
 
 
@@ -291,7 +291,7 @@ class __$SpaceListBlobsInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? repo = null,Object? limit = null,Object? cursor = freezed,Object? $unknown = freezed,}) {
   return _then(_SpaceListBlobsInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
+as SpaceRef,repo: null == repo ? _self.repo : repo // ignore: cast_nullable_to_non_nullable
 as String,limit: null == limit ? _self.limit : limit // ignore: cast_nullable_to_non_nullable
 as int,cursor: freezed == cursor ? _self.cursor : cursor // ignore: cast_nullable_to_non_nullable
 as String?,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable

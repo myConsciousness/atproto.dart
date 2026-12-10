@@ -1,5 +1,11 @@
 # Release Note
 
+## v0.5.0
+
+- feat!: a `space-ref` string is generated as `SpaceRef` with `@SpaceRefConverter()` instead of `String` (BREAKING), and is stringified like `AtUri` in query parameters, request bodies and record maps. Generated packages need `atproto_core` `^2.5.0`.
+- feat: `space` defs generate nothing: they declare a kind of space, and its records are generated from their own record defs.
+- chore: bump `lexicon` to `^1.3.0`. `lex_gen` 0.4.2 and later 0.4.x releases do not compile against `lexicon` 1.3.0, which their `^1.2.x` constraint accepts, so upgrade to `^0.5.0`.
+
 ## v0.4.54
 
 - chore: bump `lexicon` to `^1.2.50`

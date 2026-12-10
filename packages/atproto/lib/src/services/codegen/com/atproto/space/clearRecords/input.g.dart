@@ -11,7 +11,10 @@ part of 'input.dart';
 _SpaceClearRecordsInput _$SpaceClearRecordsInputFromJson(Map json) =>
     $checkedCreate('_SpaceClearRecordsInput', json, ($checkedConvert) {
       final val = _SpaceClearRecordsInput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         repo: $checkedConvert('repo', (v) => v as String),
         $unknown: $checkedConvert(
           r'$unknown',
@@ -24,7 +27,7 @@ _SpaceClearRecordsInput _$SpaceClearRecordsInputFromJson(Map json) =>
 Map<String, dynamic> _$SpaceClearRecordsInputToJson(
   _SpaceClearRecordsInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'repo': instance.repo,
   r'$unknown': ?instance.$unknown,
 };

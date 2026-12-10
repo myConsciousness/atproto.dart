@@ -11,7 +11,10 @@ part of 'output.dart';
 _SpaceGetSpaceOutput _$SpaceGetSpaceOutputFromJson(Map json) =>
     $checkedCreate('_SpaceGetSpaceOutput', json, ($checkedConvert) {
       final val = _SpaceGetSpaceOutput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         policy: $checkedConvert(
           'policy',
           (v) => const USpaceGetSpacePolicyConverter().fromJson(
@@ -29,7 +32,7 @@ _SpaceGetSpaceOutput _$SpaceGetSpaceOutputFromJson(Map json) =>
 Map<String, dynamic> _$SpaceGetSpaceOutputToJson(
   _SpaceGetSpaceOutput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'policy': const USpaceGetSpacePolicyConverter().toJson(instance.policy),
   r'$unknown': ?instance.$unknown,
 };

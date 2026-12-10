@@ -80,5 +80,6 @@ const _$LexStringFormatEnumMap = {
   LexStringFormat.language: 'language',
   LexStringFormat.tid: 'tid',
   LexStringFormat.recordKey: 'record-key',
+  LexStringFormat.spaceRef: 'space-ref',
   LexStringFormat.unknown: 'unknown',
 };

@@ -15,7 +15,7 @@ Notify the space host that a space repo has been updated. Sent by repo hosts, wi
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **repo** | string ([did](https://atproto.com/specs/did)) | - | ✅ | - |
 | **repoRev** | string (tid) | - | ✅ | - |
 | **data** | bytes | - | ✅ | SHA-256 digest of the repo's LtHash state. |

@@ -12,7 +12,10 @@ _MemberspaceRemoveMembersInput _$MemberspaceRemoveMembersInputFromJson(
   Map json,
 ) => $checkedCreate('_MemberspaceRemoveMembersInput', json, ($checkedConvert) {
   final val = _MemberspaceRemoveMembersInput(
-    space: $checkedConvert('space', (v) => v as String),
+    space: $checkedConvert(
+      'space',
+      (v) => const SpaceRefConverter().fromJson(v as String),
+    ),
     dids: $checkedConvert(
       'dids',
       (v) => (v as List<dynamic>).map((e) => e as String).toList(),
@@ -28,7 +31,7 @@ _MemberspaceRemoveMembersInput _$MemberspaceRemoveMembersInputFromJson(
 Map<String, dynamic> _$MemberspaceRemoveMembersInputToJson(
   _MemberspaceRemoveMembersInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'dids': instance.dids,
   r'$unknown': ?instance.$unknown,
 };

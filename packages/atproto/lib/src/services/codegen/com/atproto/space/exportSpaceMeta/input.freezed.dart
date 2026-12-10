@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SpaceExportSpaceMetaInput {
 
- String get space; Map<String, dynamic>? get $unknown;
+@SpaceRefConverter() SpaceRef get space; Map<String, dynamic>? get $unknown;
 /// Create a copy of SpaceExportSpaceMetaInput
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -54,7 +54,7 @@ abstract mixin class $SpaceExportSpaceMetaInputCopyWith<$Res>  {
   factory $SpaceExportSpaceMetaInputCopyWith(SpaceExportSpaceMetaInput value, $Res Function(SpaceExportSpaceMetaInput) _then) = _$SpaceExportSpaceMetaInputCopyWithImpl;
 @useResult
 $Res call({
- String space, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, Map<String, dynamic>? $unknown
 });
 
 
@@ -74,7 +74,7 @@ class _$SpaceExportSpaceMetaInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? space = null,Object? $unknown = freezed,}) {
   return _then(SpaceExportSpaceMetaInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
+as SpaceRef,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
 }
@@ -160,7 +160,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String space,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SpaceExportSpaceMetaInput() when $default != null:
 return $default(_that.space,_that.$unknown);case _:
@@ -181,7 +181,7 @@ return $default(_that.space,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String space,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@SpaceRefConverter()  SpaceRef space,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _SpaceExportSpaceMetaInput():
 return $default(_that.space,_that.$unknown);case _:
@@ -201,7 +201,7 @@ return $default(_that.space,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String space,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@SpaceRefConverter()  SpaceRef space,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _SpaceExportSpaceMetaInput() when $default != null:
 return $default(_that.space,_that.$unknown);case _:
@@ -216,10 +216,10 @@ return $default(_that.space,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _SpaceExportSpaceMetaInput implements SpaceExportSpaceMetaInput {
-  const _SpaceExportSpaceMetaInput({required this.space,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _SpaceExportSpaceMetaInput({@SpaceRefConverter() required this.space,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _SpaceExportSpaceMetaInput.fromJson(Map<String, dynamic> json) => _$SpaceExportSpaceMetaInputFromJson(json);
 
-@override final  String space;
+@override@SpaceRefConverter() final  SpaceRef space;
  final  Map<String, dynamic>? _$unknown;
 @override Map<String, dynamic>? get $unknown {
   final value = _$unknown;
@@ -265,7 +265,7 @@ abstract mixin class _$SpaceExportSpaceMetaInputCopyWith<$Res> implements $Space
   factory _$SpaceExportSpaceMetaInputCopyWith(_SpaceExportSpaceMetaInput value, $Res Function(_SpaceExportSpaceMetaInput) _then) = __$SpaceExportSpaceMetaInputCopyWithImpl;
 @override @useResult
 $Res call({
- String space, Map<String, dynamic>? $unknown
+@SpaceRefConverter() SpaceRef space, Map<String, dynamic>? $unknown
 });
 
 
@@ -285,7 +285,7 @@ class __$SpaceExportSpaceMetaInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? space = null,Object? $unknown = freezed,}) {
   return _then(_SpaceExportSpaceMetaInput(
 space: null == space ? _self.space : space // ignore: cast_nullable_to_non_nullable
-as String,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
+as SpaceRef,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
 }

@@ -66,6 +66,25 @@ void main() {
       );
     });
 
+    test('a space-ref field carries the SpaceRef converter', () {
+      final property = LexProperty(
+        name: 'space',
+        isRequired: true,
+        type: DartType.spaceRef(),
+      );
+
+      expect(
+        property.format().trim(),
+        '@SpaceRefConverter() required SpaceRef space,',
+      );
+    });
+
+    test('an optional space-ref field is nullable', () {
+      final property = LexProperty(name: 'space', type: DartType.spaceRef());
+
+      expect(property.format().trim(), '@SpaceRefConverter() SpaceRef? space,');
+    });
+
     test('an optional field with a default is non-nullable', () {
       final property = LexProperty(
         name: 'foo',

@@ -11,7 +11,10 @@ part of 'output.dart';
 _SpaceCreateSpaceOutput _$SpaceCreateSpaceOutputFromJson(Map json) =>
     $checkedCreate('_SpaceCreateSpaceOutput', json, ($checkedConvert) {
       final val = _SpaceCreateSpaceOutput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         $unknown: $checkedConvert(
           r'$unknown',
           (v) => (v as Map?)?.map((k, e) => MapEntry(k as String, e)),
@@ -23,6 +26,6 @@ _SpaceCreateSpaceOutput _$SpaceCreateSpaceOutputFromJson(Map json) =>
 Map<String, dynamic> _$SpaceCreateSpaceOutputToJson(
   _SpaceCreateSpaceOutput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   r'$unknown': ?instance.$unknown,
 };

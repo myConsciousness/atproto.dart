@@ -11,7 +11,10 @@ part of 'input.dart';
 _SpaceExportSpaceMetaInput _$SpaceExportSpaceMetaInputFromJson(Map json) =>
     $checkedCreate('_SpaceExportSpaceMetaInput', json, ($checkedConvert) {
       final val = _SpaceExportSpaceMetaInput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         $unknown: $checkedConvert(
           r'$unknown',
           (v) => (v as Map?)?.map((k, e) => MapEntry(k as String, e)),
@@ -23,6 +26,6 @@ _SpaceExportSpaceMetaInput _$SpaceExportSpaceMetaInputFromJson(Map json) =>
 Map<String, dynamic> _$SpaceExportSpaceMetaInputToJson(
   _SpaceExportSpaceMetaInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   r'$unknown': ?instance.$unknown,
 };

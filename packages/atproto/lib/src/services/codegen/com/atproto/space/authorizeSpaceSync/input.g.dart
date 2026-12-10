@@ -12,7 +12,10 @@ _SpaceAuthorizeSpaceSyncInput _$SpaceAuthorizeSpaceSyncInputFromJson(
   Map json,
 ) => $checkedCreate('_SpaceAuthorizeSpaceSyncInput', json, ($checkedConvert) {
   final val = _SpaceAuthorizeSpaceSyncInput(
-    space: $checkedConvert('space', (v) => v as String),
+    space: $checkedConvert(
+      'space',
+      (v) => const SpaceRefConverter().fromJson(v as String),
+    ),
     credentialKey: $checkedConvert('credentialKey', (v) => v as String),
     delegationToken: $checkedConvert('delegationToken', (v) => v as String?),
     clientAttestation: $checkedConvert(
@@ -37,7 +40,7 @@ _SpaceAuthorizeSpaceSyncInput _$SpaceAuthorizeSpaceSyncInputFromJson(
 Map<String, dynamic> _$SpaceAuthorizeSpaceSyncInputToJson(
   _SpaceAuthorizeSpaceSyncInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'credentialKey': instance.credentialKey,
   'delegationToken': ?instance.delegationToken,
   'clientAttestation': ?instance.clientAttestation,

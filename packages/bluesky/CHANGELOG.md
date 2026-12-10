@@ -1,5 +1,11 @@
 # Release Note
 
+## v2.21.0
+
+- feat!: follows `atproto` 2.6.0: the `space` fields and parameters of `com.atproto.space`, `com.atproto.memberspace` and `com.atproto.managedspace` are typed `SpaceRef` instead of `String` (BREAKING).
+- fix: moderation of profile links, external views and lists without a creator profile takes the owner of a record inside a space from `AtUri.authorDid`. `at_primitives` 1.3.0 reads space URIs, so their `hostname` is now the space DID: earlier versions of this package, which take the owner from `hostname`, attribute such a record to the space, and treat a record in a space the viewer owns as the viewer's own. Public AT URIs are attributed as before, and a space URI that is not valid names no owner instead of throwing.
+- chore: bump `atproto_core` to `^2.5.0` and `atproto` to `^2.6.0`.
+
 ## v2.20.3
 
 - feat: added `app.bsky.actor.defs#bskyAppStatePref.hidePostViewCounts`

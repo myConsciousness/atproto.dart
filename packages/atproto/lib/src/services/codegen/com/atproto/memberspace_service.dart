@@ -37,7 +37,7 @@ import 'package:atproto/com_atproto_services.dart'
 /// List the members of a space with a memberspace policy. Requires auth as the space authority, implemented by PDS.
 Future<XRPCResponse<MemberspaceListMembersOutput>>
 comAtprotoMemberspaceListMembers({
-  required String space,
+  required SpaceRef space,
   int? limit,
   String? cursor,
   required ServiceContext $ctx,
@@ -50,7 +50,7 @@ comAtprotoMemberspaceListMembers({
   headers: $headers,
   parameters: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     if (limit != null) 'limit': limit,
     if (cursor != null) 'cursor': cursor,
   },
@@ -59,7 +59,7 @@ comAtprotoMemberspaceListMembers({
 
 /// Add members to a space, or update existing members' access, in a single commit. Requires auth as the space authority, implemented by PDS.
 Future<XRPCResponse<EmptyData>> comAtprotoMemberspacePutMembers({
-  required String space,
+  required SpaceRef space,
   required List<Member> members,
   required ServiceContext $ctx,
   String? $service,
@@ -71,14 +71,14 @@ Future<XRPCResponse<EmptyData>> comAtprotoMemberspacePutMembers({
   headers: {'Content-type': 'application/json', ...?$headers},
   body: {
     ...?$unknown,
-    'space': space,
+    'space': space.toString(),
     'members': members.map((e) => const MemberConverter().toJson(e)).toList(),
   },
 );
 
 /// Remove members from a space in a single commit. DIDs that are not members are ignored. Requires auth as the space authority, implemented by PDS.
 Future<XRPCResponse<EmptyData>> comAtprotoMemberspaceRemoveMembers({
-  required String space,
+  required SpaceRef space,
   required List<String> dids,
   required ServiceContext $ctx,
   String? $service,
@@ -88,7 +88,7 @@ Future<XRPCResponse<EmptyData>> comAtprotoMemberspaceRemoveMembers({
   ns.comAtprotoMemberspaceRemoveMembers,
   service: $service,
   headers: {'Content-type': 'application/json', ...?$headers},
-  body: {...?$unknown, 'space': space, 'dids': dids},
+  body: {...?$unknown, 'space': space.toString(), 'dids': dids},
 );
 
 /// `com.atproto.memberspace.*`
@@ -102,7 +102,7 @@ base class MemberspaceService {
 
   /// List the members of a space with a memberspace policy. Requires auth as the space authority, implemented by PDS.
   Future<XRPCResponse<MemberspaceListMembersOutput>> listMembers({
-    required String space,
+    required SpaceRef space,
     int? limit,
     String? cursor,
     String? $service,
@@ -123,7 +123,7 @@ base class MemberspaceService {
 
   /// Add members to a space, or update existing members' access, in a single commit. Requires auth as the space authority, implemented by PDS.
   Future<XRPCResponse<EmptyData>> putMembers({
-    required String space,
+    required SpaceRef space,
     required List<Member> members,
     String? $service,
     Map<String, String>? $headers,
@@ -139,7 +139,7 @@ base class MemberspaceService {
 
   /// Remove members from a space in a single commit. DIDs that are not members are ignored. Requires auth as the space authority, implemented by PDS.
   Future<XRPCResponse<EmptyData>> removeMembers({
-    required String space,
+    required SpaceRef space,
     required List<String> dids,
     String? $service,
     Map<String, String>? $headers,

@@ -160,6 +160,50 @@ void main() {
 ```
 <!-- /snippet -->
 
+### Space URIs
+
+Permissioned data in Atproto spaces is addressed by space URIs: `at:space/<space-did>/<space-type>/<space-key>` for a space, followed by `/<author-did>/<collection>/<record-key>` for a record within it. `AtUri` reads both forms; `isSpace` tells them apart from public AT URIs. On a space URI, `hostname` is the space DID, so take the account that wrote a record from `authorDid`.
+
+A space URI has no history of lenient parsing, so `AtUri.parse` validates it in full and throws `InvalidAtUriError` for an invalid one. The `AtUri(...)` constructor still does not validate; on an invalid space URI its nullable parts such as `spaceDid` and `authorDid` are null. Space URI support follows the Atproto spaces public beta.
+
+<!-- snippet: at_primitives/at_uri_space.dart -->
+```dart title="at_uri_space.dart"
+import 'package:at_primitives/at_uri.dart';
+
+void main() {
+  // A record within a permissioned space. The space and the author are
+  // both DIDs, never handles.
+  final uri = AtUri.parse(
+    'at:space/did:plc:ewvi7nxzyoun6zhxrhs64oiz/app.bsky.group/default'
+    '/did:plc:44ybard66vv44zksje25o7dz/app.bsky.feed.post/3jui7kd54zh2y',
+  );
+
+  print(uri.isSpace); // true
+  print(uri.spaceDid); // did:plc:ewvi7nxzyoun6zhxrhs64oiz
+  print(uri.spaceType); // app.bsky.group (an NSID)
+  print(uri.skey); // default
+  print(uri.authorDid); // did:plc:44ybard66vv44zksje25o7dz
+  print(uri.collection); // app.bsky.feed.post
+  print(uri.rkey); // 3jui7kd54zh2y
+
+  // `hostname` is the space DID, not the author of the record.
+  print(uri.hostname); // did:plc:ewvi7nxzyoun6zhxrhs64oiz
+
+  // `SpaceRef` is the space itself: the `space-ref` Lexicon string format.
+  // This prints at:space/did:plc:ewvi7nxzyoun6zhxrhs64oiz/app.bsky.group/default
+  final space = SpaceRef.forUri(uri.toString());
+  print(space);
+
+  // Address another record within the same space.
+  final other = space.recordUri(
+    'did:plc:44ybard66vv44zksje25o7dz',
+    'app.bsky.feed.post',
+    '3jui7kd54zh2z',
+  );
+}
+```
+<!-- /snippet -->
+
 ## NSIDs 🏷️
 
 An NSID names a lexicon — `app.bsky.feed.post`. It reads as a reversed domain, and `NSID` keeps the two halves separate: `authority` in normal domain order, `name` as the final segment.

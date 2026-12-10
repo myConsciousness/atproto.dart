@@ -30,6 +30,37 @@ const _viewerDid = 'did:web:alice.test';
 const _fakeCid = 'bafyreiclp443lavogvhj3d2ob2cxbfuscni2k5jk7bebjzg7khl3esabwq';
 const _linkUri = 'at://$_ownerDid/app.bsky.actor.link/3m2lp5zsc7422';
 
+/// Returns the URI of a link record that [authorDid] wrote in the space of
+/// [spaceDid].
+String _spaceLinkUri(final String spaceDid, final String authorDid) =>
+    'at:space/$spaceDid/com.example.space/self/'
+    '$authorDid/app.bsky.actor.link/3m2lp5zsc7422';
+
+const _invalidSpaceUrisNamingTheViewer = [
+  // Not even the shape of an AT URI: a handle in place of the space DID.
+  'at:space/alice.example.com/com.example.space/self/'
+      '$_viewerDid/app.bsky.actor.link/self',
+  // Too few or too many segments.
+  'at:space/did:plc:space/com.example.space/self/$_viewerDid',
+  'at:space/did:plc:space/com.example.space/self/'
+      '$_viewerDid/app.bsky.actor.link',
+  'at:space/did:plc:space/com.example.space/self/'
+      '$_viewerDid/app.bsky.actor.link/self/extra',
+  // An empty segment, which would shift the parts.
+  'at:space/did:plc:space/com.example.space/'
+      '/$_viewerDid/app.bsky.actor.link/self',
+  // A trailing slash or a query string.
+  'at:space/did:plc:space/com.example.space/self/'
+      '$_viewerDid/app.bsky.actor.link/self/',
+  'at:space/did:plc:space/com.example.space/self/'
+      '$_viewerDid/app.bsky.actor.link/self?x=1',
+  // An invalid collection or space key.
+  'at:space/did:plc:space/com.example.space/self/'
+      '$_viewerDid/not_an_nsid/self',
+  'at:space/did:plc:space/com.example.space/a@b/'
+      '$_viewerDid/app.bsky.actor.link/self',
+];
+
 ModerationOpts _opts({
   final String? userDid = _viewerDid,
   final bool adultContentEnabled = true,
@@ -205,6 +236,116 @@ void main() {
         ),
       );
       expect(res.getUI(ModerationBehaviorContext.contentMedia).blur, isTrue);
+    });
+
+    group('space record URI', () {
+      test('takes the owner from the record author, not the space', () {
+        final uri = _spaceLinkUri(_viewerDid, _ownerDid);
+        final res = moderateProfileLink(
+          _linkView(uri: uri, labels: [_label('porn', _viewerDid, uri)]),
+          _opts(userDid: _viewerDid),
+        );
+
+        expect(res.did, _ownerDid);
+        expect(res.me, isFalse);
+        // The space owner is not the author, so its label is no self-label.
+        expect(res.causes, isEmpty);
+      });
+
+      test('applies self-labels from the record author', () {
+        final uri = _spaceLinkUri(_viewerDid, _ownerDid);
+        final res = moderateProfileLink(
+          _linkView(uri: uri, labels: [_label('porn', _ownerDid, uri)]),
+          _opts(),
+        );
+
+        expect(res.causes, hasLength(1));
+        expect(
+          _labelCause(res.causes.first).source,
+          isA<UModerationCauseSourceUser>(),
+        );
+        expect(res.getUI(ModerationBehaviorContext.contentMedia).blur, isTrue);
+      });
+
+      test('recognizes when the viewer authored the record in a space', () {
+        final res = moderateProfileLink(
+          _linkView(uri: _spaceLinkUri(_ownerDid, _viewerDid)),
+          _opts(userDid: _viewerDid),
+        );
+
+        expect(res.did, _viewerDid);
+        expect(res.me, isTrue);
+      });
+
+      test('does not take an owner from a URI of the space itself', () {
+        final res = moderateProfileLink(
+          _linkView(uri: 'at:space/$_viewerDid/com.example.space/self'),
+          _opts(userDid: _viewerDid),
+        );
+
+        expect(res.did, '');
+        expect(res.me, isFalse);
+      });
+
+      test('names no owner for an invalid space URI instead of throwing', () {
+        // The URI comes from wire data, so it must neither abort moderation
+        // nor have the viewer read from the author position of a URI that
+        // is not valid.
+        for (final uri in _invalidSpaceUrisNamingTheViewer) {
+          final res = moderateProfileLink(
+            _linkView(uri: uri),
+            _opts(userDid: _viewerDid),
+          );
+
+          expect(res.did, '', reason: uri);
+          expect(res.me, isFalse, reason: uri);
+        }
+      });
+    });
+
+    group('public record URI', () {
+      test('takes an authority that starts with did: as the owner', () {
+        // Only the `did:` prefix is checked, as before space URIs were
+        // supported, so an authority that is not a valid DID still counts.
+        for (final host in ['did:plc', 'did:PLC:abc', 'did:plc:abc:']) {
+          final uri = 'at://$host/app.bsky.actor.link/3m2lp5zsc7422';
+          final res = moderateProfileLink(
+            _linkView(uri: uri),
+            _opts(userDid: host),
+          );
+
+          expect(res.did, host, reason: uri);
+          expect(res.me, isTrue, reason: uri);
+        }
+      });
+
+      test('names no owner for a handle authority', () {
+        // A handle that merely starts with `did` is still a handle.
+        for (final handle in ['bob.test', 'did.test', 'didx.test']) {
+          final res = moderateProfileLink(
+            _linkView(uri: 'at://$handle/app.bsky.actor.link/3m2lp5zsc7422'),
+            _opts(userDid: handle),
+          );
+
+          expect(res.did, '', reason: handle);
+          expect(res.me, isFalse, reason: handle);
+        }
+      });
+
+      test('a logged-out viewer does not own a record with no owner', () {
+        for (final uri in [
+          'at://bob.test/app.bsky.actor.link/3m2lp5zsc7422',
+          'at:space/$_ownerDid/com.example.space/self',
+        ]) {
+          final res = moderateProfileLink(
+            _linkView(uri: uri),
+            _opts(userDid: null),
+          );
+
+          expect(res.did, '', reason: uri);
+          expect(res.me, isFalse, reason: uri);
+        }
+      });
     });
 
     group('label preferences', () {

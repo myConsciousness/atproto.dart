@@ -11,7 +11,10 @@ part of 'input.dart';
 _SpaceCreateRecordInput _$SpaceCreateRecordInputFromJson(Map json) =>
     $checkedCreate('_SpaceCreateRecordInput', json, ($checkedConvert) {
       final val = _SpaceCreateRecordInput(
-        space: $checkedConvert('space', (v) => v as String),
+        space: $checkedConvert(
+          'space',
+          (v) => const SpaceRefConverter().fromJson(v as String),
+        ),
         repo: $checkedConvert('repo', (v) => v as String),
         collection: $checkedConvert('collection', (v) => v as String),
         rkey: $checkedConvert('rkey', (v) => v as String?),
@@ -31,7 +34,7 @@ _SpaceCreateRecordInput _$SpaceCreateRecordInputFromJson(Map json) =>
 Map<String, dynamic> _$SpaceCreateRecordInputToJson(
   _SpaceCreateRecordInput instance,
 ) => <String, dynamic>{
-  'space': instance.space,
+  'space': const SpaceRefConverter().toJson(instance.space),
   'repo': instance.repo,
   'collection': instance.collection,
   'rkey': ?instance.rkey,

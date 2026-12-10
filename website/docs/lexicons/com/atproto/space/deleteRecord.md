@@ -15,7 +15,7 @@ Delete a record from a space repo, or ensure it doesn't exist. Requires auth, im
 
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
-| **space** | string (unknown) | - | ✅ | - |
+| **space** | string (space-ref) | - | ✅ | - |
 | **repo** | string ([did](https://atproto.com/specs/did)) | - | ✅ | - |
 | **collection** | string ([nsid](https://atproto.com/specs/nsid)) | - | ✅ | - |
 | **rkey** | string (record-key) | - | ✅ | - |

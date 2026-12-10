@@ -28,6 +28,7 @@ final class DartType {
   bool get isRef => ref != null;
   bool get isKnownValues => knownValues != null;
   bool get isAtUri => name == 'AtUri';
+  bool get isSpaceRef => name == 'SpaceRef';
 
   const DartType({
     required this.name,
@@ -73,6 +74,13 @@ final class DartType {
   factory DartType.uri({String? description}) => DartType(
     name: 'AtUri',
     annotation: '@AtUriConverter()',
+    description: description,
+  );
+
+  /// A `space-ref` string (`at:space/<spaceDid>/<spaceType>/<skey>`).
+  factory DartType.spaceRef({String? description}) => DartType(
+    name: 'SpaceRef',
+    annotation: '@SpaceRefConverter()',
     description: description,
   );
 
