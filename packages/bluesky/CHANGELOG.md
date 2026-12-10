@@ -1,5 +1,9 @@
 # Release Note
 
+## v2.21.1
+
+- fix: moderation of a list without a creator profile no longer treats the list as the viewer's own when the viewer DID is empty and the list URI names no creator (a space URI without a record author, or an invalid space URI). Such a list matched the empty viewer DID, so a label the viewer hides did not filter it out of content lists, and a blur that cannot be overridden could be overridden.
+
 ## v2.21.0
 
 - feat!: follows `atproto` 2.6.0: the `space` fields and parameters of `com.atproto.space`, `com.atproto.memberspace` and `com.atproto.managedspace` are typed `SpaceRef` instead of `String` (BREAKING).

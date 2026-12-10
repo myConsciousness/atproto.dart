@@ -8,13 +8,17 @@ import 'package:bluesky/src/moderation.dart';
 import 'package:bluesky/src/moderation/decision.dart';
 import 'package:bluesky/src/moderation/types/behaviors/moderation_opts.dart';
 import 'package:bluesky/src/moderation/types/behaviors/moderation_prefs.dart';
+import 'package:bluesky/src/moderation/types/behaviors/moderation_prefs_labeler.dart';
 import 'package:bluesky/src/moderation/types/labels.dart';
+import 'package:bluesky/src/moderation/types/moderation_behavior.dart';
+import 'package:bluesky/src/moderation/types/moderation_ui.dart';
 import 'package:bluesky/src/moderation/types/subjects/moderation_subject_user_list.dart';
 import 'package:bluesky/src/services/codegen/app/bsky/graph/defs/list_purpose.dart';
 import 'package:bluesky/src/services/codegen/app/bsky/graph/defs/list_view_basic.dart';
 
 const _viewerDid = 'did:web:alice.test';
 const _creatorDid = 'did:web:bob.test';
+const _labelerDid = 'did:web:labeler.test';
 
 /// Returns the URI of a list record that [authorDid] wrote in the space of
 /// [spaceDid].
@@ -22,7 +26,7 @@ String _spaceListUri(final String spaceDid, final String authorDid) =>
     'at:space/$spaceDid/com.example.space/self/'
     '$authorDid/app.bsky.graph.list/self';
 
-/// Moderates a list view without a creator profile at [uri].
+/// Invalid space URIs that name the viewer where the record author would be.
 const _invalidSpaceUrisNamingTheViewer = [
   // Not even the shape of an AT URI: a handle in place of the space DID.
   'at:space/alice.example.com/com.example.space/self/'
@@ -48,9 +52,11 @@ const _invalidSpaceUrisNamingTheViewer = [
       '$_viewerDid/app.bsky.graph.list/self',
 ];
 
+/// Moderates a list view without a creator profile at [uri].
 ModerationDecision _moderateListWithoutCreator(
   final String uri, {
   final List<Label>? labels,
+  final String? userDid = _viewerDid,
 }) => moderateUserList(
   ModerationSubjectUserList.listViewBasic(
     data: ListViewBasic(
@@ -62,11 +68,11 @@ ModerationDecision _moderateListWithoutCreator(
     ),
   ),
   ModerationOpts(
-    userDid: _viewerDid,
+    userDid: userDid,
     prefs: ModerationPrefs(
       adultContentEnabled: true,
       labels: {'porn': LabelPreference.hide},
-      labelers: const [],
+      labelers: const [ModerationPrefsLabeler(did: _labelerDid, labels: {})],
       mutedWords: const [],
       hiddenPosts: const [],
     ),
@@ -187,6 +193,54 @@ void main() {
 
         expect(decision.did, isEmpty);
         expect(decision.me, isFalse);
+      });
+
+      test('is not "me" without a creator, whatever the viewer DID', () {
+        // A space URI that names no record author names no creator, which
+        // must not match a missing viewer DID (a logged-out viewer) or an
+        // empty one. A list taken as the viewer's own would escape the
+        // viewer's hide preference, and a blur on it that cannot be
+        // overridden could be overridden.
+        Label label(final String uri, final String val) => Label(
+          src: _labelerDid,
+          uri: uri,
+          val: val,
+          cts: DateTime.now().toUtc(),
+        );
+
+        for (final userDid in [null, '']) {
+          for (final uri in [
+            'at:space/$_viewerDid/com.example.space/self',
+            ..._invalidSpaceUrisNamingTheViewer,
+          ]) {
+            final reason = 'userDid: $userDid, uri: $uri';
+
+            final hidden = _moderateListWithoutCreator(
+              uri,
+              userDid: userDid,
+              labels: [label(uri, 'porn')],
+            );
+            expect(hidden.did, isEmpty, reason: reason);
+            expect(hidden.me, isFalse, reason: reason);
+            expect(
+              hidden.getUI(ModerationBehaviorContext.contentList).filter,
+              isTrue,
+              reason: reason,
+            );
+
+            final blurred = _moderateListWithoutCreator(
+              uri,
+              userDid: userDid,
+              labels: [label(uri, '!hide')],
+            );
+            expect(blurred.me, isFalse, reason: reason);
+            expect(
+              blurred.getUI(ModerationBehaviorContext.contentView).noOverride,
+              isTrue,
+              reason: reason,
+            );
+          }
+        }
       });
 
       test('reads only an exact at:space/ prefix as a space URI', () {
