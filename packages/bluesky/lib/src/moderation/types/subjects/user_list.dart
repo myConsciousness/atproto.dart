@@ -56,12 +56,11 @@ ModerationDecision decideUserList(
   // record author after the space, and a space URI without one names no
   // creator. A public URI keeps its authority, which may be a handle.
   final listUri = AtUri(uri);
-  final creatorDid = listUri.isSpace
-      ? listUri.authorDid ?? ''
-      : listUri.hostname;
+  final creatorDid = listUri.isSpace ? listUri.authorDid : listUri.hostname;
   final decision = ModerationDecision.init(
-    did: creatorDid,
-    me: creatorDid == opts.userDid,
+    did: creatorDid ?? '',
+    // A list without a creator is nobody's own, even for an empty viewer DID.
+    me: creatorDid != null && creatorDid == opts.userDid,
     behaviors: opts.behaviors,
   );
 
