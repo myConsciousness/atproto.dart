@@ -11,6 +11,9 @@
 import 'package:atproto_core/internals.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
+// Project imports:
+import './main_category.dart';
+
 part 'input.freezed.dart';
 part 'input.g.dart';
 
@@ -25,8 +28,9 @@ abstract class UnspeccedGetAtmosphereAppsInput
 
   @JsonSerializable(includeIfNull: false)
   const factory UnspeccedGetAtmosphereAppsInput({
-    /// Only return apps with this category (exact match). Omit to return all apps.
-    String? category,
+    /// Use 'featured' to return up to 10 featured apps in curated order. Other values match the app card's category exactly. Omit to return all apps.
+    @UnspeccedGetAtmosphereAppsCategoryConverter()
+    UnspeccedGetAtmosphereAppsCategory? category,
 
     Map<String, dynamic>? $unknown,
   }) = _UnspeccedGetAtmosphereAppsInput;

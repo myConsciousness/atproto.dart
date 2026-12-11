@@ -1240,38 +1240,6 @@ const appBskyUnspeccedGetAtmosphereRecordViewsRecordRef =
 const appBskyUnspeccedGetAtmosphereRecordViewsRecordView =
     'app.bsky.unspecced.getAtmosphereRecordViews#recordView';
 
-/// `app.bsky.unspecced.getAtmosphereTimeline`
-const appBskyUnspeccedGetAtmosphereTimeline =
-    'app.bsky.unspecced.getAtmosphereTimeline';
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#activityActorGroup`
-const appBskyUnspeccedGetAtmosphereTimelineActivityActorGroup =
-    'app.bsky.unspecced.getAtmosphereTimeline#activityActorGroup';
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#activityGroupItem`
-const appBskyUnspeccedGetAtmosphereTimelineActivityGroupItem =
-    'app.bsky.unspecced.getAtmosphereTimeline#activityGroupItem';
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#activityItem`
-const appBskyUnspeccedGetAtmosphereTimelineActivityItem =
-    'app.bsky.unspecced.getAtmosphereTimeline#activityItem';
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#activityRecord`
-const appBskyUnspeccedGetAtmosphereTimelineActivityRecord =
-    'app.bsky.unspecced.getAtmosphereTimeline#activityRecord';
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#activityRelatedGroup`
-const appBskyUnspeccedGetAtmosphereTimelineActivityRelatedGroup =
-    'app.bsky.unspecced.getAtmosphereTimeline#activityRelatedGroup';
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#activitySubject`
-const appBskyUnspeccedGetAtmosphereTimelineActivitySubject =
-    'app.bsky.unspecced.getAtmosphereTimeline#activitySubject';
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#activitySubjectGroup`
-const appBskyUnspeccedGetAtmosphereTimelineActivitySubjectGroup =
-    'app.bsky.unspecced.getAtmosphereTimeline#activitySubjectGroup';
-
 /// `app.bsky.unspecced.getAtmosphereTimelineV2`
 const appBskyUnspeccedGetAtmosphereTimelineV2 =
     'app.bsky.unspecced.getAtmosphereTimelineV2';
@@ -1303,10 +1271,6 @@ const appBskyUnspeccedGetAtmosphereTimelineV2ActivitySubjectGroup =
 /// `app.bsky.unspecced.getAtmosphereTimelineV2#activitySubjectGroupItem`
 const appBskyUnspeccedGetAtmosphereTimelineV2ActivitySubjectGroupItem =
     'app.bsky.unspecced.getAtmosphereTimelineV2#activitySubjectGroupItem';
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#viewerState`
-const appBskyUnspeccedGetAtmosphereTimelineViewerState =
-    'app.bsky.unspecced.getAtmosphereTimeline#viewerState';
 
 /// `app.bsky.unspecced.getConfig`
 const appBskyUnspeccedGetConfig = 'app.bsky.unspecced.getConfig';

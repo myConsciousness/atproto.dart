@@ -19,7 +19,7 @@ final class GetAtmosphereAppsCommand extends QueryCommand {
     argParser..addOption(
       "category",
       help:
-          r"Only return apps with this category (exact match). Omit to return all apps.",
+          r"Use 'featured' to return up to 10 featured apps in curated order. Other values match the app card's category exactly. Omit to return all apps.",
     );
   }
 

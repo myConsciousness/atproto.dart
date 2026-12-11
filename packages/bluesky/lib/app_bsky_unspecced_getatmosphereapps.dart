@@ -12,5 +12,6 @@
 // **************************************************************************
 
 export 'package:bluesky/src/services/codegen/app/bsky/unspecced/getAtmosphereApps/input.dart';
+export 'package:bluesky/src/services/codegen/app/bsky/unspecced/getAtmosphereApps/main_category.dart';
 export 'package:bluesky/src/services/codegen/app/bsky/unspecced/getAtmosphereApps/output.dart';
 export 'package:bluesky/src/services/codegen/app/bsky/unspecced/getAtmosphereApps/app_card.dart';

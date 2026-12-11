@@ -16,8 +16,8 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$UnspeccedGetAtmosphereAppsInput {
 
-/// Only return apps with this category (exact match). Omit to return all apps.
- String? get category; Map<String, dynamic>? get $unknown;
+/// Use 'featured' to return up to 10 featured apps in curated order. Other values match the app card's category exactly. Omit to return all apps.
+@UnspeccedGetAtmosphereAppsCategoryConverter() UnspeccedGetAtmosphereAppsCategory? get category; Map<String, dynamic>? get $unknown;
 /// Create a copy of UnspeccedGetAtmosphereAppsInput
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -55,11 +55,11 @@ abstract mixin class $UnspeccedGetAtmosphereAppsInputCopyWith<$Res>  {
   factory $UnspeccedGetAtmosphereAppsInputCopyWith(UnspeccedGetAtmosphereAppsInput value, $Res Function(UnspeccedGetAtmosphereAppsInput) _then) = _$UnspeccedGetAtmosphereAppsInputCopyWithImpl;
 @useResult
 $Res call({
- String? category, Map<String, dynamic>? $unknown
+@UnspeccedGetAtmosphereAppsCategoryConverter() UnspeccedGetAtmosphereAppsCategory? category, Map<String, dynamic>? $unknown
 });
 
 
-
+$UnspeccedGetAtmosphereAppsCategoryCopyWith<$Res>? get category;
 
 }
 /// @nodoc
@@ -75,11 +75,23 @@ class _$UnspeccedGetAtmosphereAppsInputCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') @override $Res call({Object? category = freezed,Object? $unknown = freezed,}) {
   return _then(UnspeccedGetAtmosphereAppsInput(
 category: freezed == category ? _self.category : category // ignore: cast_nullable_to_non_nullable
-as String?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
+as UnspeccedGetAtmosphereAppsCategory?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
 }
+/// Create a copy of UnspeccedGetAtmosphereAppsInput
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$UnspeccedGetAtmosphereAppsCategoryCopyWith<$Res>? get category {
+    if (_self.category == null) {
+    return null;
+  }
 
+  return $UnspeccedGetAtmosphereAppsCategoryCopyWith<$Res>(_self.category!, (value) {
+    return _then(_self.copyWith(category: value));
+  });
+}
 }
 
 
@@ -161,7 +173,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String? category,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@UnspeccedGetAtmosphereAppsCategoryConverter()  UnspeccedGetAtmosphereAppsCategory? category,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _UnspeccedGetAtmosphereAppsInput() when $default != null:
 return $default(_that.category,_that.$unknown);case _:
@@ -182,7 +194,7 @@ return $default(_that.category,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String? category,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@UnspeccedGetAtmosphereAppsCategoryConverter()  UnspeccedGetAtmosphereAppsCategory? category,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _UnspeccedGetAtmosphereAppsInput():
 return $default(_that.category,_that.$unknown);case _:
@@ -202,7 +214,7 @@ return $default(_that.category,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String? category,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@UnspeccedGetAtmosphereAppsCategoryConverter()  UnspeccedGetAtmosphereAppsCategory? category,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _UnspeccedGetAtmosphereAppsInput() when $default != null:
 return $default(_that.category,_that.$unknown);case _:
@@ -217,11 +229,11 @@ return $default(_that.category,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _UnspeccedGetAtmosphereAppsInput implements UnspeccedGetAtmosphereAppsInput {
-  const _UnspeccedGetAtmosphereAppsInput({this.category,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
+  const _UnspeccedGetAtmosphereAppsInput({@UnspeccedGetAtmosphereAppsCategoryConverter() this.category,  Map<String, dynamic>? $unknown}): _$unknown = $unknown;
   factory _UnspeccedGetAtmosphereAppsInput.fromJson(Map<String, dynamic> json) => _$UnspeccedGetAtmosphereAppsInputFromJson(json);
 
-/// Only return apps with this category (exact match). Omit to return all apps.
-@override final  String? category;
+/// Use 'featured' to return up to 10 featured apps in curated order. Other values match the app card's category exactly. Omit to return all apps.
+@override@UnspeccedGetAtmosphereAppsCategoryConverter() final  UnspeccedGetAtmosphereAppsCategory? category;
  final  Map<String, dynamic>? _$unknown;
 @override Map<String, dynamic>? get $unknown {
   final value = _$unknown;
@@ -267,11 +279,11 @@ abstract mixin class _$UnspeccedGetAtmosphereAppsInputCopyWith<$Res> implements 
   factory _$UnspeccedGetAtmosphereAppsInputCopyWith(_UnspeccedGetAtmosphereAppsInput value, $Res Function(_UnspeccedGetAtmosphereAppsInput) _then) = __$UnspeccedGetAtmosphereAppsInputCopyWithImpl;
 @override @useResult
 $Res call({
- String? category, Map<String, dynamic>? $unknown
+@UnspeccedGetAtmosphereAppsCategoryConverter() UnspeccedGetAtmosphereAppsCategory? category, Map<String, dynamic>? $unknown
 });
 
 
-
+@override $UnspeccedGetAtmosphereAppsCategoryCopyWith<$Res>? get category;
 
 }
 /// @nodoc
@@ -287,12 +299,24 @@ class __$UnspeccedGetAtmosphereAppsInputCopyWithImpl<$Res>
 @override @pragma('vm:prefer-inline') $Res call({Object? category = freezed,Object? $unknown = freezed,}) {
   return _then(_UnspeccedGetAtmosphereAppsInput(
 category: freezed == category ? _self.category : category // ignore: cast_nullable_to_non_nullable
-as String?,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
+as UnspeccedGetAtmosphereAppsCategory?,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
 }
 
+/// Create a copy of UnspeccedGetAtmosphereAppsInput
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$UnspeccedGetAtmosphereAppsCategoryCopyWith<$Res>? get category {
+    if (_self.category == null) {
+    return null;
+  }
 
+  return $UnspeccedGetAtmosphereAppsCategoryCopyWith<$Res>(_self.category!, (value) {
+    return _then(_self.copyWith(category: value));
+  });
+}
 }
 
 // dart format on
