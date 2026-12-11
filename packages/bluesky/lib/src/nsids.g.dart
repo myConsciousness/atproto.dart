@@ -862,46 +862,6 @@ const appBskyUnspeccedGetAtmosphereRecordViewsRecordView = NSID(
   ids.appBskyUnspeccedGetAtmosphereRecordViewsRecordView,
 );
 
-/// `app.bsky.unspecced.getAtmosphereTimeline`
-const appBskyUnspeccedGetAtmosphereTimeline = NSID(
-  ids.appBskyUnspeccedGetAtmosphereTimeline,
-);
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#activityActorGroup`
-const appBskyUnspeccedGetAtmosphereTimelineActivityActorGroup = NSID(
-  ids.appBskyUnspeccedGetAtmosphereTimelineActivityActorGroup,
-);
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#activityGroupItem`
-const appBskyUnspeccedGetAtmosphereTimelineActivityGroupItem = NSID(
-  ids.appBskyUnspeccedGetAtmosphereTimelineActivityGroupItem,
-);
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#activityItem`
-const appBskyUnspeccedGetAtmosphereTimelineActivityItem = NSID(
-  ids.appBskyUnspeccedGetAtmosphereTimelineActivityItem,
-);
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#activityRecord`
-const appBskyUnspeccedGetAtmosphereTimelineActivityRecord = NSID(
-  ids.appBskyUnspeccedGetAtmosphereTimelineActivityRecord,
-);
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#activityRelatedGroup`
-const appBskyUnspeccedGetAtmosphereTimelineActivityRelatedGroup = NSID(
-  ids.appBskyUnspeccedGetAtmosphereTimelineActivityRelatedGroup,
-);
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#activitySubject`
-const appBskyUnspeccedGetAtmosphereTimelineActivitySubject = NSID(
-  ids.appBskyUnspeccedGetAtmosphereTimelineActivitySubject,
-);
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#activitySubjectGroup`
-const appBskyUnspeccedGetAtmosphereTimelineActivitySubjectGroup = NSID(
-  ids.appBskyUnspeccedGetAtmosphereTimelineActivitySubjectGroup,
-);
-
 /// `app.bsky.unspecced.getAtmosphereTimelineV2`
 const appBskyUnspeccedGetAtmosphereTimelineV2 = NSID(
   ids.appBskyUnspeccedGetAtmosphereTimelineV2,
@@ -940,11 +900,6 @@ const appBskyUnspeccedGetAtmosphereTimelineV2ActivitySubjectGroup = NSID(
 /// `app.bsky.unspecced.getAtmosphereTimelineV2#activitySubjectGroupItem`
 const appBskyUnspeccedGetAtmosphereTimelineV2ActivitySubjectGroupItem = NSID(
   ids.appBskyUnspeccedGetAtmosphereTimelineV2ActivitySubjectGroupItem,
-);
-
-/// `app.bsky.unspecced.getAtmosphereTimeline#viewerState`
-const appBskyUnspeccedGetAtmosphereTimelineViewerState = NSID(
-  ids.appBskyUnspeccedGetAtmosphereTimelineViewerState,
 );
 
 /// `app.bsky.unspecced.getConfig`

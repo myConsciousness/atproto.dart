@@ -1,5 +1,19 @@
 # Release Note
 
+## v2.22.0
+
+- chore: updated `app.bsky.unspecced.getAtmosphereApps.parameters.category`
+- fix!: removed `app.bsky.unspecced.getAtmosphereTimeline#activityActorGroup` (BREAKING)
+- fix!: removed `app.bsky.unspecced.getAtmosphereTimeline#activityGroupItem` (BREAKING)
+- fix!: removed `app.bsky.unspecced.getAtmosphereTimeline#activityItem` (BREAKING)
+- fix!: removed `app.bsky.unspecced.getAtmosphereTimeline#activityRecord` (BREAKING)
+- fix!: removed `app.bsky.unspecced.getAtmosphereTimeline#activityRelatedGroup` (BREAKING)
+- fix!: removed `app.bsky.unspecced.getAtmosphereTimeline#activitySubject` (BREAKING)
+- fix!: removed `app.bsky.unspecced.getAtmosphereTimeline#activitySubjectGroup` (BREAKING)
+- fix!: removed `app.bsky.unspecced.getAtmosphereTimeline` (BREAKING)
+- fix!: removed `app.bsky.unspecced.getAtmosphereTimeline#viewerState` (BREAKING)
+- chore: regenerated from synced lexicons
+
 ## v2.21.1
 
 - fix: moderation of a list without a creator profile no longer treats the list as the viewer's own when the viewer DID is empty and the list URI names no creator (a space URI without a record author, or an invalid space URI). Such a list matched the empty viewer DID, so a label the viewer hides did not filter it out of content lists, and a blur that cannot be overridden could be overridden.

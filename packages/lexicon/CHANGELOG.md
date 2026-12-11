@@ -1,5 +1,9 @@
 # Release Note
 
+## v1.3.1
+
+- chore: regenerated from synced lexicons
+
 ## v1.3.0
 
 - feat!: added the `space` def type as `LexUserType.space` (`ULexUserTypeSpace`, carrying a `LexSpace`) (BREAKING). It previously decoded to `LexUserType.unknown`. An exhaustive `switch` over `LexUserType` must handle the new variant, so `lex_gen` 0.4.2 and later 0.4.x releases do not compile against this version; use `lex_gen` 0.5.0.

@@ -15,6 +15,7 @@ import 'package:atproto_core/internals.dart' show protected;
 import '../../../../nsids.g.dart' as ns;
 import 'unspecced/defs/age_assurance_state.dart';
 import 'unspecced/getAtmosphereActivityRecommendations/output.dart';
+import 'unspecced/getAtmosphereApps/main_category.dart';
 import 'unspecced/getAtmosphereApps/output.dart';
 import 'unspecced/getAtmosphereExploreArticleRecommendations/output.dart';
 import 'unspecced/getAtmosphereExploreGalleryRecommendations/output.dart';
@@ -23,7 +24,6 @@ import 'unspecced/getAtmosphereRecommendedActivity/output.dart';
 import 'unspecced/getAtmosphereRecordView/output.dart';
 import 'unspecced/getAtmosphereRecordViews/output.dart';
 import 'unspecced/getAtmosphereRecordViews/record_ref.dart';
-import 'unspecced/getAtmosphereTimeline/output.dart';
 import 'unspecced/getAtmosphereTimelineV2/output.dart';
 import 'unspecced/getConfig/output.dart';
 import 'unspecced/getOnboardingSuggestedStarterPacks/output.dart';
@@ -99,7 +99,7 @@ appBskyUnspeccedGetAtmosphereActivityRecommendations({
 /// Get curated Atmosphere apps. Authentication is optional; authenticated requests include viewer-specific profile state and known followers.
 Future<XRPCResponse<UnspeccedGetAtmosphereAppsOutput>>
 appBskyUnspeccedGetAtmosphereApps({
-  String? category,
+  UnspeccedGetAtmosphereAppsCategory? category,
   required ServiceContext $ctx,
   String? $service,
   Map<String, String>? $headers,
@@ -108,7 +108,10 @@ appBskyUnspeccedGetAtmosphereApps({
   ns.appBskyUnspeccedGetAtmosphereApps,
   service: $service,
   headers: $headers,
-  parameters: {...?$unknown, if (category != null) 'category': category},
+  parameters: {
+    ...?$unknown,
+    if (category != null) 'category': category.toJson(),
+  },
   to: const UnspeccedGetAtmosphereAppsOutputConverter().fromJson,
 );
 
@@ -233,22 +236,6 @@ appBskyUnspeccedGetAtmosphereRecordViews({
         .toList(),
   },
   to: const UnspeccedGetAtmosphereRecordViewsOutputConverter().fromJson,
-);
-
-/// Get the authenticated viewer's Atmosphere activity timeline. Groups contain visible activities from the returned page.
-Future<XRPCResponse<UnspeccedGetAtmosphereTimelineOutput>>
-appBskyUnspeccedGetAtmosphereTimeline({
-  String? cursor,
-  required ServiceContext $ctx,
-  String? $service,
-  Map<String, String>? $headers,
-  Map<String, String>? $unknown,
-}) async => await $ctx.get(
-  ns.appBskyUnspeccedGetAtmosphereTimeline,
-  service: $service,
-  headers: $headers,
-  parameters: {...?$unknown, if (cursor != null) 'cursor': cursor},
-  to: const UnspeccedGetAtmosphereTimelineOutputConverter().fromJson,
 );
 
 /// Get the requesting account's Atmosphere activity timeline, pre-grouped for rendering. Requires auth.
@@ -929,7 +916,7 @@ base class UnspeccedService {
 
   /// Get curated Atmosphere apps. Authentication is optional; authenticated requests include viewer-specific profile state and known followers.
   Future<XRPCResponse<UnspeccedGetAtmosphereAppsOutput>> getAtmosphereApps({
-    String? category,
+    UnspeccedGetAtmosphereAppsCategory? category,
     String? $service,
     Map<String, String>? $headers,
     Map<String, String>? $unknown,
@@ -1037,21 +1024,6 @@ base class UnspeccedService {
     Map<String, String>? $unknown,
   }) async => await appBskyUnspeccedGetAtmosphereRecordViews(
     records: records,
-    $ctx: ctx,
-    $service: $service,
-    $headers: $headers,
-    $unknown: $unknown,
-  );
-
-  /// Get the authenticated viewer's Atmosphere activity timeline. Groups contain visible activities from the returned page.
-  Future<XRPCResponse<UnspeccedGetAtmosphereTimelineOutput>>
-  getAtmosphereTimeline({
-    String? cursor,
-    String? $service,
-    Map<String, String>? $headers,
-    Map<String, String>? $unknown,
-  }) async => await appBskyUnspeccedGetAtmosphereTimeline(
-    cursor: cursor,
     $ctx: ctx,
     $service: $service,
     $headers: $headers,
