@@ -62,7 +62,7 @@ abstract class PostView with _$PostView {
     int? likeCount,
     int? quoteCount,
 
-    /// Approximate number of times the post has been viewed. Only included in authenticated responses to the post's author when eligible to see the count. Counts less than 100 are omitted.
+    /// Approximate number of times the post has been viewed. Only included in authenticated responses to the post's author when eligible to see the count.
     int? viewCount,
     @JsonKey(toJson: iso8601) required DateTime indexedAt,
 
