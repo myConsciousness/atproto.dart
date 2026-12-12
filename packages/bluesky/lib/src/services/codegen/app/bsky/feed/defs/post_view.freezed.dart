@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$PostView {
 
- String get $type;@AtUriConverter() AtUri get uri; String get cid;@ProfileViewBasicConverter() ProfileViewBasic get author; Map<String, dynamic> get record;@UPostViewEmbedConverter() UPostViewEmbed? get embed; int? get bookmarkCount; int? get replyCount; int? get repostCount; int? get likeCount; int? get quoteCount;/// Approximate number of times the post has been viewed. Only included in authenticated responses to the post's author when eligible to see the count. Counts less than 100 are omitted.
+ String get $type;@AtUriConverter() AtUri get uri; String get cid;@ProfileViewBasicConverter() ProfileViewBasic get author; Map<String, dynamic> get record;@UPostViewEmbedConverter() UPostViewEmbed? get embed; int? get bookmarkCount; int? get replyCount; int? get repostCount; int? get likeCount; int? get quoteCount;/// Approximate number of times the post has been viewed. Only included in authenticated responses to the post's author when eligible to see the count.
  int? get viewCount;@JsonKey(toJson: iso8601) DateTime get indexedAt;/// Present if the post has been edited. Timestamp when the version of the post in this view was indexed. indexedAt is unchanged by edits.
 @JsonKey(toJson: iso8601) DateTime? get editedAt;@ViewerStateConverter() ViewerState? get viewer;@LabelConverter() List<Label>? get labels;@ThreadgateViewConverter() ThreadgateView? get threadgate; Map<String, dynamic>? get debug; Map<String, dynamic>? get $unknown;
 /// Create a copy of PostView
@@ -300,7 +300,7 @@ class _PostView implements PostView {
 @override final  int? repostCount;
 @override final  int? likeCount;
 @override final  int? quoteCount;
-/// Approximate number of times the post has been viewed. Only included in authenticated responses to the post's author when eligible to see the count. Counts less than 100 are omitted.
+/// Approximate number of times the post has been viewed. Only included in authenticated responses to the post's author when eligible to see the count.
 @override final  int? viewCount;
 @override@JsonKey(toJson: iso8601) final  DateTime indexedAt;
 /// Present if the post has been edited. Timestamp when the version of the post in this view was indexed. indexedAt is unchanged by edits.

@@ -1,5 +1,10 @@
 # Release Note
 
+## v2.22.1
+
+- chore: updated `app.bsky.feed.defs#postView.viewCount`
+- chore: regenerated from synced lexicons
+
 ## v2.22.0
 
 - chore: updated `app.bsky.unspecced.getAtmosphereApps.parameters.category`
