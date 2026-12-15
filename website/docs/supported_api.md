@@ -288,6 +288,7 @@ So all endpoints in the [atproto](#atproto) table are also available from [blues
 | **[app.bsky.feed.repost](https://pub.dev/documentation/bluesky/latest/app_bsky_services/FeedService/repost.html)** | [Reference](lexicons/app/bsky/feed/repost.md) | ❌ |
 | **[app.bsky.feed.searchPosts](https://pub.dev/documentation/bluesky/latest/app_bsky_services/FeedService/searchPosts.html)** | [Reference](lexicons/app/bsky/feed/searchPosts.md) | ✅ |
 | **[app.bsky.feed.searchPostsV2](https://pub.dev/documentation/bluesky/latest/app_bsky_services/FeedService/searchPostsV2.html)** | [Reference](lexicons/app/bsky/feed/searchPostsV2.md) | ✅ |
+| **[app.bsky.feed.searchTopics](https://pub.dev/documentation/bluesky/latest/app_bsky_services/FeedService/searchTopics.html)** | [Reference](lexicons/app/bsky/feed/searchTopics.md) | ❌ |
 | **[app.bsky.feed.sendInteractions](https://pub.dev/documentation/bluesky/latest/app_bsky_services/FeedService/sendInteractions.html)** | [Reference](lexicons/app/bsky/feed/sendInteractions.md) | ❌ |
 | **[app.bsky.feed.threadgate](https://pub.dev/documentation/bluesky/latest/app_bsky_services/FeedService/threadgate.html)** | [Reference](lexicons/app/bsky/feed/threadgate.md) | ❌ |
 

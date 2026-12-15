@@ -1,5 +1,15 @@
 # Release Note
 
+## v2.22.2
+
+- feat: added `app.bsky.draft.defs#draftPost.topic`
+- feat: added `app.bsky.feed.post.topic`
+- feat: added `app.bsky.feed.post#topic`
+- feat: added `app.bsky.feed.searchPostsV2.parameters.topics`
+- feat: added `app.bsky.feed.searchTopics`
+- feat: added `app.bsky.feed.searchTopics#topicView`
+- chore: regenerated from synced lexicons
+
 ## v2.22.1
 
 - chore: updated `app.bsky.feed.defs#postView.viewCount`

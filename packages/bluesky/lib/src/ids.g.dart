@@ -658,6 +658,9 @@ const appBskyFeedPostReplyRef = 'app.bsky.feed.post#replyRef';
 /// `app.bsky.feed.post#textSlice`
 const appBskyFeedPostTextSlice = 'app.bsky.feed.post#textSlice';
 
+/// `app.bsky.feed.post#topic`
+const appBskyFeedPostTopic = 'app.bsky.feed.post#topic';
+
 /// `app.bsky.feed.postgate`
 const appBskyFeedPostgate = 'app.bsky.feed.postgate';
 
@@ -672,6 +675,12 @@ const appBskyFeedSearchPosts = 'app.bsky.feed.searchPosts';
 
 /// `app.bsky.feed.searchPostsV2`
 const appBskyFeedSearchPostsV2 = 'app.bsky.feed.searchPostsV2';
+
+/// `app.bsky.feed.searchTopics`
+const appBskyFeedSearchTopics = 'app.bsky.feed.searchTopics';
+
+/// `app.bsky.feed.searchTopics#topicView`
+const appBskyFeedSearchTopicsTopicView = 'app.bsky.feed.searchTopics#topicView';
 
 /// `app.bsky.feed.sendInteractions`
 const appBskyFeedSendInteractions = 'app.bsky.feed.sendInteractions';

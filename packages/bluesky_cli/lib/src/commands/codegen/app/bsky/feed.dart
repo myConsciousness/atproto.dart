@@ -35,6 +35,7 @@ import 'feed/postgate.dart';
 import 'feed/repost.dart';
 import 'feed/search_posts.dart';
 import 'feed/search_posts_v2.dart';
+import 'feed/search_topics.dart';
 import 'feed/send_interactions.dart';
 import 'feed/threadgate.dart';
 
@@ -68,6 +69,7 @@ final class AppBskyFeedCommand extends Command<void> {
     addSubcommand(RepostCommand());
     addSubcommand(SearchPostsCommand());
     addSubcommand(SearchPostsV2Command());
+    addSubcommand(SearchTopicsCommand());
     addSubcommand(SendInteractionsCommand());
     addSubcommand(ThreadgateCommand());
   }
