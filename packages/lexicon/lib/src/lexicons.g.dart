@@ -2244,6 +2244,11 @@ const appBskyDraftDefs = <String, dynamic>{
               "Self-label values for this post. Effectively content warnings.",
           "refs": ["com.atproto.label.defs#selfLabels"],
         },
+        "topic": {
+          "type": "ref",
+          "description": "The author-selected topic of the post.",
+          "ref": "app.bsky.feed.post#topic",
+        },
         "embedImages": {
           "type": "array",
           "items": {"type": "ref", "ref": "#draftEmbedImage"},
@@ -4848,12 +4853,30 @@ const appBskyFeedPost = <String, dynamic>{
             "items": {"type": "string", "maxLength": 640, "maxGraphemes": 64},
             "maxLength": 8,
           },
+          "topic": {
+            "type": "ref",
+            "description": "The author-selected topic of the post.",
+            "ref": "#topic",
+          },
           "createdAt": {
             "type": "string",
             "format": "datetime",
             "description":
                 "Client-declared timestamp when this post was originally created.",
           },
+        },
+      },
+    },
+    "topic": {
+      "type": "object",
+      "required": ["value"],
+      "properties": {
+        "value": {
+          "type": "string",
+          "description": "The author-selected display value of the topic.",
+          "minLength": 1,
+          "maxLength": 1000,
+          "maxGraphemes": 100,
         },
       },
     },
@@ -5138,6 +5161,17 @@ const appBskyFeedSearchPostsV2 = <String, dynamic>{
                 "Include posts tagged with any of these hashtags. Do not include the hash (#) prefix.",
             "items": {"type": "string", "maxLength": 640, "maxGraphemes": 64},
           },
+          "topics": {
+            "type": "array",
+            "description":
+                "Include posts whose declared topic matches any of these values.",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000,
+              "maxGraphemes": 100,
+            },
+          },
           "excludeAuthors": {
             "type": "array",
             "description":
@@ -5276,6 +5310,75 @@ const appBskyFeedSearchPostsV2 = <String, dynamic>{
       "errors": [
         {"name": "BadQueryString"},
       ],
+    },
+  },
+};
+
+/// `app.bsky.feed.searchTopics`
+const appBskyFeedSearchTopics = <String, dynamic>{
+  "lexicon": 1,
+  "id": "app.bsky.feed.searchTopics",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "Find topic suggestions for a prefix search term. Expected use is for auto-completion during topic selection.",
+      "parameters": {
+        "type": "params",
+        "properties": {
+          "q": {
+            "type": "string",
+            "description":
+                "Search query prefix. If omitted, returns active topics.",
+            "maxLength": 1000,
+            "maxGraphemes": 100,
+          },
+          "limit": {
+            "type": "integer",
+            "default": 10,
+            "minimum": 1,
+            "maximum": 100,
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["topics"],
+          "properties": {
+            "topics": {
+              "type": "array",
+              "items": {"type": "ref", "ref": "#topicView"},
+            },
+          },
+        },
+      },
+    },
+    "topicView": {
+      "type": "object",
+      "required": ["value", "postCount", "postCountWindow"],
+      "properties": {
+        "value": {
+          "type": "string",
+          "description": "The display value of the topic.",
+          "minLength": 1,
+          "maxLength": 1000,
+          "maxGraphemes": 100,
+        },
+        "postCount": {
+          "type": "integer",
+          "description":
+              "The total number of indexed posts that declared this topic.",
+          "minimum": 0,
+        },
+        "postCountWindow": {
+          "type": "integer",
+          "description":
+              "The number of posts that declared this topic within the recent count window.",
+          "minimum": 0,
+        },
+      },
     },
   },
 };
@@ -31005,6 +31108,7 @@ const lexicons = <Map<String, dynamic>>[
   appBskyFeedRepost,
   appBskyFeedSearchPosts,
   appBskyFeedSearchPostsV2,
+  appBskyFeedSearchTopics,
   appBskyFeedSendInteractions,
   appBskyFeedThreadgate,
   appBskyGraphBlock,

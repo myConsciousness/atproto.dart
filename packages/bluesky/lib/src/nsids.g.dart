@@ -328,6 +328,9 @@ const appBskyFeedPostReplyRef = NSID(ids.appBskyFeedPostReplyRef);
 /// `app.bsky.feed.post#textSlice`
 const appBskyFeedPostTextSlice = NSID(ids.appBskyFeedPostTextSlice);
 
+/// `app.bsky.feed.post#topic`
+const appBskyFeedPostTopic = NSID(ids.appBskyFeedPostTopic);
+
 /// `app.bsky.feed.postgate`
 const appBskyFeedPostgate = NSID(ids.appBskyFeedPostgate);
 
@@ -342,6 +345,14 @@ const appBskyFeedSearchPosts = NSID(ids.appBskyFeedSearchPosts);
 
 /// `app.bsky.feed.searchPostsV2`
 const appBskyFeedSearchPostsV2 = NSID(ids.appBskyFeedSearchPostsV2);
+
+/// `app.bsky.feed.searchTopics`
+const appBskyFeedSearchTopics = NSID(ids.appBskyFeedSearchTopics);
+
+/// `app.bsky.feed.searchTopics#topicView`
+const appBskyFeedSearchTopicsTopicView = NSID(
+  ids.appBskyFeedSearchTopicsTopicView,
+);
 
 /// `app.bsky.feed.sendInteractions`
 const appBskyFeedSendInteractions = NSID(ids.appBskyFeedSendInteractions);

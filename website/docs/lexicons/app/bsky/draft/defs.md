@@ -35,6 +35,7 @@ One of the posts that compose a draft.
 | --- | --- | --- | :---: | --- |
 | **text** | string | - | ✅ | The primary post content. It has a higher limit than post contents to allow storing a larger text that can later be refined into smaller posts. |
 | **labels** | union of <br/>[com.atproto.label.defs#selfLabels](../../../../lexicons/com/atproto/label/defs.md#selflabels) | - | ❌ | - |
+| **topic** | [app.bsky.feed.post#topic](../../../../lexicons/app/bsky/feed/post.md#topic) | - | ❌ | - |
 | **embedImages** | array of [#draftEmbedImage](#draftembedimage) | - | ❌ | - |
 | **embedGallery** | [#draftEmbedGallery](#draftembedgallery) | - | ❌ | - |
 | **embedVideos** | array of [#draftEmbedVideo](#draftembedvideo) | - | ❌ | - |

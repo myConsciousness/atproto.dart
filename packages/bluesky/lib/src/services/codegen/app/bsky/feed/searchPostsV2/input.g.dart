@@ -47,6 +47,10 @@ _FeedSearchPostsV2Input _$FeedSearchPostsV2InputFromJson(Map json) =>
           'hashtags',
           (v) => (v as List<dynamic>?)?.map((e) => e as String).toList(),
         ),
+        topics: $checkedConvert(
+          'topics',
+          (v) => (v as List<dynamic>?)?.map((e) => e as String).toList(),
+        ),
         excludeAuthors: $checkedConvert(
           'excludeAuthors',
           (v) => (v as List<dynamic>?)?.map((e) => e as String).toList(),
@@ -137,6 +141,7 @@ Map<String, dynamic> _$FeedSearchPostsV2InputToJson(
       ?.map(const AtUriConverter().toJson)
       .toList(),
   'hashtags': ?instance.hashtags,
+  'topics': ?instance.topics,
   'excludeAuthors': ?instance.excludeAuthors,
   'excludeMentions': ?instance.excludeMentions,
   'excludeDomains': ?instance.excludeDomains,
