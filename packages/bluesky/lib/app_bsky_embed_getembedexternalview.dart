@@ -14,3 +14,5 @@
 export 'package:bluesky/src/services/codegen/app/bsky/embed/getEmbedExternalView/input.dart';
 export 'package:bluesky/src/services/codegen/app/bsky/embed/getEmbedExternalView/output.dart';
 export 'package:bluesky/src/services/codegen/app/bsky/embed/getEmbedExternalView/union_main_data.dart';
+export 'package:bluesky/src/services/codegen/app/bsky/embed/getEmbedExternalView/validation_error.dart';
+export 'package:bluesky/src/services/codegen/app/bsky/embed/getEmbedExternalView/validation_error_code.dart';

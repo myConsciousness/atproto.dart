@@ -197,6 +197,11 @@ const appBskyEmbedGetEmbedExternalView = NSID(
   ids.appBskyEmbedGetEmbedExternalView,
 );
 
+/// `app.bsky.embed.getEmbedExternalView#validationError`
+const appBskyEmbedGetEmbedExternalViewValidationError = NSID(
+  ids.appBskyEmbedGetEmbedExternalViewValidationError,
+);
+
 /// `app.bsky.embed.images`
 const appBskyEmbedImages = NSID(ids.appBskyEmbedImages);
 
@@ -788,6 +793,17 @@ const appBskyUnspeccedGetAtmosphereExploreGalleryRecommendationsGallery = NSID(
   ids.appBskyUnspeccedGetAtmosphereExploreGalleryRecommendationsGallery,
 );
 
+/// `app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations`
+const appBskyUnspeccedGetAtmosphereExplorePublicationRecommendations = NSID(
+  ids.appBskyUnspeccedGetAtmosphereExplorePublicationRecommendations,
+);
+
+/// `app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations#publication`
+const appBskyUnspeccedGetAtmosphereExplorePublicationRecommendationsPublication =
+    NSID(
+      ids.appBskyUnspeccedGetAtmosphereExplorePublicationRecommendationsPublication,
+    );
+
 /// `app.bsky.unspecced.getAtmosphereExploreTab`
 const appBskyUnspeccedGetAtmosphereExploreTab = NSID(
   ids.appBskyUnspeccedGetAtmosphereExploreTab,
@@ -841,6 +857,16 @@ const appBskyUnspeccedGetAtmosphereExploreTabPublicationItem = NSID(
 /// `app.bsky.unspecced.getAtmosphereExploreTab#publicationList`
 const appBskyUnspeccedGetAtmosphereExploreTabPublicationList = NSID(
   ids.appBskyUnspeccedGetAtmosphereExploreTabPublicationList,
+);
+
+/// `app.bsky.unspecced.getAtmosphereRecommendations`
+const appBskyUnspeccedGetAtmosphereRecommendations = NSID(
+  ids.appBskyUnspeccedGetAtmosphereRecommendations,
+);
+
+/// `app.bsky.unspecced.getAtmosphereRecommendations#item`
+const appBskyUnspeccedGetAtmosphereRecommendationsItem = NSID(
+  ids.appBskyUnspeccedGetAtmosphereRecommendationsItem,
 );
 
 /// `app.bsky.unspecced.getAtmosphereRecommendedActivity`

@@ -16,7 +16,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$ProfileView {
 
- String get $type; String get did; String get handle; String? get displayName; String? get pronouns; String? get description; String? get avatar;@ProfileAssociatedConverter() ProfileAssociated? get associated;@JsonKey(toJson: iso8601) DateTime? get indexedAt;@JsonKey(toJson: iso8601) DateTime? get createdAt;@ViewerStateConverter() ViewerState? get viewer;@LabelConverter() List<Label>? get labels;@VerificationStateConverter() VerificationState? get verification;@StatusViewConverter() StatusView? get status; Map<String, dynamic>? get debug; Map<String, dynamic>? get $unknown;
+ String get $type; String get did; String get handle; String? get displayName; String? get pronouns; String? get description; String? get avatar; String? get banner;@ProfileAssociatedConverter() ProfileAssociated? get associated;@JsonKey(toJson: iso8601) DateTime? get indexedAt;@JsonKey(toJson: iso8601) DateTime? get createdAt;@ViewerStateConverter() ViewerState? get viewer;@LabelConverter() List<Label>? get labels;@VerificationStateConverter() VerificationState? get verification;@StatusViewConverter() StatusView? get status; Map<String, dynamic>? get debug; Map<String, dynamic>? get $unknown;
 /// Create a copy of ProfileView
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -30,20 +30,20 @@ $ProfileViewCopyWith<ProfileView> get copyWith => _$ProfileViewCopyWithImpl<Prof
 @override
 bool operator ==(Object other) {
   final _this = this as ProfileView;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProfileView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.handle, _this.handle) || other.handle == _this.handle)&&(identical(other.displayName, _this.displayName) || other.displayName == _this.displayName)&&(identical(other.pronouns, _this.pronouns) || other.pronouns == _this.pronouns)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.avatar, _this.avatar) || other.avatar == _this.avatar)&&(identical(other.associated, _this.associated) || other.associated == _this.associated)&&(identical(other.indexedAt, _this.indexedAt) || other.indexedAt == _this.indexedAt)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.viewer, _this.viewer) || other.viewer == _this.viewer)&&const DeepCollectionEquality().equals(other.labels, _this.labels)&&(identical(other.verification, _this.verification) || other.verification == _this.verification)&&(identical(other.status, _this.status) || other.status == _this.status)&&const DeepCollectionEquality().equals(other.debug, _this.debug)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProfileView&&(identical(other.$type, _this.$type) || other.$type == _this.$type)&&(identical(other.did, _this.did) || other.did == _this.did)&&(identical(other.handle, _this.handle) || other.handle == _this.handle)&&(identical(other.displayName, _this.displayName) || other.displayName == _this.displayName)&&(identical(other.pronouns, _this.pronouns) || other.pronouns == _this.pronouns)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.avatar, _this.avatar) || other.avatar == _this.avatar)&&(identical(other.banner, _this.banner) || other.banner == _this.banner)&&(identical(other.associated, _this.associated) || other.associated == _this.associated)&&(identical(other.indexedAt, _this.indexedAt) || other.indexedAt == _this.indexedAt)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.viewer, _this.viewer) || other.viewer == _this.viewer)&&const DeepCollectionEquality().equals(other.labels, _this.labels)&&(identical(other.verification, _this.verification) || other.verification == _this.verification)&&(identical(other.status, _this.status) || other.status == _this.status)&&const DeepCollectionEquality().equals(other.debug, _this.debug)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as ProfileView;
-  return Object.hash(runtimeType,_this.$type,_this.did,_this.handle,_this.displayName,_this.pronouns,_this.description,_this.avatar,_this.associated,_this.indexedAt,_this.createdAt,_this.viewer,const DeepCollectionEquality().hash(_this.labels),_this.verification,_this.status,const DeepCollectionEquality().hash(_this.debug),const DeepCollectionEquality().hash(_this.$unknown));
+  return Object.hash(runtimeType,_this.$type,_this.did,_this.handle,_this.displayName,_this.pronouns,_this.description,_this.avatar,_this.banner,_this.associated,_this.indexedAt,_this.createdAt,_this.viewer,const DeepCollectionEquality().hash(_this.labels),_this.verification,_this.status,const DeepCollectionEquality().hash(_this.debug),const DeepCollectionEquality().hash(_this.$unknown));
 }
 
 @override
 String toString() {
   final _this = this as ProfileView;
-  return 'ProfileView(\$type: ${_this.$type}, did: ${_this.did}, handle: ${_this.handle}, displayName: ${_this.displayName}, pronouns: ${_this.pronouns}, description: ${_this.description}, avatar: ${_this.avatar}, associated: ${_this.associated}, indexedAt: ${_this.indexedAt}, createdAt: ${_this.createdAt}, viewer: ${_this.viewer}, labels: ${_this.labels}, verification: ${_this.verification}, status: ${_this.status}, debug: ${_this.debug}, \$unknown: ${_this.$unknown})';
+  return 'ProfileView(\$type: ${_this.$type}, did: ${_this.did}, handle: ${_this.handle}, displayName: ${_this.displayName}, pronouns: ${_this.pronouns}, description: ${_this.description}, avatar: ${_this.avatar}, banner: ${_this.banner}, associated: ${_this.associated}, indexedAt: ${_this.indexedAt}, createdAt: ${_this.createdAt}, viewer: ${_this.viewer}, labels: ${_this.labels}, verification: ${_this.verification}, status: ${_this.status}, debug: ${_this.debug}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -54,7 +54,7 @@ abstract mixin class $ProfileViewCopyWith<$Res>  {
   factory $ProfileViewCopyWith(ProfileView value, $Res Function(ProfileView) _then) = _$ProfileViewCopyWithImpl;
 @useResult
 $Res call({
- String $type, String did, String handle, String? displayName, String? pronouns, String? description, String? avatar,@ProfileAssociatedConverter() ProfileAssociated? associated,@JsonKey(toJson: iso8601) DateTime? indexedAt,@JsonKey(toJson: iso8601) DateTime? createdAt,@ViewerStateConverter() ViewerState? viewer,@LabelConverter() List<Label>? labels,@VerificationStateConverter() VerificationState? verification,@StatusViewConverter() StatusView? status, Map<String, dynamic>? debug, Map<String, dynamic>? $unknown
+ String $type, String did, String handle, String? displayName, String? pronouns, String? description, String? avatar, String? banner,@ProfileAssociatedConverter() ProfileAssociated? associated,@JsonKey(toJson: iso8601) DateTime? indexedAt,@JsonKey(toJson: iso8601) DateTime? createdAt,@ViewerStateConverter() ViewerState? viewer,@LabelConverter() List<Label>? labels,@VerificationStateConverter() VerificationState? verification,@StatusViewConverter() StatusView? status, Map<String, dynamic>? debug, Map<String, dynamic>? $unknown
 });
 
 
@@ -71,7 +71,7 @@ class _$ProfileViewCopyWithImpl<$Res>
 
 /// Create a copy of ProfileView
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? did = null,Object? handle = null,Object? displayName = freezed,Object? pronouns = freezed,Object? description = freezed,Object? avatar = freezed,Object? associated = freezed,Object? indexedAt = freezed,Object? createdAt = freezed,Object? viewer = freezed,Object? labels = freezed,Object? verification = freezed,Object? status = freezed,Object? debug = freezed,Object? $unknown = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? $type = null,Object? did = null,Object? handle = null,Object? displayName = freezed,Object? pronouns = freezed,Object? description = freezed,Object? avatar = freezed,Object? banner = freezed,Object? associated = freezed,Object? indexedAt = freezed,Object? createdAt = freezed,Object? viewer = freezed,Object? labels = freezed,Object? verification = freezed,Object? status = freezed,Object? debug = freezed,Object? $unknown = freezed,}) {
   return _then(ProfileView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
@@ -80,6 +80,7 @@ as String,displayName: freezed == displayName ? _self.displayName : displayName 
 as String?,pronouns: freezed == pronouns ? _self.pronouns : pronouns // ignore: cast_nullable_to_non_nullable
 as String?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String?,avatar: freezed == avatar ? _self.avatar : avatar // ignore: cast_nullable_to_non_nullable
+as String?,banner: freezed == banner ? _self.banner : banner // ignore: cast_nullable_to_non_nullable
 as String?,associated: freezed == associated ? _self.associated : associated // ignore: cast_nullable_to_non_nullable
 as ProfileAssociated?,indexedAt: freezed == indexedAt ? _self.indexedAt : indexedAt // ignore: cast_nullable_to_non_nullable
 as DateTime?,createdAt: freezed == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
@@ -222,10 +223,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String $type,  String did,  String handle,  String? displayName,  String? pronouns,  String? description,  String? avatar, @ProfileAssociatedConverter()  ProfileAssociated? associated, @JsonKey(toJson: iso8601)  DateTime? indexedAt, @JsonKey(toJson: iso8601)  DateTime? createdAt, @ViewerStateConverter()  ViewerState? viewer, @LabelConverter()  List<Label>? labels, @VerificationStateConverter()  VerificationState? verification, @StatusViewConverter()  StatusView? status,  Map<String, dynamic>? debug,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String $type,  String did,  String handle,  String? displayName,  String? pronouns,  String? description,  String? avatar,  String? banner, @ProfileAssociatedConverter()  ProfileAssociated? associated, @JsonKey(toJson: iso8601)  DateTime? indexedAt, @JsonKey(toJson: iso8601)  DateTime? createdAt, @ViewerStateConverter()  ViewerState? viewer, @LabelConverter()  List<Label>? labels, @VerificationStateConverter()  VerificationState? verification, @StatusViewConverter()  StatusView? status,  Map<String, dynamic>? debug,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _ProfileView() when $default != null:
-return $default(_that.$type,_that.did,_that.handle,_that.displayName,_that.pronouns,_that.description,_that.avatar,_that.associated,_that.indexedAt,_that.createdAt,_that.viewer,_that.labels,_that.verification,_that.status,_that.debug,_that.$unknown);case _:
+return $default(_that.$type,_that.did,_that.handle,_that.displayName,_that.pronouns,_that.description,_that.avatar,_that.banner,_that.associated,_that.indexedAt,_that.createdAt,_that.viewer,_that.labels,_that.verification,_that.status,_that.debug,_that.$unknown);case _:
   return orElse();
 
 }
@@ -243,10 +244,10 @@ return $default(_that.$type,_that.did,_that.handle,_that.displayName,_that.prono
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String $type,  String did,  String handle,  String? displayName,  String? pronouns,  String? description,  String? avatar, @ProfileAssociatedConverter()  ProfileAssociated? associated, @JsonKey(toJson: iso8601)  DateTime? indexedAt, @JsonKey(toJson: iso8601)  DateTime? createdAt, @ViewerStateConverter()  ViewerState? viewer, @LabelConverter()  List<Label>? labels, @VerificationStateConverter()  VerificationState? verification, @StatusViewConverter()  StatusView? status,  Map<String, dynamic>? debug,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String $type,  String did,  String handle,  String? displayName,  String? pronouns,  String? description,  String? avatar,  String? banner, @ProfileAssociatedConverter()  ProfileAssociated? associated, @JsonKey(toJson: iso8601)  DateTime? indexedAt, @JsonKey(toJson: iso8601)  DateTime? createdAt, @ViewerStateConverter()  ViewerState? viewer, @LabelConverter()  List<Label>? labels, @VerificationStateConverter()  VerificationState? verification, @StatusViewConverter()  StatusView? status,  Map<String, dynamic>? debug,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _ProfileView():
-return $default(_that.$type,_that.did,_that.handle,_that.displayName,_that.pronouns,_that.description,_that.avatar,_that.associated,_that.indexedAt,_that.createdAt,_that.viewer,_that.labels,_that.verification,_that.status,_that.debug,_that.$unknown);case _:
+return $default(_that.$type,_that.did,_that.handle,_that.displayName,_that.pronouns,_that.description,_that.avatar,_that.banner,_that.associated,_that.indexedAt,_that.createdAt,_that.viewer,_that.labels,_that.verification,_that.status,_that.debug,_that.$unknown);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -263,10 +264,10 @@ return $default(_that.$type,_that.did,_that.handle,_that.displayName,_that.prono
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String $type,  String did,  String handle,  String? displayName,  String? pronouns,  String? description,  String? avatar, @ProfileAssociatedConverter()  ProfileAssociated? associated, @JsonKey(toJson: iso8601)  DateTime? indexedAt, @JsonKey(toJson: iso8601)  DateTime? createdAt, @ViewerStateConverter()  ViewerState? viewer, @LabelConverter()  List<Label>? labels, @VerificationStateConverter()  VerificationState? verification, @StatusViewConverter()  StatusView? status,  Map<String, dynamic>? debug,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String $type,  String did,  String handle,  String? displayName,  String? pronouns,  String? description,  String? avatar,  String? banner, @ProfileAssociatedConverter()  ProfileAssociated? associated, @JsonKey(toJson: iso8601)  DateTime? indexedAt, @JsonKey(toJson: iso8601)  DateTime? createdAt, @ViewerStateConverter()  ViewerState? viewer, @LabelConverter()  List<Label>? labels, @VerificationStateConverter()  VerificationState? verification, @StatusViewConverter()  StatusView? status,  Map<String, dynamic>? debug,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _ProfileView() when $default != null:
-return $default(_that.$type,_that.did,_that.handle,_that.displayName,_that.pronouns,_that.description,_that.avatar,_that.associated,_that.indexedAt,_that.createdAt,_that.viewer,_that.labels,_that.verification,_that.status,_that.debug,_that.$unknown);case _:
+return $default(_that.$type,_that.did,_that.handle,_that.displayName,_that.pronouns,_that.description,_that.avatar,_that.banner,_that.associated,_that.indexedAt,_that.createdAt,_that.viewer,_that.labels,_that.verification,_that.status,_that.debug,_that.$unknown);case _:
   return null;
 
 }
@@ -278,7 +279,7 @@ return $default(_that.$type,_that.did,_that.handle,_that.displayName,_that.prono
 
 @JsonSerializable(includeIfNull: false)
 class _ProfileView implements ProfileView {
-  const _ProfileView({this.$type = 'app.bsky.actor.defs#profileView', required this.did, required this.handle, this.displayName, this.pronouns, this.description, this.avatar, @ProfileAssociatedConverter() this.associated, @JsonKey(toJson: iso8601) this.indexedAt, @JsonKey(toJson: iso8601) this.createdAt, @ViewerStateConverter() this.viewer, @LabelConverter()  List<Label>? labels, @VerificationStateConverter() this.verification, @StatusViewConverter() this.status,  Map<String, dynamic>? debug,  Map<String, dynamic>? $unknown}): _labels = labels,_debug = debug,_$unknown = $unknown;
+  const _ProfileView({this.$type = 'app.bsky.actor.defs#profileView', required this.did, required this.handle, this.displayName, this.pronouns, this.description, this.avatar, this.banner, @ProfileAssociatedConverter() this.associated, @JsonKey(toJson: iso8601) this.indexedAt, @JsonKey(toJson: iso8601) this.createdAt, @ViewerStateConverter() this.viewer, @LabelConverter()  List<Label>? labels, @VerificationStateConverter() this.verification, @StatusViewConverter() this.status,  Map<String, dynamic>? debug,  Map<String, dynamic>? $unknown}): _labels = labels,_debug = debug,_$unknown = $unknown;
   factory _ProfileView.fromJson(Map<String, dynamic> json) => _$ProfileViewFromJson(json);
 
 @override@JsonKey() final  String $type;
@@ -288,6 +289,7 @@ class _ProfileView implements ProfileView {
 @override final  String? pronouns;
 @override final  String? description;
 @override final  String? avatar;
+@override final  String? banner;
 @override@ProfileAssociatedConverter() final  ProfileAssociated? associated;
 @override@JsonKey(toJson: iso8601) final  DateTime? indexedAt;
 @override@JsonKey(toJson: iso8601) final  DateTime? createdAt;
@@ -335,18 +337,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProfileView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.pronouns, pronouns) || other.pronouns == pronouns)&&(identical(other.description, description) || other.description == description)&&(identical(other.avatar, avatar) || other.avatar == avatar)&&(identical(other.associated, associated) || other.associated == associated)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&const DeepCollectionEquality().equals(other.labels, _labels)&&(identical(other.verification, verification) || other.verification == verification)&&(identical(other.status, status) || other.status == status)&&const DeepCollectionEquality().equals(other.debug, _debug)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProfileView&&(identical(other.$type, $type) || other.$type == $type)&&(identical(other.did, did) || other.did == did)&&(identical(other.handle, handle) || other.handle == handle)&&(identical(other.displayName, displayName) || other.displayName == displayName)&&(identical(other.pronouns, pronouns) || other.pronouns == pronouns)&&(identical(other.description, description) || other.description == description)&&(identical(other.avatar, avatar) || other.avatar == avatar)&&(identical(other.banner, banner) || other.banner == banner)&&(identical(other.associated, associated) || other.associated == associated)&&(identical(other.indexedAt, indexedAt) || other.indexedAt == indexedAt)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.viewer, viewer) || other.viewer == viewer)&&const DeepCollectionEquality().equals(other.labels, _labels)&&(identical(other.verification, verification) || other.verification == verification)&&(identical(other.status, status) || other.status == status)&&const DeepCollectionEquality().equals(other.debug, _debug)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,$type,did,handle,displayName,pronouns,description,avatar,associated,indexedAt,createdAt,viewer,const DeepCollectionEquality().hash(_labels),verification,status,const DeepCollectionEquality().hash(_debug),const DeepCollectionEquality().hash(_$unknown));
+    return Object.hash(runtimeType,$type,did,handle,displayName,pronouns,description,avatar,banner,associated,indexedAt,createdAt,viewer,const DeepCollectionEquality().hash(_labels),verification,status,const DeepCollectionEquality().hash(_debug),const DeepCollectionEquality().hash(_$unknown));
 }
 
 @override
 String toString() {
-    return 'ProfileView(\$type: ${$type}, did: $did, handle: $handle, displayName: $displayName, pronouns: $pronouns, description: $description, avatar: $avatar, associated: $associated, indexedAt: $indexedAt, createdAt: $createdAt, viewer: $viewer, labels: $labels, verification: $verification, status: $status, debug: $debug, \$unknown: ${$unknown})';
+    return 'ProfileView(\$type: ${$type}, did: $did, handle: $handle, displayName: $displayName, pronouns: $pronouns, description: $description, avatar: $avatar, banner: $banner, associated: $associated, indexedAt: $indexedAt, createdAt: $createdAt, viewer: $viewer, labels: $labels, verification: $verification, status: $status, debug: $debug, \$unknown: ${$unknown})';
 }
 
 
@@ -357,7 +359,7 @@ abstract mixin class _$ProfileViewCopyWith<$Res> implements $ProfileViewCopyWith
   factory _$ProfileViewCopyWith(_ProfileView value, $Res Function(_ProfileView) _then) = __$ProfileViewCopyWithImpl;
 @override @useResult
 $Res call({
- String $type, String did, String handle, String? displayName, String? pronouns, String? description, String? avatar,@ProfileAssociatedConverter() ProfileAssociated? associated,@JsonKey(toJson: iso8601) DateTime? indexedAt,@JsonKey(toJson: iso8601) DateTime? createdAt,@ViewerStateConverter() ViewerState? viewer,@LabelConverter() List<Label>? labels,@VerificationStateConverter() VerificationState? verification,@StatusViewConverter() StatusView? status, Map<String, dynamic>? debug, Map<String, dynamic>? $unknown
+ String $type, String did, String handle, String? displayName, String? pronouns, String? description, String? avatar, String? banner,@ProfileAssociatedConverter() ProfileAssociated? associated,@JsonKey(toJson: iso8601) DateTime? indexedAt,@JsonKey(toJson: iso8601) DateTime? createdAt,@ViewerStateConverter() ViewerState? viewer,@LabelConverter() List<Label>? labels,@VerificationStateConverter() VerificationState? verification,@StatusViewConverter() StatusView? status, Map<String, dynamic>? debug, Map<String, dynamic>? $unknown
 });
 
 
@@ -374,7 +376,7 @@ class __$ProfileViewCopyWithImpl<$Res>
 
 /// Create a copy of ProfileView
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? $type = null,Object? did = null,Object? handle = null,Object? displayName = freezed,Object? pronouns = freezed,Object? description = freezed,Object? avatar = freezed,Object? associated = freezed,Object? indexedAt = freezed,Object? createdAt = freezed,Object? viewer = freezed,Object? labels = freezed,Object? verification = freezed,Object? status = freezed,Object? debug = freezed,Object? $unknown = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? $type = null,Object? did = null,Object? handle = null,Object? displayName = freezed,Object? pronouns = freezed,Object? description = freezed,Object? avatar = freezed,Object? banner = freezed,Object? associated = freezed,Object? indexedAt = freezed,Object? createdAt = freezed,Object? viewer = freezed,Object? labels = freezed,Object? verification = freezed,Object? status = freezed,Object? debug = freezed,Object? $unknown = freezed,}) {
   return _then(_ProfileView(
 $type: null == $type ? _self.$type : $type // ignore: cast_nullable_to_non_nullable
 as String,did: null == did ? _self.did : did // ignore: cast_nullable_to_non_nullable
@@ -383,6 +385,7 @@ as String,displayName: freezed == displayName ? _self.displayName : displayName 
 as String?,pronouns: freezed == pronouns ? _self.pronouns : pronouns // ignore: cast_nullable_to_non_nullable
 as String?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
 as String?,avatar: freezed == avatar ? _self.avatar : avatar // ignore: cast_nullable_to_non_nullable
+as String?,banner: freezed == banner ? _self.banner : banner // ignore: cast_nullable_to_non_nullable
 as String?,associated: freezed == associated ? _self.associated : associated // ignore: cast_nullable_to_non_nullable
 as ProfileAssociated?,indexedAt: freezed == indexedAt ? _self.indexedAt : indexedAt // ignore: cast_nullable_to_non_nullable
 as DateTime?,createdAt: freezed == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable

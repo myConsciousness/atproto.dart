@@ -34,4 +34,5 @@ Get curated Atmosphere apps. Authentication is optional; authenticated requests 
 | **banner** | string ([uri](https://atproto.com/specs/lexicon#uri)) | - | ❌ | The app's banner, using its account banner when available. |
 | **url** | string ([uri](https://atproto.com/specs/lexicon#uri)) | - | ❌ | - |
 | **category** | string | - | ❌ | - |
+| **overlayColor** | string | - | ❌ | Hex color (#rrggbb) to show behind the app's avatar. |
 | **profile** | [app.bsky.actor.defs#profileViewDetailed](../../../../lexicons/app/bsky/actor/defs.md#profileviewdetailed) | - | ❌ | - |

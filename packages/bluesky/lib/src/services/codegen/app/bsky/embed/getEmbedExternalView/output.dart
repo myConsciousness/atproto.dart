@@ -15,6 +15,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 // Project imports:
 import '../../../../app/bsky/embed/external/view.dart';
 import './union_main_data.dart';
+import './validation_error.dart';
 
 part 'output.freezed.dart';
 part 'output.g.dart';
@@ -33,6 +34,7 @@ abstract class EmbedGetEmbedExternalViewOutput
     'associatedRecords',
     'unverifiedAssociatedRefs',
     'unverifiedAssociatedRecords',
+    'validationErrors',
   ];
 
   @JsonSerializable(includeIfNull: false)
@@ -45,6 +47,7 @@ abstract class EmbedGetEmbedExternalViewOutput
     List<Map<String, dynamic>>? associatedRecords,
     @RepoStrongRefConverter() List<RepoStrongRef>? unverifiedAssociatedRefs,
     List<Map<String, dynamic>>? unverifiedAssociatedRecords,
+    @ValidationErrorConverter() List<ValidationError>? validationErrors,
 
     Map<String, dynamic>? $unknown,
   }) = _EmbedGetEmbedExternalViewOutput;
