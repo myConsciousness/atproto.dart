@@ -23,6 +23,7 @@ _AppCard _$AppCardFromJson(Map json) => $checkedCreate('_AppCard', json, (
     banner: $checkedConvert('banner', (v) => v as String?),
     url: $checkedConvert('url', (v) => v as String?),
     category: $checkedConvert('category', (v) => v as String?),
+    overlayColor: $checkedConvert('overlayColor', (v) => v as String?),
     profile: $checkedConvert(
       'profile',
       (v) => _$JsonConverterFromJson<Map<String, dynamic>, ProfileViewDetailed>(
@@ -47,6 +48,7 @@ Map<String, dynamic> _$AppCardToJson(_AppCard instance) => <String, dynamic>{
   'banner': ?instance.banner,
   'url': ?instance.url,
   'category': ?instance.category,
+  'overlayColor': ?instance.overlayColor,
   'profile': ?_$JsonConverterToJson<Map<String, dynamic>, ProfileViewDetailed>(
     instance.profile,
     const ProfileViewDetailedConverter().toJson,

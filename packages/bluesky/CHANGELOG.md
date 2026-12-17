@@ -1,5 +1,29 @@
 # Release Note
 
+## v2.22.3
+
+- feat: added `app.bsky.actor.defs#profileView.banner`
+- feat: added `app.bsky.actor.defs#profileViewBasic.banner`
+- chore: updated `app.bsky.embed.getEmbedExternalView`
+- feat: added `app.bsky.embed.getEmbedExternalView.output.validationErrors`
+- feat: added `app.bsky.embed.getEmbedExternalView#validationError`
+- feat: added `app.bsky.unspecced.getAtmosphereApps#appCard.overlayColor`
+- feat: added `app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations`
+- feat: added `app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations#publication`
+- feat: added `app.bsky.unspecced.getAtmosphereRecommendations#item`
+- feat: added `app.bsky.unspecced.getAtmosphereRecommendations`
+- chore: updated `app.bsky.unspecced.getAtmosphereRecommendedActivity`
+- feat: added `app.bsky.unspecced.getAtmosphereRecommendedActivity.output.feedDid`
+- feat: added `app.bsky.unspecced.getAtmosphereRecommendedActivity.output.feedUri`
+- chore: updated `app.bsky.unspecced.getAtmosphereRecommendedActivity.parameters.langs`
+- feat: added `app.bsky.unspecced.getOnboardingSuggestedStarterPacks.output.recIdStr`
+- feat: added `app.bsky.unspecced.getOnboardingSuggestedStarterPacksSkeleton.output.recIdStr`
+- feat: added `app.bsky.unspecced.getSuggestedFeeds.output.recIdStr`
+- feat: added `app.bsky.unspecced.getSuggestedFeedsSkeleton.output.recIdStr`
+- feat: added `app.bsky.unspecced.getSuggestedStarterPacks.output.recIdStr`
+- feat: added `app.bsky.unspecced.getSuggestedStarterPacksSkeleton.output.recIdStr`
+- chore: regenerated from synced lexicons
+
 ## v2.22.2
 
 - feat: added `app.bsky.draft.defs#draftPost.topic`

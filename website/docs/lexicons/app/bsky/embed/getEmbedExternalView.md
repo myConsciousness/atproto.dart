@@ -7,7 +7,7 @@ description: app.bsky.embed.getEmbedExternalView
 
 ## #main
 
-Resolve one AT-URI record into the data needed to render an enhanced external embed. The records are validated against the requested `url` before any view is built. When validation passes, returns `data`, `associatedRefs` (strongRefs to embed into a post's external.associatedRefs) and the raw `associatedRecords`, plus a legacy `view` for Standard.site records only. When validation fails, only `unverifiedAssociatedRefs` and `unverifiedAssociatedRecords` are returned and no view or data is built. The response is empty (`{}`) when no record URI was usable or the record could not be resolved; clients should fall back to their own link-card rendering in that case and skip writing strongRefs to the post.
+Resolve one AT-URI record into the data needed to render an enhanced external embed. URL eligibility checks are not independent website confirmation. When validation passes, returns data, associatedRefs and associatedRecords, plus a legacy view for Standard.site records only. Failed validation returns validationErrors and, when available, unverifiedAssociatedRefs and unverifiedAssociatedRecords; no view or data is built. An empty response means no usable record URI was selected.
 
 ### Parameters
 
@@ -29,3 +29,11 @@ Resolve one AT-URI record into the data needed to render an enhanced external em
 | **associatedRecords** | array of unknown | - | ❌ | - |
 | **unverifiedAssociatedRefs** | array of [com.atproto.repo.strongRef](../../../../lexicons/com/atproto/repo/strongRef.md#main) | - | ❌ | StrongRefs (URI+CID) of the same persistence-selected Atmosphere records (the canonical record plus chosen additional records) when validation of the requested `url` failed. These must not be written to a post. Index-aligned with `unverifiedAssociatedRecords`. |
 | **unverifiedAssociatedRecords** | array of unknown | - | ❌ | - |
+| **validationErrors** | array of [#validationError](#validationerror) | - | ❌ | Reasons the selected record could not be used for an enhanced external embed. These are enrichment validation failures, not XRPC request errors. An unchecked website association is not a compose-time validation error. |
+
+## #validationError
+
+| Property | Type | Known Values | Required | Description |
+| --- | --- | --- | :---: | --- |
+| **code** | string | UnsupportedRecordType<br/>RecordUnavailable<br/>UrlMismatch<br/>UntrustedDestination | ✅ | Stable validation failure code. Additional codes may be introduced. |
+| **message** | string | - | ✅ | Human-readable explanation of the validation failure. |

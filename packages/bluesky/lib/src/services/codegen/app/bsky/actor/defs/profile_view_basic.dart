@@ -33,6 +33,7 @@ abstract class ProfileViewBasic with _$ProfileViewBasic {
     'displayName',
     'pronouns',
     'avatar',
+    'banner',
     'associated',
     'viewer',
     'labels',
@@ -50,6 +51,7 @@ abstract class ProfileViewBasic with _$ProfileViewBasic {
     String? displayName,
     String? pronouns,
     String? avatar,
+    String? banner,
     @ProfileAssociatedConverter() ProfileAssociated? associated,
     @ViewerStateConverter() ViewerState? viewer,
     @LabelConverter() List<Label>? labels,
@@ -77,6 +79,8 @@ extension ProfileViewBasicExtension on ProfileViewBasic {
   bool get hasNotPronouns => !hasPronouns;
   bool get hasAvatar => avatar != null;
   bool get hasNotAvatar => !hasAvatar;
+  bool get hasBanner => banner != null;
+  bool get hasNotBanner => !hasBanner;
   bool get hasAssociated => associated != null;
   bool get hasNotAssociated => !hasAssociated;
   bool get hasViewer => viewer != null;

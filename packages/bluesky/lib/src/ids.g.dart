@@ -419,6 +419,10 @@ const appBskyEmbedGalleryViewImage = 'app.bsky.embed.gallery#viewImage';
 /// `app.bsky.embed.getEmbedExternalView`
 const appBskyEmbedGetEmbedExternalView = 'app.bsky.embed.getEmbedExternalView';
 
+/// `app.bsky.embed.getEmbedExternalView#validationError`
+const appBskyEmbedGetEmbedExternalViewValidationError =
+    'app.bsky.embed.getEmbedExternalView#validationError';
+
 /// `app.bsky.embed.images`
 const appBskyEmbedImages = 'app.bsky.embed.images';
 
@@ -1181,6 +1185,14 @@ const appBskyUnspeccedGetAtmosphereExploreGalleryRecommendations =
 const appBskyUnspeccedGetAtmosphereExploreGalleryRecommendationsGallery =
     'app.bsky.unspecced.getAtmosphereExploreGalleryRecommendations#gallery';
 
+/// `app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations`
+const appBskyUnspeccedGetAtmosphereExplorePublicationRecommendations =
+    'app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations';
+
+/// `app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations#publication`
+const appBskyUnspeccedGetAtmosphereExplorePublicationRecommendationsPublication =
+    'app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations#publication';
+
 /// `app.bsky.unspecced.getAtmosphereExploreTab`
 const appBskyUnspeccedGetAtmosphereExploreTab =
     'app.bsky.unspecced.getAtmosphereExploreTab';
@@ -1224,6 +1236,14 @@ const appBskyUnspeccedGetAtmosphereExploreTabPublicationItem =
 /// `app.bsky.unspecced.getAtmosphereExploreTab#publicationList`
 const appBskyUnspeccedGetAtmosphereExploreTabPublicationList =
     'app.bsky.unspecced.getAtmosphereExploreTab#publicationList';
+
+/// `app.bsky.unspecced.getAtmosphereRecommendations`
+const appBskyUnspeccedGetAtmosphereRecommendations =
+    'app.bsky.unspecced.getAtmosphereRecommendations';
+
+/// `app.bsky.unspecced.getAtmosphereRecommendations#item`
+const appBskyUnspeccedGetAtmosphereRecommendationsItem =
+    'app.bsky.unspecced.getAtmosphereRecommendations#item';
 
 /// `app.bsky.unspecced.getAtmosphereRecommendedActivity`
 const appBskyUnspeccedGetAtmosphereRecommendedActivity =
