@@ -35,7 +35,7 @@
     "prism-react-renderer": "^2.4.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sass": "^1.108.2"
+    "sass": "^1.109.0"
   },
   "devDependencies": {
     "@babel/preset-env": "^7.29.17",
