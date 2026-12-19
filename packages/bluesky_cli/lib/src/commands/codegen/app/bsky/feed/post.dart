@@ -74,6 +74,7 @@ mixin _PostCommandRecordArgs on Command<void> {
         help:
             r"Additional hashtags, in addition to any included in post text and facets.",
       )
+      ..addOption("topic", help: r"The author-selected topic of the post.")
       ..addOption(
         "createdAt",
         help:
@@ -116,7 +117,7 @@ final class _CreatePostCommand extends CreateRecordCommand
 
   @override
   final String invocation =
-      "bsky app-bsky-feed post create --text=<value> [--entities=<value>...] [--facets=<value>...] [--reply=<value>] [--embed=<value>] [--langs=<value>...] [--labels=<value>] [--tags=<value>...] --createdAt=<value> [--rkey=<value>]";
+      "bsky app-bsky-feed post create --text=<value> [--entities=<value>...] [--facets=<value>...] [--reply=<value>] [--embed=<value>] [--langs=<value>...] [--labels=<value>] [--tags=<value>...] [--topic=<value>] --createdAt=<value> [--rkey=<value>]";
 
   @override
   String? get rkey => argResults!['rkey'];
@@ -141,6 +142,7 @@ final class _CreatePostCommand extends CreateRecordCommand
     if (argResults!.wasParsed("langs")) "langs": argResults!["langs"],
     if (argResults!.wasParsed("labels")) "labels": _decodeJson("labels"),
     if (argResults!.wasParsed("tags")) "tags": argResults!["tags"],
+    if (argResults!.wasParsed("topic")) "topic": _decodeJson("topic"),
     "createdAt": argResults!["createdAt"],
   };
 }
@@ -160,7 +162,7 @@ final class _PutPostCommand extends PutRecordCommand
 
   @override
   final String invocation =
-      "bsky app-bsky-feed post put --text=<value> [--entities=<value>...] [--facets=<value>...] [--reply=<value>] [--embed=<value>] [--langs=<value>...] [--labels=<value>] [--tags=<value>...] --createdAt=<value> --rkey=<value>";
+      "bsky app-bsky-feed post put --text=<value> [--entities=<value>...] [--facets=<value>...] [--reply=<value>] [--embed=<value>] [--langs=<value>...] [--labels=<value>] [--tags=<value>...] [--topic=<value>] --createdAt=<value> --rkey=<value>";
 
   @override
   String? get rkey => argResults!['rkey'];
@@ -185,6 +187,7 @@ final class _PutPostCommand extends PutRecordCommand
     if (argResults!.wasParsed("langs")) "langs": argResults!["langs"],
     if (argResults!.wasParsed("labels")) "labels": _decodeJson("labels"),
     if (argResults!.wasParsed("tags")) "tags": argResults!["tags"],
+    if (argResults!.wasParsed("topic")) "topic": _decodeJson("topic"),
     "createdAt": argResults!["createdAt"],
   };
 }

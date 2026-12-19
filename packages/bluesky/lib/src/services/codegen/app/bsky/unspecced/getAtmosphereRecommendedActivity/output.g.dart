@@ -24,6 +24,14 @@ _$UnspeccedGetAtmosphereRecommendedActivityOutputFromJson(Map json) =>
               .toList(),
         ),
         recIdStr: $checkedConvert('recIdStr', (v) => v as String),
+        feedUri: $checkedConvert(
+          'feedUri',
+          (v) => _$JsonConverterFromJson<String, AtUri>(
+            v,
+            const AtUriConverter().fromJson,
+          ),
+        ),
+        feedDid: $checkedConvert('feedDid', (v) => v as String?),
         $unknown: $checkedConvert(
           r'$unknown',
           (v) => (v as Map?)?.map((k, e) => MapEntry(k as String, e)),
@@ -37,5 +45,20 @@ Map<String, dynamic> _$UnspeccedGetAtmosphereRecommendedActivityOutputToJson(
 ) => <String, dynamic>{
   'items': instance.items.map(const ItemConverter().toJson).toList(),
   'recIdStr': instance.recIdStr,
+  'feedUri': ?_$JsonConverterToJson<String, AtUri>(
+    instance.feedUri,
+    const AtUriConverter().toJson,
+  ),
+  'feedDid': ?instance.feedDid,
   r'$unknown': ?instance.$unknown,
 };
+
+Value? _$JsonConverterFromJson<Json, Value>(
+  Object? json,
+  Value? Function(Json json) fromJson,
+) => json == null ? null : fromJson(json as Json);
+
+Json? _$JsonConverterToJson<Json, Value>(
+  Value? value,
+  Json? Function(Value value) toJson,
+) => value == null ? null : toJson(value);

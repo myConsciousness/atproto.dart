@@ -23,6 +23,7 @@ Find posts matching a search query or filters, returning search hits for matchin
 | **urls** | array of [uri](https://atproto.com/specs/lexicon#uri) | - | ❌ | - |
 | **embeddedAtUris** | array of [at-uri](https://atproto.com/specs/at-uri-scheme) | - | ❌ | - |
 | **hashtags** | array | - | ❌ | - |
+| **topics** | array | - | ❌ | - |
 | **excludeAuthors** | array of [at-identifier](https://atproto.com/specs/lexicon#at-identifier) | - | ❌ | - |
 | **excludeMentions** | array of [at-identifier](https://atproto.com/specs/lexicon#at-identifier) | - | ❌ | - |
 | **excludeDomains** | array | - | ❌ | - |

@@ -1,5 +1,13 @@
 # Release Note
 
+## v0.5.4
+
+- chore: bump `lexicon` to `^1.3.4`
+
+## v0.5.3
+
+- chore: bump `lexicon` to `^1.3.3`
+
 ## v0.5.2
 
 - chore: bump `lexicon` to `^1.3.2`

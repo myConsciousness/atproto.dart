@@ -24,6 +24,13 @@ _DraftPost _$DraftPostFromJson(Map json) => $checkedCreate('_DraftPost', json, (
         const UDraftPostLabelsConverter().fromJson,
       ),
     ),
+    topic: $checkedConvert(
+      'topic',
+      (v) => _$JsonConverterFromJson<Map<String, dynamic>, Topic>(
+        v,
+        const TopicConverter().fromJson,
+      ),
+    ),
     embedImages: $checkedConvert(
       'embedImages',
       (v) => (v as List<dynamic>?)
@@ -86,6 +93,10 @@ Map<String, dynamic> _$DraftPostToJson(_DraftPost instance) =>
       'labels': ?_$JsonConverterToJson<Map<String, dynamic>, UDraftPostLabels>(
         instance.labels,
         const UDraftPostLabelsConverter().toJson,
+      ),
+      'topic': ?_$JsonConverterToJson<Map<String, dynamic>, Topic>(
+        instance.topic,
+        const TopicConverter().toJson,
       ),
       'embedImages': ?instance.embedImages
           ?.map(const DraftEmbedImageConverter().toJson)

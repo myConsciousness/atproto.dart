@@ -21,6 +21,7 @@ _ProfileView _$ProfileViewFromJson(Map json) =>
         pronouns: $checkedConvert('pronouns', (v) => v as String?),
         description: $checkedConvert('description', (v) => v as String?),
         avatar: $checkedConvert('avatar', (v) => v as String?),
+        banner: $checkedConvert('banner', (v) => v as String?),
         associated: $checkedConvert(
           'associated',
           (v) =>
@@ -90,6 +91,7 @@ Map<String, dynamic> _$ProfileViewToJson(
   'pronouns': ?instance.pronouns,
   'description': ?instance.description,
   'avatar': ?instance.avatar,
+  'banner': ?instance.banner,
   'associated': ?_$JsonConverterToJson<Map<String, dynamic>, ProfileAssociated>(
     instance.associated,
     const ProfileAssociatedConverter().toJson,

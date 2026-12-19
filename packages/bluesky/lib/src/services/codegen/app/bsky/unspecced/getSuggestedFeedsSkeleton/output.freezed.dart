@@ -16,7 +16,8 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$UnspeccedGetSuggestedFeedsSkeletonOutput {
 
-@AtUriConverter() List<AtUri> get feeds; Map<String, dynamic>? get $unknown;
+@AtUriConverter() List<AtUri> get feeds;/// Snowflake for this recommendation, use when submitting recommendation events.
+ String? get recIdStr; Map<String, dynamic>? get $unknown;
 /// Create a copy of UnspeccedGetSuggestedFeedsSkeletonOutput
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -30,20 +31,20 @@ $UnspeccedGetSuggestedFeedsSkeletonOutputCopyWith<UnspeccedGetSuggestedFeedsSkel
 @override
 bool operator ==(Object other) {
   final _this = this as UnspeccedGetSuggestedFeedsSkeletonOutput;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedGetSuggestedFeedsSkeletonOutput&&const DeepCollectionEquality().equals(other.feeds, _this.feeds)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UnspeccedGetSuggestedFeedsSkeletonOutput&&const DeepCollectionEquality().equals(other.feeds, _this.feeds)&&(identical(other.recIdStr, _this.recIdStr) || other.recIdStr == _this.recIdStr)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as UnspeccedGetSuggestedFeedsSkeletonOutput;
-  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.feeds),const DeepCollectionEquality().hash(_this.$unknown));
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.feeds),_this.recIdStr,const DeepCollectionEquality().hash(_this.$unknown));
 }
 
 @override
 String toString() {
   final _this = this as UnspeccedGetSuggestedFeedsSkeletonOutput;
-  return 'UnspeccedGetSuggestedFeedsSkeletonOutput(feeds: ${_this.feeds}, \$unknown: ${_this.$unknown})';
+  return 'UnspeccedGetSuggestedFeedsSkeletonOutput(feeds: ${_this.feeds}, recIdStr: ${_this.recIdStr}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -54,7 +55,7 @@ abstract mixin class $UnspeccedGetSuggestedFeedsSkeletonOutputCopyWith<$Res>  {
   factory $UnspeccedGetSuggestedFeedsSkeletonOutputCopyWith(UnspeccedGetSuggestedFeedsSkeletonOutput value, $Res Function(UnspeccedGetSuggestedFeedsSkeletonOutput) _then) = _$UnspeccedGetSuggestedFeedsSkeletonOutputCopyWithImpl;
 @useResult
 $Res call({
-@AtUriConverter() List<AtUri> feeds, Map<String, dynamic>? $unknown
+@AtUriConverter() List<AtUri> feeds, String? recIdStr, Map<String, dynamic>? $unknown
 });
 
 
@@ -71,10 +72,11 @@ class _$UnspeccedGetSuggestedFeedsSkeletonOutputCopyWithImpl<$Res>
 
 /// Create a copy of UnspeccedGetSuggestedFeedsSkeletonOutput
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? feeds = null,Object? $unknown = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? feeds = null,Object? recIdStr = freezed,Object? $unknown = freezed,}) {
   return _then(UnspeccedGetSuggestedFeedsSkeletonOutput(
 feeds: null == feeds ? _self.feeds : feeds // ignore: cast_nullable_to_non_nullable
-as List<AtUri>,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
+as List<AtUri>,recIdStr: freezed == recIdStr ? _self.recIdStr : recIdStr // ignore: cast_nullable_to_non_nullable
+as String?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
 }
@@ -160,10 +162,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@AtUriConverter()  List<AtUri> feeds,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@AtUriConverter()  List<AtUri> feeds,  String? recIdStr,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _UnspeccedGetSuggestedFeedsSkeletonOutput() when $default != null:
-return $default(_that.feeds,_that.$unknown);case _:
+return $default(_that.feeds,_that.recIdStr,_that.$unknown);case _:
   return orElse();
 
 }
@@ -181,10 +183,10 @@ return $default(_that.feeds,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@AtUriConverter()  List<AtUri> feeds,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@AtUriConverter()  List<AtUri> feeds,  String? recIdStr,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _UnspeccedGetSuggestedFeedsSkeletonOutput():
-return $default(_that.feeds,_that.$unknown);case _:
+return $default(_that.feeds,_that.recIdStr,_that.$unknown);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -201,10 +203,10 @@ return $default(_that.feeds,_that.$unknown);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@AtUriConverter()  List<AtUri> feeds,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@AtUriConverter()  List<AtUri> feeds,  String? recIdStr,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _UnspeccedGetSuggestedFeedsSkeletonOutput() when $default != null:
-return $default(_that.feeds,_that.$unknown);case _:
+return $default(_that.feeds,_that.recIdStr,_that.$unknown);case _:
   return null;
 
 }
@@ -216,7 +218,7 @@ return $default(_that.feeds,_that.$unknown);case _:
 
 @JsonSerializable(includeIfNull: false)
 class _UnspeccedGetSuggestedFeedsSkeletonOutput implements UnspeccedGetSuggestedFeedsSkeletonOutput {
-  const _UnspeccedGetSuggestedFeedsSkeletonOutput({@AtUriConverter() required  List<AtUri> feeds,  Map<String, dynamic>? $unknown}): _feeds = feeds,_$unknown = $unknown;
+  const _UnspeccedGetSuggestedFeedsSkeletonOutput({@AtUriConverter() required  List<AtUri> feeds, this.recIdStr,  Map<String, dynamic>? $unknown}): _feeds = feeds,_$unknown = $unknown;
   factory _UnspeccedGetSuggestedFeedsSkeletonOutput.fromJson(Map<String, dynamic> json) => _$UnspeccedGetSuggestedFeedsSkeletonOutputFromJson(json);
 
  final  List<AtUri> _feeds;
@@ -226,6 +228,8 @@ class _UnspeccedGetSuggestedFeedsSkeletonOutput implements UnspeccedGetSuggested
   return EqualUnmodifiableListView(_feeds);
 }
 
+/// Snowflake for this recommendation, use when submitting recommendation events.
+@override final  String? recIdStr;
  final  Map<String, dynamic>? _$unknown;
 @override Map<String, dynamic>? get $unknown {
   final value = _$unknown;
@@ -249,18 +253,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedGetSuggestedFeedsSkeletonOutput&&const DeepCollectionEquality().equals(other.feeds, _feeds)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UnspeccedGetSuggestedFeedsSkeletonOutput&&const DeepCollectionEquality().equals(other.feeds, _feeds)&&(identical(other.recIdStr, recIdStr) || other.recIdStr == recIdStr)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_feeds),const DeepCollectionEquality().hash(_$unknown));
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_feeds),recIdStr,const DeepCollectionEquality().hash(_$unknown));
 }
 
 @override
 String toString() {
-    return 'UnspeccedGetSuggestedFeedsSkeletonOutput(feeds: $feeds, \$unknown: ${$unknown})';
+    return 'UnspeccedGetSuggestedFeedsSkeletonOutput(feeds: $feeds, recIdStr: $recIdStr, \$unknown: ${$unknown})';
 }
 
 
@@ -271,7 +275,7 @@ abstract mixin class _$UnspeccedGetSuggestedFeedsSkeletonOutputCopyWith<$Res> im
   factory _$UnspeccedGetSuggestedFeedsSkeletonOutputCopyWith(_UnspeccedGetSuggestedFeedsSkeletonOutput value, $Res Function(_UnspeccedGetSuggestedFeedsSkeletonOutput) _then) = __$UnspeccedGetSuggestedFeedsSkeletonOutputCopyWithImpl;
 @override @useResult
 $Res call({
-@AtUriConverter() List<AtUri> feeds, Map<String, dynamic>? $unknown
+@AtUriConverter() List<AtUri> feeds, String? recIdStr, Map<String, dynamic>? $unknown
 });
 
 
@@ -288,10 +292,11 @@ class __$UnspeccedGetSuggestedFeedsSkeletonOutputCopyWithImpl<$Res>
 
 /// Create a copy of UnspeccedGetSuggestedFeedsSkeletonOutput
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? feeds = null,Object? $unknown = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? feeds = null,Object? recIdStr = freezed,Object? $unknown = freezed,}) {
   return _then(_UnspeccedGetSuggestedFeedsSkeletonOutput(
 feeds: null == feeds ? _self._feeds : feeds // ignore: cast_nullable_to_non_nullable
-as List<AtUri>,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
+as List<AtUri>,recIdStr: freezed == recIdStr ? _self.recIdStr : recIdStr // ignore: cast_nullable_to_non_nullable
+as String?,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
 }

@@ -23,6 +23,7 @@ Use [com.atproto.repo.createRecord](../../../../lexicons/com/atproto/repo/create
 | **langs** | array of string | - | ❌ | Indicates human language of post primary text content. |
 | **labels** | union of <br/>[com.atproto.label.defs#selfLabels](../../../../lexicons/com/atproto/label/defs.md#selflabels) | - | ❌ | - |
 | **tags** | array of string | - | ❌ | Additional hashtags, in addition to any included in post text and facets. |
+| **topic** | [#topic](#topic) | - | ❌ | - |
 | **createdAt** | string ([datetime](https://atproto.com/specs/lexicon#datetime)) | - | ✅ | Client-declared timestamp when this post was originally created. |
 
 ### Output
@@ -30,6 +31,12 @@ Use [com.atproto.repo.createRecord](../../../../lexicons/com/atproto/repo/create
 | Property | Type | Known Values | Required | Description |
 | --- | --- | --- | :---: | --- |
 | ref | [com.atproto.repo.strongRef](../../../../lexicons/com/atproto/repo/strongRef.md#main) | - | ✅ | - |
+
+## #topic
+
+| Property | Type | Known Values | Required | Description |
+| --- | --- | --- | :---: | --- |
+| **value** | string | - | ✅ | The author-selected display value of the topic. |
 
 ## #replyRef
 

@@ -21,7 +21,7 @@ final class GetAtmosphereRecommendedActivityCommand extends QueryCommand {
       ..addMultiOption(
         "langs",
         help:
-            r"Preferred languages for article recommendations. Overrides the Accept-Language header when nonempty.",
+            r"Preferred languages for recommendations. Overrides the Accept-Language header when nonempty.",
       );
   }
 
@@ -30,7 +30,7 @@ final class GetAtmosphereRecommendedActivityCommand extends QueryCommand {
 
   @override
   final String description =
-      "Get recommended Standard.site articles and Grain galleries for Atmosphere Activity in recommendation order. Authentication is optional. Unavailable items are omitted, so the response may contain fewer than the requested limit.";
+      "Get mixed Atmosphere Activity recommendations in recommendation order. Authentication is optional. Unavailable items are omitted, so the response may contain fewer than the requested limit. Send feedback for the returned items to feedUri via feedDid.";
 
   @override
   final String invocation =

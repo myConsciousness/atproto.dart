@@ -419,6 +419,10 @@ const appBskyEmbedGalleryViewImage = 'app.bsky.embed.gallery#viewImage';
 /// `app.bsky.embed.getEmbedExternalView`
 const appBskyEmbedGetEmbedExternalView = 'app.bsky.embed.getEmbedExternalView';
 
+/// `app.bsky.embed.getEmbedExternalView#validationError`
+const appBskyEmbedGetEmbedExternalViewValidationError =
+    'app.bsky.embed.getEmbedExternalView#validationError';
+
 /// `app.bsky.embed.images`
 const appBskyEmbedImages = 'app.bsky.embed.images';
 
@@ -658,6 +662,9 @@ const appBskyFeedPostReplyRef = 'app.bsky.feed.post#replyRef';
 /// `app.bsky.feed.post#textSlice`
 const appBskyFeedPostTextSlice = 'app.bsky.feed.post#textSlice';
 
+/// `app.bsky.feed.post#topic`
+const appBskyFeedPostTopic = 'app.bsky.feed.post#topic';
+
 /// `app.bsky.feed.postgate`
 const appBskyFeedPostgate = 'app.bsky.feed.postgate';
 
@@ -672,6 +679,12 @@ const appBskyFeedSearchPosts = 'app.bsky.feed.searchPosts';
 
 /// `app.bsky.feed.searchPostsV2`
 const appBskyFeedSearchPostsV2 = 'app.bsky.feed.searchPostsV2';
+
+/// `app.bsky.feed.searchTopics`
+const appBskyFeedSearchTopics = 'app.bsky.feed.searchTopics';
+
+/// `app.bsky.feed.searchTopics#topicView`
+const appBskyFeedSearchTopicsTopicView = 'app.bsky.feed.searchTopics#topicView';
 
 /// `app.bsky.feed.sendInteractions`
 const appBskyFeedSendInteractions = 'app.bsky.feed.sendInteractions';
@@ -1172,6 +1185,14 @@ const appBskyUnspeccedGetAtmosphereExploreGalleryRecommendations =
 const appBskyUnspeccedGetAtmosphereExploreGalleryRecommendationsGallery =
     'app.bsky.unspecced.getAtmosphereExploreGalleryRecommendations#gallery';
 
+/// `app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations`
+const appBskyUnspeccedGetAtmosphereExplorePublicationRecommendations =
+    'app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations';
+
+/// `app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations#publication`
+const appBskyUnspeccedGetAtmosphereExplorePublicationRecommendationsPublication =
+    'app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations#publication';
+
 /// `app.bsky.unspecced.getAtmosphereExploreTab`
 const appBskyUnspeccedGetAtmosphereExploreTab =
     'app.bsky.unspecced.getAtmosphereExploreTab';
@@ -1215,6 +1236,14 @@ const appBskyUnspeccedGetAtmosphereExploreTabPublicationItem =
 /// `app.bsky.unspecced.getAtmosphereExploreTab#publicationList`
 const appBskyUnspeccedGetAtmosphereExploreTabPublicationList =
     'app.bsky.unspecced.getAtmosphereExploreTab#publicationList';
+
+/// `app.bsky.unspecced.getAtmosphereRecommendations`
+const appBskyUnspeccedGetAtmosphereRecommendations =
+    'app.bsky.unspecced.getAtmosphereRecommendations';
+
+/// `app.bsky.unspecced.getAtmosphereRecommendations#item`
+const appBskyUnspeccedGetAtmosphereRecommendationsItem =
+    'app.bsky.unspecced.getAtmosphereRecommendations#item';
 
 /// `app.bsky.unspecced.getAtmosphereRecommendedActivity`
 const appBskyUnspeccedGetAtmosphereRecommendedActivity =
