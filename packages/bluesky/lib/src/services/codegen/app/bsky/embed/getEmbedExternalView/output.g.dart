@@ -61,6 +61,16 @@ _EmbedGetEmbedExternalViewOutput _$EmbedGetEmbedExternalViewOutputFromJson(
           ?.map((e) => Map<String, dynamic>.from(e as Map))
           .toList(),
     ),
+    validationErrors: $checkedConvert(
+      'validationErrors',
+      (v) => (v as List<dynamic>?)
+          ?.map(
+            (e) => const ValidationErrorConverter().fromJson(
+              e as Map<String, dynamic>,
+            ),
+          )
+          .toList(),
+    ),
     $unknown: $checkedConvert(
       r'$unknown',
       (v) => (v as Map?)?.map((k, e) => MapEntry(k as String, e)),
@@ -89,6 +99,9 @@ Map<String, dynamic> _$EmbedGetEmbedExternalViewOutputToJson(
       ?.map(const RepoStrongRefConverter().toJson)
       .toList(),
   'unverifiedAssociatedRecords': ?instance.unverifiedAssociatedRecords,
+  'validationErrors': ?instance.validationErrors
+      ?.map(const ValidationErrorConverter().toJson)
+      .toList(),
   r'$unknown': ?instance.$unknown,
 };
 

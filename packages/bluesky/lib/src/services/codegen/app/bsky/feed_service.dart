@@ -44,6 +44,7 @@ import 'feed/getRepostedBy/output.dart';
 import 'feed/getSuggestedFeeds/output.dart';
 import 'feed/getTimeline/output.dart';
 import 'feed/post/reply_ref.dart';
+import 'feed/post/topic.dart';
 import 'feed/post/union_main_embed.dart';
 import 'feed/post/union_main_labels.dart';
 import 'feed/postgate/union_main_embedding_rules.dart';
@@ -52,6 +53,7 @@ import 'feed/searchPosts/output.dart';
 import 'feed/searchPostsV2/main_query_language.dart';
 import 'feed/searchPostsV2/main_sort.dart';
 import 'feed/searchPostsV2/output.dart';
+import 'feed/searchTopics/output.dart';
 import 'feed/threadgate/union_main_allow.dart';
 import 'richtext/facet/main.dart';
 
@@ -472,6 +474,7 @@ Future<XRPCResponse<FeedSearchPostsV2Output>> appBskyFeedSearchPostsV2({
   List<String>? urls,
   List<AtUri>? embeddedAtUris,
   List<String>? hashtags,
+  List<String>? topics,
   List<String>? excludeAuthors,
   List<String>? excludeMentions,
   List<String>? excludeDomains,
@@ -512,6 +515,7 @@ Future<XRPCResponse<FeedSearchPostsV2Output>> appBskyFeedSearchPostsV2({
     if (embeddedAtUris != null)
       'embeddedAtUris': embeddedAtUris.map((e) => e.toString()).toList(),
     if (hashtags != null) 'hashtags': hashtags,
+    if (topics != null) 'topics': topics,
     if (excludeAuthors != null) 'excludeAuthors': excludeAuthors,
     if (excludeMentions != null) 'excludeMentions': excludeMentions,
     if (excludeDomains != null) 'excludeDomains': excludeDomains,
@@ -536,6 +540,26 @@ Future<XRPCResponse<FeedSearchPostsV2Output>> appBskyFeedSearchPostsV2({
     if (queryLanguage != null) 'queryLanguage': queryLanguage.toJson(),
   },
   to: const FeedSearchPostsV2OutputConverter().fromJson,
+);
+
+/// Find topic suggestions for a prefix search term. Expected use is for auto-completion during topic selection.
+Future<XRPCResponse<FeedSearchTopicsOutput>> appBskyFeedSearchTopics({
+  String? q,
+  int? limit,
+  required ServiceContext $ctx,
+  String? $service,
+  Map<String, String>? $headers,
+  Map<String, String>? $unknown,
+}) async => await $ctx.get(
+  ns.appBskyFeedSearchTopics,
+  service: $service,
+  headers: $headers,
+  parameters: {
+    ...?$unknown,
+    if (q != null) 'q': q,
+    if (limit != null) 'limit': limit,
+  },
+  to: const FeedSearchTopicsOutputConverter().fromJson,
 );
 
 /// Send information about interactions with feed items back to the feed generator that served them.
@@ -940,6 +964,7 @@ base class FeedService {
     List<String>? urls,
     List<AtUri>? embeddedAtUris,
     List<String>? hashtags,
+    List<String>? topics,
     List<String>? excludeAuthors,
     List<String>? excludeMentions,
     List<String>? excludeDomains,
@@ -973,6 +998,7 @@ base class FeedService {
     urls: urls,
     embeddedAtUris: embeddedAtUris,
     hashtags: hashtags,
+    topics: topics,
     excludeAuthors: excludeAuthors,
     excludeMentions: excludeMentions,
     excludeDomains: excludeDomains,
@@ -992,6 +1018,22 @@ base class FeedService {
     repliesOnly: repliesOnly,
     following: following,
     queryLanguage: queryLanguage,
+    $ctx: ctx,
+    $service: $service,
+    $headers: $headers,
+    $unknown: $unknown,
+  );
+
+  /// Find topic suggestions for a prefix search term. Expected use is for auto-completion during topic selection.
+  Future<XRPCResponse<FeedSearchTopicsOutput>> searchTopics({
+    String? q,
+    int? limit,
+    String? $service,
+    Map<String, String>? $headers,
+    Map<String, String>? $unknown,
+  }) async => await appBskyFeedSearchTopics(
+    q: q,
+    limit: limit,
     $ctx: ctx,
     $service: $service,
     $headers: $headers,
@@ -1317,6 +1359,7 @@ final class FeedPostRecordAccessor {
     List<String>? langs,
     UFeedPostLabels? labels,
     List<String>? tags,
+    Topic? topic,
     DateTime? createdAt,
     String? rkey,
     bool? validate,
@@ -1341,6 +1384,7 @@ final class FeedPostRecordAccessor {
       if (langs != null) 'langs': langs,
       if (labels != null) 'labels': labels.toJson(),
       if (tags != null) 'tags': tags,
+      if (topic != null) 'topic': const TopicConverter().toJson(topic),
       'createdAt': iso8601(createdAt),
     },
     swapCommit: swapCommit,
@@ -1356,6 +1400,7 @@ final class FeedPostRecordAccessor {
     List<String>? langs,
     UFeedPostLabels? labels,
     List<String>? tags,
+    Topic? topic,
     DateTime? createdAt,
     required String rkey,
     bool? validate,
@@ -1381,6 +1426,7 @@ final class FeedPostRecordAccessor {
       if (langs != null) 'langs': langs,
       if (labels != null) 'labels': labels.toJson(),
       if (tags != null) 'tags': tags,
+      if (topic != null) 'topic': const TopicConverter().toJson(topic),
       'createdAt': iso8601(createdAt),
     },
     swapRecord: swapRecord,

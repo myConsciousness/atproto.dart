@@ -7,7 +7,7 @@ description: app.bsky.unspecced.getAtmosphereRecommendedActivity
 
 ## #main
 
-Get recommended Standard.site articles and Grain galleries for Atmosphere Activity in recommendation order. Authentication is optional. Unavailable items are omitted, so the response may contain fewer than the requested limit.
+Get mixed Atmosphere Activity recommendations in recommendation order. Authentication is optional. Unavailable items are omitted, so the response may contain fewer than the requested limit. Send feedback for the returned items to feedUri via feedDid.
 
 ### Parameters
 
@@ -24,6 +24,8 @@ Get recommended Standard.site articles and Grain galleries for Atmosphere Activi
 | --- | --- | --- | :---: | --- |
 | **items** | array of [#item](#item) | - | ✅ | - |
 | **recIdStr** | string | - | ✅ | Snowflake for this recommendation, use when submitting recommendation events. |
+| **feedUri** | string ([at-uri](https://atproto.com/specs/at-uri-scheme)) | - | ❌ | Feed URI to send interaction feedback for this recommendation batch to. |
+| **feedDid** | string ([did](https://atproto.com/specs/did)) | - | ❌ | Service DID of the feed generator that receives interaction feedback for this recommendation batch. |
 
 ## #item
 

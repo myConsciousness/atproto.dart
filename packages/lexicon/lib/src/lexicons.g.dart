@@ -45,6 +45,7 @@ const appBskyActorDefs = <String, dynamic>{
         "displayName": {"type": "string", "maxLength": 640, "maxGraphemes": 64},
         "pronouns": {"type": "string"},
         "avatar": {"type": "string", "format": "uri"},
+        "banner": {"type": "string", "format": "uri"},
         "associated": {"type": "ref", "ref": "#profileAssociated"},
         "viewer": {"type": "ref", "ref": "#viewerState"},
         "labels": {
@@ -74,6 +75,7 @@ const appBskyActorDefs = <String, dynamic>{
           "maxGraphemes": 256,
         },
         "avatar": {"type": "string", "format": "uri"},
+        "banner": {"type": "string", "format": "uri"},
         "associated": {"type": "ref", "ref": "#profileAssociated"},
         "indexedAt": {"type": "string", "format": "datetime"},
         "createdAt": {"type": "string", "format": "datetime"},
@@ -2244,6 +2246,11 @@ const appBskyDraftDefs = <String, dynamic>{
               "Self-label values for this post. Effectively content warnings.",
           "refs": ["com.atproto.label.defs#selfLabels"],
         },
+        "topic": {
+          "type": "ref",
+          "description": "The author-selected topic of the post.",
+          "ref": "app.bsky.feed.post#topic",
+        },
         "embedImages": {
           "type": "array",
           "items": {"type": "ref", "ref": "#draftEmbedImage"},
@@ -3043,7 +3050,7 @@ const appBskyEmbedGetEmbedExternalView = <String, dynamic>{
     "main": {
       "type": "query",
       "description":
-          "Resolve one AT-URI record into the data needed to render an enhanced external embed. The records are validated against the requested `url` before any view is built. When validation passes, returns `data`, `associatedRefs` (strongRefs to embed into a post's external.associatedRefs) and the raw `associatedRecords`, plus a legacy `view` for Standard.site records only. When validation fails, only `unverifiedAssociatedRefs` and `unverifiedAssociatedRecords` are returned and no view or data is built. The response is empty (`{}`) when no record URI was usable or the record could not be resolved; clients should fall back to their own link-card rendering in that case and skip writing strongRefs to the post.",
+          "Resolve one AT-URI record into the data needed to render an enhanced external embed. URL eligibility checks are not independent website confirmation. When validation passes, returns data, associatedRefs and associatedRecords, plus a legacy view for Standard.site records only. Failed validation returns validationErrors and, when available, unverifiedAssociatedRefs and unverifiedAssociatedRecords; no view or data is built. An empty response means no usable record URI was selected.",
       "parameters": {
         "type": "params",
         "required": ["url"],
@@ -3119,7 +3126,35 @@ const appBskyEmbedGetEmbedExternalView = <String, dynamic>{
                     "The raw record data of the persistence-selected Atmosphere records, index-aligned with `unverifiedAssociatedRefs`. Present only when validation failed.",
               },
             },
+            "validationErrors": {
+              "type": "array",
+              "description":
+                  "Reasons the selected record could not be used for an enhanced external embed. These are enrichment validation failures, not XRPC request errors. An unchecked website association is not a compose-time validation error.",
+              "items": {"type": "ref", "ref": "#validationError"},
+            },
           },
+        },
+      },
+    },
+    "validationError": {
+      "type": "object",
+      "required": ["code", "message"],
+      "properties": {
+        "code": {
+          "type": "string",
+          "description":
+              "Stable validation failure code. Additional codes may be introduced.",
+          "knownValues": [
+            "UnsupportedRecordType",
+            "RecordUnavailable",
+            "UrlMismatch",
+            "UntrustedDestination",
+          ],
+        },
+        "message": {
+          "type": "string",
+          "description":
+              "Human-readable explanation of the validation failure.",
         },
       },
     },
@@ -4848,12 +4883,30 @@ const appBskyFeedPost = <String, dynamic>{
             "items": {"type": "string", "maxLength": 640, "maxGraphemes": 64},
             "maxLength": 8,
           },
+          "topic": {
+            "type": "ref",
+            "description": "The author-selected topic of the post.",
+            "ref": "#topic",
+          },
           "createdAt": {
             "type": "string",
             "format": "datetime",
             "description":
                 "Client-declared timestamp when this post was originally created.",
           },
+        },
+      },
+    },
+    "topic": {
+      "type": "object",
+      "required": ["value"],
+      "properties": {
+        "value": {
+          "type": "string",
+          "description": "The author-selected display value of the topic.",
+          "minLength": 1,
+          "maxLength": 1000,
+          "maxGraphemes": 100,
         },
       },
     },
@@ -5138,6 +5191,17 @@ const appBskyFeedSearchPostsV2 = <String, dynamic>{
                 "Include posts tagged with any of these hashtags. Do not include the hash (#) prefix.",
             "items": {"type": "string", "maxLength": 640, "maxGraphemes": 64},
           },
+          "topics": {
+            "type": "array",
+            "description":
+                "Include posts whose declared topic matches any of these values.",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000,
+              "maxGraphemes": 100,
+            },
+          },
           "excludeAuthors": {
             "type": "array",
             "description":
@@ -5276,6 +5340,75 @@ const appBskyFeedSearchPostsV2 = <String, dynamic>{
       "errors": [
         {"name": "BadQueryString"},
       ],
+    },
+  },
+};
+
+/// `app.bsky.feed.searchTopics`
+const appBskyFeedSearchTopics = <String, dynamic>{
+  "lexicon": 1,
+  "id": "app.bsky.feed.searchTopics",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "Find topic suggestions for a prefix search term. Expected use is for auto-completion during topic selection.",
+      "parameters": {
+        "type": "params",
+        "properties": {
+          "q": {
+            "type": "string",
+            "description":
+                "Search query prefix. If omitted, returns active topics.",
+            "maxLength": 1000,
+            "maxGraphemes": 100,
+          },
+          "limit": {
+            "type": "integer",
+            "default": 10,
+            "minimum": 1,
+            "maximum": 100,
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["topics"],
+          "properties": {
+            "topics": {
+              "type": "array",
+              "items": {"type": "ref", "ref": "#topicView"},
+            },
+          },
+        },
+      },
+    },
+    "topicView": {
+      "type": "object",
+      "required": ["value", "postCount", "postCountWindow"],
+      "properties": {
+        "value": {
+          "type": "string",
+          "description": "The display value of the topic.",
+          "minLength": 1,
+          "maxLength": 1000,
+          "maxGraphemes": 100,
+        },
+        "postCount": {
+          "type": "integer",
+          "description":
+              "The total number of indexed posts that declared this topic.",
+          "minimum": 0,
+        },
+        "postCountWindow": {
+          "type": "integer",
+          "description":
+              "The number of posts that declared this topic within the recent count window.",
+          "minimum": 0,
+        },
+      },
     },
   },
 };
@@ -8492,6 +8625,11 @@ const appBskyUnspeccedGetAtmosphereApps = <String, dynamic>{
         },
         "url": {"type": "string", "format": "uri", "maxLength": 4096},
         "category": {"type": "string", "maxLength": 100},
+        "overlayColor": {
+          "type": "string",
+          "description": "Hex color (#rrggbb) to show behind the app's avatar.",
+          "maxLength": 4096,
+        },
         "profile": {
           "type": "ref",
           "description":
@@ -8610,6 +8748,63 @@ const appBskyUnspeccedGetAtmosphereExploreGalleryRecommendations = <String, dyna
       "required": ["uri"],
       "properties": {
         "uri": {"type": "string", "format": "at-uri"},
+      },
+    },
+  },
+};
+
+/// `app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations`
+const appBskyUnspeccedGetAtmosphereExplorePublicationRecommendations = <String, dynamic>{
+  "lexicon": 1,
+  "id": "app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "Get an ordered skeleton of recommended Standard.site publications.",
+      "parameters": {
+        "type": "params",
+        "properties": {
+          "viewer": {
+            "type": "string",
+            "format": "did",
+            "description":
+                "DID of the account making the request. Omitted for unauthenticated requests.",
+          },
+          "limit": {
+            "type": "integer",
+            "default": 25,
+            "minimum": 1,
+            "maximum": 100,
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["publications", "recIdStr"],
+          "properties": {
+            "publications": {
+              "type": "array",
+              "items": {"type": "ref", "ref": "#publication"},
+              "maxLength": 100,
+            },
+            "recIdStr": {
+              "type": "string",
+              "description":
+                  "Snowflake for this recommendation, use when submitting recommendation events.",
+            },
+          },
+        },
+      },
+    },
+    "publication": {
+      "type": "object",
+      "required": ["uri"],
+      "properties": {
+        "uri": {"type": "string", "format": "at-uri"},
+        "feedContext": {"type": "string", "maxLength": 2000},
       },
     },
   },
@@ -8854,6 +9049,89 @@ const appBskyUnspeccedGetAtmosphereExploreTab = <String, dynamic>{
   },
 };
 
+/// `app.bsky.unspecced.getAtmosphereRecommendations`
+const appBskyUnspeccedGetAtmosphereRecommendations = <String, dynamic>{
+  "lexicon": 1,
+  "id": "app.bsky.unspecced.getAtmosphereRecommendations",
+  "defs": {
+    "main": {
+      "type": "query",
+      "description":
+          "Get dedicated Atmosphere recommendations of a single kind in recommendation order. Authentication is optional. Unavailable items are omitted, so the response may contain fewer than the requested limit. Send feedback for the returned items to feedUri via feedDid.",
+      "parameters": {
+        "type": "params",
+        "required": ["kind"],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "description":
+                "Recommendation kind. Each kind has its own recommendation source and feedback destination. Unknown kinds are rejected.",
+            "knownValues": ["articles", "publications", "galleries"],
+          },
+          "limit": {
+            "type": "integer",
+            "default": 25,
+            "minimum": 1,
+            "maximum": 100,
+          },
+          "langs": {
+            "type": "array",
+            "description":
+                "Preferred languages for recommendations. Overrides the Accept-Language header when nonempty.",
+            "items": {"type": "string", "format": "language"},
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["items", "recIdStr", "feedUri", "feedDid"],
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {"type": "ref", "ref": "#item"},
+              "maxLength": 100,
+            },
+            "recIdStr": {
+              "type": "string",
+              "description":
+                  "Snowflake for this recommendation, use when submitting recommendation events.",
+            },
+            "feedUri": {
+              "type": "string",
+              "format": "at-uri",
+              "description":
+                  "Feed URI to send interaction feedback for this recommendation batch to.",
+            },
+            "feedDid": {
+              "type": "string",
+              "format": "did",
+              "description":
+                  "Service DID of the feed generator that receives interaction feedback for this recommendation batch.",
+            },
+          },
+        },
+      },
+    },
+    "item": {
+      "type": "object",
+      "required": ["view"],
+      "properties": {
+        "view": {
+          "type": "union",
+          "refs": [
+            "app.bsky.embed.external#viewArticle",
+            "app.bsky.embed.external#viewArticlePublication",
+            "app.bsky.embed.external#viewGallery",
+          ],
+        },
+        "feedContext": {"type": "string", "maxLength": 2000},
+      },
+    },
+  },
+};
+
 /// `app.bsky.unspecced.getAtmosphereRecommendedActivity`
 const appBskyUnspeccedGetAtmosphereRecommendedActivity = <String, dynamic>{
   "lexicon": 1,
@@ -8862,7 +9140,7 @@ const appBskyUnspeccedGetAtmosphereRecommendedActivity = <String, dynamic>{
     "main": {
       "type": "query",
       "description":
-          "Get recommended Standard.site articles and Grain galleries for Atmosphere Activity in recommendation order. Authentication is optional. Unavailable items are omitted, so the response may contain fewer than the requested limit.",
+          "Get mixed Atmosphere Activity recommendations in recommendation order. Authentication is optional. Unavailable items are omitted, so the response may contain fewer than the requested limit. Send feedback for the returned items to feedUri via feedDid.",
       "parameters": {
         "type": "params",
         "properties": {
@@ -8875,7 +9153,7 @@ const appBskyUnspeccedGetAtmosphereRecommendedActivity = <String, dynamic>{
           "langs": {
             "type": "array",
             "description":
-                "Preferred languages for article recommendations. Overrides the Accept-Language header when nonempty.",
+                "Preferred languages for recommendations. Overrides the Accept-Language header when nonempty.",
             "items": {"type": "string", "format": "language"},
           },
         },
@@ -8895,6 +9173,18 @@ const appBskyUnspeccedGetAtmosphereRecommendedActivity = <String, dynamic>{
               "type": "string",
               "description":
                   "Snowflake for this recommendation, use when submitting recommendation events.",
+            },
+            "feedUri": {
+              "type": "string",
+              "format": "at-uri",
+              "description":
+                  "Feed URI to send interaction feedback for this recommendation batch to.",
+            },
+            "feedDid": {
+              "type": "string",
+              "format": "did",
+              "description":
+                  "Service DID of the feed generator that receives interaction feedback for this recommendation batch.",
             },
           },
         },
@@ -9344,6 +9634,11 @@ const appBskyUnspeccedGetOnboardingSuggestedStarterPacks = <String, dynamic>{
                 "ref": "app.bsky.graph.defs#starterPackView",
               },
             },
+            "recIdStr": {
+              "type": "string",
+              "description":
+                  "Snowflake for this recommendation, use when submitting recommendation events.",
+            },
           },
         },
       },
@@ -9386,6 +9681,11 @@ const appBskyUnspeccedGetOnboardingSuggestedStarterPacksSkeleton = <String, dyna
             "starterPacks": {
               "type": "array",
               "items": {"type": "string", "format": "at-uri"},
+            },
+            "recIdStr": {
+              "type": "string",
+              "description":
+                  "Snowflake for this recommendation, use when submitting recommendation events.",
             },
           },
         },
@@ -9677,6 +9977,11 @@ const appBskyUnspeccedGetSuggestedFeeds = <String, dynamic>{
                 "ref": "app.bsky.feed.defs#generatorView",
               },
             },
+            "recIdStr": {
+              "type": "string",
+              "description":
+                  "Snowflake for this recommendation, use when submitting recommendation events.",
+            },
           },
         },
       },
@@ -9719,6 +10024,11 @@ const appBskyUnspeccedGetSuggestedFeedsSkeleton = <String, dynamic>{
             "feeds": {
               "type": "array",
               "items": {"type": "string", "format": "at-uri"},
+            },
+            "recIdStr": {
+              "type": "string",
+              "description":
+                  "Snowflake for this recommendation, use when submitting recommendation events.",
             },
           },
         },
@@ -9811,6 +10121,11 @@ const appBskyUnspeccedGetSuggestedStarterPacks = <String, dynamic>{
                 "ref": "app.bsky.graph.defs#starterPackView",
               },
             },
+            "recIdStr": {
+              "type": "string",
+              "description":
+                  "Snowflake for this recommendation, use when submitting recommendation events.",
+            },
           },
         },
       },
@@ -9853,6 +10168,11 @@ const appBskyUnspeccedGetSuggestedStarterPacksSkeleton = <String, dynamic>{
             "starterPacks": {
               "type": "array",
               "items": {"type": "string", "format": "at-uri"},
+            },
+            "recIdStr": {
+              "type": "string",
+              "description":
+                  "Snowflake for this recommendation, use when submitting recommendation events.",
             },
           },
         },
@@ -31005,6 +31325,7 @@ const lexicons = <Map<String, dynamic>>[
   appBskyFeedRepost,
   appBskyFeedSearchPosts,
   appBskyFeedSearchPostsV2,
+  appBskyFeedSearchTopics,
   appBskyFeedSendInteractions,
   appBskyFeedThreadgate,
   appBskyGraphBlock,
@@ -31063,7 +31384,9 @@ const lexicons = <Map<String, dynamic>>[
   appBskyUnspeccedGetAtmosphereApps,
   appBskyUnspeccedGetAtmosphereExploreArticleRecommendations,
   appBskyUnspeccedGetAtmosphereExploreGalleryRecommendations,
+  appBskyUnspeccedGetAtmosphereExplorePublicationRecommendations,
   appBskyUnspeccedGetAtmosphereExploreTab,
+  appBskyUnspeccedGetAtmosphereRecommendations,
   appBskyUnspeccedGetAtmosphereRecommendedActivity,
   appBskyUnspeccedGetAtmosphereRecordView,
   appBskyUnspeccedGetAtmosphereRecordViews,

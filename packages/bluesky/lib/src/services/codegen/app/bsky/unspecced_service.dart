@@ -19,7 +19,10 @@ import 'unspecced/getAtmosphereApps/main_category.dart';
 import 'unspecced/getAtmosphereApps/output.dart';
 import 'unspecced/getAtmosphereExploreArticleRecommendations/output.dart';
 import 'unspecced/getAtmosphereExploreGalleryRecommendations/output.dart';
+import 'unspecced/getAtmosphereExplorePublicationRecommendations/output.dart';
 import 'unspecced/getAtmosphereExploreTab/output.dart';
+import 'unspecced/getAtmosphereRecommendations/main_kind.dart';
+import 'unspecced/getAtmosphereRecommendations/output.dart';
 import 'unspecced/getAtmosphereRecommendedActivity/output.dart';
 import 'unspecced/getAtmosphereRecordView/output.dart';
 import 'unspecced/getAtmosphereRecordViews/output.dart';
@@ -159,6 +162,30 @@ appBskyUnspeccedGetAtmosphereExploreGalleryRecommendations({
       .fromJson,
 );
 
+/// Get an ordered skeleton of recommended Standard.site publications.
+Future<
+  XRPCResponse<UnspeccedGetAtmosphereExplorePublicationRecommendationsOutput>
+>
+appBskyUnspeccedGetAtmosphereExplorePublicationRecommendations({
+  String? viewer,
+  int? limit,
+  required ServiceContext $ctx,
+  String? $service,
+  Map<String, String>? $headers,
+  Map<String, String>? $unknown,
+}) async => await $ctx.get(
+  ns.appBskyUnspeccedGetAtmosphereExplorePublicationRecommendations,
+  service: $service,
+  headers: $headers,
+  parameters: {
+    ...?$unknown,
+    if (viewer != null) 'viewer': viewer,
+    if (limit != null) 'limit': limit,
+  },
+  to: const UnspeccedGetAtmosphereExplorePublicationRecommendationsOutputConverter()
+      .fromJson,
+);
+
 /// Get Atmosphere Explore content. Articles and photo galleries are recommended when their algorithmic recommendations are enabled for the request, and curated otherwise; other sections are curated. Curated content is selected using the x-atproto-bsky-geo-country, x-atproto-bsky-geo-region, and x-atproto-bsky-topics request headers. Authentication is optional; authenticated requests include viewer-specific profile state.
 Future<XRPCResponse<UnspeccedGetAtmosphereExploreTabOutput>>
 appBskyUnspeccedGetAtmosphereExploreTab({
@@ -175,7 +202,30 @@ appBskyUnspeccedGetAtmosphereExploreTab({
   to: const UnspeccedGetAtmosphereExploreTabOutputConverter().fromJson,
 );
 
-/// Get recommended Standard.site articles and Grain galleries for Atmosphere Activity in recommendation order. Authentication is optional. Unavailable items are omitted, so the response may contain fewer than the requested limit.
+/// Get dedicated Atmosphere recommendations of a single kind in recommendation order. Authentication is optional. Unavailable items are omitted, so the response may contain fewer than the requested limit. Send feedback for the returned items to feedUri via feedDid.
+Future<XRPCResponse<UnspeccedGetAtmosphereRecommendationsOutput>>
+appBskyUnspeccedGetAtmosphereRecommendations({
+  required UnspeccedGetAtmosphereRecommendationsKind kind,
+  int? limit,
+  List<String>? langs,
+  required ServiceContext $ctx,
+  String? $service,
+  Map<String, String>? $headers,
+  Map<String, String>? $unknown,
+}) async => await $ctx.get(
+  ns.appBskyUnspeccedGetAtmosphereRecommendations,
+  service: $service,
+  headers: $headers,
+  parameters: {
+    ...?$unknown,
+    'kind': kind.toJson(),
+    if (limit != null) 'limit': limit,
+    if (langs != null) 'langs': langs,
+  },
+  to: const UnspeccedGetAtmosphereRecommendationsOutputConverter().fromJson,
+);
+
+/// Get mixed Atmosphere Activity recommendations in recommendation order. Authentication is optional. Unavailable items are omitted, so the response may contain fewer than the requested limit. Send feedback for the returned items to feedUri via feedDid.
 Future<XRPCResponse<UnspeccedGetAtmosphereRecommendedActivityOutput>>
 appBskyUnspeccedGetAtmosphereRecommendedActivity({
   int? limit,
@@ -966,6 +1016,26 @@ base class UnspeccedService {
     $unknown: $unknown,
   );
 
+  /// Get an ordered skeleton of recommended Standard.site publications.
+  Future<
+    XRPCResponse<UnspeccedGetAtmosphereExplorePublicationRecommendationsOutput>
+  >
+  getAtmosphereExplorePublicationRecommendations({
+    String? viewer,
+    int? limit,
+    String? $service,
+    Map<String, String>? $headers,
+    Map<String, String>? $unknown,
+  }) async =>
+      await appBskyUnspeccedGetAtmosphereExplorePublicationRecommendations(
+        viewer: viewer,
+        limit: limit,
+        $ctx: ctx,
+        $service: $service,
+        $headers: $headers,
+        $unknown: $unknown,
+      );
+
   /// Get Atmosphere Explore content. Articles and photo galleries are recommended when their algorithmic recommendations are enabled for the request, and curated otherwise; other sections are curated. Curated content is selected using the x-atproto-bsky-geo-country, x-atproto-bsky-geo-region, and x-atproto-bsky-topics request headers. Authentication is optional; authenticated requests include viewer-specific profile state.
   Future<XRPCResponse<UnspeccedGetAtmosphereExploreTabOutput>>
   getAtmosphereExploreTab({
@@ -981,7 +1051,26 @@ base class UnspeccedService {
     $unknown: $unknown,
   );
 
-  /// Get recommended Standard.site articles and Grain galleries for Atmosphere Activity in recommendation order. Authentication is optional. Unavailable items are omitted, so the response may contain fewer than the requested limit.
+  /// Get dedicated Atmosphere recommendations of a single kind in recommendation order. Authentication is optional. Unavailable items are omitted, so the response may contain fewer than the requested limit. Send feedback for the returned items to feedUri via feedDid.
+  Future<XRPCResponse<UnspeccedGetAtmosphereRecommendationsOutput>>
+  getAtmosphereRecommendations({
+    required UnspeccedGetAtmosphereRecommendationsKind kind,
+    int? limit,
+    List<String>? langs,
+    String? $service,
+    Map<String, String>? $headers,
+    Map<String, String>? $unknown,
+  }) async => await appBskyUnspeccedGetAtmosphereRecommendations(
+    kind: kind,
+    limit: limit,
+    langs: langs,
+    $ctx: ctx,
+    $service: $service,
+    $headers: $headers,
+    $unknown: $unknown,
+  );
+
+  /// Get mixed Atmosphere Activity recommendations in recommendation order. Authentication is optional. Unavailable items are omitted, so the response may contain fewer than the requested limit. Send feedback for the returned items to feedUri via feedDid.
   Future<XRPCResponse<UnspeccedGetAtmosphereRecommendedActivityOutput>>
   getAtmosphereRecommendedActivity({
     int? limit,

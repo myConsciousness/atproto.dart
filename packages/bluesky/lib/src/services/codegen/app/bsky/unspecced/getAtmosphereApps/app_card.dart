@@ -31,6 +31,7 @@ abstract class AppCard with _$AppCard {
     'banner',
     'url',
     'category',
+    'overlayColor',
     'profile',
   ];
 
@@ -48,6 +49,9 @@ abstract class AppCard with _$AppCard {
     String? banner,
     String? url,
     String? category,
+
+    /// Hex color (#rrggbb) to show behind the app's avatar.
+    String? overlayColor,
 
     /// The app's optional Bluesky account profile. Omitted when no profile is configured or the profile is unavailable.
     @ProfileViewDetailedConverter() ProfileViewDetailed? profile,
@@ -79,6 +83,8 @@ extension AppCardExtension on AppCard {
   bool get hasNotUrl => !hasUrl;
   bool get hasCategory => category != null;
   bool get hasNotCategory => !hasCategory;
+  bool get hasOverlayColor => overlayColor != null;
+  bool get hasNotOverlayColor => !hasOverlayColor;
   bool get hasProfile => profile != null;
   bool get hasNotProfile => !hasProfile;
 }

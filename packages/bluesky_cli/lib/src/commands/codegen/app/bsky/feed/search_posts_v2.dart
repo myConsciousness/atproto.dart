@@ -61,6 +61,11 @@ final class SearchPostsV2Command extends QueryCommand {
             r"Include posts tagged with any of these hashtags. Do not include the hash (#) prefix.",
       )
       ..addMultiOption(
+        "topics",
+        help:
+            r"Include posts whose declared topic matches any of these values.",
+      )
+      ..addMultiOption(
         "excludeAuthors",
         help:
             r"Exclude posts by any of these authors. Handles are resolved to DIDs before searching.",
@@ -150,7 +155,7 @@ final class SearchPostsV2Command extends QueryCommand {
 
   @override
   final String invocation =
-      "bsky app-bsky-feed search-posts-v2 [--cursor=<value>] [--limit=<value>] [--query=<value>] [--sort=<value>] [--authors=<value>...] [--mentions=<value>...] [--domains=<value>...] [--urls=<value>...] [--embeddedAtUris=<value>...] [--hashtags=<value>...] [--excludeAuthors=<value>...] [--excludeMentions=<value>...] [--excludeDomains=<value>...] [--excludeUrls=<value>...] [--excludeEmbeddedAtUris=<value>...] [--excludeHashtags=<value>...] [--since=<value>] [--until=<value>] [--allTime] [--languages=<value>...] [--excludeLanguages=<value>...] [--hasMedia] [--hasVideo] [--replyParentUri=<value>] [--threadRootUri=<value>] [--excludeReplies] [--repliesOnly] [--following] [--queryLanguage=<value>]";
+      "bsky app-bsky-feed search-posts-v2 [--cursor=<value>] [--limit=<value>] [--query=<value>] [--sort=<value>] [--authors=<value>...] [--mentions=<value>...] [--domains=<value>...] [--urls=<value>...] [--embeddedAtUris=<value>...] [--hashtags=<value>...] [--topics=<value>...] [--excludeAuthors=<value>...] [--excludeMentions=<value>...] [--excludeDomains=<value>...] [--excludeUrls=<value>...] [--excludeEmbeddedAtUris=<value>...] [--excludeHashtags=<value>...] [--since=<value>] [--until=<value>] [--allTime] [--languages=<value>...] [--excludeLanguages=<value>...] [--hasMedia] [--hasVideo] [--replyParentUri=<value>] [--threadRootUri=<value>] [--excludeReplies] [--repliesOnly] [--following] [--queryLanguage=<value>]";
 
   @override
   String get methodId => "app.bsky.feed.searchPostsV2";
@@ -170,6 +175,7 @@ final class SearchPostsV2Command extends QueryCommand {
     if (argResults!.wasParsed("embeddedAtUris"))
       "embeddedAtUris": argResults!["embeddedAtUris"],
     if (argResults!.wasParsed("hashtags")) "hashtags": argResults!["hashtags"],
+    if (argResults!.wasParsed("topics")) "topics": argResults!["topics"],
     if (argResults!.wasParsed("excludeAuthors"))
       "excludeAuthors": argResults!["excludeAuthors"],
     if (argResults!.wasParsed("excludeMentions"))

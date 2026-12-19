@@ -14,6 +14,7 @@ description: app.bsky.actor.defs
 | **displayName** | string | - | ❌ | - |
 | **pronouns** | string | - | ❌ | - |
 | **avatar** | string ([uri](https://atproto.com/specs/lexicon#uri)) | - | ❌ | - |
+| **banner** | string ([uri](https://atproto.com/specs/lexicon#uri)) | - | ❌ | - |
 | **associated** | [#profileAssociated](#profileassociated) | - | ❌ | - |
 | **viewer** | [#viewerState](#viewerstate) | - | ❌ | - |
 | **labels** | array of [com.atproto.label.defs#label](../../../../lexicons/com/atproto/label/defs.md#label) | - | ❌ | - |
@@ -32,6 +33,7 @@ description: app.bsky.actor.defs
 | **pronouns** | string | - | ❌ | - |
 | **description** | string | - | ❌ | - |
 | **avatar** | string ([uri](https://atproto.com/specs/lexicon#uri)) | - | ❌ | - |
+| **banner** | string ([uri](https://atproto.com/specs/lexicon#uri)) | - | ❌ | - |
 | **associated** | [#profileAssociated](#profileassociated) | - | ❌ | - |
 | **indexedAt** | string ([datetime](https://atproto.com/specs/lexicon#datetime)) | - | ❌ | - |
 | **createdAt** | string ([datetime](https://atproto.com/specs/lexicon#datetime)) | - | ❌ | - |

@@ -34,6 +34,7 @@ abstract class ProfileView with _$ProfileView {
     'pronouns',
     'description',
     'avatar',
+    'banner',
     'associated',
     'indexedAt',
     'createdAt',
@@ -53,6 +54,7 @@ abstract class ProfileView with _$ProfileView {
     String? pronouns,
     String? description,
     String? avatar,
+    String? banner,
     @ProfileAssociatedConverter() ProfileAssociated? associated,
     @JsonKey(toJson: iso8601) DateTime? indexedAt,
     @JsonKey(toJson: iso8601) DateTime? createdAt,
@@ -83,6 +85,8 @@ extension ProfileViewExtension on ProfileView {
   bool get hasNotDescription => !hasDescription;
   bool get hasAvatar => avatar != null;
   bool get hasNotAvatar => !hasAvatar;
+  bool get hasBanner => banner != null;
+  bool get hasNotBanner => !hasBanner;
   bool get hasAssociated => associated != null;
   bool get hasNotAssociated => !hasAssociated;
   bool get hasIndexedAt => indexedAt != null;
