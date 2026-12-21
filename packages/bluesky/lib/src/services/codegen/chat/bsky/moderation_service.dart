@@ -120,7 +120,7 @@ chatBskyModerationGetMessageContext({
   to: const ModerationGetMessageContextOutputConverter().fromJson,
 );
 
-/// Subscribe to stream of chat events targeted to moderation. Private endpoint.
+/// [DEPRECATION NOTICE: This has been deprecated, use internal.bsky.moderation.subscribeModEvents instead] Subscribe to stream of chat events targeted to moderation. Private endpoint.
 Future<XRPCResponse<Subscription<Uint8List>>>
 chatBskyModerationSubscribeModEvents({
   String? cursor,
@@ -235,7 +235,7 @@ base class ModerationService {
     $unknown: $unknown,
   );
 
-  /// Subscribe to stream of chat events targeted to moderation. Private endpoint.
+  /// [DEPRECATION NOTICE: This has been deprecated, use internal.bsky.moderation.subscribeModEvents instead] Subscribe to stream of chat events targeted to moderation. Private endpoint.
   Future<XRPCResponse<Subscription<Uint8List>>> subscribeModEvents({
     String? cursor,
   }) async =>

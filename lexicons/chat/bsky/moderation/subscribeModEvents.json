@@ -4,7 +4,7 @@
   "defs": {
     "main": {
       "type": "subscription",
-      "description": "Subscribe to stream of chat events targeted to moderation. Private endpoint.",
+      "description": "[DEPRECATION NOTICE: This has been deprecated, use internal.bsky.moderation.subscribeModEvents instead] Subscribe to stream of chat events targeted to moderation. Private endpoint.",
       "parameters": {
         "type": "params",
         "properties": {

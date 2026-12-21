@@ -97,7 +97,7 @@ Future<XRPCResponse<EmptyData>> appBskyContactRemoveData({
   headers: {...?$headers},
 );
 
-/// System endpoint to send notifications related to contact imports. Requires role authentication.
+/// [DEPRECATION NOTICE: This has been deprecated, use internal.bsky.contact.sendNotification instead] System endpoint to send notifications related to contact imports. Requires internal service authentication.
 Future<XRPCResponse<EmptyData>> appBskyContactSendNotification({
   required String from,
   required String to,
@@ -217,7 +217,7 @@ base class ContactService {
     $headers: $headers,
   );
 
-  /// System endpoint to send notifications related to contact imports. Requires role authentication.
+  /// [DEPRECATION NOTICE: This has been deprecated, use internal.bsky.contact.sendNotification instead] System endpoint to send notifications related to contact imports. Requires internal service authentication.
   Future<XRPCResponse<EmptyData>> sendNotification({
     required String from,
     required String to,
