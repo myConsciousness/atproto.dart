@@ -7,7 +7,7 @@ description: app.bsky.contact.sendNotification
 
 ## #main
 
-System endpoint to send notifications related to contact imports. Requires role authentication.
+[DEPRECATION NOTICE: This has been deprecated, use internal.bsky.contact.sendNotification instead] System endpoint to send notifications related to contact imports. Requires internal service authentication.
 
 ### Input
 

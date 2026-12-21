@@ -34,7 +34,7 @@ final class SendNotificationCommand extends ProcedureCommand {
 
   @override
   final String description =
-      "System endpoint to send notifications related to contact imports. Requires role authentication.";
+      "[DEPRECATION NOTICE: This has been deprecated, use internal.bsky.contact.sendNotification instead] System endpoint to send notifications related to contact imports. Requires internal service authentication.";
 
   @override
   final String invocation =

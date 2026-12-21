@@ -1,5 +1,11 @@
 # Release Note
 
+## v2.22.4
+
+- chore: updated `app.bsky.contact.sendNotification`
+- chore: updated `chat.bsky.moderation.subscribeModEvents`
+- chore: regenerated from synced lexicons
+
 ## v2.22.3
 
 - feat: added `app.bsky.actor.defs#profileView.banner`

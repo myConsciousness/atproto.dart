@@ -7,7 +7,7 @@ description: chat.bsky.moderation.subscribeModEvents
 
 ## #main
 
-Subscribe to stream of chat events targeted to moderation. Private endpoint.
+[DEPRECATION NOTICE: This has been deprecated, use internal.bsky.moderation.subscribeModEvents instead] Subscribe to stream of chat events targeted to moderation. Private endpoint.
 
 ### Input
 

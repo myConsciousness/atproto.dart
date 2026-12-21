@@ -1990,7 +1990,7 @@ const appBskyContactSendNotification = <String, dynamic>{
     "main": {
       "type": "procedure",
       "description":
-          "System endpoint to send notifications related to contact imports. Requires role authentication.",
+          "[DEPRECATION NOTICE: This has been deprecated, use internal.bsky.contact.sendNotification instead] System endpoint to send notifications related to contact imports. Requires internal service authentication.",
       "input": {
         "encoding": "application/json",
         "schema": {
@@ -14917,7 +14917,7 @@ const chatBskyModerationSubscribeModEvents = <String, dynamic>{
     "main": {
       "type": "subscription",
       "description":
-          "Subscribe to stream of chat events targeted to moderation. Private endpoint.",
+          "[DEPRECATION NOTICE: This has been deprecated, use internal.bsky.moderation.subscribeModEvents instead] Subscribe to stream of chat events targeted to moderation. Private endpoint.",
       "parameters": {
         "type": "params",
         "properties": {
