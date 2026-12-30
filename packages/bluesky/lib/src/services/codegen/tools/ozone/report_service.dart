@@ -14,6 +14,7 @@ import 'package:atproto_core/internals.dart' show protected;
 
 // Project imports:
 import '../../../../nsids.g.dart' as ns;
+import 'report/closeReport/output.dart';
 import 'report/closeReports/output.dart';
 import 'report/createActivity/output.dart';
 import 'report/createActivity/union_main_activity.dart';
@@ -58,6 +59,35 @@ Future<XRPCResponse<AssignmentView>> toolsOzoneReportAssignModerator({
     if (isPermanent != null) 'isPermanent': isPermanent,
   },
   to: const AssignmentViewConverter().fromJson,
+);
+
+/// Close a report as actioned with provided `actionEventId` or no-action if it is omitted.
+Future<XRPCResponse<ReportCloseReportOutput>> toolsOzoneReportCloseReport({
+  required int reportId,
+  int? actionEventId,
+  bool? overrideActiveReview,
+  String? internalNote,
+  bool? isAutomated,
+  Map<String, dynamic>? meta,
+  required ServiceContext $ctx,
+  String? $service,
+  Map<String, String>? $headers,
+  Map<String, String>? $unknown,
+}) async => await $ctx.post(
+  ns.toolsOzoneReportCloseReport,
+  service: $service,
+  headers: {'Content-type': 'application/json', ...?$headers},
+  body: {
+    ...?$unknown,
+    'reportId': reportId,
+    if (actionEventId != null) 'actionEventId': actionEventId,
+    if (overrideActiveReview != null)
+      'overrideActiveReview': overrideActiveReview,
+    if (internalNote != null) 'internalNote': internalNote,
+    if (isAutomated != null) 'isAutomated': isAutomated,
+    if (meta != null) 'meta': meta,
+  },
+  to: const ReportCloseReportOutputConverter().fromJson,
 );
 
 /// Close eligible reports on a subject matching the given criteria, optionally linking an existing moderation action. Assigned, escalated, and actively assigned reports are excluded unless explicitly targeted by reportId. Reports whose current status does not permit a transition to closed are skipped silently.
@@ -468,6 +498,30 @@ base class ReportService {
     queueId: queueId,
     did: did,
     isPermanent: isPermanent,
+    $ctx: ctx,
+    $service: $service,
+    $headers: $headers,
+    $unknown: $unknown,
+  );
+
+  /// Close a report as actioned with provided `actionEventId` or no-action if it is omitted.
+  Future<XRPCResponse<ReportCloseReportOutput>> closeReport({
+    required int reportId,
+    int? actionEventId,
+    bool? overrideActiveReview,
+    String? internalNote,
+    bool? isAutomated,
+    Map<String, dynamic>? meta,
+    String? $service,
+    Map<String, String>? $headers,
+    Map<String, String>? $unknown,
+  }) async => await toolsOzoneReportCloseReport(
+    reportId: reportId,
+    actionEventId: actionEventId,
+    overrideActiveReview: overrideActiveReview,
+    internalNote: internalNote,
+    isAutomated: isAutomated,
+    meta: meta,
     $ctx: ctx,
     $service: $service,
     $headers: $headers,

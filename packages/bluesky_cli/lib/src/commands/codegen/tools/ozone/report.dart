@@ -12,6 +12,7 @@ import 'package:args/command_runner.dart';
 
 // Project imports:
 import 'report/assign_moderator.dart';
+import 'report/close_report.dart';
 import 'report/close_reports.dart';
 import 'report/create_activity.dart';
 import 'report/get_assignments.dart';
@@ -35,6 +36,7 @@ import 'report/unassign_moderator.dart';
 final class ToolsOzoneReportCommand extends Command<void> {
   ToolsOzoneReportCommand() {
     addSubcommand(AssignModeratorCommand());
+    addSubcommand(CloseReportCommand());
     addSubcommand(CloseReportsCommand());
     addSubcommand(CreateActivityCommand());
     addSubcommand(GetAssignmentsCommand());

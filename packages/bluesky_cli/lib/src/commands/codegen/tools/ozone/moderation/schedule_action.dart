@@ -31,6 +31,11 @@ final class ScheduleActionCommand extends ProcedureCommand {
         "modTool",
         help:
             r"This will be propagated to the moderation event when it is applied",
+      )
+      ..addOption(
+        "reportAction",
+        help:
+            r"Close selected reports on each scheduled account immediately. Reports are linked to the scheduling event. If execution fails, reports still closed by this schedule are reopened for review.",
       );
   }
 
@@ -43,7 +48,7 @@ final class ScheduleActionCommand extends ProcedureCommand {
 
   @override
   final String invocation =
-      "bsky tools-ozone-moderation schedule-action --action=<value> [--subjects=<value>...] --createdBy=<value> --scheduling=<value> [--modTool=<value>]";
+      "bsky tools-ozone-moderation schedule-action --action=<value> [--subjects=<value>...] --createdBy=<value> --scheduling=<value> [--modTool=<value>] [--reportAction=<value>]";
 
   @override
   String get methodId => "tools.ozone.moderation.scheduleAction";
@@ -55,6 +60,8 @@ final class ScheduleActionCommand extends ProcedureCommand {
     "createdBy": argResults!["createdBy"],
     "scheduling": _decodeJson("scheduling"),
     if (argResults!.wasParsed("modTool")) "modTool": _decodeJson("modTool"),
+    if (argResults!.wasParsed("reportAction"))
+      "reportAction": _decodeJson("reportAction"),
   };
   Object? _decodeJson(final String name) {
     final raw = argResults![name];

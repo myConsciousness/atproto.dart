@@ -1707,6 +1707,9 @@ const toolsOzoneReportAssignModerator = NSID(
   ids.toolsOzoneReportAssignModerator,
 );
 
+/// `tools.ozone.report.closeReport`
+const toolsOzoneReportCloseReport = NSID(ids.toolsOzoneReportCloseReport);
+
 /// `tools.ozone.report.closeReports`
 const toolsOzoneReportCloseReports = NSID(ids.toolsOzoneReportCloseReports);
 

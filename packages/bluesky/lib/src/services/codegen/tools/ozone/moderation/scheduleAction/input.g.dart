@@ -35,6 +35,13 @@ _ModerationScheduleActionInput _$ModerationScheduleActionInputFromJson(
         const ModToolConverter().fromJson,
       ),
     ),
+    reportAction: $checkedConvert(
+      'reportAction',
+      (v) => _$JsonConverterFromJson<Map<String, dynamic>, ReportAction>(
+        v,
+        const ReportActionConverter().fromJson,
+      ),
+    ),
     $unknown: $checkedConvert(
       r'$unknown',
       (v) => (v as Map?)?.map((k, e) => MapEntry(k as String, e)),
@@ -55,6 +62,10 @@ Map<String, dynamic> _$ModerationScheduleActionInputToJson(
   'modTool': ?_$JsonConverterToJson<Map<String, dynamic>, ModTool>(
     instance.modTool,
     const ModToolConverter().toJson,
+  ),
+  'reportAction': ?_$JsonConverterToJson<Map<String, dynamic>, ReportAction>(
+    instance.reportAction,
+    const ReportActionConverter().toJson,
   ),
   r'$unknown': ?instance.$unknown,
 };
