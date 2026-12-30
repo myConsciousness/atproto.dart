@@ -465,6 +465,7 @@ toolsOzoneModerationScheduleAction({
   required String createdBy,
   required SchedulingConfig scheduling,
   ModTool? modTool,
+  ReportAction? reportAction,
   required ServiceContext $ctx,
   String? $service,
   Map<String, String>? $headers,
@@ -480,6 +481,8 @@ toolsOzoneModerationScheduleAction({
     'createdBy': createdBy,
     'scheduling': const SchedulingConfigConverter().toJson(scheduling),
     if (modTool != null) 'modTool': const ModToolConverter().toJson(modTool),
+    if (reportAction != null)
+      'reportAction': const ReportActionConverter().toJson(reportAction),
   },
   to: const ScheduledActionResultsConverter().fromJson,
 );
@@ -875,6 +878,7 @@ base class ModerationService {
     required String createdBy,
     required SchedulingConfig scheduling,
     ModTool? modTool,
+    ReportAction? reportAction,
     String? $service,
     Map<String, String>? $headers,
     Map<String, String>? $unknown,
@@ -884,6 +888,7 @@ base class ModerationService {
     createdBy: createdBy,
     scheduling: scheduling,
     modTool: modTool,
+    reportAction: reportAction,
     $ctx: ctx,
     $service: $service,
     $headers: $headers,

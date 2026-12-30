@@ -13,6 +13,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 
 // Project imports:
 import '../../../../tools/ozone/moderation/defs/mod_tool.dart';
+import '../../../../tools/ozone/moderation/emitEvent/report_action.dart';
 import './scheduling_config.dart';
 import './union_main_action.dart';
 
@@ -32,6 +33,7 @@ abstract class ModerationScheduleActionInput
     'createdBy',
     'scheduling',
     'modTool',
+    'reportAction',
   ];
 
   @JsonSerializable(includeIfNull: false)
@@ -45,6 +47,9 @@ abstract class ModerationScheduleActionInput
     /// This will be propagated to the moderation event when it is applied
     @ModToolConverter() ModTool? modTool,
 
+    /// Close selected reports on each scheduled account immediately. Reports are linked to the scheduling event. If execution fails, reports still closed by this schedule are reopened for review.
+    @ReportActionConverter() ReportAction? reportAction,
+
     Map<String, dynamic>? $unknown,
   }) = _ModerationScheduleActionInput;
 
@@ -56,6 +61,8 @@ extension ModerationScheduleActionInputExtension
     on ModerationScheduleActionInput {
   bool get hasModTool => modTool != null;
   bool get hasNotModTool => !hasModTool;
+  bool get hasReportAction => reportAction != null;
+  bool get hasNotReportAction => !hasReportAction;
 }
 
 final class ModerationScheduleActionInputConverter

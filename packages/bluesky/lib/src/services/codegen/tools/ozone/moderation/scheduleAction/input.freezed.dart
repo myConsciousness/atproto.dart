@@ -17,7 +17,8 @@ T _$identity<T>(T value) => value;
 mixin _$ModerationScheduleActionInput {
 
 @UModerationScheduleActionActionConverter() UModerationScheduleActionAction get action; List<String> get subjects; String get createdBy;@SchedulingConfigConverter() SchedulingConfig get scheduling;/// This will be propagated to the moderation event when it is applied
-@ModToolConverter() ModTool? get modTool; Map<String, dynamic>? get $unknown;
+@ModToolConverter() ModTool? get modTool;/// Close selected reports on each scheduled account immediately. Reports are linked to the scheduling event. If execution fails, reports still closed by this schedule are reopened for review.
+@ReportActionConverter() ReportAction? get reportAction; Map<String, dynamic>? get $unknown;
 /// Create a copy of ModerationScheduleActionInput
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -31,20 +32,20 @@ $ModerationScheduleActionInputCopyWith<ModerationScheduleActionInput> get copyWi
 @override
 bool operator ==(Object other) {
   final _this = this as ModerationScheduleActionInput;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationScheduleActionInput&&(identical(other.action, _this.action) || other.action == _this.action)&&const DeepCollectionEquality().equals(other.subjects, _this.subjects)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.scheduling, _this.scheduling) || other.scheduling == _this.scheduling)&&(identical(other.modTool, _this.modTool) || other.modTool == _this.modTool)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ModerationScheduleActionInput&&(identical(other.action, _this.action) || other.action == _this.action)&&const DeepCollectionEquality().equals(other.subjects, _this.subjects)&&(identical(other.createdBy, _this.createdBy) || other.createdBy == _this.createdBy)&&(identical(other.scheduling, _this.scheduling) || other.scheduling == _this.scheduling)&&(identical(other.modTool, _this.modTool) || other.modTool == _this.modTool)&&(identical(other.reportAction, _this.reportAction) || other.reportAction == _this.reportAction)&&const DeepCollectionEquality().equals(other.$unknown, _this.$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
   final _this = this as ModerationScheduleActionInput;
-  return Object.hash(runtimeType,_this.action,const DeepCollectionEquality().hash(_this.subjects),_this.createdBy,_this.scheduling,_this.modTool,const DeepCollectionEquality().hash(_this.$unknown));
+  return Object.hash(runtimeType,_this.action,const DeepCollectionEquality().hash(_this.subjects),_this.createdBy,_this.scheduling,_this.modTool,_this.reportAction,const DeepCollectionEquality().hash(_this.$unknown));
 }
 
 @override
 String toString() {
   final _this = this as ModerationScheduleActionInput;
-  return 'ModerationScheduleActionInput(action: ${_this.action}, subjects: ${_this.subjects}, createdBy: ${_this.createdBy}, scheduling: ${_this.scheduling}, modTool: ${_this.modTool}, \$unknown: ${_this.$unknown})';
+  return 'ModerationScheduleActionInput(action: ${_this.action}, subjects: ${_this.subjects}, createdBy: ${_this.createdBy}, scheduling: ${_this.scheduling}, modTool: ${_this.modTool}, reportAction: ${_this.reportAction}, \$unknown: ${_this.$unknown})';
 }
 
 
@@ -55,11 +56,11 @@ abstract mixin class $ModerationScheduleActionInputCopyWith<$Res>  {
   factory $ModerationScheduleActionInputCopyWith(ModerationScheduleActionInput value, $Res Function(ModerationScheduleActionInput) _then) = _$ModerationScheduleActionInputCopyWithImpl;
 @useResult
 $Res call({
-@UModerationScheduleActionActionConverter() UModerationScheduleActionAction action, List<String> subjects, String createdBy,@SchedulingConfigConverter() SchedulingConfig scheduling,@ModToolConverter() ModTool? modTool, Map<String, dynamic>? $unknown
+@UModerationScheduleActionActionConverter() UModerationScheduleActionAction action, List<String> subjects, String createdBy,@SchedulingConfigConverter() SchedulingConfig scheduling,@ModToolConverter() ModTool? modTool,@ReportActionConverter() ReportAction? reportAction, Map<String, dynamic>? $unknown
 });
 
 
-$UModerationScheduleActionActionCopyWith<$Res> get action;$SchedulingConfigCopyWith<$Res> get scheduling;$ModToolCopyWith<$Res>? get modTool;
+$UModerationScheduleActionActionCopyWith<$Res> get action;$SchedulingConfigCopyWith<$Res> get scheduling;$ModToolCopyWith<$Res>? get modTool;$ReportActionCopyWith<$Res>? get reportAction;
 
 }
 /// @nodoc
@@ -72,14 +73,15 @@ class _$ModerationScheduleActionInputCopyWithImpl<$Res>
 
 /// Create a copy of ModerationScheduleActionInput
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? action = null,Object? subjects = null,Object? createdBy = null,Object? scheduling = null,Object? modTool = freezed,Object? $unknown = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? action = null,Object? subjects = null,Object? createdBy = null,Object? scheduling = null,Object? modTool = freezed,Object? reportAction = freezed,Object? $unknown = freezed,}) {
   return _then(ModerationScheduleActionInput(
 action: null == action ? _self.action : action // ignore: cast_nullable_to_non_nullable
 as UModerationScheduleActionAction,subjects: null == subjects ? _self.subjects : subjects // ignore: cast_nullable_to_non_nullable
 as List<String>,createdBy: null == createdBy ? _self.createdBy : createdBy // ignore: cast_nullable_to_non_nullable
 as String,scheduling: null == scheduling ? _self.scheduling : scheduling // ignore: cast_nullable_to_non_nullable
 as SchedulingConfig,modTool: freezed == modTool ? _self.modTool : modTool // ignore: cast_nullable_to_non_nullable
-as ModTool?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
+as ModTool?,reportAction: freezed == reportAction ? _self.reportAction : reportAction // ignore: cast_nullable_to_non_nullable
+as ReportAction?,$unknown: freezed == $unknown ? _self.$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
 }
@@ -112,6 +114,18 @@ $ModToolCopyWith<$Res>? get modTool {
 
   return $ModToolCopyWith<$Res>(_self.modTool!, (value) {
     return _then(_self.copyWith(modTool: value));
+  });
+}/// Create a copy of ModerationScheduleActionInput
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReportActionCopyWith<$Res>? get reportAction {
+    if (_self.reportAction == null) {
+    return null;
+  }
+
+  return $ReportActionCopyWith<$Res>(_self.reportAction!, (value) {
+    return _then(_self.copyWith(reportAction: value));
   });
 }
 }
@@ -195,10 +209,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@UModerationScheduleActionActionConverter()  UModerationScheduleActionAction action,  List<String> subjects,  String createdBy, @SchedulingConfigConverter()  SchedulingConfig scheduling, @ModToolConverter()  ModTool? modTool,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@UModerationScheduleActionActionConverter()  UModerationScheduleActionAction action,  List<String> subjects,  String createdBy, @SchedulingConfigConverter()  SchedulingConfig scheduling, @ModToolConverter()  ModTool? modTool, @ReportActionConverter()  ReportAction? reportAction,  Map<String, dynamic>? $unknown)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _ModerationScheduleActionInput() when $default != null:
-return $default(_that.action,_that.subjects,_that.createdBy,_that.scheduling,_that.modTool,_that.$unknown);case _:
+return $default(_that.action,_that.subjects,_that.createdBy,_that.scheduling,_that.modTool,_that.reportAction,_that.$unknown);case _:
   return orElse();
 
 }
@@ -216,10 +230,10 @@ return $default(_that.action,_that.subjects,_that.createdBy,_that.scheduling,_th
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@UModerationScheduleActionActionConverter()  UModerationScheduleActionAction action,  List<String> subjects,  String createdBy, @SchedulingConfigConverter()  SchedulingConfig scheduling, @ModToolConverter()  ModTool? modTool,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@UModerationScheduleActionActionConverter()  UModerationScheduleActionAction action,  List<String> subjects,  String createdBy, @SchedulingConfigConverter()  SchedulingConfig scheduling, @ModToolConverter()  ModTool? modTool, @ReportActionConverter()  ReportAction? reportAction,  Map<String, dynamic>? $unknown)  $default,) {final _that = this;
 switch (_that) {
 case _ModerationScheduleActionInput():
-return $default(_that.action,_that.subjects,_that.createdBy,_that.scheduling,_that.modTool,_that.$unknown);case _:
+return $default(_that.action,_that.subjects,_that.createdBy,_that.scheduling,_that.modTool,_that.reportAction,_that.$unknown);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -236,10 +250,10 @@ return $default(_that.action,_that.subjects,_that.createdBy,_that.scheduling,_th
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@UModerationScheduleActionActionConverter()  UModerationScheduleActionAction action,  List<String> subjects,  String createdBy, @SchedulingConfigConverter()  SchedulingConfig scheduling, @ModToolConverter()  ModTool? modTool,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@UModerationScheduleActionActionConverter()  UModerationScheduleActionAction action,  List<String> subjects,  String createdBy, @SchedulingConfigConverter()  SchedulingConfig scheduling, @ModToolConverter()  ModTool? modTool, @ReportActionConverter()  ReportAction? reportAction,  Map<String, dynamic>? $unknown)?  $default,) {final _that = this;
 switch (_that) {
 case _ModerationScheduleActionInput() when $default != null:
-return $default(_that.action,_that.subjects,_that.createdBy,_that.scheduling,_that.modTool,_that.$unknown);case _:
+return $default(_that.action,_that.subjects,_that.createdBy,_that.scheduling,_that.modTool,_that.reportAction,_that.$unknown);case _:
   return null;
 
 }
@@ -251,7 +265,7 @@ return $default(_that.action,_that.subjects,_that.createdBy,_that.scheduling,_th
 
 @JsonSerializable(includeIfNull: false)
 class _ModerationScheduleActionInput implements ModerationScheduleActionInput {
-  const _ModerationScheduleActionInput({@UModerationScheduleActionActionConverter() required this.action, required  List<String> subjects, required this.createdBy, @SchedulingConfigConverter() required this.scheduling, @ModToolConverter() this.modTool,  Map<String, dynamic>? $unknown}): _subjects = subjects,_$unknown = $unknown;
+  const _ModerationScheduleActionInput({@UModerationScheduleActionActionConverter() required this.action, required  List<String> subjects, required this.createdBy, @SchedulingConfigConverter() required this.scheduling, @ModToolConverter() this.modTool, @ReportActionConverter() this.reportAction,  Map<String, dynamic>? $unknown}): _subjects = subjects,_$unknown = $unknown;
   factory _ModerationScheduleActionInput.fromJson(Map<String, dynamic> json) => _$ModerationScheduleActionInputFromJson(json);
 
 @override@UModerationScheduleActionActionConverter() final  UModerationScheduleActionAction action;
@@ -266,6 +280,8 @@ class _ModerationScheduleActionInput implements ModerationScheduleActionInput {
 @override@SchedulingConfigConverter() final  SchedulingConfig scheduling;
 /// This will be propagated to the moderation event when it is applied
 @override@ModToolConverter() final  ModTool? modTool;
+/// Close selected reports on each scheduled account immediately. Reports are linked to the scheduling event. If execution fails, reports still closed by this schedule are reopened for review.
+@override@ReportActionConverter() final  ReportAction? reportAction;
  final  Map<String, dynamic>? _$unknown;
 @override Map<String, dynamic>? get $unknown {
   final value = _$unknown;
@@ -289,18 +305,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationScheduleActionInput&&(identical(other.action, action) || other.action == action)&&const DeepCollectionEquality().equals(other.subjects, _subjects)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.scheduling, scheduling) || other.scheduling == scheduling)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ModerationScheduleActionInput&&(identical(other.action, action) || other.action == action)&&const DeepCollectionEquality().equals(other.subjects, _subjects)&&(identical(other.createdBy, createdBy) || other.createdBy == createdBy)&&(identical(other.scheduling, scheduling) || other.scheduling == scheduling)&&(identical(other.modTool, modTool) || other.modTool == modTool)&&(identical(other.reportAction, reportAction) || other.reportAction == reportAction)&&const DeepCollectionEquality().equals(other.$unknown, _$unknown));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
 int get hashCode {
-    return Object.hash(runtimeType,action,const DeepCollectionEquality().hash(_subjects),createdBy,scheduling,modTool,const DeepCollectionEquality().hash(_$unknown));
+    return Object.hash(runtimeType,action,const DeepCollectionEquality().hash(_subjects),createdBy,scheduling,modTool,reportAction,const DeepCollectionEquality().hash(_$unknown));
 }
 
 @override
 String toString() {
-    return 'ModerationScheduleActionInput(action: $action, subjects: $subjects, createdBy: $createdBy, scheduling: $scheduling, modTool: $modTool, \$unknown: ${$unknown})';
+    return 'ModerationScheduleActionInput(action: $action, subjects: $subjects, createdBy: $createdBy, scheduling: $scheduling, modTool: $modTool, reportAction: $reportAction, \$unknown: ${$unknown})';
 }
 
 
@@ -311,11 +327,11 @@ abstract mixin class _$ModerationScheduleActionInputCopyWith<$Res> implements $M
   factory _$ModerationScheduleActionInputCopyWith(_ModerationScheduleActionInput value, $Res Function(_ModerationScheduleActionInput) _then) = __$ModerationScheduleActionInputCopyWithImpl;
 @override @useResult
 $Res call({
-@UModerationScheduleActionActionConverter() UModerationScheduleActionAction action, List<String> subjects, String createdBy,@SchedulingConfigConverter() SchedulingConfig scheduling,@ModToolConverter() ModTool? modTool, Map<String, dynamic>? $unknown
+@UModerationScheduleActionActionConverter() UModerationScheduleActionAction action, List<String> subjects, String createdBy,@SchedulingConfigConverter() SchedulingConfig scheduling,@ModToolConverter() ModTool? modTool,@ReportActionConverter() ReportAction? reportAction, Map<String, dynamic>? $unknown
 });
 
 
-@override $UModerationScheduleActionActionCopyWith<$Res> get action;@override $SchedulingConfigCopyWith<$Res> get scheduling;@override $ModToolCopyWith<$Res>? get modTool;
+@override $UModerationScheduleActionActionCopyWith<$Res> get action;@override $SchedulingConfigCopyWith<$Res> get scheduling;@override $ModToolCopyWith<$Res>? get modTool;@override $ReportActionCopyWith<$Res>? get reportAction;
 
 }
 /// @nodoc
@@ -328,14 +344,15 @@ class __$ModerationScheduleActionInputCopyWithImpl<$Res>
 
 /// Create a copy of ModerationScheduleActionInput
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? action = null,Object? subjects = null,Object? createdBy = null,Object? scheduling = null,Object? modTool = freezed,Object? $unknown = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? action = null,Object? subjects = null,Object? createdBy = null,Object? scheduling = null,Object? modTool = freezed,Object? reportAction = freezed,Object? $unknown = freezed,}) {
   return _then(_ModerationScheduleActionInput(
 action: null == action ? _self.action : action // ignore: cast_nullable_to_non_nullable
 as UModerationScheduleActionAction,subjects: null == subjects ? _self._subjects : subjects // ignore: cast_nullable_to_non_nullable
 as List<String>,createdBy: null == createdBy ? _self.createdBy : createdBy // ignore: cast_nullable_to_non_nullable
 as String,scheduling: null == scheduling ? _self.scheduling : scheduling // ignore: cast_nullable_to_non_nullable
 as SchedulingConfig,modTool: freezed == modTool ? _self.modTool : modTool // ignore: cast_nullable_to_non_nullable
-as ModTool?,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
+as ModTool?,reportAction: freezed == reportAction ? _self.reportAction : reportAction // ignore: cast_nullable_to_non_nullable
+as ReportAction?,$unknown: freezed == $unknown ? _self._$unknown : $unknown // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>?,
   ));
 }
@@ -369,6 +386,18 @@ $ModToolCopyWith<$Res>? get modTool {
 
   return $ModToolCopyWith<$Res>(_self.modTool!, (value) {
     return _then(_self.copyWith(modTool: value));
+  });
+}/// Create a copy of ModerationScheduleActionInput
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReportActionCopyWith<$Res>? get reportAction {
+    if (_self.reportAction == null) {
+    return null;
+  }
+
+  return $ReportActionCopyWith<$Res>(_self.reportAction!, (value) {
+    return _then(_self.copyWith(reportAction: value));
   });
 }
 }

@@ -20,6 +20,7 @@ Schedule a moderation action to be executed at a future time
 | **createdBy** | string ([did](https://atproto.com/specs/did)) | - | ✅ | - |
 | **scheduling** | [#schedulingConfig](#schedulingconfig) | - | ✅ | - |
 | **modTool** | [tools.ozone.moderation.defs#modTool](../../../../lexicons/tools/ozone/moderation/defs.md#modtool) | - | ❌ | - |
+| **reportAction** | [tools.ozone.moderation.emitEvent#reportAction](../../../../lexicons/tools/ozone/moderation/emitEvent.md#reportaction) | - | ❌ | - |
 
 ### Output
 

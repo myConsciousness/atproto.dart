@@ -26790,6 +26790,12 @@ const toolsOzoneModerationScheduleAction = <String, dynamic>{
                   "This will be propagated to the moderation event when it is applied",
               "ref": "tools.ozone.moderation.defs#modTool",
             },
+            "reportAction": {
+              "type": "ref",
+              "description":
+                  "Close selected reports on each scheduled account immediately. Reports are linked to the scheduling event. If execution fails, reports still closed by this schedule are reopened for review.",
+              "ref": "tools.ozone.moderation.emitEvent#reportAction",
+            },
           },
         },
       },
@@ -27697,6 +27703,70 @@ const toolsOzoneReportAssignModerator = <String, dynamic>{
           "name": "InvalidAssignment",
           "description": "The report ID or queue ID is invalid.",
         },
+      ],
+    },
+  },
+};
+
+/// `tools.ozone.report.closeReport`
+const toolsOzoneReportCloseReport = <String, dynamic>{
+  "lexicon": 1,
+  "id": "tools.ozone.report.closeReport",
+  "defs": {
+    "main": {
+      "type": "procedure",
+      "description":
+          "Close a report as actioned with provided `actionEventId` or no-action if it is omitted.",
+      "input": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["reportId"],
+          "properties": {
+            "reportId": {"type": "integer", "minimum": 1},
+            "actionEventId": {
+              "type": "integer",
+              "description":
+                  "An existing action on the reported subject or its owning account. The action may predate the report. The link records the outcome without applying the action again.",
+              "minimum": 1,
+            },
+            "overrideActiveReview": {
+              "type": "boolean",
+              "description": "Allow closing an assigned or escalated report.",
+              "default": false,
+            },
+            "internalNote": {
+              "type": "string",
+              "description":
+                  "Optional moderator-only note recorded on the closure.",
+            },
+            "isAutomated": {"type": "boolean", "default": false},
+            "meta": {
+              "type": "unknown",
+              "description":
+                  "Optional metadata for the close activity. The server controls lifecycle and resolution fields.",
+            },
+          },
+        },
+      },
+      "output": {
+        "encoding": "application/json",
+        "schema": {
+          "type": "object",
+          "required": ["closed"],
+          "properties": {
+            "closed": {
+              "type": "boolean",
+              "description":
+                  "True when the report transitioned to closed. False when the report is already closed or the active review guard applies.",
+            },
+          },
+        },
+      },
+      "errors": [
+        {"name": "ReportNotFound"},
+        {"name": "InvalidActionEvent"},
+        {"name": "InvalidStateTransition"},
       ],
     },
   },
@@ -31689,6 +31759,7 @@ const lexicons = <Map<String, dynamic>>[
   toolsOzoneQueueUnassignModerator,
   toolsOzoneQueueUpdateQueue,
   toolsOzoneReportAssignModerator,
+  toolsOzoneReportCloseReport,
   toolsOzoneReportCloseReports,
   toolsOzoneReportCreateActivity,
   toolsOzoneReportDefs,

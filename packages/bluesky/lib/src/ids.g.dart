@@ -2534,6 +2534,9 @@ const toolsOzoneQueueUpdateQueue = 'tools.ozone.queue.updateQueue';
 /// `tools.ozone.report.assignModerator`
 const toolsOzoneReportAssignModerator = 'tools.ozone.report.assignModerator';
 
+/// `tools.ozone.report.closeReport`
+const toolsOzoneReportCloseReport = 'tools.ozone.report.closeReport';
+
 /// `tools.ozone.report.closeReports`
 const toolsOzoneReportCloseReports = 'tools.ozone.report.closeReports';
 

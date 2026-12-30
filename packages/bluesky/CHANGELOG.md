@@ -1,5 +1,11 @@
 # Release Note
 
+## v2.22.5
+
+- feat: added `tools.ozone.moderation.scheduleAction.input.reportAction`
+- feat: added `tools.ozone.report.closeReport`
+- chore: regenerated from synced lexicons
+
 ## v2.22.4
 
 - chore: updated `app.bsky.contact.sendNotification`
